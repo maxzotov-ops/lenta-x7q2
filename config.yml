@@ -44,6 +44,7 @@ sources:
     url: https://www.vn.ukrstat.gov.ua/
   - name: vntu.edu.ua
     url: https://vntu.edu.ua/
+    insecure: true   # на сервері неповний ланцюжок сертифікатів
   - name: niva-v.com.ua
     url: https://www.niva-v.com.ua/
   - name: vinwood.gov.ua
@@ -59,7 +60,7 @@ sources:
   - name: bplbrailov.com.ua
     url: https://bplbrailov.com.ua/
   - name: vintravel.vn.ua
-    url: https://vintravel.vn.ua/
+    url: https://site.vintravel.vn.ua/   # новий сайт; старий vintravel.vn.ua більше не оновлюється
   - name: chessvin.org.ua
     url: https://chessvin.org.ua/
   - name: vsei.vn.ua
