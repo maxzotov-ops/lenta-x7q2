@@ -6,30 +6,29 @@
  "status": [
   {
    "source": "Вінницька обласна рада",
-   "ok": true,
-   "count": 10,
-   "via": "rss",
-   "sec": 1.9
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://vinrada.gov.ua/rss.xml",
+   "sec": 0.1
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 10.8
+   "sec": 9.1
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 5.8
+   "sec": 6.4
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 28.3
+   "sec": 25.5
   },
   {
    "source": "vn.npu.gov.ua",
@@ -42,68 +41,67 @@
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 12.3
+   "sec": 12.5
   },
   {
    "source": "vin.gp.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vin.gp.gov.ua/ua/",
-   "sec": 0.2
+   "sec": 0.1
   },
   {
    "source": "cerkva.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.6
+   "sec": 1.5
   },
   {
    "source": "tulchin-rda.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 4.6
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tulchin-rda.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "hram.ros.ua",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='hram.ros.ua', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hram.ros.ua', port=443)",
-   "sec": 50.2
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://hram.ros.ua/feed/",
+   "sec": 0.9
   },
   {
    "source": "ivaniv-gromada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 5.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://ivaniv-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.1
+   "sec": 2.6
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.6
+   "sec": 1.5
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.8
+   "sec": 8.2
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 3.4
+   "sec": 4.1
   },
   {
    "source": "vintest.org.ua",
@@ -117,168 +115,157 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 1.6
+   "sec": 2.3
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.7
+   "sec": 3.3
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 3.6
+   "sec": 4.4
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 1.8
+   "sec": 2.3
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 8.2
+   "sec": 7.8
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 0.9
+   "sec": 1.6
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.7
+   "sec": 2.5
   },
   {
    "source": "agronomichna-gromada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 4.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://agronomichna-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "babchynecka-gromada.gov.ua",
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 3.3
+   "sec": 4.1
   },
   {
    "source": "bar-city.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 4.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://bar-city.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "radabershad.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 4.0
+   "sec": 4.4
   },
   {
    "source": "bratslav-rada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.0
+   "sec": 1.1
   },
   {
    "source": "vapnyarska-gromada.gov.ua",
-   "ok": true,
-   "count": 12,
-   "via": "html-auto",
-   "sec": 4.9
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://vapnyarska-gromada.gov.ua/news/",
+   "sec": 0.1
   },
   {
    "source": "vendichanska-gromada.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 7.4
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://vendichanska-gromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "votg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 2.7
+   "sec": 2.1
   },
   {
    "source": "haisyn-municipality.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.1
+   "sec": 1.0
   },
   {
-   "source": "gluhovecka.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 32.8
+   "source": "gluhovecka-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://gluhovecka-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "gnivan-miskrada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 17.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://gnivan-miskrada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "gosilrada.gov.ua",
-   "ok": true,
-   "count": 24,
-   "via": "html-auto",
-   "sec": 22.6
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://gosilrada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "dashiv-rada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 20.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://dashiv-rada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "dzhulynska-gromada.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 23.2
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://dzhulynska-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
-   "source": "dzhurynska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 37.8
+   "source": "dzhurynska-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://dzhurynska-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "viitivtsi-gromada.gov.ua",
-   "ok": true,
-   "count": 11,
-   "via": "html-auto",
-   "sec": 24.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://viitivtsi-gromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "zhmerinka-adm.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.2
+   "sec": 5.5
   },
   {
    "source": "illintsi-mrada.gov.ua",
@@ -289,66 +276,59 @@
   },
   {
    "source": "kalynivska-objednana-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 41.4
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://kalynivska-objednana-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "komr.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 3.4
+   "sec": 4.5
   },
   {
    "source": "kopaygorod-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 24.1
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://kopaygorod-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
-   "source": "krasnopilka.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 40.9
+   "source": "krasnopilka-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://krasnopilka-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "krzgromada.gov.ua",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 24.0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://krzgromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "kunkivska-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 25.0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://kunkivska-gromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "ladrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 15.9
+   "sec": 17.8
   },
   {
    "source": "lyp.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 25.8
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://lyp.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "lityn-selrada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 27.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://lityn-selrada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "lmotg.gov.ua",
@@ -359,254 +339,224 @@
   },
   {
    "source": "mahnivska-gromada.gov.ua",
-   "ok": true,
-   "count": 14,
-   "via": "html-auto",
-   "sec": 28.2
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://mahnivska-gromada.gov.ua/",
+   "sec": 0.3
   },
   {
    "source": "mpmr.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 27.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://mpmr.gov.ua/",
+   "sec": 0.2
   },
   {
-   "source": "murafska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 36.7
+   "source": "murafska-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://murafska-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "murkur-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 28.8
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://murkur-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "nemyriv-mrada.gov.ua",
-   "ok": true,
-   "count": 19,
-   "via": "html-auto",
-   "sec": 27.9
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://nemyriv-mrada.gov.ua/",
+   "sec": 0.1
   },
   {
-   "source": "obodivska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 34.4
+   "source": "obodivska-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://obodivska-gromada.gov.ua/news/",
+   "sec": 0.1
   },
   {
    "source": "olgopilska-gromada.gov.ua",
-   "ok": true,
-   "count": 11,
-   "via": "html-auto",
-   "sec": 26.8
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://olgopilska-gromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "orativska-gromada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 27.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://orativska-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "ps.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 34.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://ps.gromada.org.ua/",
+   "sec": 0.2
   },
   {
    "source": "pog-mrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 1.8
+   "sec": 2.5
   },
   {
    "source": "raygorod-otg.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 25.2
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://raygorod-otg.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "samhorodotska.ukr.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 3.3
+   "sec": 4.0
   },
   {
-   "source": "severynivka.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 33.9
+   "source": "svrn.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://svrn.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "sobolivska-gromada.gov.ua",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 34.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.sobolivska-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "strada.vn.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 6.4
+   "sec": 5.5
   },
   {
    "source": "stryzhavska-rada.gov.ua",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 27.7
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://stryzhavska-rada.gov.ua/",
+   "sec": 0.1
   },
   {
-   "source": "studenyanska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 35.4
+   "source": "studenyanska-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://studenyanska-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "sutysky-rada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 26.6
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://sutysky-rada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "teplyk-vin.gov.ua",
-   "ok": true,
-   "count": 13,
-   "via": "html-auto",
-   "sec": 27.8
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://teplyk-vin.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "tyvriv-miskrada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 28.6
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tyvriv-miskrada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "tomashpilska-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 37.0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tomashpilska-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "trostyanec-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 35.7
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://trostyanec-gromada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "tulchynska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 35.2
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tulchynska.gromada.org.ua/",
+   "sec": 0.2
   },
   {
    "source": "turbivska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 35.0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://turbivska.gromada.org.ua/",
+   "sec": 0.2
   },
   {
    "source": "ulaniv-rada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 28.1
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://ulaniv-rada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "rada.ekhmilnyk.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini",
-   "sec": 0.6
+   "sec": 0.5
   },
   {
-   "source": "chernivecka.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 36.9
+   "source": "chernivecka-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://chernivecka-gromada.gov.ua/novini-12-15-24-15-12-2020/",
+   "sec": 0.2
   },
   {
-   "source": "chechelnytska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 34.8
+   "source": "chechelnytska-gromada.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://chechelnytska-gromada.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "shargorod-miskrada.gov.ua",
-   "ok": true,
-   "count": 15,
-   "via": "html-auto",
-   "sec": 27.9
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://shargorod-miskrada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "shpykivska-gromada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 23.8
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://shpykivska-gromada.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "yakushynecka-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 2.3
+   "sec": 4.7
   },
   {
    "source": "yampil-miskrada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 21.3
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://yampil-miskrada.gov.ua/",
+   "sec": 0.1
   },
   {
    "source": "yaryshivska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 23.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://yaryshivska.gromada.org.ua/",
+   "sec": 0.2
   },
   {
    "source": "gaysin-rda.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 19.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://gaysin-rda.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "rda-hm.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 19.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://rda-hm.gov.ua/news/",
+   "sec": 0.2
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.6
+   "sec": 0.5
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
