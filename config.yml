@@ -66,6 +66,134 @@ sources:
   - name: vsei.vn.ua
     url: https://vsei.vn.ua/
 
+  # --- Громади Вінницької області (офіційні сайти з decentralization.gov.ua) та районні адміністрації ---
+  - name: agronomichna-gromada.gov.ua
+    url: https://agronomichna-gromada.gov.ua/
+  - name: babchynecka-gromada.gov.ua
+    url: https://babchynecka-gromada.gov.ua/
+  - name: bar-city.gov.ua
+    url: https://bar-city.gov.ua/
+  - name: radabershad.gov.ua
+    url: https://radabershad.gov.ua/
+  - name: bratslav-rada.gov.ua
+    url: https://bratslav-rada.gov.ua/
+  - name: vapnyarska.gromada.org.ua
+    url: http://vapnyarska.gromada.org.ua/
+  - name: vendichanska-gromada.gov.ua
+    url: https://vendichanska-gromada.gov.ua/
+  - name: votg.gov.ua
+    url: http://votg.gov.ua/
+  - name: haisyn-municipality.gov.ua
+    url: https://haisyn-municipality.gov.ua/
+  - name: gluhovecka.gromada.org.ua
+    url: http://gluhovecka.gromada.org.ua/
+  - name: gnivan-miskrada.gov.ua
+    url: https://gnivan-miskrada.gov.ua/
+  - name: gosilrada.gov.ua
+    url: https://gosilrada.gov.ua/
+  - name: dashiv-rada.gov.ua
+    url: https://dashiv-rada.gov.ua/
+  - name: dzhulynska-gromada.gov.ua
+    url: https://dzhulynska-gromada.gov.ua/
+  - name: dzhurynska.gromada.org.ua
+    url: http://dzhurynska.gromada.org.ua/
+  - name: viitivtsi-gromada.gov.ua
+    url: https://viitivtsi-gromada.gov.ua/
+  - name: zhmerinka-adm.gov.ua
+    url: http://zhmerinka-adm.gov.ua/
+  - name: illintsi-mrada.gov.ua
+    url: https://illintsi-mrada.gov.ua/
+  - name: kalynivska-objednana-gromada.gov.ua
+    url: https://kalynivska-objednana-gromada.gov.ua/
+  - name: komr.gov.ua
+    url: https://komr.gov.ua/
+  - name: kopaygorod-gromada.gov.ua
+    url: https://kopaygorod-gromada.gov.ua/
+  - name: krasnopilka.gromada.org.ua
+    url: http://krasnopilka.gromada.org.ua/
+  - name: krzgromada.gov.ua
+    url: https://krzgromada.gov.ua/
+  - name: kunkivska-gromada.gov.ua
+    url: https://kunkivska-gromada.gov.ua/
+  - name: ladrada.gov.ua
+    url: https://ladrada.gov.ua/
+  - name: lyp.gov.ua
+    url: https://lyp.gov.ua/
+  - name: lityn-selrada.gov.ua
+    url: https://lityn-selrada.gov.ua/
+  - name: lmotg.gov.ua
+    url: https://lmotg.gov.ua/
+  - name: mahnivska-gromada.gov.ua
+    url: https://mahnivska-gromada.gov.ua/
+  - name: mpmr.gov.ua
+    url: https://mpmr.gov.ua/
+  - name: murafska.gromada.org.ua
+    url: https://murafska.gromada.org.ua/
+  - name: murkur-gromada.gov.ua
+    url: https://murkur-gromada.gov.ua/
+  - name: nemyriv-mrada.gov.ua
+    url: https://nemyriv-mrada.gov.ua/
+  - name: obodivska.gromada.org.ua
+    url: https://obodivska.gromada.org.ua/
+  - name: olgopilska-gromada.gov.ua
+    url: https://olgopilska-gromada.gov.ua/
+  - name: orativska-gromada.gov.ua
+    url: https://orativska-gromada.gov.ua/
+  - name: ps.gromada.org.ua
+    url: https://ps.gromada.org.ua/
+  - name: pog-mrada.gov.ua
+    url: https://pog-mrada.gov.ua/
+  - name: raygorod-otg.gov.ua
+    url: https://raygorod-otg.gov.ua/
+  - name: samhorodotska.ukr.org.ua
+    url: https://samhorodotska.ukr.org.ua/
+  - name: severynivka.gromada.org.ua
+    url: https://severynivka.gromada.org.ua/
+  - name: sobolivska-gromada.gov.ua
+    url: https://www.sobolivska-gromada.gov.ua/
+  - name: strada.vn.ua
+    url: https://strada.vn.ua/
+  - name: stryzhavska-rada.gov.ua
+    url: https://stryzhavska-rada.gov.ua/
+  - name: studenyanska.gromada.org.ua
+    url: https://studenyanska.gromada.org.ua/
+  - name: sutysky-rada.gov.ua
+    url: https://sutysky-rada.gov.ua/
+  - name: teplyk-vin.gov.ua
+    url: https://teplyk-vin.gov.ua/
+  - name: tyvriv-miskrada.gov.ua
+    url: https://tyvriv-miskrada.gov.ua/
+  - name: tomashpilska-gromada.gov.ua
+    url: https://tomashpilska-gromada.gov.ua/
+  - name: trostyanec-gromada.gov.ua
+    url: https://trostyanec-gromada.gov.ua/
+  - name: tulchynska.gromada.org.ua
+    url: https://tulchynska.gromada.org.ua/
+  - name: turbivska.gromada.org.ua
+    url: https://turbivska.gromada.org.ua/
+  - name: ulaniv-rada.gov.ua
+    url: https://ulaniv-rada.gov.ua/
+  - name: rada.ekhmilnyk.gov.ua
+    url: https://rada.ekhmilnyk.gov.ua/uk
+  - name: chernivecka.gromada.org.ua
+    url: https://chernivecka.gromada.org.ua/
+  - name: chechelnytska.gromada.org.ua
+    url: https://chechelnytska.gromada.org.ua/
+  - name: shargorod-miskrada.gov.ua
+    url: https://shargorod-miskrada.gov.ua/
+  - name: shpykivska-gromada.gov.ua
+    url: https://shpykivska-gromada.gov.ua/
+  - name: yakushynecka-gromada.gov.ua
+    url: https://yakushynecka-gromada.gov.ua/
+  - name: yampil-miskrada.gov.ua
+    url: https://yampil-miskrada.gov.ua/
+  - name: yaryshivska.gromada.org.ua
+    url: https://yaryshivska.gromada.org.ua/
+  - name: gaysin-rda.gov.ua
+    url: https://gaysin-rda.gov.ua/
+  - name: rda.hm.ua
+    url: http://rda.hm.ua/page/main
+
   # --- Telegram (публічні канали, веб-перегляд t.me/s/...) ---
   - name: t.me/vinnpol
     type: telegram
