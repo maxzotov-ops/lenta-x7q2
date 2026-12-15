@@ -229,12 +229,16 @@ def fetch_auto(src):
     root = site_root(url)
     cands += [root + p for p in COMMON_FEEDS]
     tried = set()
-    for c in cands:
+    t_start = time.time()
+    for i, c in enumerate(cands):
         if c in tried:
             continue
         tried.add(c)
+        # підбір лент не довше ~25 с на сайт; оголошені в <link> перевіряємо завжди
+        if time.time() - t_start > 25 and c.startswith(root) and i >= len(cands) - len(COMMON_FEEDS):
+            break
         try:
-            items = parse_rss_bytes(src, get(c, timeout=12, verify=verify).content)
+            items = parse_rss_bytes(src, get(c, timeout=6, verify=verify).content)
         except Exception:
             continue
         if items:
@@ -276,16 +280,16 @@ def main():
             return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1)}
 
     from concurrent.futures import wait as fwait
-    ex = ThreadPoolExecutor(max_workers=12)
+    ex = ThreadPoolExecutor(max_workers=24)
     futs = {ex.submit(run, s): s for s in cfg["sources"]}
-    done, pending = fwait(futs, timeout=300)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
+    done, pending = fwait(futs, timeout=420)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
     for f in futs:  # зберігаємо порядок конфігу
         if f in done:
             src, items, st = f.result()
             status.append(st)
             fresh += items
         else:
-            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 300})
+            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 420})
             print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
     ex.shutdown(wait=False, cancel_futures=True)
 
