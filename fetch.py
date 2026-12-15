@@ -5,7 +5,7 @@
          python fetch.py --offline tests/sample.xml   (перевірка на локальному файлі)
 Результат: docs/items.json, docs/feed.xml, docs/index.html
 """
-import os, sys, re, json, html, hashlib, time, datetime as dt
+import os, random, sys, re, json, html, hashlib, time, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import format_datetime
 from pathlib import Path
@@ -49,7 +49,16 @@ def iso(t) -> str | None:
 
 
 def get(url, timeout=TIMEOUT, verify=True):
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=timeout, verify=verify)
+    # при 429 (ліміт частоти на спільних хостингах) чекаємо й повторюємо
+    for attempt, pause in enumerate((6, 15, None)):
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=timeout, verify=verify)
+        if r.status_code != 429 or pause is None:
+            break
+        try:
+            pause = min(int(r.headers.get("Retry-After", pause)), 30)
+        except ValueError:
+            pass
+        time.sleep(pause + random.random() * 3)
     r.raise_for_status()
     return r
 
@@ -230,6 +239,7 @@ def fetch_auto(src):
     cands += [root + p for p in COMMON_FEEDS]
     tried = set()
     t_start = time.time()
+    fails = 0
     for i, c in enumerate(cands):
         if c in tried:
             continue
@@ -240,6 +250,9 @@ def fetch_auto(src):
         try:
             items = parse_rss_bytes(src, get(c, timeout=6, verify=verify).content)
         except Exception:
+            fails += 1
+            if fails >= 4 and c.startswith(root):
+                break
             continue
         if items:
             src["_via"] = f"rss: {c}"
@@ -280,7 +293,7 @@ def main():
             return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1)}
 
     from concurrent.futures import wait as fwait
-    ex = ThreadPoolExecutor(max_workers=24)
+    ex = ThreadPoolExecutor(max_workers=8)
     futs = {ex.submit(run, s): s for s in cfg["sources"]}
     done, pending = fwait(futs, timeout=420)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
     for f in futs:  # зберігаємо порядок конфігу
