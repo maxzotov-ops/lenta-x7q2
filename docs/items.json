@@ -9,561 +9,591 @@
    "ok": true,
    "count": 10,
    "via": "rss",
-   "sec": 0.9
+   "sec": 0.7
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 9.0
+   "sec": 10.3
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 6.9
+   "sec": 6.1
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 26.8
+   "sec": 25.4
   },
   {
    "source": "vn.npu.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
-   "sec": 0.2
+   "sec": 0.1
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 11.9
+   "sec": 25.9
   },
   {
    "source": "vin.gp.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vin.gp.gov.ua/ua/",
-   "sec": 0.1
+   "sec": 0.2
   },
   {
    "source": "cerkva.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.2
+   "sec": 1.6
   },
   {
    "source": "tulchin-rda.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 19.2
+   "sec": 3.6
   },
   {
    "source": "hram.ros.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 1.0
+   "sec": 0.7
   },
   {
    "source": "ivaniv-gromada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 28.1
+   "sec": 4.9
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.2
+   "sec": 2.3
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.9
+   "sec": 1.4
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 9.0
+   "sec": 8.9
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 4.3
+   "sec": 4.0
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 5.2
+   "sec": 3.5
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 2.1
+   "sec": 1.8
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.6
+   "sec": 3.1
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 6.3
+   "sec": 3.6
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 3.4
+   "sec": 2.4
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
-   "count": 10,
-   "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 9.5
+   "count": 22,
+   "via": "html-auto",
+   "sec": 36.5
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 2.4
+   "sec": 1.2
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.9
+   "sec": 2.3
   },
   {
    "source": "agronomichna-gromada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 26.3
+   "sec": 4.4
   },
   {
    "source": "babchynecka-gromada.gov.ua",
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 7.7
+   "sec": 4.7
   },
   {
    "source": "bar-city.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 30.8
+   "sec": 4.5
   },
   {
    "source": "radabershad.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 12.2
+   "sec": 4.2
   },
   {
    "source": "bratslav-rada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.5
+   "sec": 0.9
   },
   {
    "source": "vapnyarska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 31.0
+   "sec": 11.0
   },
   {
    "source": "vendichanska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 27.3
+   "sec": 11.5
   },
   {
    "source": "votg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 3.0
+   "sec": 1.9
   },
   {
    "source": "haisyn-municipality.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.2
+   "sec": 0.9
   },
   {
    "source": "gluhovecka.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 17.7
+   "sec": 30.7
   },
   {
    "source": "gnivan-miskrada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 9.7
+   "sec": 14.1
   },
   {
    "source": "gosilrada.gov.ua",
    "ok": true,
    "count": 24,
    "via": "html-auto",
-   "sec": 27.4
+   "sec": 20.4
   },
   {
    "source": "dashiv-rada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 12.3
+   "sec": 21.9
   },
   {
    "source": "dzhulynska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 30.6
+   "sec": 21.9
   },
   {
    "source": "dzhurynska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 22.5
+   "sec": 40.9
   },
   {
    "source": "viitivtsi-gromada.gov.ua",
    "ok": true,
    "count": 11,
    "via": "html-auto",
-   "sec": 31.8
+   "sec": 23.8
   },
   {
    "source": "zhmerinka-adm.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 5.5
+   "sec": 6.2
   },
   {
    "source": "illintsi-mrada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
-   "sec": 1.6
+   "sec": 1.1
   },
   {
    "source": "kalynivska-objednana-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://kalynivka-mr.gov.ua/",
-   "sec": 6.8
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 31.8
   },
   {
    "source": "komr.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 7.4
+   "sec": 3.9
   },
   {
    "source": "kopaygorod-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 36.6
+   "sec": 24.3
   },
   {
    "source": "krasnopilka.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://krasnopilka-gromada.gov.ua/",
-   "sec": 7.9
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 40.7
   },
   {
    "source": "krzgromada.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 12.5
+   "sec": 25.6
   },
   {
    "source": "kunkivska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://kunkivska-gromada.gov.ua/",
-   "sec": 0.7
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 24.8
   },
   {
    "source": "ladrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 24.4
+   "sec": 25.6
   },
   {
    "source": "lyp.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 35.9
+   "sec": 22.7
   },
   {
    "source": "lityn-selrada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://lityn-selrada.gov.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 28.3
   },
   {
    "source": "lmotg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 4.4
+   "sec": 3.5
   },
   {
    "source": "mahnivska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://mahnivska-gromada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 14,
+   "via": "html-auto",
+   "sec": 26.1
   },
   {
    "source": "mpmr.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://mpmr.gov.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 28.5
   },
   {
    "source": "murafska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://murafska.gromada.org.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 33.5
   },
   {
    "source": "murkur-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://murkur-gromada.gov.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 27.9
   },
   {
    "source": "nemyriv-mrada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://nemyriv-mrada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 19,
+   "via": "html-auto",
+   "sec": 27.5
   },
   {
    "source": "obodivska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://obodivska.gromada.org.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.8
   },
   {
    "source": "olgopilska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://olgopilska-gromada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 11,
+   "via": "html-auto",
+   "sec": 26.2
   },
   {
    "source": "orativska-gromada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 35.4
+   "sec": 28.2
   },
   {
    "source": "ps.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://ps.gromada.org.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 34.0
   },
   {
    "source": "pog-mrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.9
+   "sec": 1.7
   },
   {
    "source": "raygorod-otg.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://raygorod-otg.gov.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 25.3
   },
   {
    "source": "samhorodotska.ukr.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 7.7
+   "sec": 5.2
   },
   {
    "source": "severynivka.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://severynivka.gromada.org.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 32.7
   },
   {
    "source": "sobolivska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://www.sobolivska-gromada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 34.8
   },
   {
    "source": "strada.vn.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 8.3
+   "sec": 5.0
   },
   {
    "source": "stryzhavska-rada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://stryzhavska-rada.gov.ua/",
-   "sec": 0.9
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 27.3
   },
   {
    "source": "studenyanska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://studenyanska.gromada.org.ua/",
-   "sec": 0.4
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.8
   },
   {
    "source": "sutysky-rada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://sutysky-rada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 28.4
   },
   {
    "source": "teplyk-vin.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://teplyk-vin.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 13,
+   "via": "html-auto",
+   "sec": 28.1
   },
   {
    "source": "tyvriv-miskrada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://tyvriv-miskrada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 27.9
   },
   {
    "source": "tomashpilska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://tomashpilska-gromada.gov.ua/",
-   "sec": 0.7
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.9
   },
   {
    "source": "trostyanec-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://trostyanec-gromada.gov.ua/",
-   "sec": 0.7
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.4
   },
   {
    "source": "tulchynska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://tulchynska.gromada.org.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.5
   },
   {
    "source": "turbivska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://turbivska.gromada.org.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.1
   },
   {
    "source": "ulaniv-rada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://ulaniv-rada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 28.1
   },
   {
    "source": "rada.ekhmilnyk.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://rada.ekhmilnyk.gov.ua/uk",
-   "sec": 0.7
+   "sec": 0.5
   },
   {
    "source": "chernivecka.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://chernivecka.gromada.org.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.1
   },
   {
    "source": "chechelnytska.gromada.org.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://chechelnytska.gromada.org.ua/",
-   "sec": 0.6
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 40.4
   },
   {
    "source": "shargorod-miskrada.gov.ua",
    "ok": true,
    "count": 15,
    "via": "html-auto",
-   "sec": 35.7
+   "sec": 26.7
   },
   {
    "source": "shpykivska-gromada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://shpykivska-gromada.gov.ua/",
-   "sec": 0.3
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 22.4
   },
   {
    "source": "yakushynecka-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 8.1
+   "sec": 3.3
   },
   {
    "source": "yampil-miskrada.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://yampil-miskrada.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 22.1
   },
   {
    "source": "yaryshivska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 42.0
+   "sec": 23.5
   },
   {
    "source": "gaysin-rda.gov.ua",
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://gaysin-rda.gov.ua/",
-   "sec": 0.7
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 20.0
   },
   {
    "source": "rda.hm.ua",
@@ -583,7 +613,7 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.5
+   "sec": 0.4
   }
  ],
  "items": [
@@ -610,6 +640,17 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "40a5609042b0cc6e",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Проєкти рішень виконавчого комітету на 17.12.2026 р.",
+   "link": "https://ulaniv-rada.gov.ua/news/1797319314/",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "8aff3e06ca7d15f1",
    "source": "radabershad.gov.ua",
    "title": "року відбудеться 178 позачергове засідання виконавчого комітету Бершадської міської ради",
@@ -619,6 +660,759 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "0a96d05c9d54f3a7",
+   "source": "vintravel.vn.ua",
+   "title": "Організаційно-масовий відділ",
+   "link": "https://site.vintravel.vn.ua/%d0%bf%d1%80%d0%be-%d1%86%d0%b5%d0%bd%d1%82%d1%80/orhanizatsiino-masovyi-viddil/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "3d17c118762e7e6a",
+   "source": "vintravel.vn.ua",
+   "title": "Відділ методичної роботи та патріотичного виховання",
+   "link": "https://site.vintravel.vn.ua/%d0%bf%d1%80%d0%be-%d1%86%d0%b5%d0%bd%d1%82%d1%80/metodychna-robota-ta-patriotychne-vykhovannia/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "bfc18ada472a83fb",
+   "source": "vintravel.vn.ua",
+   "title": "Напрями діяльності Розгорнути",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5a790749010aac54",
+   "source": "vintravel.vn.ua",
+   "title": "Національно-патріотичне виховання",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/natsionalno-patriotychne-vykhovannia/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "ec5e11c5b13e64d0",
+   "source": "vintravel.vn.ua",
+   "title": "Пошуково-дослідницька діяльність",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/doslidnytska-diialnist/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "56bec75490af4408",
+   "source": "vintravel.vn.ua",
+   "title": "Публічна інформація Розгорнути",
+   "link": "https://site.vintravel.vn.ua/publichna-informatsiia/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "811583c77c096c10",
+   "source": "vintravel.vn.ua",
+   "title": "Інформація про фінансовий стан",
+   "link": "https://site.vintravel.vn.ua/publichna-informatsiia/finansovyi-stan/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "e5c55854a9b1ed75",
+   "source": "vintravel.vn.ua",
+   "title": "Відкритість використання публічних коштів",
+   "link": "https://site.vintravel.vn.ua/publichna-informatsiia/publichni-koshty/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "d860046486bcd507",
+   "source": "vintravel.vn.ua",
+   "title": "Захист та обробка персональних даних",
+   "link": "https://site.vintravel.vn.ua/publichna-informatsiia/personalni-dani/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "4c3f0848cf002d6f",
+   "source": "vintravel.vn.ua",
+   "title": "Спортивний туризм Пішохідні дистанції, туристські навички, командна робота та змагання. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/sportyvnyi-turyzm/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "1b717a4e74ad9001",
+   "source": "vintravel.vn.ua",
+   "title": "Спортивне орієнтування Розвиток витривалості, просторового мислення й орієнтування на місцевості. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/sportyvne-oriientuvannia/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5072b29a61af4dbc",
+   "source": "vintravel.vn.ua",
+   "title": "Скелелазіння Технічна підготовка, координація, сила та безпечне подолання маршрутів. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/skelelazinnia/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a243c47f4ce33c00",
+   "source": "vintravel.vn.ua",
+   "title": "Краєзнавство Дослідження історії, природи та культурної спадщини Вінниччини й України. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/kraieznavstvo/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5266938ea9ec60de",
+   "source": "vintravel.vn.ua",
+   "title": "Екскурсійна діяльність Організація та методичний супровід екскурсійної роботи, пізнавальних подорожей і маршрутів для дітей та учнівської молоді. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/ekskursiina-diialnist/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "8bd2e809b2dd27eb",
+   "source": "vintravel.vn.ua",
+   "title": "Методична діяльність Науково-методичне забезпечення педагогів, удосконалення програм і форм роботи, підготовка рекомендацій, посібників та маршрутів. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/metodychna-diialnist/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "aba72af357769419",
+   "source": "vintravel.vn.ua",
+   "title": "Музейна справа Музейна мережа закладів освіти Вінниччини, збереження спадщини та каталог зразкових музеїв. Докладніше →",
+   "link": "https://site.vintravel.vn.ua/napryamy-diyalnosti/muzeina-sprava/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "9bef307ed2baafe9",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Громади отримають понад 501 млн грн на зарплати вчителям",
+   "link": "https://raygorod-otg.gov.ua/news/1797254145/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7ccf64d53d921ac8",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Картка «Незламна» для військовослужбовців, переселенців та ветеранів",
+   "link": "https://raygorod-otg.gov.ua/news/1797249294/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a459c6db10d0d732",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Допоможімо Роману Співаку отримати шанс на лікування!",
+   "link": "https://raygorod-otg.gov.ua/news/1797237590/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "cf65ff0e53888d8d",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://raygorod-otg.gov.ua/news/1796980817/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "99e910657d14a772",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Про затвердження технічної документації щодо інвентаризації земель 11.01 Для розміщення та експлуатації основних, підсобних і допоміжних будівель та споруд підприємствами, що пов’язані з користуванням надрами в с-щі Ситківці Гайсинського району Вінницької області на території Райгородської сільської ради",
+   "link": "https://raygorod-otg.gov.ua/docs/2558654/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "60aa083b93219455",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Про затвердження технічної документації із землеустрою щодо інвентаризації земель 07.09 земельні ділянки загального користування відведені під місця поховання в с. Юрківці вулиця Лісова б\\н та за межами с. Юрківці Гайсинського району Вінницької області на території Райгородської сільської ради",
+   "link": "https://raygorod-otg.gov.ua/docs/2558651/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a2f82d15be341f36",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Про затвердження технічної документації з нормативної грошової оцінки земельних ділянок у межах населеного пункту с. Джуринці Гайсинського району Вінницької області Райгородської сільської територіальної громади",
+   "link": "https://raygorod-otg.gov.ua/docs/2558649/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "1672d88e56263661",
+   "source": "raygorod-otg.gov.ua",
+   "title": "Про затвердження технічної документації з нормативної грошової оцінки земельних ділянок у межах населеного пункту с. Семенки Гайсинського району Вінницької області Райгородської сільської територіальної громади",
+   "link": "https://raygorod-otg.gov.ua/docs/2558648/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "6171e6842d90f701",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Відбулося засідання комісії з питань захисту прав дитини",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797345665/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5bda5df5a9009d98",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Поради, як зберегти тепло в домі взимку",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797343229/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "d7d1e20d81f7ccde",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Увага! Планові вибухові роботи у Стрижавці",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797341805/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "4c9b03549bd7135a",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Як діяти, якщо будівля опинилася під загрозою обвалу: правила безпеки",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797331489/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "076a29c5bfd653d5",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Трамбовецький Руслан Іванович",
+   "link": "https://teplyk-vin.gov.ua/persons/1075/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "aafa06c631afcf4a",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Оголошення про скликання 79 сесії Теплицької селищної ради 8 скликання",
+   "link": "https://teplyk-vin.gov.ua/news/1797261297/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "e81d7fae56ab9ed0",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Сьогодні 149-та річниця від дня народження видатного композитора Миколи Леонтовича",
+   "link": "https://teplyk-vin.gov.ua/news/1797262209/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0ccf0924d10965f7",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Відбулась 78 сесія селищної ради",
+   "link": "https://teplyk-vin.gov.ua/news/1797260989/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "f49ded7b8f6fbb67",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Обґрунтування технічних та якісних характеристик предмета закупівлі, розміру бюджетного призначення та очікуваної вартості предмету закупівлі «Питна вода для централізованого водопостачання»",
+   "link": "https://teplyk-vin.gov.ua/news/1797079713/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "d34f494830f26026",
+   "source": "teplyk-vin.gov.ua",
+   "title": "ПАМ'ЯТІ ЗАХИСНИКА УКРАЇНИ – ВОЛОДИМИРА ТАРАНЮКА",
+   "link": "https://teplyk-vin.gov.ua/news/1797260875/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "28255f946ca205f9",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Василь Сколотяний отримав Подяку від начальника Головного управління розвідки Міністерства оборони України, генерал-лейтенанта Кирила Буданова",
+   "link": "https://teplyk-vin.gov.ua/news/1797260669/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "ab56215b6e4d99aa",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Привітання з нагоди професійного свята",
+   "link": "https://teplyk-vin.gov.ua/news/1797260783/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "32b7757873de70de",
+   "source": "teplyk-vin.gov.ua",
+   "title": "6 грудня – День Збройних Сил України",
+   "link": "https://teplyk-vin.gov.ua/news/1797260544/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "e6beeccc16027ab1",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Оголошення про скликання 78 сесії Теплицької селищної ради 8 скликання",
+   "link": "https://teplyk-vin.gov.ua/news/1796462840/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "abb64b30444cdb61",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Сумна звістка знову сколихнула Теплицьку громаду: підтвердилася загибель нашого земляка, Захисника України Байделюка Віталія Васильовича",
+   "link": "https://teplyk-vin.gov.ua/news/1796393259/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "99d808e14bd36d86",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Видатки бюджету Теплицької громади на оборону країни за січень-листопад 2026 року",
+   "link": "https://teplyk-vin.gov.ua/news/1796393440/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0182d5662e62d119",
+   "source": "teplyk-vin.gov.ua",
+   "title": "Домашнє насильство: скільки людей звертаються по правничу допомогу та як їм допомагають",
+   "link": "https://teplyk-vin.gov.ua/news/1796368815/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5c0a1e984f3a2ba3",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Головний спеціаліст управління соціального захисту населення",
+   "link": "https://shpykivska-gromada.gov.ua/persons/949/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7649ba1fe449dfad",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796990666/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "135cc7408865d336",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Допоможімо Роману Співаку отримати шанс на лікування!",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796989857/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "ec38491bd2149304",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Отримання Витягу з реєстру територіальної громади про задеклароване/зареєстроване місце проживання (перебування) особи",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796973047/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0e82f13ad8903879",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Національна гаряча лінія з попередження домашнього насильства, торгівлі людьми .",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796890432/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "1e4386d609c8e370",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Протидія втягування підлітків у протиправну онлайн - діяльність",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796731643/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "86c70bcaedb7c637",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Комунікаційна рамка до міжнародної акції «16 днів проти насильства»",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796631943/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "722b10d071f592c0",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Тепло, підтримка та світло, яке об’єднує!",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796385970/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0ab0e99092bac2a6",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "ЗНОВУ ГІРКА ВТРАТА ДЛЯ НАШОЇ ГРОМАДИ",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796385588/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "896423a1a5b192fa",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "ВІТАЄМО ПЕРЕМОЖЦІВ ІІ (ТЕРИТОРІАЛЬНОГО) ЕТАПУ ХХVІІ МІЖНАРОДНОГО КОНКУРСУ З УКРАЇНСЬКОЇ МОВИ ІМЕНІ ПЕТРА ЯЦИКА!",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796387734/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "731c95e1a932a905",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Ангеліна Чекурда виборола «срібло» чемпіонату України з боксу в Луцьку!",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796387838/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "96cd90a3c4dcd14d",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про скликання позачергової 66 сесії Шпиківської селищної ради 8 скликання",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2581029/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "ab723fa9d702d36f",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Протокол 65 сесії Шпиківської селищгної ради 8 скликання",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2559493/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "bf0b979f339f8372",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про затвердження розпоряджень селищного голови",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2551318/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "f9777d77159d3bfa",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про затвердження технічної документації із землеустрою щодо встановлення (відновлення) меж земельної ділянки в натурі (на місцевості) для ведення товарного сільськогосподарського виробництва, площею 0,0560 га за межами населеного пункту с. Стрільники на території Шпиківської селищної ради.",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2550582/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7eeee8435718e07f",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про затвердження технічної документації із землеустрою щодо встановлення (відновлення) меж земельної ділянки в натурі (на місцевості), для будівництва і обслуговування житлового будинку, господарських будівель і споруд (присадибна ділянка), та передачею у власність громадянину Порубаному Миколі Анатолійовичу.",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2550570/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7546d4d46405b7b4",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про затвердження технічної документації із землеустрою щодо встановлення (відновлення) меж земельної ділянки в натурі (на місцевості), для будівництва і обслуговування житлового будинку, господарських будівель і споруд (присадибна ділянка), та передачею у власність громадянці Кацевич Аліні Володимирівні.",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2550562/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5400e635ac265c79",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про затвердження технічної документації із землеустрою щодо встановлення (відновлення) меж земельної ділянки в натурі (на місцевості), для будівництва і обслуговування житлового будинку, господарських будівель і споруд (присадибна ділянка), та передачею у власність громадянці Ковальчук Ларисі Миколаївні.",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2550552/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "bdf33eb773fd5a7d",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Про надання дозволу на розроблення проєкту землеустрою щодо відведення земельної ділянки для встановлення сервітуту за межами с. Велика Вулига.",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2551304/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "88d03c60e95335dd",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Про скликання 86 -ї сесії Ямпільської міської ради 8 скликання",
+   "link": "https://yampil-miskrada.gov.ua/docs/2577675/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a1676998c5954f7a",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Про затвердження проєктно-кошторисної документації та надання дозволу на капітальний ремонт протирадіаційного укриття",
+   "link": "https://yampil-miskrada.gov.ua/docs/2580411/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "27fd63efc061ed6a",
+   "source": "gaysin-rda.gov.ua",
+   "title": "ГОЛОВАШИЧ Людмила Володимирівна",
+   "link": "https://gaysin-rda.gov.ua/persons/31/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "be9d572748e49eef",
+   "source": "gaysin-rda.gov.ua",
+   "title": "АНАЛІЗ ВИППАДКІВ ЗАХВОРЮВАНЬ НА БОТУЛІЗМ СЕРЕД НАСЕЛЕННЯ ВІННИЦЬКОЇ ОБЛАСТІ ЗА 2025 РІК ТА ЗА 11 МІС. 2026 РОКУ",
+   "link": "https://gaysin-rda.gov.ua/news/1797324836/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "4097a99d20ba1aaa",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Оголошення про початок громадського обговорення звіту з оцінки впливу на довкілля",
+   "link": "https://gaysin-rda.gov.ua/news/1797321014/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "c8a49ce341615415",
+   "source": "gaysin-rda.gov.ua",
+   "title": "НСЗУ: на Вінниччині майже 4,5 тисячі скористалися безоплатною стоматологічною допомогою для військовослужбовців та ветеранів війни",
+   "link": "https://gaysin-rda.gov.ua/news/1796818360/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "6f42b70a7abeab04",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Оголошення про початок громадського обговорення звіту з оцінки впливу на довкілля",
+   "link": "https://gaysin-rda.gov.ua/news/1796799852/",
+   "published": "2026-12-15T20:29:13.909690+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
    "id": "ec49695194a8068e",
@@ -3184,6 +3978,39 @@
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
+   "id": "08b1bee0751bf804",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 255-ОС від 15.12.2026 року \"Про призначення позачергового засідання виконавчого комітету Уланівської сільської ради у грудні 2026 року\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1797319045/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "b2a47e18c9bd0a94",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Оновлення глядацьких залів громади: заклади культури отримали 345 нових стільців",
+   "link": "https://yampil-miskrada.gov.ua/news/1797345279/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "b82f3c020c83ee29",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "ПАМ’ЯТІ ЗАХИСНИКА УКРАЇНИ — ТАРАСА КУПЧАКА",
+   "link": "https://yampil-miskrada.gov.ua/news/1797261475/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "c3fce692af38c896",
    "source": "vin.gov.ua",
    "title": "На Вінниччині цьогоріч понад 200 осіб добровільно поповнили лави Могилів-Подільського прикордонного загону",
@@ -4007,6 +4834,61 @@
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
+   "id": "406ae10ea052520f",
+   "source": "sutysky-rada.gov.ua",
+   "title": "повідомлення про сесію селищної ради",
+   "link": "https://sutysky-rada.gov.ua/news/1797238124/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "f5ef731729e062d4",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Шкідливий вплив алкоголю та психотропних речовин на організм в підлітковому віці",
+   "link": "https://ulaniv-rada.gov.ua/news/1797253403/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "6da9f19a400750df",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "КП \"Ямпільводоканал\" - інформує",
+   "link": "https://yampil-miskrada.gov.ua/news/1797262886/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "59dd757c6a210e1e",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Засідання постійної комісії з питань агропромислового комплексу, земельних відносин та охорони навколишнього природного середовища",
+   "link": "https://yampil-miskrada.gov.ua/news/1797252895/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "e95ed07e3cb9857b",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Мишоподібні гризуни та заходи боротьба з ними",
+   "link": "https://yampil-miskrada.gov.ua/news/1797252478/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "37c7e7b95f936cbe",
    "source": "haisyn-municipality.gov.ua",
    "title": "Навіки сорок: у Гайсині провели в останню путь полеглого воїна Олега Домніченка",
@@ -4617,6 +5499,72 @@
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
+   "id": "29f5564fe85bd68e",
+   "source": "vintravel.vn.ua",
+   "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
+   "link": "https://site.vintravel.vn.ua/vseukrayinskyy-tyzhden-dobrochesnosti-2026-doluchaytesya-do-chelendzhu/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
+   "id": "2730bfc17f8ac289",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Проєкти рішень 84 (чергової) сесії 8-го скликання",
+   "link": "https://ulaniv-rada.gov.ua/news/1796997386/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "bc264b831261aea7",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 254-ОС від 11.12.2026 року \"Про скликання 84 (чергової) сесії Уланівської сільської ради 8-го скликання\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1796997284/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "9ef4eb7828dac7af",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 253-ОС від 11.12.2026 року \"Про визначення уповноваженої особи для представлення інтересів Уланівської сільської ради (територіальної громади) на цифровій платформі Support and Recovery Platform (SRP)\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1796996873/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a95fbc5401e3d098",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://ulaniv-rada.gov.ua/news/1796984884/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "68ea8516a93390d5",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Пишаємося нашими Захисниками!",
+   "link": "https://ulaniv-rada.gov.ua/news/1796977408/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "ae12566b69d75617",
    "source": "vtei.com.ua",
    "title": "Відбувся Всеукраїнський круглий стіл на тему «Права людини: цінності, що не мають кордонів»",
@@ -4974,6 +5922,61 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "778f44342d004191",
+   "source": "sobolivska-gromada.gov.ua",
+   "title": "Терміновий збір на порятунок 8-річного Романа Співака!",
+   "link": "https://sobolivska-gromada.gov.ua/news/1796912273/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0b969fbb3426607a",
+   "source": "sobolivska-gromada.gov.ua",
+   "title": "Заходи пожежної безпеки під час проведення Новорічних та Різдвяних свят.",
+   "link": "https://sobolivska-gromada.gov.ua/news/1796911569/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "932c952dd759061b",
+   "source": "sutysky-rada.gov.ua",
+   "title": "перевірити і сплатити майнові податки в кілька кліків можа в ДІЇ",
+   "link": "https://sutysky-rada.gov.ua/news/1796911618/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "f682a677c3d8ad30",
+   "source": "sutysky-rada.gov.ua",
+   "title": "«Дитинство без насильства» — право кожної дитини!",
+   "link": "https://sutysky-rada.gov.ua/news/1796895681/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7b974dbd280bfcc5",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Ветерани війни, учасники бойових дій та військовослужбовці можуть безоплатно отримати послуги із зуболікування та зубопротезування",
+   "link": "https://ulaniv-rada.gov.ua/news/1796893688/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "110eaa4f038f7646",
    "source": "vtei.com.ua",
    "title": "Виїзна лекція для здобувачів освітньої програми Економічна та соціальна психологія на базі Центру ментального здоров'я Вінницької ОВА",
@@ -5275,6 +6278,39 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "561ca6610eba6233",
+   "source": "sobolivska-gromada.gov.ua",
+   "title": "Оголошення про проведення громадських слухань щодо проекту Статуту Соболівської територіальної громади.",
+   "link": "https://sobolivska-gromada.gov.ua/news/1796801206/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "3beaf8993fc4d544",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Протокол комісії з питань ТЕБ та НС № 17 від 09.12.2026 року",
+   "link": "https://ulaniv-rada.gov.ua/news/1796989944/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "39da69febf878e96",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Оголошено 09.12.2026 року днем жалоби в Шпиківській селищній територіальній громаді",
+   "link": "https://shpykivska-gromada.gov.ua/news/1796714956/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "066ec0d60e373006",
    "source": "vki.vin.ua",
    "title": "Захист навчальної практики",
@@ -5465,6 +6501,17 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "18588b83b0dea046",
+   "source": "tyvriv-miskrada.gov.ua",
+   "title": "Держпродспоживслужба нагадує!!!!",
+   "link": "https://tyvriv-miskrada.gov.ua/news/1796725645/",
+   "published": "2026-12-08T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "b5bdb6e0f5855f39",
    "source": "haisyn-municipality.gov.ua",
    "title": "Оголошення про проведення громадського обговорення пропозиціям перейменування вулиць в с.Тарасівка та с.Ладижинські Хутори",
@@ -5629,6 +6676,52 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "6b35ee963bc73f7a",
+   "source": "vintravel.vn.ua",
+   "title": "Запрошуємо долучитися до флешмобу #ДоброДітей",
+   "link": "https://site.vintravel.vn.ua/fleshmob-dobro-ditei-2026/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
+   "id": "c4f49aa9c64d45e3",
+   "source": "vintravel.vn.ua",
+   "title": "Змагання гуртківців-початківців у Вінницькому технічному фаховому коледжі",
+   "link": "https://site.vintravel.vn.ua/opublikovano-rehlament-hurtkivtsi-pochatkivtsi-2026/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницькому"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
+   "id": "1aeae94ae461e688",
+   "source": "vintravel.vn.ua",
+   "title": "Обласний конкурс малюнка «Краєвиди пам’яті» — 2026",
+   "link": "https://site.vintravel.vn.ua/kraievydy-pamiati-2026/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "a3fb9681de0c951e",
+   "source": "sobolivska-gromada.gov.ua",
+   "title": "Протокол Засідання робочої групи з розробки та громадського обговорення проєкту Статуту Соболівської сільської територіальної громади",
+   "link": "https://sobolivska-gromada.gov.ua/news/1796634921/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
    "id": "daf11ec4c721bfa6",
@@ -6024,6 +7117,28 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "f07ab25d94ec934b",
+   "source": "tyvriv-miskrada.gov.ua",
+   "title": "ОБҐРУНТУВАННЯ ТЕХНІЧНИХ ТА ЯКІСНИХ ХАРАКТЕРИСТИК ПРЕДМЕТА ЗАКУПІВЛІ ТА ОЧІКУВАНОЇ ВАРТОСТІ ЗАКУПІВЛІ ЕКСКАВАТОРА-НАВАНТАЖУВАЧА",
+   "link": "https://tyvriv-miskrada.gov.ua/news/1796226440/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "419e69e951418be2",
+   "source": "tyvriv-miskrada.gov.ua",
+   "title": "ОБҐРУНТУВАННЯ ТЕХНІЧНИХ ТА ЯКІСНИХ ХАРАКТЕРИСТИК ПРЕДМЕТА ЗАКУПІВЛІ ТА ОЧІКУВАНОЇ ВАРТОСТІ ЗАКУПІВЛІ ТРАТОРА КОЛІСНОГО ПОТУЖНІСТЮ 90 К.С. З ГІДРОПОВОРОТНИМ ВІДВАЛОМ ТА ДВООСНОГО ТРАКТОРНОГО САМОСКИДНОГО ПРИЧІПА",
+   "link": "https://tyvriv-miskrada.gov.ua/news/1796226315/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "7207a27fad44a60e",
    "source": "strada.vn.ua",
    "title": "Національний портал «Дія.Бізнес».",
@@ -6115,19 +7230,6 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "6b35ee963bc73f7a",
-   "source": "vintravel.vn.ua",
-   "title": "Запрошуємо долучитися до флешмобу #ДоброДітей",
-   "link": "https://site.vintravel.vn.ua/fleshmob-dobro-ditei-2026/",
-   "published": "2026-11-30T12:40:44+00:00",
-   "summary": "З 30 листопада до 7 грудня 2026 року Вінницький обласний центр туризму, спорту, краєзнавства та екскурсій проводить флешмоб, присвячений Міжнародному дню волонтера, у межах обласного конкурсу волонтерських проєктів «Благородні серця». Як долучитися до флешмобу? Зареєструватися за посиланням нижче. Підготувати відеоролик, у якому коротко розповісти свою історію волонтерства та представити результати реалізації волонтерського проєкту. Опублікувати роботу...",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:59:22.320495+00:00"
   },
   {
    "id": "4944e455056edddf",
@@ -6435,6 +7537,17 @@
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
+   "id": "097843df0119e3ef",
+   "source": "yampil-miskrada.gov.ua",
+   "title": "Про внесення змін до рішення виконавчого комітету Ямпільської міської ради від 24.11.2026 року №452",
+   "link": "https://yampil-miskrada.gov.ua/docs/2580408/",
+   "published": "2026-11-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
    "id": "893bd853d78fa598",
    "source": "vsei.vn.ua",
    "title": "ІСТОРІЯ ГРОШЕЙ — ЦЕ ІСТОРІЯ НАШОЇ ДЕРЖАВИ!",
@@ -6477,22 +7590,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
-  },
-  {
-   "id": "c4f49aa9c64d45e3",
-   "source": "vintravel.vn.ua",
-   "title": "Змагання гуртківців-початківців у Вінницькому технічному фаховому коледжі",
-   "link": "https://site.vintravel.vn.ua/opublikovano-rehlament-hurtkivtsi-pochatkivtsi-2026/",
-   "published": "2026-11-23T10:11:21+00:00",
-   "summary": "Оприлюднено регламент зльоту-фестивалю «Гуртківці-початківці — 2026», що відбудеться 19–20 грудня у Вінницькому технічному фаховому коледжі. Ознайомтеся з програмою та умовами участі.",
-   "mentions": [
-    "вінницького",
-    "вінницькому",
-    "вінниця",
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-15T19:59:22.320495+00:00"
   },
   {
    "id": "8dbb313167a2e7e1",
@@ -6678,17 +7775,6 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
-   "id": "29f5564fe85bd68e",
-   "source": "vintravel.vn.ua",
-   "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
-   "link": "https://site.vintravel.vn.ua/vseukrayinskyy-tyzhden-dobrochesnosti-2026-doluchaytesya-do-chelendzhu/",
-   "published": "2026-11-17T18:29:39+00:00",
-   "summary": "1–11 грудня 2026 року відбудеться Всеукраїнський тиждень доброчесності. Долучайтеся до челенджу «Доброчесність починається з мене!» та подавайте інформацію про заплановані заходи до 8 грудня.",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:59:22.320495+00:00"
-  },
-  {
    "id": "7c5af03f63fad47f",
    "source": "strada.vn.ua",
    "title": "ІНФОРМАЦІЙНЕ ПОВІДОМЛЕННЯ ПРО ПЕРЕЛІК СОЦІАЛЬНИХ ПОСЛУГ, ЩО НАДАЮТЬСЯ КУ \"ЦЕНТР НАДАННЯ СОЦІАЛЬНИХ ПОСЛУГ\" СТАНІСЛАВЧИЦЬКОЇ СІЛЬСЬКОЇ РАДИ",
@@ -6700,5 +7786,5 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   }
  ],
- "updated": "2026-12-15T20:25:30.619444+00:00"
+ "updated": "2026-12-15T20:29:13.909690+00:00"
 }
