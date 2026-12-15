@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VinFeed — зведена стрічка новин</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--ink:#1c2230;--mute:#6b7385;--line:#e3e6ec;--acc:#1f5fd6;--hl:#ffe27a;--new:#d6402b}
+  @media (prefers-color-scheme:dark){:root{--bg:#14171d;--card:#1c2029;--ink:#e8ebf2;--mute:#8d96a8;--line:#2a2f3b;--acc:#7fa8ff;--hl:#6b5a14;--new:#ff7a66}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+  .wrap{max-width:820px;margin:0 auto}
+  h1{font-size:18px;margin:0 0 8px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  input[type=search],select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+  input[type=search]{flex:1;min-width:160px}
+  label.chk{display:flex;gap:6px;align-items:center;font-size:14px;cursor:pointer;user-select:none}
+  .meta{color:var(--mute);font-size:13px;margin-top:6px}
+  main{padding:14px 16px 40px}
+  article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+  article.hit{border-left:4px solid var(--hl)}
+  article.fresh h2::before{content:"НОВЕ";font-size:10px;font-weight:700;color:#fff;background:var(--new);border-radius:4px;padding:1px 5px;margin-right:7px;vertical-align:2px}
+  h2{font-size:17px;margin:0 0 4px;line-height:1.3}
+  h2 a{color:var(--ink);text-decoration:none} h2 a:hover{color:var(--acc)}
+  .sub{font-size:13px;color:var(--mute);margin-bottom:5px}
+  .sub b{color:var(--ink);font-weight:600}
+  p{margin:0;font-size:14.5px;color:var(--ink);opacity:.85}
+  mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+  .err{color:var(--new)}
+  .more[hidden]{display:none}
+  .more{display:block;margin:14px auto;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>VinFeed</h1>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Пошук у заголовках і анотаціях">
+    <select id="src"><option value="">Усі джерела</option></select>
+    <label class="chk"><input id="onlyhit" type="checkbox"> Лише про Вінниччину</label>
+  </div>
+  <div class="meta" id="meta"></div>
+</div></header>
+<main><div class="wrap" id="list"></div><button class="more" id="more" hidden>Показати ще</button></main>
+
+<script>
+const DATA = {"keywords": ["вінниц", "вінниччин"], "status": [{"source": "Вінницька обласна рада", "ok": true, "count": 10}], "items": [{"id": "62699f84e52d2b4a", "source": "Вінницька обласна рада", "title": "На Вінниччині відбувся черговий випуск слухачів курсу національного спротиву", "link": "https://vinrada.gov.ua/na-vinnichchini-vidbuvsya-chergovij-vipusk-sluhachiv-kursu-nacionalnogo-sprotivu-16315.htm", "published": "2026-12-15T08:01:08+00:00", "summary": "У Вінниці відбувся урочистий випуск слухачів, які завершили курс підготовки громадян до національного спротиву при комунальній установі «Вінницький обласний центр підготовки громадян до національного спротиву». Участь у заході взяли заступник голови обласної Ради Ігор Івасюк, заступник начальника Центру Святослав Ланін, інструктори та слухачі курсу.", "mentions": ["вінницький", "вінниці", "вінниччині"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "f8590831e2e34a3d", "source": "Вінницька обласна рада", "title": "Вінниччина передала бійцям 77 окремої аеромобільної Наддніпрянської бригади технічні засоби", "link": "https://vinrada.gov.ua/vinnichchina-peredala-bijcyam-77-okremoi-aeromobilnoi-naddnipryanskoi-brigadi-tehnichni-zasobi.htm", "published": "2026-12-15T07:05:04+00:00", "summary": "Вінниччина продовжує підтрмувати Сили безпеки та оборони України. Голова обласної Ради Вячеслав Соколовий та начальниця обласної військової адміністрації Наталя Заболотна зустрілися з представниками 77 окремої аеромобільної Наддніпрянської бригади. Бійцям передали матеріально-технічні засоби на понад 1,8 млн грн.", "mentions": ["вінницької", "вінниччина"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "794c60018d8aa6e5", "source": "Вінницька обласна рада", "title": "На надання матеріальної допомоги громадянам з обласного бюджету додатково спрямують 1 млн грн", "link": "https://vinrada.gov.ua/na-nadannya-materialnoi-dopomogi-gromadyanam-z-oblasnogo-bjudzhetu-dodatkovo-spryamujut-1-mln-grn.htm", "published": "2026-12-14T10:24:44+00:00", "summary": "Галина Якубович провела засідання постійної комісії з питань економіки, фінансів та бюджету. Участь у роботі взяли заступниця керуючого справами обласної Ради Тетяна Яременко та працівники профільного управління виконавчого апарату обласної Ради.", "mentions": ["вінниччини"], "in_title": false, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "dfd8d30d0625fdf5", "source": "Вінницька обласна рада", "title": "На Вінниччині вшанували учасників ліквідації наслідків аварії на Чорнобильській АЕС", "link": "https://vinrada.gov.ua/na-vinnichchini-vshanuvali-uchasnikiv-likvidacii-naslidkiv-avarii-na-chornobilskij-aes-16311.htm", "published": "2026-12-14T10:21:09+00:00", "summary": "14 грудня, у День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС, на Вінниччині відзначили ліквідаторів та згадали героїв, чиє життя забрала найбільша техногенна катастрофа.", "mentions": ["вінниччині"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "cf9ba10f5155b61f", "source": "Вінницька обласна рада", "title": "«Клич Легіону»: на благодійному аукціоні у Вінниці зібрали 16,5 млн грн на підтримку військових", "link": "https://vinrada.gov.ua/klich-legionu-na-blagodijnomu-aukcioni-u-vinnici-zibrali-165-mln-grn-na-pidtrimku-vijskovih.htm", "published": "2026-12-14T09:10:36+00:00", "summary": "У Вінниці відбувся аукціон «Клич Легіону» на підтримку Міжнародного ГУР Міністерства оборони України. Захід об’єднав представників Благодійного проєкту «Пташки Перемоги», Головного управління розвідки Мінооборони, мистецької галереї Львова, яка надала лоти для аукціону, та вінничан – депутатів обласної, Вінницької міської та районних рад, обласної військової адміністрації, бізнесу, громадських діячів. Голова обласної Ради Вячеслав Соколовий повідомив, що від Вінниччини разом міським головою Серг", "mentions": ["вінницької", "вінниці", "вінниччини"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "e79c06794287a409", "source": "Вінницька обласна рада", "title": "У Вінниці обговорили проблеми внутрішньо переміщених осіб", "link": "https://vinrada.gov.ua/u-vinnici-obgovorili-problemi-vnutrishno-peremischenih-osib.htm", "published": "2026-12-11T08:14:09+00:00", "summary": "У Вінниці за ініціативою представників Міжфракційного депутатського об’єднання «ВПО України» 10 грудня відбулася зустріч народних депутатів, представників влади та переселенців. До заходу долучилися переселенці, представники центральних органів виконавчої влади; Офіс Уповноваженого Верховної Ради України з прав людини; представники центру зайнятості; Центрів надання адміністративних послуг (ЦНАПів); регіональних управлінь та департаментів; благодійних фондів; громадських організацій. Участь у за", "mentions": ["вінницького", "вінницької", "вінниці"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "34e1ed0852ffda59", "source": "Вінницька обласна рада", "title": "Безпечні стійкі громади: Іванівська громада передала військовим квадрокоптери", "link": "https://vinrada.gov.ua/bezpechni-stijki-gromadi-ivanivska-gromada-peredala-vijskovim-kvadrokopteri.htm", "published": "2026-12-11T07:11:02+00:00", "summary": "Проєкт Іванівської сільської громади «Плече підтримки для військової частини» став переможцем другого етапу конкурсу Вінницької обласної Ради «Безпечні стійкі громади»-2026 за напрямом «Безпека та оборона».", "mentions": ["вінницької"], "in_title": false, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "5bb4a49a5a63609d", "source": "Вінницька обласна рада", "title": "У Бершадському ліцеї встановили сонячні панелі", "link": "https://vinrada.gov.ua/u-bershadskomu-licei-vstanovili-sonyachni-paneli.htm", "published": "2026-12-10T09:21:31+00:00", "summary": "У Бершадському ліцеї реалізовано проєкт зі встановлення сонячних панелей. Загальна вартість цього проєкту склала понад 2 млн 728 тис. грн. Із них 1 млн 464 тис. грн – це кошти державної субвенції та 1 млн 264 тис. 097 грн – співфінансування з місцевого бюджету.", "mentions": [], "in_title": false, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "b06f52bd8c650ea2", "source": "Вінницька обласна рада", "title": "Новини громад: польські партнери передали генератори Ямпільській міській територіальній громаді", "link": "https://vinrada.gov.ua/novini-gromad-polski-partneri-peredali-generatori-yampilskij-miskij-teritorialnij-gromadi.htm", "published": "2026-12-10T08:26:22+00:00", "summary": "Ямпільська громада отримала допомогу від польських партнерів. Вони передали 29 генераторів, які громада використає у закладах освіти та культури.", "mentions": [], "in_title": false, "first_seen": "2026-12-15T19:31:29.484594+00:00"}, {"id": "a5c5748cd9fa1fef", "source": "Вінницька обласна рада", "title": "На Вінниччині відновлюють лікарню, що зазнала руйнувань внаслідок російської повітряної атаки", "link": "https://vinrada.gov.ua/na-vinnichchini-vidnovljujut-likarnju-scho-zaznala-rujnuvan-vnaslidok-rosijskoi-povitryanoi-ataki.htm", "published": "2026-12-09T09:09:08+00:00", "summary": "На Вінниччині відновлюють корпуси лікарні, яка постраждала внаслідок російської повітряної атаки. Голова обласної Ради Вячеслав Соколовий та начальниця обласної військової адміністрації Наталя Заболотна виїхали на місце та поспілкувалися з керівництвом лікарні про те, де потрібно підсилити допомогу. У медичному закладі уже відновили теплопостачання, замінено понад 50 вікон, триває ремонт покрівель, а також внутрішні роботи. Голова обласної Ради Вячеслав Соколовий зазначив, що завдання було визна", "mentions": ["вінницькій", "вінницю", "вінниччині"], "in_title": true, "first_seen": "2026-12-15T19:31:29.484594+00:00"}], "updated": "2026-12-15T19:31:29.484594+00:00"};
+const $ = id => document.getElementById(id);
+const PAGE = 60; let shown = PAGE;
+
+// підсвічування: слова, що починаються з основ (і/i та апостроф нормалізуємо як на сервері)
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const stems = DATA.keywords.map(k => k.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/і/g,'[іi]'));
+const hlRx = new RegExp('(^|[^\\p{L}\\p{N}_])((?:' + stems.join('|') + ')[\\p{L}\\p{N}_]*)', 'giu');
+const hl = s => esc(s).replace(hlRx, (m, pre, w) => pre + '<mark>' + w + '</mark>');
+
+// «нове» = з'явилось після попереднього візиту
+let lastVisit = 0;
+try { lastVisit = +localStorage.getItem('vf_last') || 0; } catch(e){}
+const seenAt = it => Date.parse(it.first_seen);
+
+const fmt = iso => new Date(iso).toLocaleString('uk-UA', {day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+
+// джерела
+[...new Set(DATA.items.map(i => i.source))].sort().forEach(s => {
+  const o = document.createElement('option'); o.value = o.textContent = s; $('src').appendChild(o);
+});
+
+function render() {
+  const q = $('q').value.trim().toLowerCase(), src = $('src').value, only = $('onlyhit').checked;
+  const rows = DATA.items.filter(i =>
+    (!src || i.source === src) && (!only || i.mentions.length) &&
+    (!q || (i.title + ' ' + i.summary).toLowerCase().includes(q)));
+  $('list').innerHTML = rows.slice(0, shown).map(i => `
+    <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
+      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>
+      <div class="sub"><b>${esc(i.source)}</b> · ${fmt(i.published)}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
+      ${i.summary ? `<p>${hl(i.summary)}</p>` : ''}
+    </article>`).join('') || '<p>Нічого не знайдено.</p>';
+  $('more').hidden = rows.length <= shown;
+  const bad = DATA.status.filter(s => !s.ok);
+  $('meta').innerHTML = `${rows.length} новин · оновлено ${DATA.updated ? fmt(DATA.updated) : '—'}` +
+    (bad.length ? ` · <span class="err">помилка джерел: ${esc(bad.map(b => b.source).join(', '))}</span>` : '');
+}
+['input','change'].forEach(ev => ['q','src','onlyhit'].forEach(id => $(id).addEventListener(ev, () => { shown = PAGE; render(); })));
+$('more').onclick = () => { shown += PAGE; render(); };
+render();
+try { localStorage.setItem('vf_last', Date.now()); } catch(e){}
+</script>
+</body>
+</html>
