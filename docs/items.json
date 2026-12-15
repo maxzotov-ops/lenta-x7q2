@@ -6,564 +6,703 @@
  "status": [
   {
    "source": "Вінницька обласна рада",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://vinrada.gov.ua/rss.xml",
-   "sec": 0.1
+   "ok": true,
+   "count": 10,
+   "via": "rss",
+   "sec": 0.7,
+   "ts": 1797368195
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 9.1
+   "sec": 9.9,
+   "ts": 1797368204
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 6.4
+   "sec": 5.7,
+   "ts": 1797368200
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 25.5
+   "sec": 25.3,
+   "ts": 1797368219
   },
   {
    "source": "vn.npu.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
-   "sec": 0.1
+   "sec": 0.1,
+   "ts": 1797368194
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 12.5
+   "sec": 12.8,
+   "ts": 1797368207
   },
   {
    "source": "vin.gp.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vin.gp.gov.ua/ua/",
-   "sec": 0.1
+   "sec": 0.1,
+   "ts": 1797368194
   },
   {
    "source": "cerkva.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.5
+   "sec": 1.4,
+   "ts": 1797368196
   },
   {
    "source": "tulchin-rda.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://tulchin-rda.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 3.7,
+   "ts": 1797368198
   },
   {
    "source": "hram.ros.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 0.9
+   "sec": 0.7,
+   "ts": 1797368195
   },
   {
    "source": "ivaniv-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://ivaniv-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 4.3,
+   "ts": 1797368199
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.6
+   "sec": 2.4,
+   "ts": 1797368197
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.5
+   "sec": 1.4,
+   "ts": 1797368197
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.2
+   "sec": 8.6,
+   "ts": 1797368206
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 4.1
+   "sec": 5.7,
+   "ts": 1797368203
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 4.1
+   "sec": 4.9,
+   "ts": 1797368203
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 2.3
+   "sec": 2.2,
+   "ts": 1797368201
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.3
+   "sec": 4.3,
+   "ts": 1797368204
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 4.4
+   "sec": 3.8,
+   "ts": 1797368205
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 2.3
+   "sec": 2.9,
+   "ts": 1797368206
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 7.8
+   "sec": 7.9,
+   "ts": 1797368211
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 1.6
+   "sec": 1.2,
+   "ts": 1797368205
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.5
+   "sec": 2.4,
+   "ts": 1797368207
   },
   {
    "source": "agronomichna-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://agronomichna-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 4.1,
+   "ts": 1797368209
   },
   {
    "source": "babchynecka-gromada.gov.ua",
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 4.1
+   "sec": 3.4,
+   "ts": 1797368209
   },
   {
    "source": "bar-city.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://bar-city.gov.ua/",
-   "sec": 0.5
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 5.1,
+   "ts": 1797368211
   },
   {
    "source": "radabershad.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 4.4
+   "sec": 3.7,
+   "ts": 1797368210
   },
   {
    "source": "bratslav-rada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.1
+   "sec": 4.8,
+   "ts": 1797368211
   },
   {
    "source": "vapnyarska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://vapnyarska-gromada.gov.ua/news/",
-   "sec": 0.1
+   "ok": true,
+   "count": 12,
+   "via": "html-auto",
+   "sec": 4.1,
+   "ts": 1797368211
   },
   {
    "source": "vendichanska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://vendichanska-gromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 11.3,
+   "ts": 1797368220
   },
   {
    "source": "votg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 2.1
+   "sec": 1.9,
+   "ts": 1797368211
   },
   {
    "source": "haisyn-municipality.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.0
+   "sec": 2.8,
+   "ts": 1797368212
   },
   {
    "source": "gluhovecka-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://gluhovecka-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 22.0,
+   "ts": 1797368233
   },
   {
    "source": "gnivan-miskrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://gnivan-miskrada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 20.6,
+   "ts": 1797368232
   },
   {
    "source": "gosilrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://gosilrada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 24,
+   "via": "html-auto",
+   "sec": 22.4,
+   "ts": 1797368234
   },
   {
    "source": "dashiv-rada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://dashiv-rada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 21.9,
+   "ts": 1797368233
   },
   {
    "source": "dzhulynska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://dzhulynska-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 24.4,
+   "ts": 1797368236
   },
   {
    "source": "dzhurynska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://dzhurynska-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 24.6,
+   "ts": 1797368237
   },
   {
    "source": "viitivtsi-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://viitivtsi-gromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 11,
+   "via": "html-auto",
+   "sec": 25.8,
+   "ts": 1797368245
   },
   {
    "source": "zhmerinka-adm.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 5.5
+   "sec": 5.8,
+   "ts": 1797368226
   },
   {
    "source": "illintsi-mrada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
-   "sec": 1.1
+   "sec": 1.4,
+   "ts": 1797368227
   },
   {
    "source": "kalynivska-objednana-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://kalynivska-objednana-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 43.4,
+   "ts": 1797368271
   },
   {
    "source": "komr.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 4.5
+   "sec": 3.9,
+   "ts": 1797368235
   },
   {
    "source": "kopaygorod-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://kopaygorod-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 24.3,
+   "ts": 1797368257
   },
   {
    "source": "krasnopilka-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://krasnopilka-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 24.3,
+   "ts": 1797368257
   },
   {
    "source": "krzgromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://krzgromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 25.5,
+   "ts": 1797368259
   },
   {
    "source": "kunkivska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://kunkivska-gromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 24.5,
+   "ts": 1797368260
   },
   {
    "source": "ladrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 17.8
+   "sec": 16.2,
+   "ts": 1797368252
   },
   {
    "source": "lyp.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://lyp.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 24.5,
+   "ts": 1797368261
   },
   {
    "source": "lityn-selrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://lityn-selrada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 25.6,
+   "ts": 1797368271
   },
   {
    "source": "lmotg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 3.4
+   "sec": 4.5,
+   "ts": 1797368257
   },
   {
    "source": "mahnivska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://mahnivska-gromada.gov.ua/",
-   "sec": 0.3
+   "ok": true,
+   "count": 14,
+   "via": "html-auto",
+   "sec": 28.2,
+   "ts": 1797368285
   },
   {
    "source": "mpmr.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://mpmr.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 28.0,
+   "ts": 1797368285
   },
   {
    "source": "murafska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://murafska-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 28.2,
+   "ts": 1797368286
   },
   {
    "source": "murkur-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://murkur-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 28.2,
+   "ts": 1797368287
   },
   {
    "source": "nemyriv-mrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://nemyriv-mrada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 19,
+   "via": "html-auto",
+   "sec": 27.6,
+   "ts": 1797368287
   },
   {
    "source": "obodivska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://obodivska-gromada.gov.ua/news/",
-   "sec": 0.1
+   "ok": true,
+   "count": 16,
+   "via": "html-auto",
+   "sec": 27.7,
+   "ts": 1797368289
   },
   {
    "source": "olgopilska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://olgopilska-gromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 11,
+   "via": "html-auto",
+   "sec": 25.4,
+   "ts": 1797368296
   },
   {
    "source": "orativska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://orativska-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 29.0,
+   "ts": 1797368300
   },
   {
    "source": "ps.gromada.org.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://ps.gromada.org.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 33.2,
+   "ts": 1797368318
   },
   {
    "source": "pog-mrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.5
+   "sec": 1.6,
+   "ts": 1797368287
   },
   {
    "source": "raygorod-otg.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://raygorod-otg.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 25.4,
+   "ts": 1797368311
   },
   {
    "source": "samhorodotska.ukr.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.0
+   "sec": 4.6,
+   "ts": 1797368291
   },
   {
    "source": "svrn.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://svrn.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 25.7,
+   "ts": 1797368313
   },
   {
    "source": "sobolivska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.sobolivska-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 33.9,
+   "ts": 1797368321
   },
   {
    "source": "strada.vn.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 5.5
+   "sec": 5.0,
+   "ts": 1797368294
   },
   {
    "source": "stryzhavska-rada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://stryzhavska-rada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 29.0,
+   "ts": 1797368320
   },
   {
    "source": "studenyanska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://studenyanska-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 27.9,
+   "ts": 1797368322
   },
   {
    "source": "sutysky-rada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://sutysky-rada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 28.1,
+   "ts": 1797368324
   },
   {
    "source": "teplyk-vin.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://teplyk-vin.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 13,
+   "via": "html-auto",
+   "sec": 27.6,
+   "ts": 1797368328
   },
   {
    "source": "tyvriv-miskrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://tyvriv-miskrada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 27.5,
+   "ts": 1797368338
   },
   {
    "source": "tomashpilska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://tomashpilska-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.5,
+   "ts": 1797368349
   },
   {
    "source": "trostyanec-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://trostyanec-gromada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.2,
+   "ts": 1797368354
   },
   {
    "source": "tulchynska.gromada.org.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://tulchynska.gromada.org.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.7,
+   "ts": 1797368356
   },
   {
    "source": "turbivska.gromada.org.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://turbivska.gromada.org.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 35.0,
+   "ts": 1797368356
   },
   {
    "source": "ulaniv-rada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://ulaniv-rada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 27.8,
+   "ts": 1797368350
   },
   {
    "source": "rada.ekhmilnyk.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini",
-   "sec": 0.5
+   "sec": 0.5,
+   "ts": 1797368324
   },
   {
    "source": "chernivecka-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://chernivecka-gromada.gov.ua/novini-12-15-24-15-12-2020/",
-   "sec": 0.2
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 27.5,
+   "ts": 1797368352
   },
   {
    "source": "chechelnytska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://chechelnytska-gromada.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 27.5,
+   "ts": 1797368355
   },
   {
    "source": "shargorod-miskrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://shargorod-miskrada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 15,
+   "via": "html-auto",
+   "sec": 25.2,
+   "ts": 1797368364
   },
   {
    "source": "shpykivska-gromada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://shpykivska-gromada.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 20.5,
+   "ts": 1797368370
   },
   {
    "source": "yakushynecka-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 4.7
+   "sec": 3.5,
+   "ts": 1797368353
   },
   {
    "source": "yampil-miskrada.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://yampil-miskrada.gov.ua/",
-   "sec": 0.1
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 20.5,
+   "ts": 1797368372
   },
   {
    "source": "yaryshivska.gromada.org.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://yaryshivska.gromada.org.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 23.6,
+   "ts": 1797368377
   },
   {
    "source": "gaysin-rda.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://gaysin-rda.gov.ua/",
-   "sec": 0.2
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 19.6,
+   "ts": 1797368374
   },
   {
    "source": "rda-hm.gov.ua",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://rda-hm.gov.ua/news/",
-   "sec": 0.2
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 19.4,
+   "ts": 1797368374
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.5
+   "sec": 0.4,
+   "ts": 1797368356
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4
+   "sec": 0.6,
+   "ts": 1797368357
   }
  ],
  "items": [
@@ -610,6 +749,342 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "c0cb11a29a28763f",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Безоплатна стоматологічна допомога для військовослужбовців та ветеранів війни на Вінниччині",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1797230912/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "c9c93e1a09b70366",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "УВАГА! ОГОЛОШЕННЯ ДЛЯ ГОЛІВ ОСББ ТА СПІВВЛАСНИКІВ БАГАТОКВАРТИРНИХ БУДИНКІВ!",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796714300/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "39f5676c382901c9",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Глуховецька громада шукає родини для дітей!",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796291083/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "9938338a04b77662",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Центр надання соціальних послуг обговорює важливі теми",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796290941/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "060259de27f58032",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Всеукраїнська акція «16 днів проти насильства»",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796289767/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "e511141b8bfbed08",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Відбулося засідання 69-ї чергової сесії Глуховецької селищної ради 8-го скликання",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796036194/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "463fae356955bf45",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Виставка «ЗАБУТТЮ НЕ ПІДЛЯГАЄ»",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796035719/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "28ec89bc1cdc6021",
+   "source": "murafska-gromada.gov.ua",
+   "title": "Мурафська територіальна громада долучилася до проєкту «Від реабілітації до життя в громаді»",
+   "link": "https://murafska-gromada.gov.ua/news/1796387727/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "bd020678bb41a6e2",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "РЕМЕНЮК КОСТЯНТИН ВАСИЛЬОВИЧ ОБОДІВСЬКИЙ СІЛЬСЬКИЙ ГОЛОВА",
+   "link": "https://obodivska-gromada.gov.ua/persons/925/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "51cd86e822899a70",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Іванченко Людмила Анатоліївна, секретар сільської ради",
+   "link": "https://obodivska-gromada.gov.ua/persons/1250/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "b1eb0cfe0cc2cb71",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Мороз Ніна Пилипівна староста Новоободівського старостинського округу",
+   "link": "https://obodivska-gromada.gov.ua/persons/1197/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "7daf731726263997",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Пилипенко Микола Миколайович староста Верхівького старостинського округу",
+   "link": "https://obodivska-gromada.gov.ua/persons/1198/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "bdbe26b853b45c8d",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Мельник Юлія Дмитрівна староста Цибулівського старостинського округу",
+   "link": "https://obodivska-gromada.gov.ua/persons/1199/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "197cbd8d1c4b5814",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Цегельний Петро Андрійович староста Торканівського старостинського округу",
+   "link": "https://obodivska-gromada.gov.ua/persons/1200/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "19d0140f6c3ef6ad",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Відбулося засідання комісії з питань техногенно-екологічної безпеки та надзвичайних ситуацій",
+   "link": "https://obodivska-gromada.gov.ua/news/1797335432/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "b3305e36471d7212",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Звернення сільського голови Костянтина Ременюка до Дня вшанування учасників ліквідації аварії на Чорнобильській АЕС",
+   "link": "https://obodivska-gromada.gov.ua/news/1797233553/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "2960ba9559df697f",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "У громаді відбулося засідання Інвестиційної ради",
+   "link": "https://obodivska-gromada.gov.ua/news/1797234690/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "f8daba4f3cc7ad13",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "У Ободівській сільській територіальній громаді відбулися громадські слухання щодо обговорення проєкту бюджету на 2027 рік",
+   "link": "https://obodivska-gromada.gov.ua/news/1797108209/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "a3c32c8937640893",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://obodivska-gromada.gov.ua/news/1796976664/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "52bc892f938f9493",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Як зберегти тепло в домі в холодну пору?",
+   "link": "https://studenyanska-gromada.gov.ua/news/1797339200/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "5e26e359cc8540a1",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Повітряна тривога може застати будь-де.",
+   "link": "https://studenyanska-gromada.gov.ua/news/1797251428/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "eaf3069b557a5908",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Для мам, чиї сини або доньки служать, турбота про них не припиняється ні на день.",
+   "link": "https://studenyanska-gromada.gov.ua/news/1797251057/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "a102aecf2a90f06d",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://studenyanska-gromada.gov.ua/news/1796913206/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "9ddc3dfc049ad997",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Після відновлення світла вмикайте електроприлади поступово",
+   "link": "https://studenyanska-gromada.gov.ua/news/1796805735/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "09da5319e676b31e",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Вінниччина розвиває безбар’єрний простір і розширює можливості для кожного",
+   "link": "https://studenyanska-gromada.gov.ua/news/1796287452/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччина"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "9a62f9f40956865d",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "Користуйтеся газовим пальником безпечно!",
+   "link": "https://studenyanska-gromada.gov.ua/news/1796134303/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "403b1656006887af",
+   "source": "studenyanska-gromada.gov.ua",
+   "title": "ЯК ПРОЙТИ ІДЕНТИФІКАЦІЮ ДЛЯ ОТРИМАННЯ ПЕНСІЙ ТА СТРАХОВИХ ВИПЛАТ?",
+   "link": "https://studenyanska-gromada.gov.ua/news/1796039556/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "4fa52bef56cabc57",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "НСЗУ: 6,4 млн медичних послуг у межах ПМГ-2026 надали пацієнтам медзаклади Вінниччини",
+   "link": "https://chernivecka-gromada.gov.ua/news/1795513201/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "64b66b920e0f8990",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "Бар’єр \"нульової толерантності\": чому українським експортерам важливо посилити контроль за чистотою зерна для Китаю",
+   "link": "https://chernivecka-gromada.gov.ua/news/1793277497/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "751c52ffd9e57041",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Оновився вигляд витягу про місце проживання — але старий документ все ще діє!",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796988780/",
+   "published": "2026-12-15T20:56:34.659223+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "dea8c3a73f1cc26f",
@@ -4205,6 +4680,94 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "ea1836a0e08eb23b",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Шкідливий вплив алкоголю та психотропних речовин на організм в підлітковому віці",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1797326478/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "41763185500de496",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "В Україні з’явилася банківська картка для військових, переселенців та ветеранів",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1797326441/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "713cfc64a9ca4a17",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Засідання постійної комісії з питань планування бюджету і фінансів, освіти, культури, спорту, охорони здоров’я, материнства і дитинства, соціального захисту населення та соціально-економічного розвитку сільської території від 15.12.2026 р.",
+   "link": "https://obodivska-gromada.gov.ua/news/1797361961/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "790dea7eab950e4f",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Заплановано проведення 73 чергової сесії",
+   "link": "https://obodivska-gromada.gov.ua/news/1797346290/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "3bb4537ca79941b2",
+   "source": "svrn.gov.ua",
+   "title": "Допоможемо 8-річному Роману Співаку зберегти можливість ходити",
+   "link": "https://svrn.gov.ua/news/1797342932/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "02e6073ccffbf0f1",
+   "source": "svrn.gov.ua",
+   "title": "Вічна і світла пам’ять Герою!",
+   "link": "https://svrn.gov.ua/news/1797339164/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "c689c450a58a2a38",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "Мишоподібні гризуни та заходи боротьба з ними",
+   "link": "https://chernivecka-gromada.gov.ua/news/1797319254/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "27f1d422b22dcaac",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "МАЙБУТНЄ, ЯКЕ ОБИРАЄМО МИ: ГРОМАДА ПІДТРИМУЄ ПРОФЕСІЙНИЙ ВИБІР МОЛОДІ",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1797317796/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "c3fce692af38c896",
    "source": "vin.gov.ua",
    "title": "На Вінниччині цьогоріч понад 200 осіб добровільно поповнили лави Могилів-Подільського прикордонного загону",
@@ -5083,6 +5646,72 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "da6f0e1ec2ef8eae",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Це важливо знати аби запобігти випадкам протиправної діяльності!",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1797326530/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "da0bae7c25a189c0",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Низький уклін за врятований світ: 14 грудня вшановуємо учасників ліквідації аварії на ЧАЕС",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1797232912/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "00bcf81552c9e9a7",
+   "source": "murafska-gromada.gov.ua",
+   "title": "14 грудня - День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС.",
+   "link": "https://murafska-gromada.gov.ua/news/1797235566/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "1bb6b6a0115c49be",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Відбулося засідання виконавчого комітету сільської ради",
+   "link": "https://obodivska-gromada.gov.ua/news/1797240690/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "cf0022d5f587236c",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Відбулося засідання опікунської ради при виконавчому комітеті сільської ради",
+   "link": "https://obodivska-gromada.gov.ua/news/1797236828/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "2a91444d3a8329ab",
+   "source": "svrn.gov.ua",
+   "title": "14 грудня — День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://svrn.gov.ua/news/1797233238/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "37c7e7b95f936cbe",
    "source": "haisyn-municipality.gov.ua",
    "title": "Навіки сорок: у Гайсині провели в останню путь полеглого воїна Олега Домніченка",
@@ -5355,6 +5984,17 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "033d35db5fa771a3",
+   "source": "svrn.gov.ua",
+   "title": "12 грудня — День Сухопутних військ України",
+   "link": "https://svrn.gov.ua/news/1796992559/",
+   "published": "2026-12-12T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "f5e0072a0b976673",
@@ -5746,6 +6386,83 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "ccb8d2490af95a6d",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Отримання Витягу з реєстру територіальної громади про задеклароване/зареєстроване місце проживання (перебування) особи",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1796979397/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "815f180c7f6b7562",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Національна гаряча лінія з попередження домашнього насильства, торгівлі людьми .",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1796979342/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "024d6d99ded62c57",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Акція \"16 днів активізму проти гендерно зумовленого насильства",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1796975075/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "611e1f129b7c71ee",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Вимоги до здійснення внутрішньогосподарськог контролю під час зберігання насіння",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1796974855/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "bb2279a870d4e9dd",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Відбулося засідання Комісії з питань захисту прав дитини",
+   "link": "https://obodivska-gromada.gov.ua/news/1796996298/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "047c15a96b772ccc",
+   "source": "svrn.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://svrn.gov.ua/news/1796982273/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "e51fc877e1c64847",
+   "source": "svrn.gov.ua",
+   "title": "Вічна і світла пам’ять Герою!",
+   "link": "https://svrn.gov.ua/news/1796970651/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "ae12566b69d75617",
@@ -6160,6 +6877,50 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "09fabf3b421b5107",
+   "source": "svrn.gov.ua",
+   "title": "«Громада без насильства починається з мене!»",
+   "link": "https://svrn.gov.ua/news/1796893565/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "46000eb60fd702c7",
+   "source": "svrn.gov.ua",
+   "title": "10 грудня — особлива дата в міжнародному календарі, яка об’єднує цінності справедливості, гуманності та командного духу.",
+   "link": "https://svrn.gov.ua/news/1796891350/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "68cc5218083326d9",
+   "source": "svrn.gov.ua",
+   "title": "Вітаємо з Днем народження провідного спеціаліста відділу соціального захисту Северинівської сільської ради Стахмич Вікторію Василівну!",
+   "link": "https://svrn.gov.ua/news/1796883995/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "45f34dbcf5e5403c",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Юрій Конюшенко: Запускаємо послугу Податки в Дії – перевірити і сплатити майнові податки можна в кілька кліків",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796913499/",
+   "published": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "110eaa4f038f7646",
    "source": "vtei.com.ua",
    "title": "Виїзна лекція для здобувачів освітньої програми Економічна та соціальна психологія на базі Центру ментального здоров'я Вінницької ОВА",
@@ -6492,6 +7253,50 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "5a125413f36dff8a",
+   "source": "murafska-gromada.gov.ua",
+   "title": "Заходи безпеки під час використання бензинових та дизельних генераторів",
+   "link": "https://murafska-gromada.gov.ua/news/1796987211/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "d8eb4fc6b734bd24",
+   "source": "svrn.gov.ua",
+   "title": "Щиро вітаємо з поважним 85-річним ювілеєм Ганну Петрівну Королюк, жительку села Рожепи!",
+   "link": "https://svrn.gov.ua/news/1796803387/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "c17920725048f28f",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Шановні підприємці та представники бізнес-спільноти Чечельницької громади!",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796827208/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "94ae509cff50543c",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Військовий інститут телекомунікацій та інформатизації імені Героїв Крут оголошує набір на навчання у 2027 році!",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796816409/",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "066ec0d60e373006",
@@ -6872,6 +7677,28 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "40aa1d5d17d0bbe1",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "🎁 6 грудня — особливий день, коли серця наповнюються теплом, добром і вірою в маленькі дива!",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796645099/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "1ac08f64fc6f6aea",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Поліцейські офіцери громади дбають про безпеку на дорогах Чечельниччини",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796643155/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "daf11ec4c721bfa6",
    "source": "votg.gov.ua",
    "title": "У Вороновицькій громаді відбувся інструктаж з питань пожежної безпеки та цивільного захисту.",
@@ -7089,6 +7916,28 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "ee1ba570efecdb61",
+   "source": "murafska-gromada.gov.ua",
+   "title": "У Мурафській громаді відбувся ІІ територіальний етап «Пліч-о-пліч»",
+   "link": "https://murafska-gromada.gov.ua/news/1796391025/",
+   "published": "2026-12-04T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "3c697721d90c45ae",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "З Міжнародним днем волонтера!",
+   "link": "https://chernivecka-gromada.gov.ua/news/1796382413/",
+   "published": "2026-12-04T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "07fb59632885847a",
    "source": "votg.gov.ua",
    "title": "Правила пожежної безпеки під час святкування",
@@ -7166,6 +8015,17 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "c8424bffa5c06cb3",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "3 грудня – Міжнародний день людей з інвалідністю",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796299624/",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "b744d3b3e5957d37",
@@ -7287,6 +8147,17 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "688976dc1df7a741",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Відбудеться позачергове засідання виконавчого комітету",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796204584/",
+   "published": "2026-12-02T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "7207a27fad44a60e",
    "source": "strada.vn.ua",
    "title": "Національний портал «Дія.Бізнес».",
@@ -7329,6 +8200,17 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "83dbeb95dae09dd1",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Безоплатні консультації на національному порталі \"Дія.Бізнес\"",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1796122569/",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "91e14b6c2afa0c36",
@@ -7391,6 +8273,39 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
+   "id": "25c1ddaa1615a4ce",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Виробничий травматизм у зимовий період",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1796021585/",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "faa26b81167a6d6c",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Держслужба сеціального зв'язку та захисту інформації України повідомляє",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1796021306/",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "739dd689d1242f63",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "Правила пожежної безпеки в період відзначення Новорічних та Різдвяних свят",
+   "link": "https://chernivecka-gromada.gov.ua/news/1796027631/",
+   "published": "2026-11-30T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "4944e455056edddf",
@@ -7556,6 +8471,28 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "857886e52b47e951",
+   "source": "gluhovecka-gromada.gov.ua",
+   "title": "Чергове засідання виконавчого комітету Глуховецької селищної ради",
+   "link": "https://gluhovecka-gromada.gov.ua/news/1796036063/",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
+   "id": "82dc5f19e28eeb9d",
+   "source": "murafska-gromada.gov.ua",
+   "title": "ЧИ ПОТРІБНО ПРОХОДИТИ ФІЗИЧНУ ІДЕНТИФІКАЦІЮ ПЕНСІОНЕРАМ-ВПО?",
+   "link": "https://murafska-gromada.gov.ua/news/1795764881/",
+   "published": "2026-11-27T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "377229ccb74271a9",
    "source": "niva-v.com.ua",
    "title": "Нивівці – у збірній 16 туру!",
@@ -7654,6 +8591,17 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "1fb4c05df70af0a1",
+   "source": "murafska-gromada.gov.ua",
+   "title": "ДО УВАГИ ЖИТЕЛІВ МУРАФСЬКОЇ ГРОМАДИ.",
+   "link": "https://murafska-gromada.gov.ua/news/1795610054/",
+   "published": "2026-11-25T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "efc7a915ffeb3c95",
    "source": "strada.vn.ua",
    "title": "ПОЧУТИ. ЗАХИСТИТИ. ПІДТРИМАТИ.",
@@ -7709,6 +8657,17 @@
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
   },
   {
+   "id": "37c8f338eeebd8f2",
+   "source": "chernivecka-gromada.gov.ua",
+   "title": "Дія. Державна реєстрація прав на нерухоме майно",
+   "link": "https://chernivecka-gromada.gov.ua/news/1795515178/",
+   "published": "2026-11-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "893bd853d78fa598",
    "source": "vsei.vn.ua",
    "title": "ІСТОРІЯ ГРОШЕЙ — ЦЕ ІСТОРІЯ НАШОЇ ДЕРЖАВИ!",
@@ -7751,6 +8710,19 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "93ff3debb0716d4b",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Опитування від \"Агенції регіонального розвитку Вінницької області\"",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1795427821/",
+   "published": "2026-11-23T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
    "id": "c4f49aa9c64d45e3",
@@ -7875,6 +8847,19 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "94d2802dcd62da55",
+   "source": "krasnopilka-gromada.gov.ua",
+   "title": "Держпродспоживслужба у Вінницькій області повідомляє",
+   "link": "https://krasnopilka-gromada.gov.ua/news/1795155685/",
+   "published": "2026-11-20T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "1c63482bcb551831",
    "source": "strada.vn.ua",
    "title": "Статут Станіславчицької сільської територіальної громади",
@@ -7924,6 +8909,17 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "1de23dc5457c9f80",
+   "source": "murafska-gromada.gov.ua",
+   "title": "Відбулося засідання виконавчого комітету.",
+   "link": "https://murafska-gromada.gov.ua/news/1795098564/",
+   "published": "2026-11-19T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "c5102cd255ce386e",
    "source": "vsei.vn.ua",
    "title": "Спорт, драйв та нові перемоги: наші студенти підкорили Всеукраїнський фестиваль з піклболу та волейболу!",
@@ -7952,6 +8948,17 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "13e5511cdf367e61",
+   "source": "chechelnytska-gromada.gov.ua",
+   "title": "Формування Ради відбувається відповідно до Постанови Кабінету Міністрів України від 18 листопада 2026 р. №1431 «Про затвердження Примірного положення про Раду з питань волонтерства, благодійності та гуманітарного реагування».",
+   "link": "https://chechelnytska-gromada.gov.ua/news/1796815364/",
+   "published": "2026-11-18T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:56:34.659223+00:00"
+  },
+  {
    "id": "29f5564fe85bd68e",
    "source": "vintravel.vn.ua",
    "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
@@ -7974,5 +8981,5 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   }
  ],
- "updated": "2026-12-15T20:44:56.511877+00:00"
+ "updated": "2026-12-15T20:56:34.659223+00:00"
 }
