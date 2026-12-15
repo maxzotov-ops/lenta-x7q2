@@ -9,40 +9,40 @@
    "ok": true,
    "count": 10,
    "via": "rss",
-   "sec": 1.3
+   "sec": 0.9
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 9.5
+   "sec": 9.0
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 7.1
+   "sec": 6.9
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 25.8
+   "sec": 26.8
   },
   {
    "source": "vn.npu.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
-   "sec": 0.1
+   "sec": 0.2
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 11.6
+   "sec": 11.9
   },
   {
    "source": "vin.gp.gov.ua",
@@ -55,231 +55,231 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.0
+   "sec": 2.2
   },
   {
    "source": "tulchin-rda.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 13.7
+   "sec": 19.2
   },
   {
    "source": "hram.ros.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 1.4
+   "sec": 1.0
   },
   {
    "source": "ivaniv-gromada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 26.4
+   "sec": 28.1
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.9
+   "sec": 3.2
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 2.4
+   "sec": 1.9
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.4
+   "sec": 9.0
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 4.4
+   "sec": 4.3
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 4.5
+   "sec": 5.2
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 1.6
+   "sec": 2.1
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.4
+   "sec": 3.6
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 5.0
+   "sec": 6.3
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 2.1
+   "sec": 3.4
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 7.7
+   "sec": 9.5
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 1.8
+   "sec": 2.4
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.7
+   "sec": 2.9
   },
   {
    "source": "agronomichna-gromada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 58.4
+   "sec": 26.3
   },
   {
    "source": "babchynecka-gromada.gov.ua",
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 6.8
+   "sec": 7.7
   },
   {
    "source": "bar-city.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 75.6
+   "sec": 30.8
   },
   {
    "source": "radabershad.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 9.9
+   "sec": 12.2
   },
   {
    "source": "bratslav-rada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.4
+   "sec": 1.5
   },
   {
    "source": "vapnyarska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 130.4
+   "sec": 31.0
   },
   {
    "source": "vendichanska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 84.3
+   "sec": 27.3
   },
   {
    "source": "votg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 2.9
+   "sec": 3.0
   },
   {
    "source": "haisyn-municipality.gov.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.4
+   "sec": 1.2
   },
   {
    "source": "gluhovecka.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 141.6
+   "sec": 17.7
   },
   {
    "source": "gnivan-miskrada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 90.3
+   "sec": 9.7
   },
   {
    "source": "gosilrada.gov.ua",
    "ok": true,
    "count": 24,
    "via": "html-auto",
-   "sec": 98.3
+   "sec": 27.4
   },
   {
    "source": "dashiv-rada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 90.1
+   "sec": 12.3
   },
   {
    "source": "dzhulynska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 96.9
+   "sec": 30.6
   },
   {
    "source": "dzhurynska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 143.9
+   "sec": 22.5
   },
   {
    "source": "viitivtsi-gromada.gov.ua",
    "ok": true,
    "count": 11,
    "via": "html-auto",
-   "sec": 94.2
+   "sec": 31.8
   },
   {
    "source": "zhmerinka-adm.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 5.2
+   "sec": 5.5
   },
   {
    "source": "illintsi-mrada.gov.ua",
@@ -290,305 +290,300 @@
   },
   {
    "source": "kalynivska-objednana-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 156.8
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://kalynivka-mr.gov.ua/",
+   "sec": 6.8
   },
   {
    "source": "komr.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 6.6
+   "sec": 7.4
   },
   {
    "source": "kopaygorod-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 93.7
+   "sec": 36.6
   },
   {
    "source": "krasnopilka.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 144.4
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://krasnopilka-gromada.gov.ua/",
+   "sec": 7.9
   },
   {
    "source": "krzgromada.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 95.6
+   "sec": 12.5
   },
   {
    "source": "kunkivska-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 94.1
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://kunkivska-gromada.gov.ua/",
+   "sec": 0.7
   },
   {
    "source": "ladrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 20.0
+   "sec": 24.4
   },
   {
    "source": "lyp.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 94.7
+   "sec": 35.9
   },
   {
    "source": "lityn-selrada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 93.9
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://lityn-selrada.gov.ua/",
+   "sec": 0.6
   },
   {
    "source": "lmotg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 4.3
+   "sec": 4.4
   },
   {
    "source": "mahnivska-gromada.gov.ua",
-   "ok": true,
-   "count": 14,
-   "via": "html-auto",
-   "sec": 95.3
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://mahnivska-gromada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "mpmr.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 94.9
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://mpmr.gov.ua/",
+   "sec": 0.6
   },
   {
    "source": "murafska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 146.3
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://murafska.gromada.org.ua/",
+   "sec": 0.6
   },
   {
    "source": "murkur-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 96.8
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://murkur-gromada.gov.ua/",
+   "sec": 0.6
   },
   {
    "source": "nemyriv-mrada.gov.ua",
-   "ok": true,
-   "count": 19,
-   "via": "html-auto",
-   "sec": 93.6
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://nemyriv-mrada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "obodivska.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://obodivska.gromada.org.ua/",
+   "sec": 0.5
   },
   {
    "source": "olgopilska-gromada.gov.ua",
-   "ok": true,
-   "count": 11,
-   "via": "html-auto",
-   "sec": 94.5
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://olgopilska-gromada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "orativska-gromada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 96.2
+   "sec": 35.4
   },
   {
    "source": "ps.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://ps.gromada.org.ua/",
+   "sec": 0.5
   },
   {
    "source": "pog-mrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.2
+   "sec": 2.9
   },
   {
    "source": "raygorod-otg.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://raygorod-otg.gov.ua/",
+   "sec": 0.6
   },
   {
    "source": "samhorodotska.ukr.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 8.4
+   "sec": 7.7
   },
   {
    "source": "severynivka.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://severynivka.gromada.org.ua/",
+   "sec": 0.5
   },
   {
    "source": "sobolivska-gromada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://www.sobolivska-gromada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "strada.vn.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 7.3
+   "sec": 8.3
   },
   {
    "source": "stryzhavska-rada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://stryzhavska-rada.gov.ua/",
+   "sec": 0.9
   },
   {
    "source": "studenyanska.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://studenyanska.gromada.org.ua/",
+   "sec": 0.4
   },
   {
    "source": "sutysky-rada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://sutysky-rada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "teplyk-vin.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://teplyk-vin.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "tyvriv-miskrada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://tyvriv-miskrada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "tomashpilska-gromada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://tomashpilska-gromada.gov.ua/",
+   "sec": 0.7
   },
   {
    "source": "trostyanec-gromada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://trostyanec-gromada.gov.ua/",
+   "sec": 0.7
   },
   {
    "source": "tulchynska.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://tulchynska.gromada.org.ua/",
+   "sec": 0.6
   },
   {
    "source": "turbivska.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://turbivska.gromada.org.ua/",
+   "sec": 0.6
   },
   {
    "source": "ulaniv-rada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://ulaniv-rada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "rada.ekhmilnyk.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "403 Client Error: Forbidden for url: https://rada.ekhmilnyk.gov.ua/uk",
+   "sec": 0.7
   },
   {
    "source": "chernivecka.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://chernivecka.gromada.org.ua/",
+   "sec": 0.6
   },
   {
    "source": "chechelnytska.gromada.org.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://chechelnytska.gromada.org.ua/",
+   "sec": 0.6
   },
   {
    "source": "shargorod-miskrada.gov.ua",
-   "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "ok": true,
+   "count": 15,
+   "via": "html-auto",
+   "sec": 35.7
   },
   {
    "source": "shpykivska-gromada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://shpykivska-gromada.gov.ua/",
+   "sec": 0.3
   },
   {
    "source": "yakushynecka-gromada.gov.ua",
-   "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 8.1
   },
   {
    "source": "yampil-miskrada.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://yampil-miskrada.gov.ua/",
+   "sec": 0.5
   },
   {
    "source": "yaryshivska.gromada.org.ua",
-   "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 42.0
   },
   {
    "source": "gaysin-rda.gov.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "429 Client Error: Too Many Requests for url: https://gaysin-rda.gov.ua/",
+   "sec": 0.7
   },
   {
    "source": "rda.hm.ua",
    "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "error": "HTTPConnectionPool(host='rda.hm.ua', port=80): Max retries exceeded with url: /page/main (Caused by NameResolutionError(\"HTTPConnection(host='rda.hm.ua', port=8",
+   "sec": 0.1
   },
   {
    "source": "t.me/vinnpol",
-   "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "ok": true,
+   "count": 6,
+   "via": "telegram",
+   "sec": 0.6
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
-   "ok": false,
-   "error": "timeout (завис)",
-   "sec": 300
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5
   }
  ],
  "items": [
@@ -624,6 +619,94 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "ec49695194a8068e",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Жіноче здоров'я — важлива складова здоров'я всієї громади!",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797322637/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "a52d0168f7526d3d",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "До Шаргородської громади надійшов лист зі словами, які мають особливу, надзвичайну вагу.",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797321113/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "61d4b9a1aa9f3559",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Вшануймо хвилиною мовчання світлу пам’ять полеглих Героїв України",
+   "link": "https://shargorod-miskrada.gov.ua/news/1767592974/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "607b7baa9e7da0c1",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Під головуванням Шаргородського міського голови Володимира Барецького відбулася робоча нарада за участю голів постійних депутатських комісій та керівників фракцій",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797259944/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "e0d67fcd6c2ea285",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Шаргородська громада продовжує співпрацю з німецькими партнерами",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797248092/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "ee1c72d6e86c07b5",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "\"Зберігаймо цю пам’ять не лише в датах, а й у серцях\".",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797240528/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "c642191899694628",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Звернення міського голови Володимира Барецького з нагоди Дня вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797230996/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "f717c1acb9aa2a5a",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Зима прекрасна, коли безпечна",
+   "link": "https://shargorod-miskrada.gov.ua/news/1796979048/",
+   "published": "2026-12-15T20:25:30.619444+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
    "id": "1a225caed73bf182",
@@ -3090,6 +3173,17 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "9117b7412d38d75d",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "Маленький харків’янин потребує допомоги, щоб зберегти можливість ходити! Ромі всього 8 років. Він родом із Північної Салтівки (м. Харків). У хлопчика - рідкісне генетичне захворювання: м'язова дистрофія Дюшенна (дитина з інвалідністю підгрупи А). Ця підступна хвороба щодн…",
+   "link": "https://yakushynecka-gromada.gov.ua/news/malenkyy-kharkivyanyn-potrebuye-dopomohy-shchob-zberehty-mozhlyvist-khodyty",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
    "id": "c3fce692af38c896",
    "source": "vin.gov.ua",
    "title": "На Вінниччині цьогоріч понад 200 осіб добровільно поповнили лави Могилів-Подільського прикордонного загону",
@@ -3880,6 +3974,39 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "d11c537a0d267c0e",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Розпорядження міського голови від 14 грудня 2026 року 57 \"Про скликання сімдесятої позачергової сесії Шаргородської міської ради 8 скликання\"",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797260542/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "157d609ecf312dd7",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "Із поважним ювілеєм! 90 років життєвої мудрості, праці та родинного тепла! Сьогодні, 14 грудня, свій поважний 90-річний ювілей відзначає Галина Євстратівна ДАНИЛЮК із села Ксаверівка. Розділити радість цієї особливої под…",
+   "link": "https://yakushynecka-gromada.gov.ua/news/iz-povazhnym-yuvileyem",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "74f2e38eda3ed145",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС 14 грудня – День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС. Сьогодні вшановують людей, які ціною власного здоров’я, а подекуди й життя, стали на захист мільйонів від насл…",
+   "link": "https://yakushynecka-gromada.gov.ua/news/den-vshanuvannya-uchasnykiv-likvidatsiyi-naslidkiv-avariyi-na-chornobylskiy-aes",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
    "id": "37c7e7b95f936cbe",
    "source": "haisyn-municipality.gov.ua",
    "title": "Навіки сорок: у Гайсині провели в останню путь полеглого воїна Олега Домніченка",
@@ -4477,6 +4604,17 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "5020a222a28bda40",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "Презентація проєкту бюджету Якушинецької сільської територіальної громади на 2027 рік Фінансовий відділ Якушинецької сільської ради оприлюднюєпрезентацію проєкту бюджету Якушинецької сільської територіальної громади на 2027 рікДокумент підготовлено з метою забезпечення прозорості бюд…",
+   "link": "https://yakushynecka-gromada.gov.ua/news/prezentatsiya-proyektu-byudzhetu-yakushynetskoyi-silskoyi-terytorialnoyi-hromady-na-2027-rik",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
    "id": "ae12566b69d75617",
@@ -5482,6 +5620,17 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "2a762ee53ec2f4e2",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "Підтримуєте ветеранську спільноту? Розкажіть про свою організацію Міністерство у справах ветеранів формує робочий перелік організацій. Мета – зібрати в одному місці інформацію про те, хто і яку підтримку надає в різних регіонах України. Кого запрошують долучитисяАн…",
+   "link": "https://yakushynecka-gromada.gov.ua/news/pidtrymuyete-veteransku-spilnotu-rozkazhit-pro-svoyu-orhanizatsiyu",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
    "id": "daf11ec4c721bfa6",
    "source": "votg.gov.ua",
    "title": "У Вороновицькій громаді відбувся інструктаж з питань пожежної безпеки та цивільного захисту.",
@@ -5765,6 +5914,17 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "738ca32a74cc8a38",
+   "source": "yakushynecka-gromada.gov.ua",
+   "title": "Як не стати жертвою шахрайства",
+   "link": "https://yakushynecka-gromada.gov.ua/news/yak-ne-staty-zhertvoyu-shakhraystva",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
   },
   {
    "id": "b744d3b3e5957d37",
@@ -6242,6 +6402,39 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "c2126ce8fe7aad39",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Рішення 69 позачергової сесії Шаргородської міської ради 8 скликання від 24 листопада 2026 року №1224 «Про внесення змін до рішення 58 сесії Шаргородської міської ради 8 скликання від 19.12.2025 року № 1066 «Про бюджет Шаргородської міської територіальної громади на 2026 рік»»",
+   "link": "https://shargorod-miskrada.gov.ua/docs/2550854/",
+   "published": "2026-11-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "d1425aa6bbee1d5f",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Рішення 69 позачергової сесії Шаргородської міської ради 8 скликання від 24 листопада 2026 року №1222 «Про інвентаризацію земельних ділянок комунальної власності під полезахисними лісовими смугами»",
+   "link": "https://shargorod-miskrada.gov.ua/docs/2550850/",
+   "published": "2026-11-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
+   "id": "e8f99fa0448d31f3",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Рішення 69 позачергової сесії Шаргородської міської ради 8 скликання від 24 листопада 2026 року №1221 «Про відкликання представника власника та внесення змін до персональних складів наглядових рад комунального некомерційного підприємства «Шаргородська міська лікарня» Шаргородської міської ради та комунального некомерційного підприємства «Шаргородський центр первинної медико-санітарної допомоги Шаргородської міської ради» затверджених рішенням 55 сесії міської ради 8 скликання від 23 жовтня 2025 року №1008»",
+   "link": "https://shargorod-miskrada.gov.ua/docs/2550846/",
+   "published": "2026-11-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:25:30.619444+00:00"
+  },
+  {
    "id": "893bd853d78fa598",
    "source": "vsei.vn.ua",
    "title": "ІСТОРІЯ ГРОШЕЙ — ЦЕ ІСТОРІЯ НАШОЇ ДЕРЖАВИ!",
@@ -6507,5 +6700,5 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   }
  ],
- "updated": "2026-12-15T20:18:21.788092+00:00"
+ "updated": "2026-12-15T20:25:30.619444+00:00"
 }
