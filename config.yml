@@ -77,8 +77,8 @@ sources:
     url: https://radabershad.gov.ua/
   - name: bratslav-rada.gov.ua
     url: https://bratslav-rada.gov.ua/
-  - name: vapnyarska.gromada.org.ua
-    url: http://vapnyarska.gromada.org.ua/
+  - name: vapnyarska-gromada.gov.ua
+    url: https://vapnyarska-gromada.gov.ua/news/
   - name: vendichanska-gromada.gov.ua
     url: https://vendichanska-gromada.gov.ua/
   - name: votg.gov.ua
@@ -174,7 +174,7 @@ sources:
   - name: ulaniv-rada.gov.ua
     url: https://ulaniv-rada.gov.ua/
   - name: rada.ekhmilnyk.gov.ua
-    url: https://rada.ekhmilnyk.gov.ua/uk
+    url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini
   - name: chernivecka.gromada.org.ua
     url: https://chernivecka.gromada.org.ua/
   - name: chechelnytska.gromada.org.ua
@@ -191,8 +191,8 @@ sources:
     url: https://yaryshivska.gromada.org.ua/
   - name: gaysin-rda.gov.ua
     url: https://gaysin-rda.gov.ua/
-  - name: rda.hm.ua
-    url: http://rda.hm.ua/page/main
+  - name: rda-hm.gov.ua
+    url: https://rda-hm.gov.ua/news/
 
   # --- Telegram (публічні канали, веб-перегляд t.me/s/...) ---
   - name: t.me/vinnpol
