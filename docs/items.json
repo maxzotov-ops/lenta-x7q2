@@ -9,40 +9,40 @@
    "ok": true,
    "count": 10,
    "via": "rss",
-   "sec": 0.7
+   "sec": 1.2
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 12.2
+   "sec": 13.2
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 5.9
+   "sec": 7.0
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 25.4
+   "sec": 25.5
   },
   {
    "source": "vn.npu.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
-   "sec": 0.2
+   "sec": 0.0
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 12.6
+   "sec": 12.3
   },
   {
    "source": "vin.gp.gov.ua",
@@ -55,112 +55,112 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.4
+   "sec": 2.1
   },
   {
    "source": "tulchin-rda.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 9.4
+   "sec": 9.7
   },
   {
    "source": "hram.ros.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 0.9
+   "sec": 1.0
   },
   {
    "source": "ivaniv-gromada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 10.0
+   "sec": 12.0
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.5
+   "sec": 3.4
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.5
+   "sec": 2.0
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 10.9
+   "sec": 9.0
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 5.4
+   "sec": 4.6
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 3.9
+   "sec": 5.3
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 1.9
+   "sec": 2.1
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.3
+   "sec": 3.4
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 3.8
+   "sec": 8.2
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 3.1
+   "sec": 2.2
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 7.1
+   "sec": 11.8
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 2.8
+   "sec": 2.1
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 3.0
+   "sec": 2.6
   },
   {
    "source": "t.me/vinnpol",
@@ -174,7 +174,7 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4
+   "sec": 0.6
   }
  ],
  "items": [
@@ -395,155 +395,6 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
-   "id": "7c2e9ac91dae5f20",
-   "source": "vn.cdc.gov.ua",
-   "title": "15 грудня 2026 Здоров’я починається з простих рішень",
-   "link": "https://vn.cdc.gov.ua/news/zdorov-ya-pochynayetsya-z-prostyh-rishen/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "ce8fe569367bfd70",
-   "source": "vn.cdc.gov.ua",
-   "title": "15 грудня 2026 5 кроків до здорового харчування: Вінницький ліцей № 23 підбив підсумки акції",
-   "link": "https://vn.cdc.gov.ua/news/5-krokiv-do-zdorovogo-harchuvannya-vinnytskyj-litsej-23-pidbyv-pidsumky-aktsiyi/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "2872158982e9944d",
-   "source": "vn.cdc.gov.ua",
-   "title": "15 грудня 2026 ЗДОРОВ’Я НА РОБОТІ: УКРАЇНА ПЕРЕХОДИТЬ ДО НОВИХ СТАНДАРТІВ БЕЗПЕКИ",
-   "link": "https://vn.cdc.gov.ua/news/zdorov-ya-na-roboti-ukrayina-perehodyt-do-novyh-standartiv-bezpeky/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "53f5c2c1291f359f",
-   "source": "vn.cdc.gov.ua",
-   "title": "15 грудня 2026 Данило Заболотний: від подільського села до світової науки",
-   "link": "https://vn.cdc.gov.ua/news/danylo-zabolotnyj-vid-podilskogo-sela-do-svitovoyi-nauky/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "9b1202a5125c0eb4",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 Інформація щодо захворюваності на грип, COVID-19 та інші ГРВІ на Вінниччині",
-   "link": "https://vn.cdc.gov.ua/news/informatsiya-shhodo-zahvoryuvanosti-na-gryp-covid-19-ta-inshi-grvi-na-vinnychchyni-41/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "af9613318a311ae1",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 Місія ВООЗ у Вінниці: оцінка регіональної системи протидії туберкульозу",
-   "link": "https://vn.cdc.gov.ua/news/misiya-vooz-u-vinnytsi-otsinka-regionalnoyi-systemy-protydiyi-tuberkulozu/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "6519792c21e62967",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 Безпечні умови проживання – спільна турбота",
-   "link": "https://vn.cdc.gov.ua/news/bezpechni-umovy-prozhyvannya-spilna-turbota/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "c2df2a2ac2005b57",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 Донорська кров: порятунок, який має бути безпечним",
-   "link": "https://vn.cdc.gov.ua/news/donorska-krov-poryatunok-yakyj-maye-buty-bezpechnym/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "5dd4510847319f32",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 14 грудня – День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
-   "link": "https://vn.cdc.gov.ua/news/14-grudnya-den-vshanuvannya-uchasnykiv-likvidatsiyi-naslidkiv-avariyi-na-chornobylskij-aes/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "eed8c1d8733657d3",
-   "source": "vn.cdc.gov.ua",
-   "title": "14 грудня 2026 Турбота про здоров’я після аварії на ЧАЕС: чому важливий регулярний скринінг щитоподібної залози",
-   "link": "https://vn.cdc.gov.ua/news/turbota-pro-zdorov-ya-pislya-avariyi-na-chaes-chomu-vazhlyvyj-regulyarnyj-skryning-shhytopodibnoyi-zalozy/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "7925c3f7329a5dd1",
-   "source": "vn.cdc.gov.ua",
-   "title": "12 грудня 2026 Профілактика неінфекційних хвороб: як зберегти здоров’я та продовжити активне життя",
-   "link": "https://vn.cdc.gov.ua/news/profilaktyka-neinfektsijnyh-hvorob-yak-zberegty-zdorov-ya-ta-prodovzhyty-aktyvne-zhyttya/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "0f815b9e7b195305",
-   "source": "vn.cdc.gov.ua",
-   "title": "11 грудня 2026 Безпека в медзакладі починається з простих правил",
-   "link": "https://vn.cdc.gov.ua/news/bezpeka-v-medzakladi-pochynayetsya-z-prostyh-pravyl-2/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "6901d77927effb3a",
-   "source": "vn.cdc.gov.ua",
-   "title": "11 грудня 2026 Не дати поліомієліту шансів: навчання для медпрацівників дитячої інфекційної лікарні",
-   "link": "https://vn.cdc.gov.ua/news/ne-daty-poliomiyelitu-shansiv-navchannya-dlya-medpratsivnykiv-dytyachoyi-infektsijnoyi-likarni/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
    "id": "020925ca9b0c0bfb",
    "source": "tulchin-rda.gov.ua",
    "title": "Рада з питань внутрішньо переміщених осіб Київської області спільно з Альянс Банком запустила «Незламну».",
@@ -559,17 +410,6 @@
    "source": "tulchin-rda.gov.ua",
    "title": "Шановні судді, працівники судів!",
    "link": "https://tulchin-rda.gov.ua/news/1797326621/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "576b1839dffccd33",
-   "source": "tulchin-rda.gov.ua",
-   "title": "Чорнобиль… Цей день пам’яті давно став скорботним нагадуванням всьому людству про важку перемогу над вогнем, який охопив реактор атомної станції 26 квітня 1986 року",
-   "link": "https://tulchin-rda.gov.ua/news/1797324555/",
    "published": "2026-12-15T19:56:29.133942+00:00",
    "summary": "",
    "mentions": [],
@@ -769,6 +609,52 @@
    "link": "http://www.vtei.com.ua/index.php/7215-blahodiina-aktsiia-powercoins2026",
    "published": "2026-12-15T12:20:48+00:00",
    "summary": "З 7 вересня до 4 грудня 2026 року працівники та студентство долучилися до благодійної акції #PowerCoins, ініційованої Національним банком України спільно з UAnimals. Упродовж цього часу в закладі освіти збирали монети, щоб підтримати тварин, які постраждали від війни. Детальніше...",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "7c2e9ac91dae5f20",
+   "source": "vn.cdc.gov.ua",
+   "title": "Здоров’я починається з простих рішень",
+   "link": "https://vn.cdc.gov.ua/news/zdorov-ya-pochynayetsya-z-prostyh-rishen/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "ce8fe569367bfd70",
+   "source": "vn.cdc.gov.ua",
+   "title": "5 кроків до здорового харчування: Вінницький ліцей № 23 підбив підсумки акції",
+   "link": "https://vn.cdc.gov.ua/news/5-krokiv-do-zdorovogo-harchuvannya-vinnytskyj-litsej-23-pidbyv-pidsumky-aktsiyi/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінницький"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "2872158982e9944d",
+   "source": "vn.cdc.gov.ua",
+   "title": "ЗДОРОВ’Я НА РОБОТІ: УКРАЇНА ПЕРЕХОДИТЬ ДО НОВИХ СТАНДАРТІВ БЕЗПЕКИ",
+   "link": "https://vn.cdc.gov.ua/news/zdorov-ya-na-roboti-ukrayina-perehodyt-do-novyh-standartiv-bezpeky/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "53f5c2c1291f359f",
+   "source": "vn.cdc.gov.ua",
+   "title": "Данило Заболотний: від подільського села до світової науки",
+   "link": "https://vn.cdc.gov.ua/news/danylo-zabolotnyj-vid-podilskogo-sela-do-svitovoyi-nauky/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
@@ -1116,6 +1002,76 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "9b1202a5125c0eb4",
+   "source": "vn.cdc.gov.ua",
+   "title": "Інформація щодо захворюваності на грип, COVID-19 та інші ГРВІ на Вінниччині",
+   "link": "https://vn.cdc.gov.ua/news/informatsiya-shhodo-zahvoryuvanosti-na-gryp-covid-19-ta-inshi-grvi-na-vinnychchyni-41/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "af9613318a311ae1",
+   "source": "vn.cdc.gov.ua",
+   "title": "Місія ВООЗ у Вінниці: оцінка регіональної системи протидії туберкульозу",
+   "link": "https://vn.cdc.gov.ua/news/misiya-vooz-u-vinnytsi-otsinka-regionalnoyi-systemy-protydiyi-tuberkulozu/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "6519792c21e62967",
+   "source": "vn.cdc.gov.ua",
+   "title": "Безпечні умови проживання – спільна турбота",
+   "link": "https://vn.cdc.gov.ua/news/bezpechni-umovy-prozhyvannya-spilna-turbota/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "c2df2a2ac2005b57",
+   "source": "vn.cdc.gov.ua",
+   "title": "Донорська кров: порятунок, який має бути безпечним",
+   "link": "https://vn.cdc.gov.ua/news/donorska-krov-poryatunok-yakyj-maye-buty-bezpechnym/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "5dd4510847319f32",
+   "source": "vn.cdc.gov.ua",
+   "title": "14 грудня – День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://vn.cdc.gov.ua/news/14-grudnya-den-vshanuvannya-uchasnykiv-likvidatsiyi-naslidkiv-avariyi-na-chornobylskij-aes/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "eed8c1d8733657d3",
+   "source": "vn.cdc.gov.ua",
+   "title": "Турбота про здоров’я після аварії на ЧАЕС: чому важливий регулярний скринінг щитоподібної залози",
+   "link": "https://vn.cdc.gov.ua/news/turbota-pro-zdorov-ya-pislya-avariyi-na-chaes-chomu-vazhlyvyj-regulyarnyj-skryning-shhytopodibnoyi-zalozy/",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
    "id": "28b7bab734a8b4a4",
    "source": "vin.gp.gov.ua",
    "title": "14.12.2026 У Вінниці викрито два шахрайські колцентри, які працювали на квартирах: 34 особам повідомлено про підозру",
@@ -1205,6 +1161,17 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "7925c3f7329a5dd1",
+   "source": "vn.cdc.gov.ua",
+   "title": "Профілактика неінфекційних хвороб: як зберегти здоров’я та продовжити активне життя",
+   "link": "https://vn.cdc.gov.ua/news/profilaktyka-neinfektsijnyh-hvorob-yak-zberegty-zdorov-ya-ta-prodovzhyty-aktyvne-zhyttya/",
+   "published": "2026-12-12T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
    "id": "f5e0072a0b976673",
    "source": "vsei.vn.ua",
    "title": "II Міжнародна науково-практична конференція «Реабілітація: фізична, психологічна, соціальна»",
@@ -1230,6 +1197,28 @@
     "вінницької"
    ],
    "in_title": true,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "0f815b9e7b195305",
+   "source": "vn.cdc.gov.ua",
+   "title": "Безпека в медзакладі починається з простих правил",
+   "link": "https://vn.cdc.gov.ua/news/bezpeka-v-medzakladi-pochynayetsya-z-prostyh-pravyl-2/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "6901d77927effb3a",
+   "source": "vn.cdc.gov.ua",
+   "title": "Не дати поліомієліту шансів: навчання для медпрацівників дитячої інфекційної лікарні",
+   "link": "https://vn.cdc.gov.ua/news/ne-daty-poliomiyelitu-shansiv-navchannya-dlya-medpratsivnykiv-dytyachoyi-infektsijnoyi-likarni/",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
@@ -1787,6 +1776,20 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "0b0a2c5a2c35aec0",
+   "source": "vn.ukrstat.gov.ua",
+   "title": "novosti_2026_12",
+   "link": "https://www.vn.ukrstat.gov.ua/index.php/component/content/article/38-2010-11-12-12-24-58/8368-novosti202612.html",
+   "published": "2026-11-30T08:16:40+00:00",
+   "summary": "РЕСПОНДЕНТАМ КОРИСТУВАЧАМ До уваги респондентів Повідомлення для користувачів Анкетні опитування Інфографіка Сервіс \"Пошук за кодом ЄДРПОУ\" Анкетні опитування КАБІНЕТ РЕСПОНДЕНТА Доступно про статистику Звітна документація Статистика в смартфоні Тимчасовий графік роботи системи електронної звітності (СЕЗ ОДС) Шановні респонденти! У зв’язку зі збройною агресією рф і для забезпечення безпекових заходів система електронної звітності органів державної статистики (СЕЗ ОДС) тимчасово працює в обмежено",
+   "mentions": [
+    "вінницької",
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:01:36.185994+00:00"
+  },
+  {
    "id": "516a605a221fb41b",
    "source": "cerkva.vn.ua",
    "title": "ВІтаємо",
@@ -2138,5 +2141,5 @@
    "first_seen": "2026-12-15T19:59:22.320495+00:00"
   }
  ],
- "updated": "2026-12-15T19:59:22.320495+00:00"
+ "updated": "2026-12-15T20:01:36.185994+00:00"
 }
