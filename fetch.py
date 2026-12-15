@@ -5,7 +5,7 @@
          python fetch.py --offline tests/sample.xml   (перевірка на локальному файлі)
 Результат: docs/items.json, docs/feed.xml, docs/index.html
 """
-import sys, re, json, html, hashlib, time, datetime as dt
+import os, sys, re, json, html, hashlib, time, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import format_datetime
 from pathlib import Path
@@ -275,10 +275,19 @@ def main():
             print(f"[!] {src['name']}: {ex}", file=sys.stderr)
             return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1)}
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        for src, items, st in ex.map(run, cfg["sources"]):
+    from concurrent.futures import wait as fwait
+    ex = ThreadPoolExecutor(max_workers=12)
+    futs = {ex.submit(run, s): s for s in cfg["sources"]}
+    done, pending = fwait(futs, timeout=300)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
+    for f in futs:  # зберігаємо порядок конфігу
+        if f in done:
+            src, items, st = f.result()
             status.append(st)
             fresh += items
+        else:
+            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 300})
+            print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
+    ex.shutdown(wait=False, cancel_futures=True)
 
     for it in fresh:
         full = it.pop("_full")
@@ -339,3 +348,5 @@ def write_page(data):
 
 if __name__ == "__main__":
     main()
+    sys.stdout.flush(); sys.stderr.flush()
+    os._exit(0)  # не чекаємо «завислі» потоки
