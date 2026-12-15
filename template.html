@@ -29,6 +29,13 @@
   p{margin:0;font-size:14.5px;color:var(--ink);opacity:.85}
   mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
   .err{color:var(--new)}
+  .days{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+  .days button,.days input[type=date]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+  .days button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+  .days button:disabled{opacity:.4;cursor:default}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+  .chips button{font:inherit;font-size:12.5px;padding:3px 9px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--mute);cursor:pointer}
+  .chips button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
   .more[hidden]{display:none}
   .more{display:block;margin:14px auto;padding:9px 18px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit;cursor:pointer}
 </style>
@@ -41,6 +48,14 @@
     <select id="src"><option value="">Усі джерела</option></select>
     <label class="chk"><input id="onlyhit" type="checkbox"> Лише про Вінниччину</label>
   </div>
+  <div class="days">
+    <button id="prev" title="Попередній день">←</button>
+    <input id="day" type="date">
+    <button id="next" title="Наступний день">→</button>
+    <button id="today">Сьогодні</button>
+    <button id="all">Увесь архів</button>
+  </div>
+  <div class="chips" id="chips"></div>
   <div class="meta" id="meta"></div>
 </div></header>
 <main><div class="wrap" id="list"></div><button class="more" id="more" hidden>Показати ще</button></main>
@@ -49,6 +64,14 @@
 const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const PAGE = 60; let shown = PAGE;
+const dkey = iso => { const d = new Date(iso), p = n => String(n).padStart(2,'0'); return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); };
+const todayKey = dkey(new Date().toISOString());
+let curDay = todayKey, allMode = false;
+const addDays = (k, n) => { const [y,m,d] = k.split('-').map(Number); return dkey(new Date(y, m-1, d+n, 12).toISOString()); };
+const dayCounts = {};
+DATA.items.forEach(i => { const k = dkey(i.published); dayCounts[k] = (dayCounts[k]||0) + 1; });
+const n0 = k => k === todayKey ? 'Сьогодні' : dayLabel(k);
+const dayLabel = k => { const [y,m,d] = k.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('uk-UA',{weekday:'short',day:'numeric',month:'short'}); };
 
 // підсвічування: слова, що починаються з основ (і/i та апостроф нормалізуємо як на сервері)
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -70,21 +93,38 @@ const fmt = iso => new Date(iso).toLocaleString('uk-UA', {day:'2-digit',month:'2
 
 function render() {
   const q = $('q').value.trim().toLowerCase(), src = $('src').value, only = $('onlyhit').checked;
+  // пошук і режим «увесь архів» ігнорують вибраний день
+  const byDay = !allMode && !q;
   const rows = DATA.items.filter(i =>
+    (!byDay || dkey(i.published) === curDay) &&
     (!src || i.source === src) && (!only || i.mentions.length) &&
     (!q || (i.title + ' ' + i.summary).toLowerCase().includes(q)));
+  $('day').value = curDay; $('day').disabled = !byDay;
+  $('all').classList.toggle('on', allMode);
+  $('next').disabled = !byDay || curDay >= todayKey;
+  $('prev').disabled = !byDay;
+  // чипи останніх 7 днів із кількістю
+  $('chips').innerHTML = Array.from({length:7}, (_, n) => addDays(todayKey, -n)).map(k =>
+    `<button data-k="${k}" class="${byDay && k === curDay ? 'on' : ''}">${n0(k)} · ${dayCounts[k]||0}</button>`).join('');
   $('list').innerHTML = rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
       <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>
       <div class="sub"><b>${esc(i.source)}</b> · ${fmt(i.published)}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
       ${i.summary ? `<p>${hl(i.summary)}</p>` : ''}
-    </article>`).join('') || '<p>Нічого не знайдено.</p>';
+    </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;
   const bad = DATA.status.filter(s => !s.ok);
-  $('meta').innerHTML = `${rows.length} новин · оновлено ${DATA.updated ? fmt(DATA.updated) : '—'}` +
+  $('meta').innerHTML = `${byDay ? dayLabel(curDay) + ': ' : q ? 'пошук по всьому архіву: ' : 'увесь архів: '}${rows.length} новин · оновлено ${DATA.updated ? fmt(DATA.updated) : '—'}` +
     (bad.length ? ` · <span class="err">помилка джерел: ${esc(bad.map(b => b.source).join(', '))}</span>` : '');
 }
 ['input','change'].forEach(ev => ['q','src','onlyhit'].forEach(id => $(id).addEventListener(ev, () => { shown = PAGE; render(); })));
+const go = k => { curDay = k; allMode = false; shown = PAGE; render(); };
+$('prev').onclick = () => go(addDays(curDay, -1));
+$('next').onclick = () => go(addDays(curDay, 1));
+$('today').onclick = () => { $('q').value = ''; go(todayKey); };
+$('all').onclick = () => { allMode = !allMode; shown = PAGE; render(); };
+$('day').addEventListener('change', e => { if (e.target.value) go(e.target.value); });
+$('chips').addEventListener('click', e => { const b = e.target.closest('button[data-k]'); if (b) { $('q').value = ''; go(b.dataset.k); } });
 $('more').onclick = () => { shown += PAGE; render(); };
 render();
 try { localStorage.setItem('vf_last', Date.now()); } catch(e){}
