@@ -9,158 +9,158 @@
    "ok": true,
    "count": 10,
    "via": "rss",
-   "sec": 0.9
+   "sec": 0.7
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 10.0
+   "sec": 12.2
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 6.9
+   "sec": 5.9
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 25.3
+   "sec": 25.4
   },
   {
    "source": "vn.npu.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 9.5
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
+   "sec": 0.2
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 10.9
+   "sec": 12.6
   },
   {
    "source": "vin.gp.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 8.6
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://vin.gp.gov.ua/ua/",
+   "sec": 0.1
   },
   {
    "source": "cerkva.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.7
+   "sec": 1.4
   },
   {
    "source": "tulchin-rda.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 9.7
+   "sec": 9.4
   },
   {
    "source": "hram.ros.ua",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='hram.ros.ua', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='hram.ros.ua', port=443)",
-   "sec": 50.1
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://hram.ros.ua/feed/",
+   "sec": 0.9
   },
   {
    "source": "ivaniv-gromada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 10.5
+   "sec": 10.0
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.1
+   "sec": 2.5
   },
   {
    "source": "vntu.edu.ua",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='vntu.edu.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FA",
-   "sec": 0.4
+   "ok": true,
+   "count": 10,
+   "via": "rss: http://vntu.edu.ua/rss.xml",
+   "sec": 1.5
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.2
+   "sec": 10.9
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 3.9
+   "sec": 5.4
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 4.6
+   "sec": 3.9
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 2.2
+   "sec": 1.9
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.1
+   "sec": 3.3
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 4.1
+   "sec": 3.8
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 1.9
+   "sec": 3.1
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 11.7
+   "count": 10,
+   "via": "rss: https://site.vintravel.vn.ua/feed/",
+   "sec": 7.1
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 2.1
+   "sec": 2.8
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.8
+   "sec": 3.0
   },
   {
    "source": "t.me/vinnpol",
@@ -174,7 +174,7 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.6
+   "sec": 0.4
   }
  ],
  "items": [
@@ -1654,6 +1654,19 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "a0d2e79d8d26f6e8",
+   "source": "hram.ros.ua",
+   "title": "Введення у храм Пресвятої Богородиці",
+   "link": "https://hram.ros.ua/vvedennya-u-hram-presvyatoyi-bogorodyczi/",
+   "published": "2026-12-04T18:53:54+00:00",
+   "summary": "Сьогодні ми святкуємо Введення у храм Пресвятої Богородиці. Цієї події ми не знайдемо в рукописному тексті Святого Письма — для нас її зберегло Святе Передання. Християнська громада перших століть зберегла відомості, які згодом передавалися усно, а потім були записані. Життя Пресвятої Богородиці описане в так званому Протоєвангелії Якова, яке вважається апокрифом. Але, попри це, Церква […] The post Введення у храм Пресвятої Богородиці first appeared on Храм Стрітення Господнього, м.Вінниця .",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
    "id": "76539938a3338dd5",
    "source": "vsei.vn.ua",
    "title": "Збереження історичної пам’яті — наш спільний обов’язок!",
@@ -1732,6 +1745,19 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "6b35ee963bc73f7a",
+   "source": "vintravel.vn.ua",
+   "title": "Запрошуємо долучитися до флешмобу #ДоброДітей",
+   "link": "https://site.vintravel.vn.ua/fleshmob-dobro-ditei-2026/",
+   "published": "2026-11-30T12:40:44+00:00",
+   "summary": "З 30 листопада до 7 грудня 2026 року Вінницький обласний центр туризму, спорту, краєзнавства та екскурсій проводить флешмоб, присвячений Міжнародному дню волонтера, у межах обласного конкурсу волонтерських проєктів «Благородні серця». Як долучитися до флешмобу? Зареєструватися за посиланням нижче. Підготувати відеоролик, у якому коротко розповісти свою історію волонтерства та представити результати реалізації волонтерського проєкту. Опублікувати роботу...",
+   "mentions": [
+    "вінницький"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
   },
   {
    "id": "9e2e585866b54b20",
@@ -1946,6 +1972,22 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "c4f49aa9c64d45e3",
+   "source": "vintravel.vn.ua",
+   "title": "Змагання гуртківців-початківців у Вінницькому технічному фаховому коледжі",
+   "link": "https://site.vintravel.vn.ua/opublikovano-rehlament-hurtkivtsi-pochatkivtsi-2026/",
+   "published": "2026-11-23T10:11:21+00:00",
+   "summary": "Оприлюднено регламент зльоту-фестивалю «Гуртківці-початківці — 2026», що відбудеться 19–20 грудня у Вінницькому технічному фаховому коледжі. Ознайомтеся з програмою та умовами участі.",
+   "mentions": [
+    "вінницького",
+    "вінницькому",
+    "вінниця",
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
+  },
+  {
    "id": "6e3acddcd1baeb1b",
    "source": "vintest.org.ua",
    "title": "Сертифікація-2026: сертифікати в кабінетах учасників",
@@ -2083,7 +2125,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "29f5564fe85bd68e",
+   "source": "vintravel.vn.ua",
+   "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
+   "link": "https://site.vintravel.vn.ua/vseukrayinskyy-tyzhden-dobrochesnosti-2026-doluchaytesya-do-chelendzhu/",
+   "published": "2026-11-17T18:29:39+00:00",
+   "summary": "1–11 грудня 2026 року відбудеться Всеукраїнський тиждень доброчесності. Долучайтеся до челенджу «Доброчесність починається з мене!» та подавайте інформацію про заплановані заходи до 8 грудня.",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:59:22.320495+00:00"
   }
  ],
- "updated": "2026-12-15T19:56:29.133942+00:00"
+ "updated": "2026-12-15T19:59:22.320495+00:00"
 }
