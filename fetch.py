@@ -272,6 +272,9 @@ def main():
     # старі дані
     store_path = DOCS / "items.json"
     old = {}
+    old_status = {}
+    if store_path.exists():
+        old_status = {x["source"]: x for x in json.loads(store_path.read_text(encoding="utf-8")).get("status", [])}
     if store_path.exists():
         for it in json.loads(store_path.read_text(encoding="utf-8")).get("items", []):
             old[it["id"]] = it
@@ -287,14 +290,26 @@ def main():
             else:
                 items = FETCHERS[src.get("type", "auto")](src)
             return src, items, {"source": src["name"], "ok": True, "count": len(items),
-                                "via": src.get("_via", src.get("type", "auto")), "sec": round(time.time() - t0, 1)}
+                                "via": src.get("_via", src.get("type", "auto")), "sec": round(time.time() - t0, 1),
+                                "ts": int(time.time())}
         except Exception as ex:  # одне джерело не валить решту
             print(f"[!] {src['name']}: {ex}", file=sys.stderr)
-            return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1)}
+            return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1),
+                                         "ts": int(time.time())}
 
     from concurrent.futures import wait as fwait
     ex = ThreadPoolExecutor(max_workers=8)
-    futs = {ex.submit(run, s): s for s in cfg["sources"]}
+    # щадимо сайти: джерело, успішно опитане менше ніж MIN_GAP хв тому, пропускаємо (крім Telegram)
+    MIN_GAP = cfg.get("min_gap_minutes", 50)
+    todo = []
+    for src in cfg["sources"]:
+        o = old_status.get(src["name"])
+        if (not offline and o and src.get("type") != "telegram" and o.get("ts")
+                and time.time() - o["ts"] < MIN_GAP * 60):
+            status.append(o)
+        else:
+            todo.append(src)
+    futs = {ex.submit(run, s): s for s in todo}
     done, pending = fwait(futs, timeout=420)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
     for f in futs:  # зберігаємо порядок конфігу
         if f in done:
