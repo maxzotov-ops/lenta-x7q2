@@ -12,22 +12,71 @@ max_items: 1500
 # Не показувати новини старші за N днів (0 = без обмеження)
 max_age_days: 30
 
+# type за замовчуванням = auto: скрипт сам шукає RSS на сайті (тег <link rel=alternate> і типові адреси),
+# а якщо стрічки немає — розбирає список новин зі сторінки. Яким способом спрацювало — видно у items.json (status.via).
+# name можна змінити на зручну назву. Якщо сайт відкривається з помилкою сертифіката — додайте рядок  insecure: true
 sources:
   - name: Вінницька обласна рада
     type: rss
     url: https://vinrada.gov.ua/rss.xml
 
-  # --- Приклади для наступних кроків (розкоментувати, коли дійдемо) ---
-  # Сайт без RSS: парсимо список новин за CSS-селекторами
-  # - name: Приклад сайту без RSS
+  - name: vin.gov.ua
+    url: https://www.vin.gov.ua/
+  - name: vinrda.gov.ua
+    url: https://www.vinrda.gov.ua/
+  - name: vmr.gov.ua
+    url: https://vmr.gov.ua/novyny-mista
+  - name: vn.npu.gov.ua
+    url: https://vn.npu.gov.ua/
+  - name: vn.cdc.gov.ua
+    url: https://vn.cdc.gov.ua/news/
+  - name: vin.gp.gov.ua
+    url: https://vin.gp.gov.ua/ua/
+  - name: cerkva.vn.ua
+    url: https://cerkva.vn.ua/
+  - name: tulchin-rda.gov.ua
+    url: https://tulchin-rda.gov.ua/
+  - name: hram.ros.ua
+    url: https://hram.ros.ua/
+  - name: ivaniv-gromada.gov.ua
+    url: https://ivaniv-gromada.gov.ua/
+  - name: vn.ukrstat.gov.ua
+    url: https://www.vn.ukrstat.gov.ua/
+  - name: vntu.edu.ua
+    url: https://vntu.edu.ua/
+  - name: niva-v.com.ua
+    url: https://www.niva-v.com.ua/
+  - name: vinwood.gov.ua
+    url: https://vinwood.gov.ua/
+  - name: vintest.org.ua
+    url: https://vintest.org.ua/
+  - name: news.donnu.edu.ua
+    url: https://news.donnu.edu.ua/
+  - name: vtei.com.ua
+    url: http://www.vtei.com.ua/
+  - name: vki.vin.ua
+    url: https://vki.vin.ua/
+  - name: bplbrailov.com.ua
+    url: https://bplbrailov.com.ua/
+  - name: vintravel.vn.ua
+    url: https://vintravel.vn.ua/
+  - name: chessvin.org.ua
+    url: https://chessvin.org.ua/
+  - name: vsei.vn.ua
+    url: https://vsei.vn.ua/
+
+  # --- Telegram (публічні канали, веб-перегляд t.me/s/...) ---
+  - name: t.me/vinnpol
+    type: telegram
+    channel: vinnpol
+  - name: t.me/SCzatoryVinnytsia
+    type: telegram
+    channel: SCzatoryVinnytsia
+
+  # --- Приклад: сайт, де авто-розбір не спрацював — задаємо селектори вручну ---
+  # - name: Приклад
   #   type: html
   #   url: https://example.com/news/
-  #   item: "article.news-item"      # блок однієї новини
-  #   title: "h2 a"                  # заголовок (і посилання, якщо a)
-  #   link: "h2 a"                   # необов'язково, за замовчуванням = title
-  #   date: "time"                   # необов'язково
-  #
-  # Публічний Telegram-канал (через веб-перегляд t.me/s/...)
-  # - name: Назва каналу
-  #   type: telegram
-  #   channel: channel_username
+  #   item: "article.news-item"
+  #   title: "h2 a"
+  #   date: "time"

@@ -6,6 +6,7 @@
 Результат: docs/items.json, docs/feed.xml, docs/index.html
 """
 import sys, re, json, html, hashlib, time, datetime as dt
+from concurrent.futures import ThreadPoolExecutor
 from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urljoin
@@ -47,8 +48,8 @@ def iso(t) -> str | None:
     return dt.datetime(*t[:6], tzinfo=dt.timezone.utc).isoformat()
 
 
-def get(url):
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=TIMEOUT)
+def get(url, timeout=TIMEOUT, verify=True):
+    r = requests.get(url, headers={"User-Agent": UA}, timeout=timeout, verify=verify)
     r.raise_for_status()
     return r
 
@@ -133,7 +134,97 @@ def fetch_telegram(src):
     return out
 
 
-FETCHERS = {"rss": fetch_rss, "html": fetch_html, "telegram": fetch_telegram}
+
+# ---------- auto: знайти RSS або розібрати список новин ----------
+COMMON_FEEDS = ["/rss.xml", "/feed", "/feed/", "/rss", "/rss/", "/index.php?format=feed&type=rss",
+                "/?feed=rss2", "/news/rss", "/uk/rss", "/ua/rss"]
+DATE_RX = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b")
+SKIP_TITLE = re.compile(r"^(читати далі|докладніше|детальніше|більше|всі новини|усі новини|архів|read more)", re.I)
+
+
+def site_root(url):
+    from urllib.parse import urlsplit
+    p = urlsplit(url)
+    return f"{p.scheme}://{p.netloc}"
+
+
+def same_site(a, b):
+    from urllib.parse import urlsplit
+    ha, hb = urlsplit(a).netloc.lower().removeprefix("www."), urlsplit(b).netloc.lower().removeprefix("www.")
+    return ha == hb
+
+
+def find_date(a):
+    """Шукаємо дату біля посилання: <time datetime>, або dd.mm.yyyy у батьківських блоках."""
+    node = a
+    for _ in range(4):
+        node = node.parent
+        if node is None:
+            break
+        t = node.find("time", attrs={"datetime": True})
+        if t is not None:
+            try:
+                return dt.datetime.fromisoformat(t["datetime"].replace("Z", "+00:00")).astimezone(dt.timezone.utc).isoformat()
+            except ValueError:
+                pass
+        m = DATE_RX.search(node.get_text(" ", strip=True)[:400])
+        if m:
+            try:
+                d, mo, y = map(int, m.groups())
+                return dt.datetime(y, mo, d, 12, tzinfo=dt.timezone.utc).isoformat()
+            except ValueError:
+                pass
+    return None
+
+
+def heuristic_items(src, soup, base_url, limit):
+    """Без RSS: беремо посилання з довгим текстом (схоже на заголовок новини) на тому ж сайті."""
+    seen, out = set(), []
+    sel = "article a[href], h1 a[href], h2 a[href], h3 a[href], h4 a[href], [class*=news] a[href], [class*=post] a[href], [class*=title] a[href], [class*=article] a[href]"
+    for a in soup.select(sel):
+        href = urljoin(base_url, a["href"].strip())
+        title = clean(a.get_text(" "))
+        if (len(title) < 28 or href.startswith(("mailto:", "tel:", "javascript:")) or "#" in href.split("/")[-1]
+                or not same_site(href, base_url) or href.rstrip("/") == base_url.rstrip("/")
+                or SKIP_TITLE.match(title) or href in seen):
+            continue
+        seen.add(href)
+        out.append(make_item(src["name"], title, href, find_date(a), ""))
+        if len(out) >= limit:
+            break
+    return out
+
+
+def fetch_auto(src):
+    url = src["url"]
+    verify = not src.get("insecure", False)
+    r = get(url, verify=verify)
+    soup = BeautifulSoup(r.content, "html.parser")
+    # 1) <link rel="alternate" type="application/rss+xml">
+    cands = []
+    for l in soup.find_all("link", attrs={"rel": re.compile("alternate", re.I)}):
+        t = (l.get("type") or "").lower()
+        if l.get("href") and ("rss" in t or "atom" in t or "xml" in t):
+            cands.append(urljoin(url, l["href"]))
+    # 2) типові адреси стрічок
+    root = site_root(url)
+    cands += [root + p for p in COMMON_FEEDS]
+    tried = set()
+    for c in cands:
+        if c in tried:
+            continue
+        tried.add(c)
+        try:
+            items = parse_rss_bytes(src, get(c, timeout=12, verify=verify).content)
+        except Exception:
+            continue
+        if items:
+            src["_via"] = f"rss: {c}"
+            return items[: src.get("limit", 40)]
+    src["_via"] = "html-auto"
+    return heuristic_items(src, soup, url, src.get("limit", 30))
+
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "html": fetch_html, "telegram": fetch_telegram}
 
 
 # ---------- збірка ----------
@@ -151,17 +242,24 @@ def main():
 
     fresh, status = [], []
     offline = sys.argv[sys.argv.index("--offline") + 1] if "--offline" in sys.argv else None
-    for src in cfg["sources"]:
+
+    def run(src):
+        t0 = time.time()
         try:
             if offline:
                 items = parse_rss_bytes(src, Path(offline).read_bytes())
             else:
-                items = FETCHERS[src["type"]](src)
-            status.append({"source": src["name"], "ok": True, "count": len(items)})
-            fresh += items
+                items = FETCHERS[src.get("type", "auto")](src)
+            return src, items, {"source": src["name"], "ok": True, "count": len(items),
+                                "via": src.get("_via", src.get("type", "auto")), "sec": round(time.time() - t0, 1)}
         except Exception as ex:  # одне джерело не валить решту
             print(f"[!] {src['name']}: {ex}", file=sys.stderr)
-            status.append({"source": src["name"], "ok": False, "error": str(ex)[:200]})
+            return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1)}
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for src, items, st in ex.map(run, cfg["sources"]):
+            status.append(st)
+            fresh += items
 
     for it in fresh:
         full = it.pop("_full")
