@@ -85,8 +85,8 @@ sources:
     url: http://votg.gov.ua/
   - name: haisyn-municipality.gov.ua
     url: https://haisyn-municipality.gov.ua/
-  - name: gluhovecka.gromada.org.ua
-    url: http://gluhovecka.gromada.org.ua/
+  - name: gluhovecka-gromada.gov.ua
+    url: https://gluhovecka-gromada.gov.ua/news/
   - name: gnivan-miskrada.gov.ua
     url: https://gnivan-miskrada.gov.ua/
   - name: gosilrada.gov.ua
@@ -95,8 +95,8 @@ sources:
     url: https://dashiv-rada.gov.ua/
   - name: dzhulynska-gromada.gov.ua
     url: https://dzhulynska-gromada.gov.ua/
-  - name: dzhurynska.gromada.org.ua
-    url: http://dzhurynska.gromada.org.ua/
+  - name: dzhurynska-gromada.gov.ua
+    url: https://dzhurynska-gromada.gov.ua/news/
   - name: viitivtsi-gromada.gov.ua
     url: https://viitivtsi-gromada.gov.ua/
   - name: zhmerinka-adm.gov.ua
@@ -109,8 +109,8 @@ sources:
     url: https://komr.gov.ua/
   - name: kopaygorod-gromada.gov.ua
     url: https://kopaygorod-gromada.gov.ua/
-  - name: krasnopilka.gromada.org.ua
-    url: http://krasnopilka.gromada.org.ua/
+  - name: krasnopilka-gromada.gov.ua
+    url: https://krasnopilka-gromada.gov.ua/news/
   - name: krzgromada.gov.ua
     url: https://krzgromada.gov.ua/
   - name: kunkivska-gromada.gov.ua
@@ -127,14 +127,14 @@ sources:
     url: https://mahnivska-gromada.gov.ua/
   - name: mpmr.gov.ua
     url: https://mpmr.gov.ua/
-  - name: murafska.gromada.org.ua
-    url: https://murafska.gromada.org.ua/
+  - name: murafska-gromada.gov.ua
+    url: https://murafska-gromada.gov.ua/news/
   - name: murkur-gromada.gov.ua
     url: https://murkur-gromada.gov.ua/
   - name: nemyriv-mrada.gov.ua
     url: https://nemyriv-mrada.gov.ua/
-  - name: obodivska.gromada.org.ua
-    url: https://obodivska.gromada.org.ua/
+  - name: obodivska-gromada.gov.ua
+    url: https://obodivska-gromada.gov.ua/news/
   - name: olgopilska-gromada.gov.ua
     url: https://olgopilska-gromada.gov.ua/
   - name: orativska-gromada.gov.ua
@@ -147,16 +147,16 @@ sources:
     url: https://raygorod-otg.gov.ua/
   - name: samhorodotska.ukr.org.ua
     url: https://samhorodotska.ukr.org.ua/
-  - name: severynivka.gromada.org.ua
-    url: https://severynivka.gromada.org.ua/
+  - name: svrn.gov.ua
+    url: https://svrn.gov.ua/news/
   - name: sobolivska-gromada.gov.ua
     url: https://www.sobolivska-gromada.gov.ua/
   - name: strada.vn.ua
     url: https://strada.vn.ua/
   - name: stryzhavska-rada.gov.ua
     url: https://stryzhavska-rada.gov.ua/
-  - name: studenyanska.gromada.org.ua
-    url: https://studenyanska.gromada.org.ua/
+  - name: studenyanska-gromada.gov.ua
+    url: https://studenyanska-gromada.gov.ua/news/
   - name: sutysky-rada.gov.ua
     url: https://sutysky-rada.gov.ua/
   - name: teplyk-vin.gov.ua
@@ -175,10 +175,10 @@ sources:
     url: https://ulaniv-rada.gov.ua/
   - name: rada.ekhmilnyk.gov.ua
     url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini
-  - name: chernivecka.gromada.org.ua
-    url: https://chernivecka.gromada.org.ua/
-  - name: chechelnytska.gromada.org.ua
-    url: https://chechelnytska.gromada.org.ua/
+  - name: chernivecka-gromada.gov.ua
+    url: https://chernivecka-gromada.gov.ua/novini-12-15-24-15-12-2020/
+  - name: chechelnytska-gromada.gov.ua
+    url: https://chechelnytska-gromada.gov.ua/news/
   - name: shargorod-miskrada.gov.ua
     url: https://shargorod-miskrada.gov.ua/
   - name: shpykivska-gromada.gov.ua
