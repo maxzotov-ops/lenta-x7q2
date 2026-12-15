@@ -139,6 +139,9 @@ def fetch_telegram(src):
 COMMON_FEEDS = ["/rss.xml", "/feed", "/feed/", "/rss", "/rss/", "/index.php?format=feed&type=rss",
                 "/?feed=rss2", "/news/rss", "/uk/rss", "/ua/rss"]
 DATE_RX = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](\d{4})\b")
+UK_MONTHS = {"січня": 1, "лютого": 2, "березня": 3, "квітня": 4, "травня": 5, "червня": 6, "липня": 7,
+             "серпня": 8, "вересня": 9, "жовтня": 10, "листопада": 11, "грудня": 12}
+UK_DATE = re.compile(r"(\d{1,2})\s+(" + "|".join(UK_MONTHS) + r")\s+(\d{4})", re.I)
 SKIP_TITLE = re.compile(r"^(читати далі|докладніше|детальніше|більше|всі новини|усі новини|архів|read more)", re.I)
 
 
@@ -154,6 +157,13 @@ def same_site(a, b):
     return ha == hb
 
 
+def uk_date(m):
+    try:
+        return dt.datetime(int(m.group(3)), UK_MONTHS[m.group(2).lower()], int(m.group(1)), 12, tzinfo=dt.timezone.utc).isoformat()
+    except (ValueError, KeyError):
+        return None
+
+
 def find_date(a):
     """Шукаємо дату біля посилання: <time datetime>, або dd.mm.yyyy у батьківських блоках."""
     node = a
@@ -167,7 +177,11 @@ def find_date(a):
                 return dt.datetime.fromisoformat(t["datetime"].replace("Z", "+00:00")).astimezone(dt.timezone.utc).isoformat()
             except ValueError:
                 pass
-        m = DATE_RX.search(node.get_text(" ", strip=True)[:400])
+        txt = node.get_text(" ", strip=True)[:400]
+        mu = UK_DATE.search(txt)
+        if mu and uk_date(mu):
+            return uk_date(mu)
+        m = DATE_RX.search(txt)
         if m:
             try:
                 d, mo, y = map(int, m.groups())
@@ -184,12 +198,17 @@ def heuristic_items(src, soup, base_url, limit):
     for a in soup.select(sel):
         href = urljoin(base_url, a["href"].strip())
         title = clean(a.get_text(" "))
+        lead = UK_DATE.match(title)
+        lead_date = None
+        if lead:
+            lead_date = uk_date(lead)
+            title = title[lead.end():].lstrip(" -–—:·.")
         if (len(title) < 28 or href.startswith(("mailto:", "tel:", "javascript:")) or "#" in href.split("/")[-1]
                 or not same_site(href, base_url) or href.rstrip("/") == base_url.rstrip("/")
                 or SKIP_TITLE.match(title) or href in seen):
             continue
         seen.add(href)
-        out.append(make_item(src["name"], title, href, find_date(a), ""))
+        out.append(make_item(src["name"], title, href, lead_date or find_date(a), ""))
         if len(out) >= limit:
             break
     return out
