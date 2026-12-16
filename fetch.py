@@ -360,6 +360,15 @@ def fetch_probe(src):
                 out.append(a["href"].replace("https://setam.net.ua", "")[:110] + "|" + tx[:12])
         m = re.search(r"Показано[^<]{0,80}|Всього[^<]{0,80}|Знайдено[^<]{0,80}", soup.get_text(" ", strip=True))
         info += f"pager={len(out)} " + " ;; ".join(out[:14]) + " || total: " + (m.group(0) if m else "-")
+    elif mode == "hist2":
+        soup = BeautifulSoup(r.content, "html.parser")
+        card = soup.find(id="collapseFive3")
+        body = card.find(class_="card-body") if card else None
+        kids = [k for k in (body.children if body else []) if getattr(k, "name", None)]
+        out = [f"kids={len(kids)} cards={len(soup.select('.card-body'))} ids={[c.get('id') for c in soup.select('div.collapse')][:14]}"]
+        for k in kids[:7]:
+            out.append(f"<{k.name} {k.get('class')}> " + re.sub(r"\s+", " ", str(k))[:230].replace("<", "‹").replace(">", "›"))
+        info += " ## ".join(out)[:2700]
     elif mode == "hist":
         out = []
         for key, n in (("ЛЮТИЙ", 2), ("БЕРЕЗЕНЬ", 1)):

@@ -495,5 +495,5 @@ sources:
   group: auctions
 - name: probe-hist
   type: probe
-  mode: hist
+  mode: hist2
   url: https://library.vn.ua/e-library/katalog/znamenni-i-pamyatni-dati-2027-roku
