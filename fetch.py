@@ -346,6 +346,15 @@ def fetch_probe(src):
             els = soup.select(f"[class*={cls}]")
             if els:
                 info += f" || .{cls}: {len(els)} e.g. {re.sub(chr(32)+'+', ' ', els[0].get_text(' ', strip=True))[:200]}"
+    elif mode == "pager":
+        soup = BeautifulSoup(r.content, "html.parser")
+        out = []
+        for a in soup.find_all("a", href=True):
+            tx = a.get_text(" ", strip=True)
+            if re.fullmatch(r"\d{1,3}|»|›|>|Наступна|Далі|Last|Next|Остання", tx) or re.search(r"page|/p/|offset", a["href"], re.I):
+                out.append(a["href"].replace("https://setam.net.ua", "")[:110] + "|" + tx[:12])
+        m = re.search(r"Показано[^<]{0,80}|Всього[^<]{0,80}|Знайдено[^<]{0,80}", soup.get_text(" ", strip=True))
+        info += f"pager={len(out)} " + " ;; ".join(out[:14]) + " || total: " + (m.group(0) if m else "-")
     elif mode == "text":
         info += re.sub(r"\s+", " ", t)[:1800]
     elif mode == "ids":
