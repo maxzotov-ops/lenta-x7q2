@@ -1368,33 +1368,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797433702,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 1.8,
-   "ts": 1797433702,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 169,
-   "via": "prozorro: стрічка 4 стор., від 16.12 14:15Z, у регіоні 199, без деталей 0, повний прохід",
-   "sec": 43.0,
-   "ts": 1797433744,
-   "cursor": 1797433701
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 33,
@@ -1456,6 +1429,33 @@
    "sec": 7.9,
    "ts": 1797433710,
    "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 1.2,
+   "ts": 1797433908,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.8,
+   "ts": 1797433907,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 34,
+   "via": "prozorro: стрічка 1 стор., від 16.12 14:58Z, у регіоні 36, без деталей 0, повний прохід",
+   "sec": 8.1,
+   "ts": 1797433915,
+   "cursor": 1797433907
   }
  ],
  "items": [
@@ -1506,6 +1506,58 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
+   "id": "72c0c22bdadeee65",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Галогенова лампа 20W Нова версія до Accent 200/120S/220S/MC240/M320",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021669-a",
+   "published": "2026-12-16T15:11:32.425177+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ТОВАРИСТВО ДРУГЕ ВІННИЦЬКЕ ТЕРИТОРІАЛЬНЕ МЕДИЧНЕ ОБ'ЄДНАННЯ. Очікувана вартість: 19,000 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницьке"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:11:47.094497+00:00"
+  },
+  {
+   "id": "f3a79a53208bf7b9",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Елементи електричних схем (мережевий фільтр, вилка, патрон)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021588-a",
+   "published": "2026-12-16T15:09:30.105373+00:00",
+   "summary": "ЯМПІЛЬСЬКА МІСЬКА РАДА. Очікувана вартість: 1,240 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:11:47.094497+00:00"
+  },
+  {
+   "id": "768feba4eb13cc4c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Робочі рукавиці",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021586-a",
+   "published": "2026-12-16T15:09:11.941484+00:00",
+   "summary": "ХМІЛЬНИЦЬКА ДИТЯЧО - ЮНАЦЬКА СПОРТИВНА ШКОЛА. Очікувана вартість: 1,931 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:11:47.094497+00:00"
+  },
+  {
+   "id": "235536837662cb00",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Кисень медичний газоподібний",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021483-a",
+   "published": "2026-12-16T15:09:01.330811+00:00",
+   "summary": "Комунальне некомерційне товариство \"Перше Вінницьке територіальне медичне об’єднання\". Очікувана вартість: 1,596,000 UAH. Подача пропозицій до 2026-12-20 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницьке"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:11:47.094497+00:00"
   },
   {
    "id": "61be0be6b24ad624",
@@ -35182,5 +35234,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-16T15:05:28.157405+00:00"
+ "updated": "2026-12-16T15:11:47.094497+00:00"
 }
