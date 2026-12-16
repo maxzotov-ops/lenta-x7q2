@@ -489,5 +489,5 @@ sources:
 - name: probe-setam-list
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: probe
-  mode: text
+  mode: links
   group: state

@@ -297,6 +297,19 @@ def fetch_probe(src):
                 return "[" + (keys(o[0], d+1) if o else "") + "]"
             return ""
         info += keys(o)[:2300]
+    elif mode == "links":
+        soup = BeautifulSoup(r.content, "html.parser")
+        seen, out = set(), []
+        for a in soup.find_all("a", href=True):
+            h = a["href"]
+            if re.search(r"/(auction|lot|catalog)", h) and h not in seen:
+                seen.add(h)
+                out.append(h.replace("https://setam.net.ua", "") + "|" + re.sub(r"\s+", " ", a.get_text(" ", strip=True))[:60])
+        info += f"links={len(out)} vin={t.count('Вінниц')} :: " + " ;; ".join(out[:22])
+        for cls in ("lot", "auction", "card", "item"):
+            els = soup.select(f"[class*={cls}]")
+            if els:
+                info += f" || .{cls}: {len(els)} e.g. {re.sub(chr(32)+'+', ' ', els[0].get_text(' ', strip=True))[:200]}"
     elif mode == "text":
         info += re.sub(r"\s+", " ", t)[:1800]
     elif mode == "ids":
