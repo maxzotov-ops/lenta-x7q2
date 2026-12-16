@@ -120,7 +120,9 @@ function render() {
   // чипи останніх 7 днів із кількістю
   $('chips').innerHTML = Array.from({length:7}, (_, n) => addDays(todayKey, -n)).map(k =>
     `<button data-k="${k}" class="${byDay && k === curDay ? 'on' : ''}">${n0(k)} · ${dayCounts[k]||0}</button>`).join('');
-  $('list').innerHTML = rows.slice(0, shown).map(i => `
+  const cg = GROUPS.find(g => g.id === curGroup) || {};
+  const head = (cg.note || (cg.links||[]).length) ? `<div class="sub" style="margin:8px 0 14px;padding:10px 12px;border:1px solid #ddd;border-radius:8px">${cg.note ? '<p style="margin:0 0 6px">' + esc(cg.note) + '</p>' : ''}${(cg.links||[]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="margin-right:14px">${esc(l.title)}</a>`).join('')}</div>` : '';
+  $('list').innerHTML = head + rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
       <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>
       <div class="sub"><b>${esc(i.source)}</b> · ${fmt(i.published)}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>

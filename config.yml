@@ -22,6 +22,15 @@ groups:
   - {id: trends, title: "Тренди Google"}
   - {id: procure, title: "Закупівлі"}
   - {id: auctions, title: "Аукціони"}
+  - id: courts
+    title: "Суди"
+    note: "Нові рішення з ЄДРСР автоматично зібрати неможливо: реєстр блокує запити з серверів (403). Відкрийте його вручну (вибрати «Вінницька область» → «Знайти», сортування за датою) — нижче новини про суди Вінниччини."
+    links:
+      - {title: "Єдиний державний реєстр судових рішень", url: "https://reyestr.court.gov.ua/"}
+      - {title: "Судова влада України — новини", url: "https://court.gov.ua/press/news/"}
+      - {title: "Вінницький апеляційний суд", url: "https://vna.court.gov.ua/"}
+      - {title: "Вінницький міський суд", url: "https://vms.vn.court.gov.ua/"}
+      - {title: "Апеляційний суд Вінницької області", url: "https://vnap.court.gov.ua/"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
@@ -493,3 +502,23 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
+- name: "Суди: Вінницький міський суд"
+  type: rss
+  group: courts
+  url: "https://news.google.com/rss/search?q=%22Вінницький+міський+суд%22+when:14d&hl=uk&gl=UA&ceid=UA:uk"
+- name: "Суди: апеляційний суд Вінниччини"
+  type: rss
+  group: courts
+  url: "https://news.google.com/rss/search?q=%22Вінницький+апеляційний+суд%22+OR+%22Апеляційний+суд+Вінницької+області%22+when:14d&hl=uk&gl=UA&ceid=UA:uk"
+- name: "Суди: вирок / суд Вінниччина"
+  type: rss
+  group: courts
+  url: "https://news.google.com/rss/search?q=суд+вирок+Вінниччина+when:7d&hl=uk&gl=UA&ceid=UA:uk"
+- name: "Суди: Вінницький окружний адмінсуд"
+  type: rss
+  group: courts
+  url: "https://news.google.com/rss/search?q=%22Вінницький+окружний+адміністративний+суд%22+when:14d&hl=uk&gl=UA&ceid=UA:uk"
+- name: "Суди: Господарський суд Вінницької області"
+  type: rss
+  group: courts
+  url: "https://news.google.com/rss/search?q=%22Господарський+суд+Вінницької+області%22+when:14d&hl=uk&gl=UA&ceid=UA:uk"
