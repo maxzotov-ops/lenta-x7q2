@@ -286,6 +286,8 @@ def fetch_probe(src):
                 return "[" + (keys(o[0], d+1) if o else "") + "]"
             return ""
         info += keys(o)[:2300]
+    elif mode == "text":
+        info += re.sub(r"\s+", " ", t)[:1800]
     elif mode == "ids":
         j = r.json()
         info += f"n={len(j)} first={j[0].get('_id')} {j[0].get('_meta')} last={j[-1].get('_id')} {j[-1].get('_meta')} auctionId={j[0].get('auctionId')} keys={[k for k in j[0] if 'id' in k.lower() or 'url' in k.lower()]}"
@@ -507,7 +509,7 @@ def main():
     todo = []
     for src in cfg["sources"]:
         o = old_status.get(src["name"])
-        if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro", "prozorro_sale") and o.get("ts")
+        if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro") and o.get("ts")
                 and time.time() - o["ts"] < MIN_GAP * 60):
             status.append(o)
         else:

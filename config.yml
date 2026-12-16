@@ -486,3 +486,8 @@ sources:
   type: prozorro_sale
   group: auctions
   region: Вінниц
+- name: probe-setam-robots
+  url: https://setam.net.ua/robots.txt
+  type: probe
+  mode: text
+  group: state
