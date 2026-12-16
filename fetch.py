@@ -273,17 +273,21 @@ def fetch_setam(src):
     """СЕТАМ (setam.net.ua): список лотів із фільтром регіону. Беремо картки з посиланнями /auction/<id>, ідемо за пагінацією."""
     from urllib.parse import urljoin
     url, seen, out, pages, followed = src["url"], set(), [], 0, {src["url"]}
-    queue = [src["url"]]
-    while queue and pages < src.get("max_pages", 15):
+    queue, per_page, skipped = [src["url"]], [], 0
+    while queue and pages < src.get("max_pages", 40):
         u = queue.pop(0)
         r = get(u, timeout=40)
         pages += 1
+        before = len(out)
         soup = BeautifulSoup(r.content, "html.parser")
         for a in soup.find_all("a", href=True):
             h = urljoin(u, a["href"])
             if re.search(r"/auctions/page/\d+/|/auctions/.*/page/\d+$|[?&]page=\d+", h) and h not in followed and "/sort/" not in h and "/date/" not in h:
-                followed.add(h)
-                queue.append(h)
+                if re.search(r"region(%3D|=)2", h):      # лише сторінки з нашим фільтром регіону
+                    followed.add(h)
+                    queue.append(h)
+                else:
+                    skipped += 1
             m = re.search(r"/auction/(\d+)", h)
             if not m or m.group(1) in seen:
                 continue
@@ -301,7 +305,8 @@ def fetch_setam(src):
                 continue
             seen.add(m.group(1))
             out.append(make_item(src["name"], txt[:140], "https://setam.net.ua/auction/" + m.group(1), None, txt))
-    src["_via"] = f"setam: сторінок {pages}, лотів {len(out)}"
+        per_page.append(len(out) - before)
+    src["_via"] = f"setam: сторінок {pages}, лотів {len(out)}, по сторінках {per_page}, у черзі {len(queue)}, відкинуто чужих посилань {skipped}"
     return out
 
 
