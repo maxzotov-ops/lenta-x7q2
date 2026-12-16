@@ -615,7 +615,16 @@ def main():
         cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).isoformat()
         items = [i for i in items if i["published"] >= cutoff]
     items.sort(key=lambda i: i["published"], reverse=True)
-    items = items[: cfg.get("max_items", 1500)]
+    # ліміт — на кожну вкладку окремо, щоб потік закупівель не витісняв новини
+    caps = cfg.get("max_items_per_group") or {}
+    dflt = caps.get("default", cfg.get("max_items", 1500))
+    cnt, kept = {}, []
+    for i in items:                                  # items уже відсортовані від нових до старих
+        g = i.get("group", "oblast")
+        cnt[g] = cnt.get(g, 0) + 1
+        if cnt[g] <= caps.get(g, dflt):
+            kept.append(i)
+    items = kept
 
     # у JSON не пишемо updated, якщо нічого не змінилось — щоб не множити коміти
     prev_items = json.loads(store_path.read_text(encoding="utf-8")).get("items") if store_path.exists() else None
