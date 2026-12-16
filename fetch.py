@@ -554,6 +554,8 @@ def main():
         old_status = {x["source"]: x for x in json.loads(store_path.read_text(encoding="utf-8")).get("status", [])}
     if store_path.exists():
         for it in json.loads(store_path.read_text(encoding="utf-8")).get("items", []):
+            if it.get("group") == "courts":      # вкладку «Суди» прибрано
+                continue
             old[it["id"]] = it
 
     fresh, status = [], []
