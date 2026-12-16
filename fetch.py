@@ -114,6 +114,14 @@ def fetch_trends(src):
     return out
 
 
+def fetch_probe(src):
+    """Діагностика: один GET, результат у status.via (тимчасово)."""
+    r = get(src["url"])
+    snip = re.sub(r"\s+", " ", r.text[:600])[:110]
+    src["_via"] = f"HTTP {r.status_code} {len(r.content)}B {snip}"
+    return []
+
+
 def fetch_html(src):
     r = get(src["url"])
     soup = BeautifulSoup(r.content, "html.parser")
@@ -277,7 +285,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe}
 
 
 # ---------- збірка ----------

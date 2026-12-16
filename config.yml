@@ -474,3 +474,28 @@ sources:
 - name: t.me/SCzatoryVinnytsia
   type: telegram
   channel: SCzatoryVinnytsia
+- name: probe-prozorro-tenders
+  url: https://public-api.prozorro.gov.ua/api/2.5/tenders?limit=3&descending=1&opt_fields=procuringEntity,title,value
+  type: probe
+  group: state
+  limit: 1
+- name: probe-prozorro-sale
+  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-15
+  type: probe
+  group: state
+  limit: 1
+- name: probe-prozorro-sale-root
+  url: https://prozorro.sale/
+  type: probe
+  group: state
+  limit: 1
+- name: probe-reyestr
+  url: https://reyestr.court.gov.ua/
+  type: probe
+  group: state
+  limit: 1
+- name: probe-reyestr-search
+  url: https://reyestr.court.gov.ua/Search?RegionCode=5
+  type: probe
+  group: state
+  limit: 1
