@@ -310,6 +310,79 @@ def fetch_setam(src):
     return out
 
 
+HIST_MONTHS = {"СІЧЕНЬ": 1, "ЛЮТИЙ": 2, "БЕРЕЗЕНЬ": 3, "КВІТЕНЬ": 4, "ТРАВЕНЬ": 5, "ЧЕРВЕНЬ": 6, "ЛИПЕНЬ": 7,
+               "СЕРПЕНЬ": 8, "ВЕРЕСЕНЬ": 9, "ЖОВТЕНЬ": 10, "ЛИСТОПАД": 11, "ГРУДЕНЬ": 12}
+
+
+def fetch_history(src):
+    """«Історія»: пам'ятні дати на рік (статичні сторінки). Дата події = published; у вкладці показуємо за днем і місяцем."""
+    import calendar
+    year = src.get("year", 2027)
+    r = get(src["url"], timeout=60)
+    soup = BeautifulSoup(r.content, "html.parser")
+    out, per_month, bad, nonmono = [], {}, 0, 0
+
+    def add(m, d, text, idx):
+        d = max(1, min(d, calendar.monthrange(year, m)[1]))
+        pub = dt.datetime(year, m, d, 12, tzinfo=dt.timezone.utc).isoformat()
+        out.append(make_item(src["name"], text[:160], f"{src['url']}#h{m:02d}{d:02d}-{idx}", pub, ""))
+        per_month[m] = per_month.get(m, 0) + 1
+
+    if src.get("parser") == "nrada":
+        for tr in soup.find_all("tr"):
+            for td in tr.find_all("td"):
+                t = re.sub(r"\s+", " ", td.get_text(" ", strip=True))
+                mm = re.match(r"^(\d{1,2})\s+(" + "|".join(UK_MONTHS) + r")\b", t, re.I)
+                if mm:
+                    add(UK_MONTHS[mm.group(2).lower()], int(mm.group(1)), t, len(out))
+                    break
+        src["_via"] = f"history/nrada: подій {len(out)}"
+        if not out:
+            raise RuntimeError("не знайдено жодної дати")
+        return out
+
+    idx = 0
+    for btn in soup.find_all("button", attrs={"data-target": True}):
+        name = btn.get_text(" ", strip=True).upper().split(" ")[0] if btn.get_text(strip=True) else ""
+        m = HIST_MONTHS.get(name)
+        card = soup.select_one(btn["data-target"]) if m else None
+        if not card:
+            continue
+        day = None
+        for p in card.find_all(["p", "li"]):
+            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).replace(" ,", ",").replace(" .", ".")
+            if len(txt) < 15:
+                continue
+            lead, rest = None, txt
+            strong = p.find(["strong", "b"])
+            st = re.sub(r"\s+", " ", strong.get_text(" ", strip=True)) if strong else ""
+            if st and txt.startswith(st) and re.fullmatch(r"\d{1,2}(\s*[–—-]\s*\d{1,2})?", st):
+                lead, rest = int(re.match(r"\d+", st).group()), txt[len(st):].lstrip(" –—-.")
+            else:
+                mm = re.match(r"^(\d{1,2})(?:\s*[–—-]\s*\d{1,2})?\s*[–—-]\s+(\S.*)$", txt)
+                if mm and not re.match(r"^\d+\s*(рок|рік|р\.)", txt):
+                    lead, rest = int(mm.group(1)), mm.group(2)
+            if lead is not None and not 1 <= lead <= 31:
+                lead, rest = None, txt
+            if lead is not None:
+                if day is not None and lead < day:
+                    nonmono += 1
+                day = lead
+            elif day is None:
+                dm = re.search(r"\((\d{2})\.(\d{2})\.\d{4}", txt)
+                if dm and int(dm.group(2)) == m:
+                    day = int(dm.group(1))
+                else:
+                    day = 1
+                    bad += 1
+            idx += 1
+            add(m, day, rest, idx)
+    src["_via"] = f"history/library: подій {len(out)}, по місяцях {[per_month.get(i, 0) for i in range(1, 13)]}, без дня {bad}, збій порядку {nonmono}"
+    if not out:
+        raise RuntimeError("не знайдено жодної події")
+    return out
+
+
 def fetch_probe(src):
     """Діагностика (тимчасово): результат у status.via."""
     r = get(src["url"])
@@ -553,7 +626,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
 # ---------- збірка ----------

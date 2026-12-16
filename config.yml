@@ -493,7 +493,17 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
-- name: probe-hist
-  type: probe
-  mode: hist2
+- name: "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)"
+  type: history
+  parser: library
+  year: 2027
+  group: history
+  min_gap_minutes: 1440
   url: https://library.vn.ua/e-library/katalog/znamenni-i-pamyatni-dati-2027-roku
+- name: "Історія: календар пам'ятних дат 2027 (Нацрада)"
+  type: history
+  parser: nrada
+  year: 2027
+  group: history
+  min_gap_minutes: 1440
+  url: https://webportal.nrada.gov.ua/usefullinks/kalendar-pam-yatnyh-dat-na-2027-rik/
