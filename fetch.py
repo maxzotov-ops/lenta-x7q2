@@ -115,26 +115,38 @@ def fetch_trends(src):
 
 
 def fetch_probe(src):
-    """Діагностика: один GET, структура відповіді у status.via (тимчасово)."""
+    """Діагностика (тимчасово): результат у status.via."""
     r = get(src["url"])
     t = r.text
-    info = f"HTTP {r.status_code} {len(r.content)}B vin={t.count('Вінниц')} mit={t.count('43997544')} "
-    try:
-        j = r.json()
-        def shape(o, d=0):
-            if isinstance(o, dict):
-                return "{" + ",".join(f"{k}:{shape(v, d+1)}" for k, v in list(o.items())[:30]) + "}" if d < 3 else "{..}"
-            if isinstance(o, list):
-                return f"[{len(o)}]" + (shape(o[0], d+1) if o and d < 3 else "")
-            return repr(o)[:30]
-        info += shape(j)[:2200]
-        if isinstance(j, dict) and "next_page" in j:
-            info += " NEXT=" + str(j["next_page"])[:150]
-    except Exception:
+    mode = src.get("mode", "")
+    info = f"HTTP {r.status_code} {len(r.content)}B "
+    if mode == "regions":
         soup = BeautifulSoup(r.content, "html.parser")
-        forms = [(f.get("action"), f.get("method")) for f in soup.find_all("form")][:3]
-        names = sorted({(i.get("name") or "") + ":" + (i.get("type") or i.name) for i in soup.find_all(["input", "select"]) if i.get("name")})[:60]
-        info += f"forms={forms} fields={names} title={(soup.title.string if soup.title else '')!s}"[:1800]
+        out = []
+        for i in soup.find_all("input", {"name": ["region", "court", "sort", "rv", "qd___R__", "qt___R__"]}):
+            lab = i.find_parent("label") or (soup.find("label", {"for": i.get("id")}) if i.get("id") else None)
+            txt = (lab.get_text(" ", strip=True) if lab else i.parent.get_text(" ", strip=True))[:40]
+            if i.get("name") in ("region",) and "Вінниц" not in txt and "Всі" not in txt:
+                continue
+            if i.get("name") == "court" and "Вінниц" not in txt:
+                continue
+            out.append(f"{i.get('name')}={i.get('value')}|{i.get('id')}|{txt}")
+        info += " ;; ".join(out)[:2300]
+    elif mode == "keys":
+        j = r.json()
+        o = j[0] if isinstance(j, list) else j["data"][0]
+        def keys(o, d=0):
+            if isinstance(o, dict):
+                return "{" + ",".join(k + (":" + keys(v, d+1) if d < 3 and isinstance(v, (dict, list)) else "") for k, v in o.items()) + "}"
+            if isinstance(o, list):
+                return "[" + (keys(o[0], d+1) if o else "") + "]"
+            return ""
+        info += keys(o)[:2300]
+    elif mode == "table":
+        soup = BeautifulSoup(r.content, "html.parser")
+        rows = soup.select("table tr")[:4]
+        info += f"rows={len(soup.select('table tr'))} " + " || ".join(re.sub(r"\s+", " ", x.get_text(" ", strip=True))[:230] for x in rows)
+        info += " LINKS=" + ",".join(a.get("href", "") for a in soup.select("table a")[:3])
     src["_via"] = info
     return []
 
