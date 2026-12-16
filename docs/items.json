@@ -1354,8 +1354,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797429792,
+   "sec": 0.8,
+   "ts": 1797430133,
    "cursor": null
   },
   {
@@ -1363,26 +1363,26 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797429792,
+   "sec": 0.6,
+   "ts": 1797430133,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 87,
-   "via": "prozorro: стрічка 2 стор., від 16.12 13:47Z, у регіоні 103, без деталей 0, повний прохід",
-   "sec": 22.6,
-   "ts": 1797429813,
-   "cursor": 1797429791
+   "count": 84,
+   "via": "prozorro: стрічка 2 стор., від 16.12 13:53Z, у регіоні 97, без деталей 0, повний прохід",
+   "sec": 17.1,
+   "ts": 1797430150,
+   "cursor": 1797430133
   },
   {
    "source": "probe-setam-list",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 109824B  <!DOCTYPE html> <html class=\"app\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\" /><title>Список лотів - setam.net.ua</title> <meta class=\"viewport\" name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <!-- Font --> <link href='https://fonts.googleapis.com/css?family=Ubuntu:400,300italic,300,400italic,500,500italic,700,700italic&subset=latin,cyrillic-ext,cyrillic,latin-ext' rel='stylesheet' type='text/css' /> <link href='https://fonts.googleapis.com/css?family=Comfortaa:400,700,300&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css' /> <link href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css' /> <link rel=\"stylesheet\" href=\"/design/css/bootstrap.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/animate.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/font-awesome.min.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/font.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/app.css\" type=\"text/css\"/> <link rel=\"stylesheet\" href=\"/design/css/style.css\" type=\"text/css\" /> <!--[if lt IE 9]> <script src=\"/js/ie/html5shiv.js\"></script> <script src=\"/js/ie/respond.min.js\"></script> <script src=\"/js/ie/excanvas.js\"></script> <![endif]--> <link href=\"/design/css/jquery.rs.carousel.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/design/css/jslider.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/adm/css/anytime.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /></head> <body class=\"static-footer\"> <section class=\"content-wrapper\" data-layout=\"main\"> <header class=\"header main-header navbar navbar-fix",
-   "sec": 1.6,
-   "ts": 1797429793,
+   "via": "HTTP 200 109824B links=24 vin=34 :: /auctions|Торги ;; /auctions/filters/region%3D2%3B/tab/upcoming|Торги ;; /auctions/tab/upcoming|Очистити ;; /auction/605160| ;; /auction/606046| ;; /auction/605787| ;; /auction/605670| ;; /auction/606089| ;; /auction/606238| ;; /auction/605390| ;; /auction/606047| ;; /auction/606045| ;; /auction/605461| ;; /auction/605582| ;; /auction/605790| ;; /auction/605900| ;; /auction/605640| ;; /auction/606048| ;; /auction/605564| ;; /auction/606342| ;; /auction/605376| ;; /auction/605706| || .lot: 3 e.g. Номер лоту: || .auction: 23 e.g. Головна Торги Нерухомість Транспорт Електроніка Мода/стиль Промислові товари і обладнання Товари для дому Канцелярські товари Інше Благодійність Дорогоцінності Вугілля Список лотів Область: Оберіть ре || .item: 231 e.g. Нерухомість",
+   "sec": 1.5,
+   "ts": 1797430134,
    "cursor": null
   }
  ],
@@ -1436,6 +1436,271 @@
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
   },
   {
+   "id": "597548b00b25f3ef",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Медичні матеріали за кодом CPV за ДК 021:2015 - 33140000-3 (код НК 024:2023 – 56286 Рукавички оглядові/процедурні нітрилові необпудровані нестерильні; код НК 031:2024 – T01020204 Нітрилові рукавички для огляду/терапії) (Рукавички медичні оглядові: нестерильні, матеріал виготовлення: нітрил, без пудри, розмір (ДСТУ EN 455-2:2015): S))",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018980-a",
+   "published": "2026-12-16T14:08:39.743131+00:00",
+   "summary": "комунальне некомерційне підприємство \"Могилів-Подільська окружна лікарня інтенсивного лікування\" Могилів-Подільської міської ради. Очікувана вартість: 124,000 UAH. Подача пропозицій до 2026-12-21 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "b6ef42e454cb536b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Санітарно-гігієнічні дослідження факторів виробничого середовища та трудового процесу для атестації робочих місць за умовами праці",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018916-a",
+   "published": "2026-12-16T14:08:31.111277+00:00",
+   "summary": "Комунальний заклад \"Ліцей №7 Козятинської міської ради Вінницької області\". Очікувана вартість: 14,223 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "72a580b430daef3a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Кабель мережевий RG-45 (мідь)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018852-a",
+   "published": "2026-12-16T14:08:10.244436+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ПОГРЕБИЩЕНСЬКИЙ ЛІЦЕЙ №1\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,296 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "abcff92c7b4cfc3f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Камера відеоспостереження TP-Link VIGI",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018715-a",
+   "published": "2026-12-16T14:08:09.947688+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ПОГРЕБИЩЕНСЬКИЙ ЛІЦЕЙ №1\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 11,360 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "85bbc29e3f178cad",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Світильник LED ДКУ Efa S 30-002 У 1, Світильник ДВО 45. Лампа світлодіодна 1-ELP- 092 15W 6500K E27 A65 TM ETPON ДК 021:2015 31520000-7 Світильники та освітлювальна арматура",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018878-a",
+   "published": "2026-12-16T14:08:01.046950+00:00",
+   "summary": "Бабчинецька сільська рада. Очікувана вартість: 9,740 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "bac3fa79176e5dad",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "код ДК 021:2015 – 37450000-7 Спортивний інвентар для полів і кортів ( М'яч гумовий 25 см)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018488-a",
+   "published": "2026-12-16T14:07:14.897539+00:00",
+   "summary": "КОМУНАЛЬНА УСТАНОВА \"ІНКЛЮЗИВНО-РЕСУРСНИЙ ЦЕНТР №3 ВІННИЦЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 354 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "976fda0fbca4f815",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "М’які крісла",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018913-a",
+   "published": "2026-12-16T14:07:08.689546+00:00",
+   "summary": "Департамент культури Вінницької міської ради. Очікувана вартість: 19,997 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "8e03a8fa190772a1",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "09310000-5 Електрична енергія (Електрична енергія))",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018938-a",
+   "published": "2026-12-16T14:07:05.843766+00:00",
+   "summary": "Комунальне підприємство \"Вінницьке шляхове управління\". Очікувана вартість: 193,257 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницьке"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "d76bf9fd3343e2e7",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Монтаж великогабаритної штучної стовбурової ялинки з хвоєю комбінованою литою 12м. та оздоблювальних елементів на ялинку",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018897-a",
+   "published": "2026-12-16T14:06:08.085333+00:00",
+   "summary": "Відділ культури, туризму та охорони культурної спадщини Тульчинської міської ради. Очікувана вартість: 118,490 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "1c97e017a12b26d8",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Мастильні засоби",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018427-a",
+   "published": "2026-12-16T14:06:06.606252+00:00",
+   "summary": "КУ \"Добробут\" Чечельницької селищної ради. Очікувана вартість: 860 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "11a0cc5db025bbfe",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електричні інструменти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018552-a",
+   "published": "2026-12-16T14:06:06.159600+00:00",
+   "summary": "Військова частина А0853. Очікувана вартість: 80,492 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "ff5de777dfea72f7",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з розподілу електричної енергії",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-009955-a",
+   "published": "2026-12-16T14:05:38.240302+00:00",
+   "summary": "Виконавчий комітет Могилів-Подільської міської ради. Очікувана вартість: 23,731 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "3af03599cc5ed7e1",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Абразивні вироби",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018807-a",
+   "published": "2026-12-16T14:05:22.696666+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ГНІВАНСЬКИЙ ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\"ГНІВАНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 62 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "b828d18e2638f63a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електропостачання буділі за адресою: Гайсинський р-н.,с. Джулинка, вул. Грушевського, буд. 30б (ТОВ \"АГРОФІРМА \"ДЖУЛИНКА\") 2026/2009/16497",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018843-a",
+   "published": "2026-12-16T14:05:01.377175+00:00",
+   "summary": "АТ Вінницяобленерго. Очікувана вартість: 960,418 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницяобленерго"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "706c1ac12214d25e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Плитка",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018806-a",
+   "published": "2026-12-16T14:04:18.133273+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ОБЛАСНА КЛІНІЧНА ПСИХОНЕВРОЛОГІЧНА ЛІКАРНЯ ІМ. АКАД. О.І. ЮЩЕНКА ВІННИЦЬКОЇ ОБЛАСНОЇ РАДИ\". Очікувана вартість: 105,696 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницька",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "154eeb70bba416ed",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Бензин Євро",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018701-a",
+   "published": "2026-12-16T14:04:02.831524+00:00",
+   "summary": "ВЕНДИЧАНСЬКЕ СЕЛИЩНЕ ЖИТЛОВО-КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КОМУНАЛЬНИК\". Очікувана вартість: 29,991 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "8e0b133d273975fc",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Багатофункціональний пристрій",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018741-a",
+   "published": "2026-12-16T14:03:48.199208+00:00",
+   "summary": "ВІННИЦЬКА РЕГІОНАЛЬНА ФІЛІЯ ДЕРЖАВНОЇ УСТАНОВИ \"УКРАЇНСЬКІ ГІДРОМЕЛІОРАТИВНІ СИСТЕМИ\". Очікувана вартість: 45,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "dbf61455e6173366",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Тест-смужки АльбуФАН №50",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018770-a",
+   "published": "2026-12-16T14:03:39.598540+00:00",
+   "summary": "КП Комунальне некомерційне підприємство \"Центр первинної медико-санітарної допомоги Студенянської сільської ради Вінницької області\". Очікувана вартість: 243 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "3f9448f714cffc99",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Килимові покриття, килимки та килими (килим )",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018639-a",
+   "published": "2026-12-16T14:03:34.345928+00:00",
+   "summary": "ЖАБОКРИЦЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА-САДОК) С. ЖАБОКРИЧ. Очікувана вартість: 15,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:08:53.133901+00:00"
+  },
+  {
+   "id": "04d7a7e331d92d89",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Риба свіжоморожена хек",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018714-a",
+   "published": "2026-12-16T14:03:24.612020+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Заклад дошкільної освіти № 18 ВІННИЦЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 3,780 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
    "id": "b732c40f6be58fcf",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Компютерна мишка REAL-EL RM-208 USB",
@@ -1446,20 +1711,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "04d7a7e331d92d89",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Риба свіжоморожена хек",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018714-a",
-   "published": "2026-12-16T14:03:08.211563+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Заклад дошкільної освіти № 18 ВІННИЦЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 3,780 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T14:03:11.400569+00:00"
   },
   {
    "id": "3ebb2f9e815ff907",
@@ -1537,18 +1788,6 @@
    "mentions": [
     "вінницької"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-16T14:03:11.400569+00:00"
-  },
-  {
-   "id": "154eeb70bba416ed",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Бензин Євро",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018701-a",
-   "published": "2026-12-16T14:02:18.922981+00:00",
-   "summary": "ВЕНДИЧАНСЬКЕ СЕЛИЩНЕ ЖИТЛОВО-КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КОМУНАЛЬНИК\". Очікувана вартість: 29,991 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T14:03:11.400569+00:00"
   },
@@ -1695,18 +1934,6 @@
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
-   "id": "11a0cc5db025bbfe",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Електричні інструменти",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018552-a",
-   "published": "2026-12-16T13:59:30.763623+00:00",
-   "summary": "Військова частина А0853. Очікувана вартість: 80,492 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T14:03:11.400569+00:00"
-  },
-  {
    "id": "60822dda15fa0a6a",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Журнали",
@@ -1744,18 +1971,6 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T14:03:11.400569+00:00"
-  },
-  {
-   "id": "1c97e017a12b26d8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Мастильні засоби",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018427-a",
-   "published": "2026-12-16T13:57:11.754970+00:00",
-   "summary": "КУ \"Добробут\" Чечельницької селищної ради. Очікувана вартість: 860 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
    "id": "e3ccb9ed664cee1c",
@@ -20053,203 +20268,7 @@
    "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00",
    "group": "oblast"
-  },
-  {
-   "id": "a045985e3539e54d",
-   "source": "tulchin-rda.gov.ua",
-   "title": "На Вінниччині стартував проєкт із розвитку жіночого підприємництва",
-   "link": "https://tulchin-rda.gov.ua/news/1797322627/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00",
-   "group": "oblast"
-  },
-  {
-   "id": "8da074ab89916f1e",
-   "source": "chessvin.org.ua",
-   "title": "🏆 Запрошуємо на 14-й відкритий командний «Кубок Поділля» з шахів!",
-   "link": "https://chessvin.org.ua/publications/announcements/a7c14886-c762-4c0d-857b-acc97c4080ee/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "group": "orgs",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "fef912cc11feb396",
-   "source": "chessvin.org.ua",
-   "title": "🎄 Останній шанс виконати розряд в 2026 році!",
-   "link": "https://chessvin.org.ua/publications/announcements/11168708-8405-477b-82a3-eaf6b2fe0c0a/",
-   "published": "2026-12-15T19:56:29.133942+00:00",
-   "summary": "",
-   "group": "orgs",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "69e3734a159fffb5",
-   "source": "cerkva.vn.ua",
-   "title": "Митрополит Михаїл звершив чин заснування храму на честь Всіх святих землі Української м. Немирова",
-   "link": "https://cerkva.vn.ua/index.php/novyny/yeparkhialni-novyny/mytropolyt-mykhail-zvershyv-chyn-zasnuvannia-khramu-na-chest-vsikh-sviatykh-zemli-ukrainskoi-m-nemyrova",
-   "published": "2026-12-15T19:55:01+00:00",
-   "summary": "15 грудня 2026 року Високопреосвященний Михаїл, митрополит Вінницький і Тульчинський, прибув з архіпастирським візитом до м. Немирів, де звершив чин заснування храму на честь Всіх святих землі Української, який будує ВБО «Благодійний фонд Порошенка». На місці будівництва владику та 5-го Президента України Петра Порошенка привітали віршами діти та піднесли їм запашні короваї.",
-   "group": "orgs",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
-   "id": "245fdcdb9aff4e98",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QVHhtUkV3SFNWYnZ0Z2hXSDdNQ3pLVy13NjVIVmZHekNHbm1nTGtPYVNibWpJTG1xUVVRa01MTm1UeTRDRFhhazBaU1FuVy02bURhMmRLcUxQSDd3cURPVmhqU0RmcXZBWjQyVS1FREM3cVE?oc=5",
-   "published": "2026-12-15T19:53:56+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "9aa75e9fec741d40",
-   "source": "mon.gov.ua (МОН) · через Google",
-   "title": "Дванадцять хабів талантів у Львові: як Україна розвиває мережу освіти та науки для молоді - Міністерство освіти і науки України",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHBycGlYUHBZRTN2a3M0WXFzaDFERzlhX1ctTHFrWjdCN0hudFB2SlU3dG1IWC1Uem5CLXpGc0p0a1dOTjkxSDhHbXFJQVdjTExkazJUbWZjdnJkMDAtY0NaV1dONGRIMTJxVmc2d0RsQThLNnp2djlsVy1jRjRPazByeE9ncHNNR21zbzcyUGVaVG44VGcxeU5GN09CZVFUZVVER1pRYUFRZ0ktRGFsMXJDRXQzanZl?oc=5",
-   "published": "2026-12-15T19:50:36+00:00",
-   "summary": "Дванадцять хабів талантів у Львові: як Україна розвиває мережу освіти та науки для молоді Міністерство освіти і науки України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "a84176d3230859d3",
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "title": "Press Center - МВС України - mvs.gov.ua",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUJmVmZ3eE9DRUtydTk1S1VBcmt3VWVuNnllaHBtUnJYQzhqYW1ZM2ZiSFpBVVZkT2xWVXp0eHV6UzU5Q2FXbkNuTXFJbVVSeDA4YlEzeGxsWnRGbDBIX0E1aDhVMUtkU1ZsYTJ1XzlRRThvTERheU5iUmdQNXNoUXM1NTA1azBEZkRqQlFmS1VDRUdZeE1FU3FnY19MMG9JcUszV3hXRQ?oc=5",
-   "published": "2026-12-15T19:40:07+00:00",
-   "summary": "Press Center - МВС України mvs.gov.ua",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:04:36.039127+00:00"
-  },
-  {
-   "id": "60d105e2542c4d83",
-   "source": "dsns.gov.ua (ДСНС) · через Google",
-   "title": "Кіровоградщина: внаслідок ДТП загинуло троє осіб, ще одна - травмована - ГУ ДСНС України у Кіровоградській області",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXR3UUJFdnVPZm1sUm5idUNscUE5UDgwWGZmV1hySERvczU0eDE4STZoXzRrMnpqYXAzOGk3UEVycGd5UXZiNHdQaThjRURFZ3M2RlhIVGhFNTlZZm53YzJvclNBRzVWNjR3ak9VM1FOSjJqLVN2TDZFUXc4eUk0dzJWZGMtandjVFluanFhMjlvdWxOQWlaeHQzM1RjLU5EdzZPdGM2WU5rODVLdVBhNUx6WU1IRFFnMEE?oc=5",
-   "published": "2026-12-15T19:30:20+00:00",
-   "summary": "Кіровоградщина: внаслідок ДТП загинуло троє осіб, ще одна - травмована ГУ ДСНС України у Кіровоградській області",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "2962fc6588df6d3e",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Кваліфікаційно-дисциплінарна комісія прокурорів (КДКП) має офіційні сторінки в соціальних мережах. - Тернопільська обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTzZhZWxvRW1Ga21oUzI4TUlZdkhHZjNhNWJfa0VxT0pqSnZ0cDR1aWVLV2JCa2pSSjgzVVQzMHEzeDIwRmxOSzJVU0hxUnhZYTdjeGVIUWFMTWlVMnFQZlFZVlBGZG9US082UlBBNnR1Ukh3N2VmeV9YcXBOMEpCVkpGUm12TTdHT0hV?oc=5",
-   "published": "2026-12-15T19:26:56+00:00",
-   "summary": "Кваліфікаційно-дисциплінарна комісія прокурорів (КДКП) має офіційні сторінки в соціальних мережах. Тернопільська обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "d64dd0eea088de73",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Смертельна ДТП у Радомишлі: водійці повідомлено про підозру - Житомирська обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMkxfMFJVRU1TMHFmY3ozWkR3YmxJV2ZCZ0ltWGFINGpZTzJkQ3IyVXpDM2FwMFE2TXJrUDRKb1F4dWlKSnZjZUFRNkFNam91d1M1VUxGbnN2dlhYM0ZGTkFQQnh5UWZCczdsODBUWFNGR0daTnUwLWJpLXFXU2hFNVdn?oc=5",
-   "published": "2026-12-15T19:26:10+00:00",
-   "summary": "Смертельна ДТП у Радомишлі: водійці повідомлено про підозру Житомирська обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "4f17cef2feeeca6e",
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "title": "Press Center - mvs.gov.ua",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUHNVNTB2TVhfMmpRbTFLd0RiejlPRERrc3Fob01jQ1FpY1BsdUhBUmFjYVVpUFVGckhSNktJQ1RzSTNKYXppbXVqWUhId1BTbUt1N0lwTjJUMWRJRTZpZ0FRUm85WmJXQ1haeWhQRm5vZ1E5dnZMTDkyQlRJV19TUllKY3k4R1pDUHBwZWpHTFE2UzNZWHlDSktTSlBqcnoySkZ4LUZpSnRMc2JUeWFQYjdn?oc=5",
-   "published": "2026-12-15T19:24:05+00:00",
-   "summary": "Press Center mvs.gov.ua",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "bcab47c12e549b6e",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Ворог завдав авіаударів по кількох районах Запоріжжя: є загибла та постраждалі - Запорізька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLWXR4VGlPZk9MNHppZGFrOTlobktsSEJmaDNGRWc4dWZVZEJmZ25mTDlKV3Q0Tjd3VlhDVzZfWTFzT3Jnbks3eWdTcWZhekFhTzhNS1pBRDZqYmJvNGtFYkZRVmhFSjJPYmFmZEIzeW5aNEgwcGc?oc=5",
-   "published": "2026-12-15T19:23:15+00:00",
-   "summary": "Ворог завдав авіаударів по кількох районах Запоріжжя: є загибла та постраждалі Запорізька обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "51a81563e9ae991f",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "9 років ув’язнення за роботу в окупаційній адміністрації:засуджено так звану «міністерку фінансів ДНР» - Чернівецька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2hfUW4xTS1QZW42Q0pqY1FlLWxzSl9WcGl6MXB0NUN4SkFXYllyWTVENWdRNWNkVzJ2bnJLTE5JMWRxOThDb19jV2p4TFFYRFdBam9vUm03b0FVYzhtRFluOGItZWUyRFYxS05vN2FLQjZlZkd5X0ZzVjhkWlA3VXJpdmVzVHQ5cVhUOA?oc=5",
-   "published": "2026-12-15T19:16:39+00:00",
-   "summary": "9 років ув’язнення за роботу в окупаційній адміністрації:засуджено так звану «міністерку фінансів ДНР» Чернівецька обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "f61b2c144963cd7a",
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "title": "Коментар МЗС щодо висновків Незалежної міжнародної комісії ООН з розслідування порушень в Україні про індоктринацію та русифікацію українських дітей - Міністерство закордонних справ України",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZ3RJSDJTUGV5ZHZ0YmZ3WEwyekFWUTFuUjFsQjJSSDg2U0cxWGNzWk8weFJwNjdQQ21BZjRVd245V3NfM0twelpac28tV2Q1YmRCSWkzQTZ6cUxPbFNtMGliMWlLUnZxMURVdXVlU3djTmtibjNaMFRsRTFaaFQ4djZ4eDN2cTB5U3FrYlJkY1FmbDZ6S3JwVHZwVEhianRoODc5NEFkUGMtbTBkMXVDSFRvYTI1LXpneWlZeWpQZEU4V0FuVlVfNXlVSWNDa3I4QTRjNjFRNW5BRkNkQzR0dUNCbjdDaWJMNUR0YXpJd3NjTlJnYzk2XzlxaEN4aVVBTWJHUExjMVlpWFpib21ubUJR?oc=5",
-   "published": "2026-12-15T19:16:00+00:00",
-   "summary": "Коментар МЗС щодо висновків Незалежної міжнародної комісії ООН з розслідування порушень в Україні про індоктринацію та русифікацію українських дітей Міністерство закордонних справ України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "9cb9123e3d197962",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Продавав наркотики просто на роботі: на Закарпатті працівника автомийки засуджено до 6 років ув’язнення - Закарпатська обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeU81aWNvdG54UHBXQm9Za3NSb0ZYMGZoeEpxbGlLRk9YWjF1TTRKZmVJZlA1aEZJZ3czOXNvWlVsTjFZVWFXNGZyQ19GZXl1dUdXUjd6a3ZxdEtQckh5dnNYdm9zRm9jaklFLXcyUDdpZkNodGsydHBXQXZKZjA2eA?oc=5",
-   "published": "2026-12-15T18:59:26+00:00",
-   "summary": "Продавав наркотики просто на роботі: на Закарпатті працівника автомийки засуджено до 6 років ув’язнення Закарпатська обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "41779c102a3bb000",
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "title": "Рада безбар’єрності підбила підсумки роботи за рік та визначила економічну безбар’єрність пріоритетом 2027 року - Міністерство соціальної політики, сім'ї та єдності України",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXktZlVQbVNGLTUtSTV1QnJkaGt1N0xkMWp4bFFoNGxuQ0dKRUFxb01PWjM5OWR5dlowUWpqejFGMWtVMTlLMzZkNjIwckxLeHhuU2FxM0I0MWVESHBac3E4RGFJVDVzRlh3RnMzNTVrWnNOY0tGTzJlVnI4YnlfYw?oc=5",
-   "published": "2026-12-15T18:57:46+00:00",
-   "summary": "Рада безбар’єрності підбила підсумки роботи за рік та визначила економічну безбар’єрність пріоритетом 2027 року Міністерство соціальної політики, сім'ї та єдності України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   }
  ],
- "updated": "2026-12-16T14:03:11.400569+00:00"
+ "updated": "2026-12-16T14:08:53.133901+00:00"
 }
