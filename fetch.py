@@ -115,10 +115,27 @@ def fetch_trends(src):
 
 
 def fetch_probe(src):
-    """Діагностика: один GET, результат у status.via (тимчасово)."""
+    """Діагностика: один GET, структура відповіді у status.via (тимчасово)."""
     r = get(src["url"])
-    snip = re.sub(r"\s+", " ", r.text[:600])[:110]
-    src["_via"] = f"HTTP {r.status_code} {len(r.content)}B {snip}"
+    t = r.text
+    info = f"HTTP {r.status_code} {len(r.content)}B vin={t.count('Вінниц')} mit={t.count('43997544')} "
+    try:
+        j = r.json()
+        def shape(o, d=0):
+            if isinstance(o, dict):
+                return "{" + ",".join(f"{k}:{shape(v, d+1)}" for k, v in list(o.items())[:30]) + "}" if d < 3 else "{..}"
+            if isinstance(o, list):
+                return f"[{len(o)}]" + (shape(o[0], d+1) if o and d < 3 else "")
+            return repr(o)[:30]
+        info += shape(j)[:2200]
+        if isinstance(j, dict) and "next_page" in j:
+            info += " NEXT=" + str(j["next_page"])[:150]
+    except Exception:
+        soup = BeautifulSoup(r.content, "html.parser")
+        forms = [(f.get("action"), f.get("method")) for f in soup.find_all("form")][:3]
+        names = sorted({(i.get("name") or "") + ":" + (i.get("type") or i.name) for i in soup.find_all(["input", "select"]) if i.get("name")})[:60]
+        info += f"forms={forms} fields={names} title={(soup.title.string if soup.title else '')!s}"[:1800]
+    src["_via"] = info
     return []
 
 
@@ -331,7 +348,7 @@ def main():
     todo = []
     for src in cfg["sources"]:
         o = old_status.get(src["name"])
-        if (not offline and o and src.get("type") != "telegram" and o.get("ts")
+        if (not offline and o and src.get("type") not in ("telegram", "probe") and o.get("ts")
                 and time.time() - o["ts"] < MIN_GAP * 60):
             status.append(o)
         else:

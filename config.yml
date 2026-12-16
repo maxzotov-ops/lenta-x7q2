@@ -480,12 +480,7 @@ sources:
   group: state
   limit: 1
 - name: probe-prozorro-sale
-  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-15
-  type: probe
-  group: state
-  limit: 1
-- name: probe-prozorro-sale-root
-  url: https://prozorro.sale/
+  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-16
   type: probe
   group: state
   limit: 1
