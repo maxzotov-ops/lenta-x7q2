@@ -29,6 +29,10 @@
   p{margin:0;font-size:14.5px;color:var(--ink);opacity:.85}
   mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
   .err{color:var(--new)}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px}
+  .tabs button{font:inherit;font-size:14px;padding:5px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+  .tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .tabs a{font-size:12px;color:var(--mute);align-self:center;margin-left:auto}
   .days{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
   .days button,.days input[type=date]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
   .days button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
@@ -43,6 +47,7 @@
 <body>
 <header><div class="wrap">
   <h1>VinFeed</h1>
+  <div class="tabs" id="tabs"></div>
   <div class="bar">
     <input id="q" type="search" placeholder="Пошук у заголовках і анотаціях">
     <select id="src"><option value="">Усі джерела</option></select>
@@ -64,6 +69,8 @@
 const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const PAGE = 60; let shown = PAGE;
+const GROUPS = DATA.groups || [{id:'oblast',title:'Область'}];
+let curGroup = (GROUPS[0] || {}).id;
 const dkey = iso => { const d = new Date(iso), p = n => String(n).padStart(2,'0'); return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); };
 const todayKey = dkey(new Date().toISOString());
 let curDay = todayKey, allMode = false;
@@ -95,8 +102,15 @@ function render() {
   const q = $('q').value.trim().toLowerCase(), src = $('src').value, only = $('onlyhit').checked;
   // пошук і режим «увесь архів» ігнорують вибраний день
   const byDay = !allMode && !q;
+  const inScope = i => !byDay || dkey(i.published) === curDay;
+  const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
+  const total = Object.values(gc).reduce((a,b) => a+b, 0);
+  $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
+    `<button data-g="${g.id}" class="${g.id === curGroup ? 'on' : ''}">${esc(g.title)} · ${g.id === '*' ? total : (gc[g.id]||0)}</button>`).join('') +
+    (curGroup !== '*' ? `<a href="feed-${curGroup}.xml">RSS цієї вкладки</a>` : `<a href="feed.xml">RSS</a>`);
   const rows = DATA.items.filter(i =>
-    (!byDay || dkey(i.published) === curDay) &&
+    (curGroup === '*' || i.group === curGroup) &&
+    inScope(i) &&
     (!src || i.source === src) && (!only || i.mentions.length) &&
     (!q || (i.title + ' ' + i.summary).toLowerCase().includes(q)));
   $('day').value = curDay; $('day').disabled = !byDay;
@@ -113,12 +127,13 @@ function render() {
       ${i.summary ? `<p>${hl(i.summary)}</p>` : ''}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;
-  const bad = DATA.status.filter(s => !s.ok);
+  const bad = DATA.status.filter(s => !s.ok);  // помилки показуємо по всіх джерелах
   $('meta').innerHTML = `${byDay ? dayLabel(curDay) + ': ' : q ? 'пошук по всьому архіву: ' : 'увесь архів: '}${rows.length} новин · оновлено ${DATA.updated ? fmt(DATA.updated) : '—'}` +
-    (bad.length ? ` · <span class="err">помилка джерел: ${esc(bad.map(b => b.source).join(', '))}</span>` : '');
+    (bad.length ? ` · <details style="display:inline"><summary class="err" style="display:inline;cursor:pointer">помилки джерел: ${bad.length}</summary><span class="err">${esc(bad.map(b => b.source).join(', '))}</span></details>` : '');
 }
 ['input','change'].forEach(ev => ['q','src','onlyhit'].forEach(id => $(id).addEventListener(ev, () => { shown = PAGE; render(); })));
 const go = k => { curDay = k; allMode = false; shown = PAGE; render(); };
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (b) { curGroup = b.dataset.g; shown = PAGE; render(); } });
 $('prev').onclick = () => go(addDays(curDay, -1));
 $('next').onclick = () => go(addDays(curDay, 1));
 $('today').onclick = () => { $('q').value = ''; go(todayKey); };

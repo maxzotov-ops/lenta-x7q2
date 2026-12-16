@@ -97,6 +97,23 @@ def fetch_rss(src):
     return parse_rss_bytes(src, get(src["url"]).content)
 
 
+def fetch_trends(src):
+    """Google Trends «Trending now» RSS (geo=UA-05 — Вінницька область). Заголовок = пошуковий запит."""
+    from urllib.parse import quote
+    d = feedparser.parse(get(src["url"]).content)
+    out = []
+    for e in d.entries:
+        q = (e.get("title") or "").strip()
+        if not q:
+            continue
+        traffic = e.get("ht_approx_traffic", "")
+        news = e.get("ht_news_item_title", "")
+        summary = (f"Пошуків: {traffic}. " if traffic else "") + (f"Пишуть: {news}" if news else "")
+        out.append(make_item(src["name"], q, "https://www.google.com/search?hl=uk&q=" + quote(q),
+                             iso(e.get("published_parsed")), summary))
+    return out
+
+
 def fetch_html(src):
     r = get(src["url"])
     soup = BeautifulSoup(r.content, "html.parser")
@@ -260,7 +277,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "html": fetch_html, "telegram": fetch_telegram}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram}
 
 
 # ---------- збірка ----------
@@ -289,6 +306,8 @@ def main():
                 items = parse_rss_bytes(src, Path(offline).read_bytes())
             else:
                 items = FETCHERS[src.get("type", "auto")](src)
+            for it in items:
+                it["group"] = src.get("group", "oblast")
             return src, items, {"source": src["name"], "ok": True, "count": len(items),
                                 "via": src.get("_via", src.get("type", "auto")), "sec": round(time.time() - t0, 1),
                                 "ts": int(time.time())}
@@ -298,7 +317,7 @@ def main():
                                          "ts": int(time.time())}
 
     from concurrent.futures import wait as fwait
-    ex = ThreadPoolExecutor(max_workers=8)
+    ex = ThreadPoolExecutor(max_workers=12)
     # щадимо сайти: джерело, успішно опитане менше ніж MIN_GAP хв тому, пропускаємо (крім Telegram)
     MIN_GAP = cfg.get("min_gap_minutes", 50)
     todo = []
@@ -310,14 +329,14 @@ def main():
         else:
             todo.append(src)
     futs = {ex.submit(run, s): s for s in todo}
-    done, pending = fwait(futs, timeout=420)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
+    done, pending = fwait(futs, timeout=600)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
     for f in futs:  # зберігаємо порядок конфігу
         if f in done:
             src, items, st = f.result()
             status.append(st)
             fresh += items
         else:
-            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 420})
+            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 600})
             print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
     ex.shutdown(wait=False, cancel_futures=True)
 
@@ -328,11 +347,13 @@ def main():
         it["in_title"] = bool(rx.search(norm(it["title"])))
         prev = old.get(it["id"])
         it["first_seen"] = prev["first_seen"] if prev else now.isoformat()
-        if not it["published"]:
-            it["published"] = it["first_seen"]
+        if not it["published"] or it["published"] > (now + dt.timedelta(days=1)).isoformat():
+            it["published"] = it["first_seen"]  # немає дати або помилково «з майбутнього»
         old[it["id"]] = it
 
     items = list(old.values())
+    for i in items:
+        i.setdefault("group", "oblast")
     if cfg.get("max_age_days"):
         cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).isoformat()
         items = [i for i in items if i["published"] >= cutoff]
@@ -341,7 +362,8 @@ def main():
 
     # у JSON не пишемо updated, якщо нічого не змінилось — щоб не множити коміти
     prev_items = json.loads(store_path.read_text(encoding="utf-8")).get("items") if store_path.exists() else None
-    data = {"keywords": cfg["keywords"], "status": status, "items": items}
+    groups = cfg.get("groups") or [{"id": "oblast", "title": "Область"}]
+    data = {"keywords": cfg["keywords"], "groups": groups, "status": status, "items": items}
     if prev_items == items and store_path.exists():
         data["updated"] = json.loads(store_path.read_text(encoding="utf-8")).get("updated")
     else:
@@ -350,15 +372,17 @@ def main():
     DOCS.mkdir(exist_ok=True)
     store_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     write_feed(items, data["updated"])
+    for g in groups:
+        write_feed([i for i in items if i["group"] == g["id"]], data["updated"], f"feed-{g['id']}.xml", g["title"])
     write_page(data)
     print(f"items: {len(items)}, with mentions: {sum(1 for i in items if i['mentions'])}")
     for s in status:
         print(" ", s)
 
 
-def write_feed(items, updated):
+def write_feed(items, updated, fname="feed.xml", title="VinFeed"):
     parts = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<rss version="2.0"><channel><title>VinFeed</title><link>.</link>'
+             '<rss version="2.0"><channel><title>' + escape(title) + '</title><link>.</link>'
              '<description>Зведена стрічка новин</description>']
     for i in items[:200]:
         pub = format_datetime(dt.datetime.fromisoformat(i["published"]))
@@ -369,7 +393,7 @@ def write_feed(items, updated):
             f"<source url='{escape(i['link'])}'>{escape(i['source'])}</source>"
             f"<description>{escape(i['summary'])}</description>{cat}</item>")
     parts.append("</channel></rss>")
-    (DOCS / "feed.xml").write_text("\n".join(parts), encoding="utf-8")
+    (DOCS / fname).write_text("\n".join(parts), encoding="utf-8")
 
 
 def write_page(data):
