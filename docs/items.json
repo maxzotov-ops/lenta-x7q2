@@ -996,6 +996,14 @@
    "ts": 1797422517
   },
   {
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://dmsu.gov.ua/rss.xml",
+   "sec": 1.7,
+   "ts": 1797423900
+  },
+  {
    "source": "ukrstat.gov.ua (Держстат) · через Google",
    "ok": true,
    "count": 14,
@@ -1178,31 +1186,77 @@
    "ts": 1797422521
   },
   {
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://dmsu.gov.ua/rss.xml",
-   "sec": 1.7,
-   "ts": 1797423900
-  },
-  {
    "source": "t.me/vinnpol",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1797423900
+   "sec": 0.7,
+   "ts": 1797424577
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797423899
+   "sec": 0.6,
+   "ts": 1797424577
+  },
+  {
+   "source": "probe-prozorro-tenders",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 6487B {\"data\": [{\"dateModified\": \"2026-12-16T14:36:15.638561+02:00\", \"procuringEntity\": {\"name\": \"\\u041a\\u041f \\u041",
+   "sec": 0.9,
+   "ts": 1797424577
+  },
+  {
+   "source": "probe-prozorro-sale",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 272067B [{\"_id\":\"6adb59822b40c803b8c4c0ae\",\"_score\":null,\"documents\":[{\"datePublished\":\"2026-10-23T12:56:34.002000Z\",\"",
+   "sec": 1.1,
+   "ts": 1797424577
+  },
+  {
+   "source": "probe-prozorro-sale-root",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 1018753B <!doctype html><html lang=uk><head><meta charset=UTF-8><meta content=\"width=device-width,initial-scale=1.0\" na",
+   "sec": 0.5,
+   "ts": 1797424577
+  },
+  {
+   "source": "probe-reyestr",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 48717B <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> ",
+   "sec": 1.1,
+   "ts": 1797424577
+  },
+  {
+   "source": "probe-reyestr-search",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 49267B <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> ",
+   "sec": 1.2,
+   "ts": 1797424577
   }
  ],
  "items": [
+  {
+   "id": "8d43c3202bc19fd3",
+   "source": "t.me/vinnpol",
+   "title": "Поліція розслідує обставини конфлікту зі стріляниною у Вінниці Попередньо встановлено, що 15 грудня ввечері на вул.…",
+   "link": "https://t.me/vinnpol/37579",
+   "published": "2026-12-16T12:29:43+00:00",
+   "summary": "Поліція розслідує обставини конфлікту зі стріляниною у Вінниці Попередньо встановлено, що 15 грудня ввечері на вул. Гоголя між вінничанами 32 та 35 років через тривалий робочий конфлікт виникла сутичка з бійкою, під час якої один з чоловіків здійснив постріл з травматичного пістолета в опонента, влучивши в шию. Пораненого ушпиталили. Тілесні ушкодження також отримав і чоловік, який стріляв. Зброю, що була власником зареєстрована, правоохоронці вилучили. 👮 Сайт | Facebook | YouTube | X | TikTok |",
+   "group": "oblast",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T12:36:16.501508+00:00"
+  },
   {
    "id": "3c0f70e172d98c0a",
    "source": "dmsu.gov.ua (ДМС, регіони)",
@@ -19881,21 +19935,7 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "f86e4765cff36e41",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "До суду передано обвинувальний акт у кримінальному провадженні за фактом розкрадання бюджетних коштів - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORHl5c05kZmIzT3lPMkN3aHJSUW1SRTRvaGY1VFFJa1dhWEt3YnBmUmRyZUc0ZTdtb3RGQnFLYnBseWhGek5TMUUwYlhxejdXVS1lOVhPaGJQeFVVZ0JPY01sMV9HSFJ4dm5xZTBhOHctd0FsRlNHVmpReF9tcVIta01lM1llczNrMjRj?oc=5",
-   "published": "2026-12-13T03:01:25+00:00",
-   "summary": "До суду передано обвинувальний акт у кримінальному провадженні за фактом розкрадання бюджетних коштів Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   }
  ],
- "updated": "2026-12-16T12:24:59.193447+00:00"
+ "updated": "2026-12-16T12:36:16.501508+00:00"
 }
