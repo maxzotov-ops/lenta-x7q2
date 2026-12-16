@@ -281,7 +281,7 @@ def fetch_setam(src):
         soup = BeautifulSoup(r.content, "html.parser")
         for a in soup.find_all("a", href=True):
             h = urljoin(u, a["href"])
-            if re.search(r"/auctions/.*/page/\d+$|/auctions/page/\d+$|[?&]page=\d+", h) and h not in followed and "/sort/" not in h and "/date/" not in h:
+            if re.search(r"/auctions/page/\d+/|/auctions/.*/page/\d+$|[?&]page=\d+", h) and h not in followed and "/sort/" not in h and "/date/" not in h:
                 followed.add(h)
                 queue.append(h)
             m = re.search(r"/auction/(\d+)", h)

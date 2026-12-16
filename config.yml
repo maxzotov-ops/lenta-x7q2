@@ -490,8 +490,3 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
-- name: probe-setam-pager
-  url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
-  type: probe
-  mode: pager
-  group: state
