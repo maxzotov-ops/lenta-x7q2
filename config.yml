@@ -482,11 +482,11 @@ sources:
   group: procure
   region: Вінниц
   lookback_minutes: 75
-  limit: 300
+  limit: 150
 - name: 'Prozorro.Sale: аукціони Вінниччини'
   url: https://prozorro.sale/
   type: prozorro_sale
   group: auctions
   region: Вінниц
   lookback_days: 1
-  max_pages: 120
+  max_pages: 240

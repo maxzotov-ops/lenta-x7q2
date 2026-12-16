@@ -138,8 +138,14 @@ def fetch_prozorro(src):
         except Exception:
             return None
     ids = list(found)[:src.get("limit", 120)]
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        details = list(pool.map(detail, ids))
+    details = []
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for k in range(0, len(ids), 8):          # порціями, з бюджетом часу
+            details.extend(pool.map(detail, ids[k:k + 8]))
+            if time.time() - t0 > src.get("budget_sec", 200):
+                break
+    ids = ids[:len(details)]
     out = []
     for tid, d in zip(ids, details):
         if not d or not d.get("tenderID"):
@@ -174,9 +180,12 @@ def fetch_prozorro_sale(src):
         except Exception:
             return None
     rows, pages = [], 0
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for chunk in range(0, src.get("max_pages", 120), 8):
-            res = list(pool.map(page, range(chunk + 1, chunk + 9)))
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for chunk in range(0, src.get("max_pages", 120), 6):
+            if time.time() - t0 > src.get("budget_sec", 240):
+                break
+            res = list(pool.map(page, range(chunk + 1, chunk + 7)))
             for r in res:
                 if r:
                     rows.extend(r)
