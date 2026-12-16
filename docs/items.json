@@ -55,12 +55,36 @@
    "ts": 1797422355
   },
   {
+   "source": "vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 45,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422721
+  },
+  {
+   "source": "vn.npu.gov.ua · через Google",
+   "ok": true,
+   "count": 6,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422721
+  },
+  {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
    "sec": 11.2,
    "ts": 1797422359
+  },
+  {
+   "source": "vin.gp.gov.ua · через Google",
+   "ok": true,
+   "count": 36,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422721
   },
   {
    "source": "cerkva.vn.ua",
@@ -615,6 +639,14 @@
    "ts": 1797422502
   },
   {
+   "source": "rada.ekhmilnyk.gov.ua · через Google",
+   "ok": true,
+   "count": 3,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422721
+  },
+  {
    "source": "chernivecka-gromada.gov.ua",
    "ok": true,
    "count": 8,
@@ -687,6 +719,30 @@
    "ts": 1797422517
   },
   {
+   "source": "rda-m-p.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 5.1,
+   "ts": 1797422726
+  },
+  {
+   "source": "zhmerynka-rda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
+   "sec": 2.2,
+   "ts": 1797422723
+  },
+  {
+   "source": "new.vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 2,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422721
+  },
+  {
    "source": "library.vn.ua (обласна бібліотека)",
    "ok": true,
    "count": 0,
@@ -701,6 +757,22 @@
    "via": "html-auto",
    "sec": 3.9,
    "ts": 1797422501
+  },
+  {
+   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 35,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422721
+  },
+  {
+   "source": "voe.com.ua (Вінницяобленерго) · через Google",
+   "ok": true,
+   "count": 16,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422721
   },
   {
    "source": "vnmu.edu.ua (медуніверситет)",
@@ -735,12 +807,28 @@
    "ts": 1797422513
   },
   {
+   "source": "president.gov.ua · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797422721
+  },
+  {
    "source": "rada.gov.ua (Верховна Рада)",
    "ok": true,
    "count": 20,
    "via": "rss: https://www.rada.gov.ua/rss",
    "sec": 4.7,
    "ts": 1797422511
+  },
+  {
+   "source": "mvs.gov.ua (МВС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797422722
   },
   {
    "source": "mod.gov.ua (Міноборони)",
@@ -759,12 +847,44 @@
    "ts": 1797422515
   },
   {
+   "source": "mon.gov.ua (МОН) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797422721
+  },
+  {
+   "source": "mfa.gov.ua (МЗС) · через Google",
+   "ok": true,
+   "count": 70,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797422722
+  },
+  {
+   "source": "minfin.gov.ua (Мінфін) · через Google",
+   "ok": true,
+   "count": 35,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
+  },
+  {
    "source": "me.gov.ua (Мінекономіки)",
    "ok": true,
    "count": 20,
    "via": "rss: https://me.gov.ua/rss.xml",
    "sec": 1.4,
    "ts": 1797422512
+  },
+  {
+   "source": "mev.gov.ua (Міненерго) · через Google",
+   "ok": true,
+   "count": 28,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422722
   },
   {
    "source": "mindev.gov.ua (Мінрозвитку)",
@@ -788,6 +908,14 @@
    "via": "rss: https://mcsc.gov.ua/feed",
    "sec": 6.7,
    "ts": 1797422518
+  },
+  {
+   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
+   "ok": true,
+   "count": 59,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
   },
   {
    "source": "thedigital.gov.ua (Мінцифри)",
@@ -821,6 +949,22 @@
    "ts": 1797422521
   },
   {
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.7,
+   "ts": 1797422722
+  },
+  {
+   "source": "ssu.gov.ua (СБУ) · через Google",
+   "ok": true,
+   "count": 13,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422722
+  },
+  {
    "source": "npu.gov.ua (Нацполіція)",
    "ok": true,
    "count": 0,
@@ -829,11 +973,35 @@
    "ts": 1797422520
   },
   {
+   "source": "dpsu.gov.ua (ДПСУ) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797422722
+  },
+  {
    "source": "dmsu.gov.ua (ДМС)",
    "ok": false,
    "error": "404 Client Error: Not Found for url: https://dmsu.gov.ua/novini",
    "sec": 1.1,
    "ts": 1797422517
+  },
+  {
+   "source": "ukrstat.gov.ua (Держстат) · через Google",
+   "ok": true,
+   "count": 14,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
+  },
+  {
+   "source": "ua.energy (Укренерго) · через Google",
+   "ok": true,
+   "count": 1,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422722
   },
   {
    "source": "nerc.gov.ua (НКРЕКП)",
@@ -852,12 +1020,36 @@
    "ts": 1797422524
   },
   {
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797422722
+  },
+  {
+   "source": "customs.gov.ua (Митна служба) · через Google",
+   "ok": true,
+   "count": 23,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422722
+  },
+  {
    "source": "bank.gov.ua (НБУ)",
    "ok": true,
    "count": 10,
    "via": "html-auto",
    "sec": 4.3,
    "ts": 1797422522
+  },
+  {
+   "source": "uz.gov.ua (Укрзалізниця) · через Google",
+   "ok": true,
+   "count": 22,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
   },
   {
    "source": "ukrhydroenergo.ua",
@@ -867,12 +1059,28 @@
    "ts": 1797422519
   },
   {
+   "source": "energoatom.com.ua · через Google",
+   "ok": true,
+   "count": 25,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
+  },
+  {
    "source": "naftogaz.com",
    "ok": true,
    "count": 9,
    "via": "html-auto",
    "sec": 26.6,
    "ts": 1797422545
+  },
+  {
+   "source": "ukrposhta.ua · через Google",
+   "ok": true,
+   "count": 38,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797422722
   },
   {
    "source": "pfu.gov.ua (Пенсійний фонд)",
@@ -888,6 +1096,22 @@
    "via": "html-auto",
    "sec": 3.6,
    "ts": 1797422522
+  },
+  {
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797422722
+  },
+  {
+   "source": "nabu.gov.ua · через Google",
+   "ok": true,
+   "count": 14,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797422722
   },
   {
    "source": "cvk.gov.ua (ЦВК)",
@@ -946,244 +1170,28 @@
    "ts": 1797422521
   },
   {
-   "source": "vmr.gov.ua · через Google",
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
    "ok": true,
-   "count": 45,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422721
-  },
-  {
-   "source": "vn.npu.gov.ua · через Google",
-   "ok": true,
-   "count": 6,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422721
-  },
-  {
-   "source": "vin.gp.gov.ua · через Google",
-   "ok": true,
-   "count": 36,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422721
-  },
-  {
-   "source": "rada.ekhmilnyk.gov.ua · через Google",
-   "ok": true,
-   "count": 3,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422721
-  },
-  {
-   "source": "rda-m-p.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 5.1,
-   "ts": 1797422726
-  },
-  {
-   "source": "zhmerynka-rda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
-   "sec": 2.2,
-   "ts": 1797422723
-  },
-  {
-   "source": "new.vmr.gov.ua · через Google",
-   "ok": true,
-   "count": 2,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422721
-  },
-  {
-   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 35,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422721
-  },
-  {
-   "source": "voe.com.ua (Вінницяобленерго) · через Google",
-   "ok": true,
-   "count": 16,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422721
-  },
-  {
-   "source": "president.gov.ua · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797422721
-  },
-  {
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797422722
-  },
-  {
-   "source": "mon.gov.ua (МОН) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797422721
-  },
-  {
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "ok": true,
-   "count": 70,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797422722
-  },
-  {
-   "source": "minfin.gov.ua (Мінфін) · через Google",
-   "ok": true,
-   "count": 35,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "mev.gov.ua (Міненерго) · через Google",
-   "ok": true,
-   "count": 28,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422722
-  },
-  {
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "ok": true,
-   "count": 59,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.7,
-   "ts": 1797422722
-  },
-  {
-   "source": "ssu.gov.ua (СБУ) · через Google",
-   "ok": true,
-   "count": 13,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422722
-  },
-  {
-   "source": "dpsu.gov.ua (ДПСУ) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797422722
-  },
-  {
-   "source": "ukrstat.gov.ua (Держстат) · через Google",
-   "ok": true,
-   "count": 14,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "ua.energy (Укренерго) · через Google",
-   "ok": true,
-   "count": 1,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422722
-  },
-  {
-   "source": "tax.gov.ua (ДПС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797422722
-  },
-  {
-   "source": "customs.gov.ua (Митна служба) · через Google",
-   "ok": true,
-   "count": 23,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422722
-  },
-  {
-   "source": "uz.gov.ua (Укрзалізниця) · через Google",
-   "ok": true,
-   "count": 22,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "energoatom.com.ua · через Google",
-   "ok": true,
-   "count": 25,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "ukrposhta.ua · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797422722
-  },
-  {
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797422722
-  },
-  {
-   "source": "nabu.gov.ua · через Google",
-   "ok": true,
-   "count": 14,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797422722
+   "count": 20,
+   "via": "rss: https://zhmr.gov.ua/rss.xml",
+   "sec": 1.2,
+   "ts": 1797423419
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797422723
+   "sec": 0.6,
+   "ts": 1797423418
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797422723
+   "sec": 0.6,
+   "ts": 1797423418
   }
  ],
  "items": [
@@ -13045,6 +13053,18 @@
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
+   "id": "9b5deb891236397f",
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "title": "До уваги родин загиблих (померлих) Захисників і Захисниць України!",
+   "link": "https://zhmr.gov.ua/news/401108-do-uvagi-rodin-zagiblix-pomerlix-zaxisnikiv-i-zaxisnic-ukrayini",
+   "published": "2026-12-15T09:18:00+00:00",
+   "summary": "У зв’язку з закінченням повноважень нинішнього складу Ради родин загиблих (померлих) Захисників та Захисниць України при міському голові Жмеринської міської ради, розпочинається процедура переобрання та формування нового складу Ради. Відповідно до ріше ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:16:57.994632+00:00"
+  },
+  {
    "id": "74f8370542052563",
    "source": "Google Новини: Вінниця",
    "title": "Житлові будинки пошкоджені на Вінниччині внаслідок нічної атаки РФ - Суспільне | Новини",
@@ -17293,6 +17313,30 @@
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
+   "id": "2c343410ffe21748",
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "title": "\"На щиті\" повертається український воїн, Максим АФАНАСЬЄВ",
+   "link": "https://zhmr.gov.ua/news/400562-na-shhiti-povertajetsia-ukrayinskii-voyin-maksim-afanasjev",
+   "published": "2026-12-14T10:34:00+00:00",
+   "summary": "З глибоким сумом та скорботою повідомляємо, що Жмеринська громада проведе в останню путь захисника АФАНАСЬЄВА Максима Валерійовича, який поклав своє життя за незалежність та соборність нашої країни в ході російсько-української війни. У день поховання, ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:16:57.994632+00:00"
+  },
+  {
+   "id": "ab49856bc0b368ca",
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "title": "\"На щиті\" повертається український воїн, Віталій КРАВЧУК",
+   "link": "https://zhmr.gov.ua/news/400561-na-shhiti-povertajetsia-ukrayinskii-voyin-vitalii-kravcuk",
+   "published": "2026-12-14T10:32:00+00:00",
+   "summary": "З глибоким сумом та скорботою повідомляємо, що Жмеринська громада проведе в останню путь захисника КРАВЧУКА Віталія В'ячеславовича, який поклав своє життя за незалежність та соборність нашої країни в ході російсько-української війни. У день поховання, ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:16:57.994632+00:00"
+  },
+  {
    "id": "b4bcbf2a028122c9",
    "source": "minfin.gov.ua (Мінфін) · через Google",
    "title": "Міністерство Фінансів УКРАЇНИ - Міністерство Фінансів України",
@@ -17462,6 +17506,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "324d466815e202f5",
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "title": "Повідомлення про оприлюднення документу державного планування та звіту про стратегічну екологічну оцінку",
+   "link": "https://zhmr.gov.ua/news/400543-povidomlennia-pro-opriliudnennia-dokumentu-derzavnogo-planuvannia-ta-zvitu-pro-strategicnu-ekologicnu-ocinku",
+   "published": "2026-12-14T09:46:00+00:00",
+   "summary": "З метою залучення представників громадськості до розгляду проекту містобудівної документації – «Детальний план території для будівництва сміттєпереробного заводу та комплексу по знешкодженню побутових відходів на території Жмеринської міської територіальн ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:16:57.994632+00:00"
   },
   {
    "id": "d9f5d4a100ebe7e9",
@@ -19866,63 +19922,7 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "9dd3baf6d8c17075",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Неповнолітньому псевдомінеру повідомлено про підозру - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEhyWXc0b3p2MDhPVDBSYkZkNVBzSWdtWDlab1dIbVpRVk1qTmdkZExBSWxjakZueExTdERLT2wydkd2QmdkajN6NVlSdkdzVy1KeV8zbU1fOHdXSG5jYXk5UzNaUEUteEQ3UXJ4a0ppNXdJejdTcElfMEhlaGhZLUFTMHBmaEJfUU5R?oc=5",
-   "published": "2026-12-12T18:34:35+00:00",
-   "summary": "Неповнолітньому псевдомінеру повідомлено про підозру Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "01ce8ef8e3fbed6a",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "За розтрату бюджетних коштів чиновник відповідатиме в суді - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkJhVHBVU0xDLWplRDZDdlBycTdDdk41UHNKaHZWR1RQaG4zVmNPQVhFMGhjZmd4R1dYT1lMY3lpQ050ZmFVSlJPTm5wVHVGSXhqY2gtTUxDcXU1UFc2ZmdFRWpPM3A4YWFUVWIzQno3WVduODhBY0hkNnRNTEhkWTk3UldVWVpSZGEw?oc=5",
-   "published": "2026-12-12T18:34:14+00:00",
-   "summary": "За розтрату бюджетних коштів чиновник відповідатиме в суді Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "1f4504424c0635a3",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратура вкотре захистила інтереси держави - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXprbzB2Q1o4dkdpNnU2bXRuNl94WFNKZngzaFZ6LTd5ZVNMd3JwNkdyLWQ4elJrOU9wLXBLMFo3eG1zdDFTRjdaLXE1ME14OGg4dDRwWkRXMnFpbngyVjV2RjgtdHJNOXYzR0g1Y0VTR1pLYlU5T0RJNTZGTzAxby10akFtd1RiTTQ0?oc=5",
-   "published": "2026-12-12T18:30:00+00:00",
-   "summary": "Прокуратура вкотре захистила інтереси держави Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "d919a9f418a13102",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "201 гектар водойм у Копайгородській громаді повернуто з «безоплатного» користування - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWVRanFicXNYSm8wMHdQcEx1ZlNwZldMOU9GeG5BNTI0YVBSYm0xOFFKb0ZvU1VlMXhQaEZDa2tHZTZxOEc4a1N4WlNJMnJYN0RLamtvQmVSdlF5NkpxTDZ2V2hOdkNGX0cya2ZUblJxMlN5U2RQU3Y3b1dleHdTZW1rNXJHNmNBcHc?oc=5",
-   "published": "2026-12-12T18:28:24+00:00",
-   "summary": "201 гектар водойм у Копайгородській громаді повернуто з «безоплатного» користування Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   }
  ],
- "updated": "2026-12-16T12:05:21.367558+00:00"
+ "updated": "2026-12-16T12:16:57.994632+00:00"
 }
