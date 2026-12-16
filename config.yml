@@ -28,436 +28,438 @@ min_gap_minutes: 50
 # а якщо стрічки немає — розбирає список новин зі сторінки. Яким способом спрацювало — видно у items.json (status.via).
 # name можна змінити на зручну назву. Якщо сайт відкривається з помилкою сертифіката — додайте рядок  insecure: true
 sources:
-  - name: Вінницька обласна рада
-    type: rss
-    url: https://vinrada.gov.ua/rss.xml
-
-  - name: vin.gov.ua
-    url: https://www.vin.gov.ua/
-  - name: vinrda.gov.ua
-    url: https://www.vinrda.gov.ua/
-  - name: vmr.gov.ua
-    url: https://vmr.gov.ua/novyny-mista
-    group: city
-  - name: vn.npu.gov.ua
-    url: https://vn.npu.gov.ua/
-    group: orgs
-  - name: vn.cdc.gov.ua
-    url: https://vn.cdc.gov.ua/news/
-    group: orgs
-  - name: vin.gp.gov.ua
-    url: https://vin.gp.gov.ua/ua/
-    group: orgs
-  - name: cerkva.vn.ua
-    url: https://cerkva.vn.ua/
-    group: orgs
-  - name: tulchin-rda.gov.ua
-    url: https://tulchin-rda.gov.ua/
-  - name: hram.ros.ua
-    url: https://hram.ros.ua/
-    group: orgs
-  - name: ivaniv-gromada.gov.ua
-    url: https://ivaniv-gromada.gov.ua/
-  - name: vn.ukrstat.gov.ua
-    url: https://www.vn.ukrstat.gov.ua/
-    group: orgs
-  - name: vntu.edu.ua
-    url: https://vntu.edu.ua/
-    group: orgs
-    insecure: true   # на сервері неповний ланцюжок сертифікатів
-  - name: niva-v.com.ua
-    url: https://www.niva-v.com.ua/
-    group: orgs
-  - name: vinwood.gov.ua
-    url: https://vinwood.gov.ua/
-    group: orgs
-  - name: vintest.org.ua
-    url: https://vintest.org.ua/
-    group: orgs
-  - name: news.donnu.edu.ua
-    url: https://news.donnu.edu.ua/
-    group: orgs
-  - name: vtei.com.ua
-    url: http://www.vtei.com.ua/
-    group: orgs
-  - name: vki.vin.ua
-    url: https://vki.vin.ua/
-    group: orgs
-  - name: bplbrailov.com.ua
-    url: https://bplbrailov.com.ua/
-    group: orgs
-  - name: vintravel.vn.ua
-    url: https://site.vintravel.vn.ua/   # новий сайт; старий vintravel.vn.ua більше не оновлюється
-    group: orgs
-  - name: chessvin.org.ua
-    url: https://chessvin.org.ua/
-    group: orgs
-  - name: vsei.vn.ua
-    url: https://vsei.vn.ua/
-    group: orgs
-
-  # --- Громади Вінницької області (офіційні сайти з decentralization.gov.ua) та районні адміністрації ---
-  - name: agronomichna-gromada.gov.ua
-    url: https://agronomichna-gromada.gov.ua/
-  - name: babchynecka-gromada.gov.ua
-    url: https://babchynecka-gromada.gov.ua/
-  - name: bar-city.gov.ua
-    url: https://bar-city.gov.ua/
-  - name: radabershad.gov.ua
-    url: https://radabershad.gov.ua/
-  - name: bratslav-rada.gov.ua
-    url: https://bratslav-rada.gov.ua/
-  - name: vapnyarska-gromada.gov.ua
-    url: https://vapnyarska-gromada.gov.ua/news/
-  - name: vendichanska-gromada.gov.ua
-    url: https://vendichanska-gromada.gov.ua/
-  - name: votg.gov.ua
-    url: http://votg.gov.ua/
-  - name: haisyn-municipality.gov.ua
-    url: https://haisyn-municipality.gov.ua/
-  - name: gluhovecka-gromada.gov.ua
-    url: https://gluhovecka-gromada.gov.ua/news/
-  - name: gnivan-miskrada.gov.ua
-    url: https://gnivan-miskrada.gov.ua/
-  - name: gosilrada.gov.ua
-    url: https://gosilrada.gov.ua/
-  - name: dashiv-rada.gov.ua
-    url: https://dashiv-rada.gov.ua/
-  - name: dzhulynska-gromada.gov.ua
-    url: https://dzhulynska-gromada.gov.ua/
-  - name: dzhurynska-gromada.gov.ua
-    url: https://dzhurynska-gromada.gov.ua/news/
-  - name: viitivtsi-gromada.gov.ua
-    url: https://viitivtsi-gromada.gov.ua/
-  - name: zhmerinka-adm.gov.ua
-    url: http://zhmerinka-adm.gov.ua/
-  - name: illintsi-mrada.gov.ua
-    url: https://illintsi-mrada.gov.ua/
-  - name: kalynivska-objednana-gromada.gov.ua
-    url: https://kalynivska-objednana-gromada.gov.ua/
-  - name: komr.gov.ua
-    url: https://komr.gov.ua/
-  - name: kopaygorod-gromada.gov.ua
-    url: https://kopaygorod-gromada.gov.ua/
-  - name: krasnopilka-gromada.gov.ua
-    url: https://krasnopilka-gromada.gov.ua/news/
-  - name: krzgromada.gov.ua
-    url: https://krzgromada.gov.ua/
-  - name: kunkivska-gromada.gov.ua
-    url: https://kunkivska-gromada.gov.ua/
-  - name: ladrada.gov.ua
-    url: https://ladrada.gov.ua/
-  - name: lyp.gov.ua
-    url: https://lyp.gov.ua/
-  - name: lityn-selrada.gov.ua
-    url: https://lityn-selrada.gov.ua/
-  - name: lmotg.gov.ua
-    url: https://lmotg.gov.ua/
-  - name: mahnivska-gromada.gov.ua
-    url: https://mahnivska-gromada.gov.ua/
-  - name: mpmr.gov.ua
-    url: https://mpmr.gov.ua/
-  - name: murafska-gromada.gov.ua
-    url: https://murafska-gromada.gov.ua/news/
-  - name: murkur-gromada.gov.ua
-    url: https://murkur-gromada.gov.ua/
-  - name: nemyriv-mrada.gov.ua
-    url: https://nemyriv-mrada.gov.ua/
-  - name: obodivska-gromada.gov.ua
-    url: https://obodivska-gromada.gov.ua/news/
-  - name: olgopilska-gromada.gov.ua
-    url: https://olgopilska-gromada.gov.ua/
-  - name: orativska-gromada.gov.ua
-    url: https://orativska-gromada.gov.ua/
-  - name: ps.gromada.org.ua
-    url: https://ps.gromada.org.ua/
-  - name: pog-mrada.gov.ua
-    url: https://pog-mrada.gov.ua/
-  - name: raygorod-otg.gov.ua
-    url: https://raygorod-otg.gov.ua/
-  - name: samhorodotska.ukr.org.ua
-    url: https://samhorodotska.ukr.org.ua/
-  - name: svrn.gov.ua
-    url: https://svrn.gov.ua/news/
-  - name: sobolivska-gromada.gov.ua
-    url: https://www.sobolivska-gromada.gov.ua/
-  - name: strada.vn.ua
-    url: https://strada.vn.ua/
-  - name: stryzhavska-rada.gov.ua
-    url: https://stryzhavska-rada.gov.ua/
-  - name: studenyanska-gromada.gov.ua
-    url: https://studenyanska-gromada.gov.ua/news/
-  - name: sutysky-rada.gov.ua
-    url: https://sutysky-rada.gov.ua/
-  - name: teplyk-vin.gov.ua
-    url: https://teplyk-vin.gov.ua/
-  - name: tyvriv-miskrada.gov.ua
-    url: https://tyvriv-miskrada.gov.ua/
-  - name: tomashpilska-gromada.gov.ua
-    url: https://tomashpilska-gromada.gov.ua/
-  - name: trostyanec-gromada.gov.ua
-    url: https://trostyanec-gromada.gov.ua/
-  - name: tulchynska.gromada.org.ua
-    url: https://tulchynska.gromada.org.ua/
-  - name: turbivska.gromada.org.ua
-    url: https://turbivska.gromada.org.ua/
-  - name: ulaniv-rada.gov.ua
-    url: https://ulaniv-rada.gov.ua/
-  - name: rada.ekhmilnyk.gov.ua
-    url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini
-  - name: chernivecka-gromada.gov.ua
-    url: https://chernivecka-gromada.gov.ua/novini-12-15-24-15-12-2020/
-  - name: chechelnytska-gromada.gov.ua
-    url: https://chechelnytska-gromada.gov.ua/news/
-  - name: shargorod-miskrada.gov.ua
-    url: https://shargorod-miskrada.gov.ua/
-  - name: shpykivska-gromada.gov.ua
-    url: https://shpykivska-gromada.gov.ua/
-  - name: yakushynecka-gromada.gov.ua
-    url: https://yakushynecka-gromada.gov.ua/
-  - name: yampil-miskrada.gov.ua
-    url: https://yampil-miskrada.gov.ua/
-  - name: yaryshivska.gromada.org.ua
-    url: https://yaryshivska.gromada.org.ua/
-  - name: gaysin-rda.gov.ua
-    url: https://gaysin-rda.gov.ua/
-  - name: rda-hm.gov.ua
-    url: https://rda-hm.gov.ua/news/
-
-  # --- Місто Вінниця ---
-  - name: new.vmr.gov.ua
-    url: https://new.vmr.gov.ua/
-    group: city
-
-  # --- Установи й підприємства Вінниччини (адреси потребують перевірки першим запуском) ---
-  - name: library.vn.ua (обласна бібліотека)
-    url: https://library.vn.ua/news-and-events/novini
-    group: orgs
-  - name: filarm.vn.ua (філармонія)
-    url: https://filarm.vn.ua/
-    group: orgs
-  - name: vn.dsns.gov.ua (ДСНС)
-    url: https://vn.dsns.gov.ua/
-    group: orgs
-  - name: voe.com.ua (Вінницяобленерго)
-    url: https://www.voe.com.ua/
-    group: orgs
-  - name: vnmu.edu.ua (медуніверситет)
-    url: https://www.vnmu.edu.ua/
-    group: orgs
-  - name: vspu.edu.ua (педуніверситет)
-    url: https://vspu.edu.ua/
-    group: orgs
-  - name: vsau.org (аграрний університет)
-    url: https://www.vsau.org/
-    group: orgs
-
-  # --- Загальнодержавні сайти ---
-  - name: kmu.gov.ua (Кабмін)
-    url: https://www.kmu.gov.ua/news
-    group: state
-    limit: 20
-  - name: president.gov.ua
-    url: https://www.president.gov.ua/news
-    group: state
-    limit: 20
-  - name: rada.gov.ua (Верховна Рада)
-    url: https://www.rada.gov.ua/news
-    group: state
-    limit: 20
-  - name: mvs.gov.ua (МВС)
-    url: https://mvs.gov.ua/
-    group: state
-    limit: 20
-  - name: mod.gov.ua (Міноборони)
-    url: https://www.mod.gov.ua/news
-    group: state
-    limit: 20
-  - name: moz.gov.ua (МОЗ)
-    url: https://moz.gov.ua/
-    group: state
-    limit: 20
-  - name: mon.gov.ua (МОН)
-    url: https://mon.gov.ua/news
-    group: state
-    limit: 20
-  - name: mfa.gov.ua (МЗС)
-    url: https://mfa.gov.ua/news
-    group: state
-    limit: 20
-  - name: minfin.gov.ua (Мінфін)
-    url: https://mof.gov.ua/uk/news
-    group: state
-    limit: 20
-  - name: me.gov.ua (Мінекономіки)
-    url: https://me.gov.ua/News/List
-    group: state
-    limit: 20
-  - name: mev.gov.ua (Міненерго)
-    url: https://mev.gov.ua/novyna
-    group: state
-    limit: 20
-  - name: mindev.gov.ua (Мінрозвитку)
-    url: https://mindev.gov.ua/news
-    group: state
-    limit: 20
-  - name: mepr.gov.ua (Мінприроди)
-    url: https://mepr.gov.ua/news/
-    group: state
-    limit: 20
-  - name: mkip.gov.ua (Мінкульт)
-    url: https://mcsc.gov.ua/news/
-    group: state
-    limit: 20
-  - name: msp.gov.ua (Мінсоцполітики)
-    url: https://www.msp.gov.ua/news/
-    group: state
-    limit: 20
-  - name: thedigital.gov.ua (Мінцифри)
-    url: https://thedigital.gov.ua/news
-    group: state
-    limit: 20
-  - name: minjust.gov.ua (Мін'юст)
-    url: https://minjust.gov.ua/news
-    group: state
-    limit: 20
-  - name: mva.gov.ua (Мінветеранів)
-    url: https://mva.gov.ua/ua/news
-    group: state
-    limit: 20
-  - name: mms.gov.ua (Мінмолодьспорт)
-    url: https://mms.gov.ua/news
-    group: state
-    limit: 20
-  - name: dsns.gov.ua (ДСНС)
-    url: https://dsns.gov.ua/news
-    group: state
-    limit: 20
-  - name: ssu.gov.ua (СБУ)
-    url: https://ssu.gov.ua/novyny
-    group: state
-    limit: 20
-  - name: npu.gov.ua (Нацполіція)
-    url: https://www.npu.gov.ua/news
-    group: state
-    limit: 20
-  - name: dpsu.gov.ua (ДПСУ)
-    url: https://dpsu.gov.ua/ua/news/
-    group: state
-    limit: 20
-  - name: dmsu.gov.ua (ДМС)
-    url: https://dmsu.gov.ua/novini
-    group: state
-    limit: 20
-  - name: ukrstat.gov.ua (Держстат)
-    url: https://ukrstat.gov.ua/
-    group: state
-    limit: 20
-  - name: ua.energy (Укренерго)
-    url: https://ua.energy/
-    group: state
-    limit: 20
-  - name: nerc.gov.ua (НКРЕКП)
-    url: https://www.nerc.gov.ua/news
-    group: state
-    limit: 20
-  - name: dpss.gov.ua (Держпродспоживслужба)
-    url: https://dpss.gov.ua/news
-    group: state
-    limit: 20
-  - name: tax.gov.ua (ДПС)
-    url: https://tax.gov.ua/media-tsentr/novini/
-    group: state
-    limit: 20
-  - name: customs.gov.ua (Митна служба)
-    url: https://customs.gov.ua/news
-    group: state
-    limit: 20
-  - name: bank.gov.ua (НБУ)
-    url: https://bank.gov.ua/ua/news/all
-    group: state
-    limit: 20
-  - name: uz.gov.ua (Укрзалізниця)
-    url: https://uz.gov.ua/press_center/up_to_date_topic/
-    group: state
-    limit: 20
-  - name: ukrhydroenergo.ua
-    url: https://uhe.gov.ua/media/news
-    group: state
-    limit: 20
-  - name: energoatom.com.ua
-    url: https://www.energoatom.com.ua/
-    group: state
-    limit: 20
-  - name: naftogaz.com
-    url: https://www.naftogaz.com/news
-    group: state
-    limit: 20
-  - name: ukrposhta.ua
-    url: https://www.ukrposhta.ua/ua/novini
-    group: state
-    limit: 20
-  - name: pfu.gov.ua (Пенсійний фонд)
-    url: https://www.pfu.gov.ua/category/news/
-    group: state
-    limit: 20
-  - name: nszu.gov.ua (НСЗУ)
-    url: https://nszu.gov.ua/novini
-    group: state
-    limit: 20
-  - name: gp.gov.ua (Офіс генпрокурора)
-    url: https://gp.gov.ua/ua/posts/category/news
-    group: state
-    limit: 20
-  - name: nabu.gov.ua
-    url: https://nabu.gov.ua/news/
-    group: state
-    limit: 20
-  - name: cvk.gov.ua (ЦВК)
-    url: https://www.cvk.gov.ua/novini.html
-    group: state
-    limit: 20
-
-  # --- Google Новини (RSS пошуку; Google Discover публічної стрічки не має) ---
-  - name: "Google Новини: Вінниця"
-    url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
-    group: google
-    type: rss
-  - name: "Google Новини: Вінниччина"
-    url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%87%D1%87%D0%B8%D0%BD%D0%B0%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
-    group: google
-    type: rss
-  - name: "Google Новини: Вінницька область"
-    url: https://news.google.com/rss/search?q=%22%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B0%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%22%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
-    group: google
-    type: rss
-  - name: "Google Новини: Вінницький"
-    url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
-    group: google
-    type: rss
-
-  # --- Google Trends: що зараз набирає вагу у пошуку ---
-  - name: "Google Trends: Вінницька область"
-    url: https://trends.google.com/trending/rss?geo=UA-05
-    group: trends
-    type: trends
-  - name: "Google Trends: Україна"
-    url: https://trends.google.com/trending/rss?geo=UA
-    group: trends
-    type: trends
-
-  # --- Telegram (публічні канали, веб-перегляд t.me/s/...) ---
-  - name: t.me/vinnpol
-    type: telegram
-    channel: vinnpol
-  - name: t.me/SCzatoryVinnytsia
-    type: telegram
-    channel: SCzatoryVinnytsia
-
-  # --- Приклад: сайт, де авто-розбір не спрацював — задаємо селектори вручну ---
-  # - name: Приклад
-  #   type: html
-  #   url: https://example.com/news/
-  #   item: "article.news-item"
-  #   title: "h2 a"
-  #   date: "time"
+- name: Вінницька обласна рада
+  type: rss
+  url: https://vinrada.gov.ua/rss.xml
+- name: vin.gov.ua
+  url: https://www.vin.gov.ua/
+- name: vinrda.gov.ua
+  url: https://www.vinrda.gov.ua/
+- name: vmr.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Avmr.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  type: rss
+- name: vn.npu.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Avn.npu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: orgs
+  type: rss
+- name: vn.cdc.gov.ua
+  url: https://vn.cdc.gov.ua/news/
+  group: orgs
+- name: vin.gp.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Avin.gp.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: orgs
+  type: rss
+- name: cerkva.vn.ua
+  url: https://cerkva.vn.ua/
+  group: orgs
+- name: tulchin-rda.gov.ua
+  url: https://tulchin-rda.gov.ua/
+- name: hram.ros.ua
+  url: https://hram.ros.ua/
+  group: orgs
+- name: ivaniv-gromada.gov.ua
+  url: https://ivaniv-gromada.gov.ua/
+- name: vn.ukrstat.gov.ua
+  url: https://www.vn.ukrstat.gov.ua/
+  group: orgs
+- name: vntu.edu.ua
+  url: https://vntu.edu.ua/
+  group: orgs
+  insecure: true
+- name: niva-v.com.ua
+  url: https://www.niva-v.com.ua/
+  group: orgs
+- name: vinwood.gov.ua
+  url: https://vinwood.gov.ua/
+  group: orgs
+- name: vintest.org.ua
+  url: https://vintest.org.ua/
+  group: orgs
+- name: news.donnu.edu.ua
+  url: https://news.donnu.edu.ua/
+  group: orgs
+- name: vtei.com.ua
+  url: http://www.vtei.com.ua/
+  group: orgs
+- name: vki.vin.ua
+  url: https://vki.vin.ua/
+  group: orgs
+- name: bplbrailov.com.ua
+  url: https://bplbrailov.com.ua/
+  group: orgs
+- name: vintravel.vn.ua
+  url: https://site.vintravel.vn.ua/
+  group: orgs
+- name: chessvin.org.ua
+  url: https://chessvin.org.ua/
+  group: orgs
+- name: vsei.vn.ua
+  url: https://vsei.vn.ua/
+  group: orgs
+- name: agronomichna-gromada.gov.ua
+  url: https://agronomichna-gromada.gov.ua/
+- name: babchynecka-gromada.gov.ua
+  url: https://babchynecka-gromada.gov.ua/
+- name: bar-city.gov.ua
+  url: https://bar-city.gov.ua/
+- name: radabershad.gov.ua
+  url: https://radabershad.gov.ua/
+- name: bratslav-rada.gov.ua
+  url: https://bratslav-rada.gov.ua/
+- name: vapnyarska-gromada.gov.ua
+  url: https://vapnyarska-gromada.gov.ua/news/
+- name: vendichanska-gromada.gov.ua
+  url: https://vendichanska-gromada.gov.ua/
+- name: votg.gov.ua
+  url: http://votg.gov.ua/
+- name: haisyn-municipality.gov.ua
+  url: https://haisyn-municipality.gov.ua/
+- name: gluhovecka-gromada.gov.ua
+  url: https://gluhovecka-gromada.gov.ua/news/
+- name: gnivan-miskrada.gov.ua
+  url: https://gnivan-miskrada.gov.ua/
+- name: gosilrada.gov.ua
+  url: https://gosilrada.gov.ua/
+- name: dashiv-rada.gov.ua
+  url: https://dashiv-rada.gov.ua/
+- name: dzhulynska-gromada.gov.ua
+  url: https://dzhulynska-gromada.gov.ua/
+- name: dzhurynska-gromada.gov.ua
+  url: https://dzhurynska-gromada.gov.ua/news/
+- name: viitivtsi-gromada.gov.ua
+  url: https://viitivtsi-gromada.gov.ua/
+- name: zhmerinka-adm.gov.ua
+  url: http://zhmerinka-adm.gov.ua/
+- name: illintsi-mrada.gov.ua
+  url: https://illintsi-mrada.gov.ua/
+- name: kalynivska-objednana-gromada.gov.ua
+  url: https://kalynivska-objednana-gromada.gov.ua/
+- name: komr.gov.ua
+  url: https://komr.gov.ua/
+- name: kopaygorod-gromada.gov.ua
+  url: https://kopaygorod-gromada.gov.ua/
+- name: krasnopilka-gromada.gov.ua
+  url: https://krasnopilka-gromada.gov.ua/news/
+- name: krzgromada.gov.ua
+  url: https://krzgromada.gov.ua/
+- name: kunkivska-gromada.gov.ua
+  url: https://kunkivska-gromada.gov.ua/
+- name: ladrada.gov.ua
+  url: https://ladrada.gov.ua/
+- name: lyp.gov.ua
+  url: https://lyp.gov.ua/
+- name: lityn-selrada.gov.ua
+  url: https://lityn-selrada.gov.ua/
+- name: lmotg.gov.ua
+  url: https://lmotg.gov.ua/
+- name: mahnivska-gromada.gov.ua
+  url: https://mahnivska-gromada.gov.ua/
+- name: mpmr.gov.ua
+  url: https://mpmr.gov.ua/
+- name: murafska-gromada.gov.ua
+  url: https://murafska-gromada.gov.ua/news/
+- name: murkur-gromada.gov.ua
+  url: https://murkur-gromada.gov.ua/
+- name: nemyriv-mrada.gov.ua
+  url: https://nemyriv-mrada.gov.ua/
+- name: obodivska-gromada.gov.ua
+  url: https://obodivska-gromada.gov.ua/news/
+- name: olgopilska-gromada.gov.ua
+  url: https://olgopilska-gromada.gov.ua/
+- name: orativska-gromada.gov.ua
+  url: https://orativska-gromada.gov.ua/
+- name: ps.gromada.org.ua
+  url: https://ps.gromada.org.ua/
+- name: pog-mrada.gov.ua
+  url: https://pog-mrada.gov.ua/
+- name: raygorod-otg.gov.ua
+  url: https://raygorod-otg.gov.ua/
+- name: samhorodotska.ukr.org.ua
+  url: https://samhorodotska.ukr.org.ua/
+- name: svrn.gov.ua
+  url: https://svrn.gov.ua/news/
+- name: sobolivska-gromada.gov.ua
+  url: https://www.sobolivska-gromada.gov.ua/
+- name: strada.vn.ua
+  url: https://strada.vn.ua/
+- name: stryzhavska-rada.gov.ua
+  url: https://stryzhavska-rada.gov.ua/
+- name: studenyanska-gromada.gov.ua
+  url: https://studenyanska-gromada.gov.ua/news/
+- name: sutysky-rada.gov.ua
+  url: https://sutysky-rada.gov.ua/
+- name: teplyk-vin.gov.ua
+  url: https://teplyk-vin.gov.ua/
+- name: tyvriv-miskrada.gov.ua
+  url: https://tyvriv-miskrada.gov.ua/
+- name: tomashpilska-gromada.gov.ua
+  url: https://tomashpilska-gromada.gov.ua/
+- name: trostyanec-gromada.gov.ua
+  url: https://trostyanec-gromada.gov.ua/
+- name: tulchynska.gromada.org.ua
+  url: https://tulchynska.gromada.org.ua/
+- name: turbivska.gromada.org.ua
+  url: https://turbivska.gromada.org.ua/
+- name: ulaniv-rada.gov.ua
+  url: https://ulaniv-rada.gov.ua/
+- name: rada.ekhmilnyk.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Arada.ekhmilnyk.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  type: rss
+- name: chernivecka-gromada.gov.ua
+  url: https://chernivecka-gromada.gov.ua/novini-12-15-24-15-12-2020/
+- name: chechelnytska-gromada.gov.ua
+  url: https://chechelnytska-gromada.gov.ua/news/
+- name: shargorod-miskrada.gov.ua
+  url: https://shargorod-miskrada.gov.ua/
+- name: shpykivska-gromada.gov.ua
+  url: https://shpykivska-gromada.gov.ua/
+- name: yakushynecka-gromada.gov.ua
+  url: https://yakushynecka-gromada.gov.ua/
+- name: yampil-miskrada.gov.ua
+  url: https://yampil-miskrada.gov.ua/
+- name: yaryshivska.gromada.org.ua
+  url: https://yaryshivska.gromada.org.ua/
+- name: gaysin-rda.gov.ua
+  url: https://gaysin-rda.gov.ua/
+- name: rda-hm.gov.ua
+  url: https://rda-hm.gov.ua/news/
+- name: rda-m-p.gov.ua
+  url: https://rda-m-p.gov.ua/novini/
+- name: zhmerynka-rda.gov.ua
+  url: https://zhmerynka-rda.gov.ua/%d0%bd%d0%be%d0%b2%d0%b8%d0%bd%d0%b8/
+- name: new.vmr.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Anew.vmr.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  type: rss
+- name: library.vn.ua (обласна бібліотека)
+  url: https://library.vn.ua/news-and-events/novini
+  group: orgs
+- name: filarm.vn.ua (філармонія)
+  url: https://filarm.vn.ua/
+  group: orgs
+- name: vn.dsns.gov.ua (ДСНС) · через Google
+  url: https://news.google.com/rss/search?q=site%3Avn.dsns.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: orgs
+  type: rss
+- name: voe.com.ua (Вінницяобленерго) · через Google
+  url: https://news.google.com/rss/search?q=site%3Avoe.com.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: orgs
+  type: rss
+- name: vnmu.edu.ua (медуніверситет)
+  url: https://www.vnmu.edu.ua/
+  group: orgs
+- name: vspu.edu.ua (педуніверситет)
+  url: https://vspu.edu.ua/
+  group: orgs
+- name: vsau.org (аграрний університет)
+  url: https://www.vsau.org/
+  group: orgs
+- name: kmu.gov.ua (Кабмін)
+  url: https://www.kmu.gov.ua/news
+  group: state
+  limit: 20
+- name: president.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Apresident.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: rada.gov.ua (Верховна Рада)
+  url: https://www.rada.gov.ua/news
+  group: state
+  limit: 20
+- name: mvs.gov.ua (МВС) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amvs.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: mod.gov.ua (Міноборони)
+  url: https://www.mod.gov.ua/news
+  group: state
+  limit: 20
+- name: moz.gov.ua (МОЗ)
+  url: https://moz.gov.ua/
+  group: state
+  limit: 20
+- name: mon.gov.ua (МОН) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amon.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: mfa.gov.ua (МЗС) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amfa.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: minfin.gov.ua (Мінфін) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amof.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: me.gov.ua (Мінекономіки)
+  url: https://me.gov.ua/News/List
+  group: state
+  limit: 20
+- name: mev.gov.ua (Міненерго) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amev.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: mindev.gov.ua (Мінрозвитку)
+  url: https://mindev.gov.ua/news
+  group: state
+  limit: 20
+- name: mepr.gov.ua (Мінприроди)
+  url: https://mepr.gov.ua/
+  group: state
+- name: mkip.gov.ua (Мінкульт)
+  url: https://mcsc.gov.ua/news/
+  group: state
+  limit: 20
+- name: msp.gov.ua (Мінсоцполітики) · через Google
+  url: https://news.google.com/rss/search?q=site%3Amsp.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: thedigital.gov.ua (Мінцифри)
+  url: https://thedigital.gov.ua/news
+  group: state
+  limit: 20
+- name: minjust.gov.ua (Мін'юст)
+  url: https://minjust.gov.ua/news
+  group: state
+  limit: 20
+- name: mva.gov.ua (Мінветеранів)
+  url: https://mva.gov.ua/
+  group: state
+- name: mms.gov.ua (Мінмолодьспорт)
+  url: https://mms.gov.ua/news
+  group: state
+  limit: 20
+- name: dsns.gov.ua (ДСНС) · через Google
+  url: https://news.google.com/rss/search?q=site%3Adsns.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: ssu.gov.ua (СБУ) · через Google
+  url: https://news.google.com/rss/search?q=site%3Assu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: npu.gov.ua (Нацполіція)
+  url: https://www.npu.gov.ua/news
+  group: state
+  limit: 20
+- name: dpsu.gov.ua (ДПСУ) · через Google
+  url: https://news.google.com/rss/search?q=site%3Adpsu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: dmsu.gov.ua (ДМС)
+  url: https://dmsu.gov.ua/
+  group: state
+- name: ukrstat.gov.ua (Держстат) · через Google
+  url: https://news.google.com/rss/search?q=site%3Aukrstat.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: ua.energy (Укренерго) · через Google
+  url: https://news.google.com/rss/search?q=site%3Aua.energy%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: nerc.gov.ua (НКРЕКП)
+  url: https://www.nerc.gov.ua/news
+  group: state
+  limit: 20
+- name: dpss.gov.ua (Держпродспоживслужба)
+  url: https://dpss.gov.ua/news
+  group: state
+  limit: 20
+- name: tax.gov.ua (ДПС) · через Google
+  url: https://news.google.com/rss/search?q=site%3Atax.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: customs.gov.ua (Митна служба) · через Google
+  url: https://news.google.com/rss/search?q=site%3Acustoms.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: bank.gov.ua (НБУ)
+  url: https://bank.gov.ua/ua/news/all
+  group: state
+  limit: 20
+- name: uz.gov.ua (Укрзалізниця) · через Google
+  url: https://news.google.com/rss/search?q=site%3Auz.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: ukrhydroenergo.ua
+  url: https://uhe.gov.ua/
+  group: state
+- name: energoatom.com.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Aenergoatom.com.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: naftogaz.com
+  url: https://www.naftogaz.com/news
+  group: state
+  limit: 20
+- name: ukrposhta.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Aukrposhta.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: pfu.gov.ua (Пенсійний фонд)
+  url: https://www.pfu.gov.ua/
+  group: state
+- name: nszu.gov.ua (НСЗУ)
+  url: https://nszu.gov.ua/novini
+  group: state
+  limit: 20
+- name: gp.gov.ua (Офіс генпрокурора) · через Google
+  url: https://news.google.com/rss/search?q=site%3Agp.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: nabu.gov.ua · через Google
+  url: https://news.google.com/rss/search?q=site%3Anabu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: state
+  limit: 20
+  type: rss
+- name: cvk.gov.ua (ЦВК)
+  url: https://www.cvk.gov.ua/novini.html
+  group: state
+  limit: 20
+- name: 'Google Новини: Вінниця'
+  url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
+  group: google
+  type: rss
+- name: 'Google Новини: Вінниччина'
+  url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%87%D1%87%D0%B8%D0%BD%D0%B0%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
+  group: google
+  type: rss
+- name: 'Google Новини: Вінницька область'
+  url: https://news.google.com/rss/search?q=%22%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B0%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%22%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
+  group: google
+  type: rss
+- name: 'Google Новини: Вінницький'
+  url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
+  group: google
+  type: rss
+- name: 'Google Trends: Вінницька область'
+  url: https://trends.google.com/trending/rss?geo=UA-05
+  group: trends
+  type: trends
+- name: 'Google Trends: Україна'
+  url: https://trends.google.com/trending/rss?geo=UA
+  group: trends
+  type: trends
+- name: t.me/vinnpol
+  type: telegram
+  channel: vinnpol
+- name: t.me/SCzatoryVinnytsia
+  type: telegram
+  channel: SCzatoryVinnytsia
