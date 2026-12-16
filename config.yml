@@ -493,3 +493,23 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
+- name: 'Google: Вінницький міський суд'
+  type: rss
+  group: google
+  url: https://news.google.com/rss/search?q=%22Вінницький+міський+суд%22+when:14d&hl=uk&gl=UA&ceid=UA:uk
+- name: 'Google: апеляційний суд Вінниччини'
+  type: rss
+  group: google
+  url: https://news.google.com/rss/search?q=%22Вінницький+апеляційний+суд%22+OR+%22Апеляційний+суд+Вінницької+області%22+when:14d&hl=uk&gl=UA&ceid=UA:uk
+- name: 'Google: суд, вирок, Вінниччина'
+  type: rss
+  group: google
+  url: https://news.google.com/rss/search?q=суд+вирок+Вінниччина+when:7d&hl=uk&gl=UA&ceid=UA:uk
+- name: 'Google: Вінницький окружний адмінсуд'
+  type: rss
+  group: google
+  url: https://news.google.com/rss/search?q=%22Вінницький+окружний+адміністративний+суд%22+when:14d&hl=uk&gl=UA&ceid=UA:uk
+- name: 'Google: Господарський суд Вінницької області'
+  type: rss
+  group: google
+  url: https://news.google.com/rss/search?q=%22Господарський+суд+Вінницької+області%22+when:14d&hl=uk&gl=UA&ceid=UA:uk
