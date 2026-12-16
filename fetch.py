@@ -320,7 +320,7 @@ def fetch_history(src):
     year = src.get("year", 2027)
     r = get(src["url"], timeout=60)
     soup = BeautifulSoup(r.content, "html.parser")
-    out, per_month, bad, nonmono, undated = [], {}, 0, 0, 0
+    out, per_month, bad, nonmono, undated, skipped = [], {}, 0, 0, 0, 0
 
     def add(m, d, text, idx):
         d = max(1, min(d, calendar.monthrange(year, m)[1]))
@@ -348,7 +348,7 @@ def fetch_history(src):
         card = soup.select_one(btn["data-target"]) if m else None
         if not card:
             continue
-        day, tail, seen = None, False, set()
+        day, tail, seen, skipping = None, False, set(), False
         for p in card.find_all(["p", "li"]):
             txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).replace(" ,", ",").replace(" .", ".")
             if len(txt) < 15:
@@ -381,6 +381,7 @@ def fetch_history(src):
             if lead is not None and not 1 <= lead <= 31:
                 lead, rest = None, txt
             if lead is not None:
+                skipping = False
                 if day is not None and lead < day:
                     nonmono += 1
                 day = lead
@@ -391,10 +392,15 @@ def fetch_history(src):
                 else:
                     day = 1
                     bad += 1
+            if skipping:                        # біографії в підпереліку «Вінничани – Герої України» не розносимо окремими подіями
+                skipped += 1
+                continue
             seen.add(re.sub(r"\W+", "", txt.lower())[:50])
             idx += 1
             add(m, day, rest, idx)
-    src["_via"] = f"history/library: подій {len(out)}, по місяцях {[per_month.get(i, 0) for i in range(1, 13)]}, без дня {bad}, збій порядку {nonmono}, без точної дати (на 1-ше число) {undated}"
+            if re.match(r"^Вінничани\s*[–—-]\s*Герої", rest):
+                skipping = True
+    src["_via"] = f"history/library: подій {len(out)}, по місяцях {[per_month.get(i, 0) for i in range(1, 13)]}, без дня {bad}, збій порядку {nonmono}, без точної дати (на 1-ше число) {undated}, пропущено біографій героїв {skipped}"
     if not out:
         raise RuntimeError("не знайдено жодної події")
     return out
