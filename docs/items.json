@@ -1326,33 +1326,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 1.5,
-   "ts": 1797443021,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797443020,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 21,
-   "via": "prozorro: стрічка 1 стор., від 16.12 17:30Z, у регіоні 32, без деталей 0, повний прохід",
-   "sec": 7.5,
-   "ts": 1797443027,
-   "cursor": 1797443019
-  },
-  {
    "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
    "ok": true,
    "count": 293,
@@ -1369,6 +1342,33 @@
    "sec": 1.3,
    "ts": 1797443020,
    "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 1.7,
+   "ts": 1797443254,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.8,
+   "ts": 1797443253,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 20,
+   "via": "prozorro: стрічка 1 стор., від 16.12 17:33Z, у регіоні 31, без деталей 0, повний прохід",
+   "sec": 7.2,
+   "ts": 1797443259,
+   "cursor": 1797443252
   }
  ],
  "items": [
