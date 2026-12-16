@@ -360,6 +360,13 @@ def fetch_probe(src):
                 out.append(a["href"].replace("https://setam.net.ua", "")[:110] + "|" + tx[:12])
         m = re.search(r"Показано[^<]{0,80}|Всього[^<]{0,80}|Знайдено[^<]{0,80}", soup.get_text(" ", strip=True))
         info += f"pager={len(out)} " + " ;; ".join(out[:14]) + " || total: " + (m.group(0) if m else "-")
+    elif mode == "hist":
+        out = []
+        for key, n in (("ЛЮТИЙ", 2), ("БЕРЕЗЕНЬ", 1)):
+            pos = [m.start() for m in re.finditer(key, t)]
+            for p in pos[:n]:
+                out.append(f"[{key}@{p}/{len(pos)}] " + re.sub(r"\s+", " ", t[max(0, p - 120):p + 700]).replace("<", "‹").replace(">", "›"))
+        info += " ## ".join(out)[:2600]
     elif mode == "text":
         info += re.sub(r"\s+", " ", t)[:1800]
     elif mode == "ids":
@@ -588,7 +595,7 @@ def main():
     for src in cfg["sources"]:
         o = old_status.get(src["name"])
         if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro") and o.get("ts")
-                and time.time() - o["ts"] < MIN_GAP * 60):
+                and time.time() - o["ts"] < src.get("min_gap_minutes", MIN_GAP) * 60):
             status.append(o)
         else:
             src["_cursor_old"] = (o or {}).get("cursor")
@@ -613,7 +620,7 @@ def main():
         it["in_title"] = bool(rx.search(norm(it["title"])))
         prev = old.get(it["id"])
         it["first_seen"] = prev["first_seen"] if prev else now.isoformat()
-        if not it["published"] or it["published"] > (now + dt.timedelta(days=1)).isoformat():
+        if it.get("group") != "history" and (not it["published"] or it["published"] > (now + dt.timedelta(days=1)).isoformat()):
             it["published"] = it["first_seen"]  # немає дати або помилково «з майбутнього»
         old[it["id"]] = it
 

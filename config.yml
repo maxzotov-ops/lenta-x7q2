@@ -21,12 +21,13 @@ groups:
   - {id: trends, title: "Тренди Google"}
   - {id: procure, title: "Закупівлі"}
   - {id: auctions, title: "Аукціони"}
+  - {id: history, title: "Історія"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, oblast: 1500, procure: 800, auctions: 500, state: 600}
+max_items_per_group: {default: 400, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
 
 # type за замовчуванням = auto: скрипт сам шукає RSS на сайті (тег <link rel=alternate> і типові адреси),
 # а якщо стрічки немає — розбирає список новин зі сторінки. Яким способом спрацювало — видно у items.json (status.via).
@@ -492,3 +493,7 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
+- name: probe-hist
+  type: probe
+  mode: hist
+  url: https://library.vn.ua/e-library/katalog/znamenni-i-pamyatni-dati-2027-roku
