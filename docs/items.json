@@ -1190,48 +1190,40 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797424732
+   "sec": 0.8,
+   "ts": 1797424997
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797424732
+   "sec": 1.9,
+   "ts": 1797424998
   },
   {
-   "source": "probe-prozorro-tenders",
+   "source": "probe-regions",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 4912B vin=0 mit=0 {data:[3]{dateModified:'2026-12-16T14:38:50.880447+02,procuringEntity:{..},id:'469a8e95f7124859a6fc9821eee78},next_page:{offset:'1797424730.707.1.e18c50f1c862,path:'/api/2.5/tenders?limit=3&desc,uri:'https://public-api.prozorro.g},prev_page:{offset:'1797424731.169.1.99e16a6f55b0,path:'/api/2.5/tenders?limit=3&opt_,uri:'https://public-api.prozorro.g}} NEXT={'offset': '1797424730.707.1.e18c50f1c862cd218d642dc2945fb32e', 'path': '/api/2.5/tenders?limit=3&descending=1&opt_fields=procuringEntity&offset=17974",
-   "sec": 0.5,
-   "ts": 1797424732
+   "via": "HTTP 200 310341B qt___R__=|None| ;; qd___R__=1|None| ;; rv=None|rv-0|‹ ;; rv=None|rv-2|Автономна Республіка Крим ;; rv=None|rv-3|Вінницька область ;; court=283|None|Апеляційний суд Вінницької області ;; court=251|None|Барський районний суд Вінницької області ;; court=252|None|Бершадський районний суд Вінницької обла ;; court=811|None|Вінницький апеляційний адміністративний  ;; court=1045|None|Вінницький апеляційний суд ;; court=861|None|Вінницький міський суд Вінницької област ;; court=282|None|Вінницький окружний адміністративний суд ;; court=253|None|Вінницький районний суд Вінницької облас ;; court=254|None|Гайсинський районний суд Вінницької обла ;; court=765|None|Господарський суд Вінницької області ;; court=255|None|Жмеринський міськрайонний суд Вінницької ;; court=256|None|Замостянський районний суд м. Вінниці ;; court=257|None|Іллінецький районний суд Вінницької обла ;; court=258|None|Калинівський районний суд Вінницької обл ;; court=259|None|Козятинський міськрайонний суд Вінницько ;; court=260|None|Крижопільський районний суд Вінницької о ;; court=261|None|Ладижинський міський суд Вінницької обла ;; court=262|None|Ленінський районний суд м. Вінниці ;; court=263|None|Липовецький районний суд Вінницької обла ;; court=264|None|Літинський районний суд Вінницької облас ;; court=267|None|Немирівський районний суд Вінницької обл ;; court=268|None|Оратівський районний суд Вінницької обла ;; court=269|None|Піщанський районний суд Вінницької облас ;; court=270|None|Погребищенський районний суд Вінницької  ;; court=271|None|Староміський районний суд м. Вінниці ;; court=272|None|Теплицький районний суд Вінницької облас ;; court=273|None|Тиврівський районний суд Вінницької обла ;; court=274|None|Томашпільський районний суд Вінницької о ;; court=275|None|Тростянецький районний суд Вінницької об ;; court=276|None|Тульчинський районний суд Вінницької обл ;; court=277|None|Хмільницький міськрайонний суд Вінницько ;; court=278|None|Чернівецький районний суд Вінницької обл ;; court=279|None|Чечельницький районний суд Вінницької об ;; court=280|None|Шаргородський районний суд Вінницької об ;; court=281|None|Ямпільський районний суд Вінницької обла ;; rv=None|rv-4|Волинська область ;; rv=None|rv-5|Дніпропетровська область ;; rv=None|rv-6|Донецька область ;; rv=None|rv-7|Житомирська облас",
+   "sec": 1.3,
+   "ts": 1797424997
   },
   {
-   "source": "probe-prozorro-sale",
+   "source": "probe-tender-keys",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 284008B vin=0 mit=0 [10]{_id:'6af3231d2340218ef82cd5a5',_score:None,documents:[9]{..},rectificationPeriod:{endDate:'2026-11-12T16:00:00.000000Z',startDate:'2026-11-10T13:58:53.813000Z'},accessDetails:{uk_UA:'П.І.Б: Верещака Іван Іванович},saleType:'landSale',_protect_level:'high',bankAccounts:[1]{..},questions:[0],_meta:{systemDateModified:'2026-12-16T04:25:13.983000Z'},description:{uk_UA:'Продаж земельної ділянки площ},guarantee:{amount:289962.0,currency:'UAH'},questionPeriod:{endDate:'2026-12-17T16:00:00.000000Z',startDate:'2026-11-10T13:58:53.813000Z'},title:{uk_UA:'Продаж земельної ділянки площ},contracts:[0],archiveId:'6b2212a976b3990bf4a96908',_protected:False,enquiryPeriod:{endDate:'2026-12-17T16:00:00.000000Z',startDate:'2026-11-10T13:58:53.813000Z'},sellingMethod:'landSell-priorityEnglish',valueAddedTaxCharged:False,auctionPeriod:{startDate:'2026-12-18T09:20:00.000000Z'},transferPriorityPeriod:{endDate:'2026-12-10T21:59:00.000000Z',startDate:'2026-11-12T16:00:00.000000Z'},tenderPeriod:{endDate:'2026-12-17T18:00:00.000000Z',startDate:'2026-11-12T16:00:00.000000Z'},value:{amount:966540.0,valueAddedTaxIncluded:False,currency:'UAH'},x_documentRequirements:{uk_UA:'Вимоги до документів: Відпові},owner:'rica.pl.ua',additionalInformation:[0],minimalStep:{amount:9665.4,currency:'UAH'},registrationFee:{amount:847.7,currency:'UAH'},expertMonetaryValuation:{amount:47653.03,currency:'UAH'}}",
-   "sec": 0.5,
-   "ts": 1797424732
+   "via": "HTTP 200 2366B {dateModified,tenderID,status,procurementMethodType,procuringEntity:{name,identifier:{scheme,id,legalName},address:{streetAddress,locality,region,postalCode,countryName},contactPoint:{name,email,telephone},kind},id}",
+   "sec": 0.6,
+   "ts": 1797424996
   },
   {
-   "source": "probe-reyestr",
+   "source": "probe-sale-keys",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 310341B vin=42 mit=0 forms=[(None, 'dialog'), ('/', 'get'), ('/export/xlsx', 'post')] fields=['case_numb:search', 'cat:checkbox', 'court:checkbox', 'cq:search', 'cs:checkbox', 'ins:checkbox', 'jq:search', 'kq:search', 'law:text', 'q:search', 'qd___R__:checkbox', 'qdn___R__:number', 'qo___R__:hidden', 'qr:hidden', 'qt___R__:input', 'qx___R__:checkbox', 'rank:checkbox', 'reg:text', 'reg_numb:search', 'region:checkbox', 'rv:radio', 'side:checkbox', 'sort:radio', 'vr:checkbox'] title=ЄДРСР · Пошук судових рішень",
-   "sec": 1.0,
-   "ts": 1797424732
-  },
-  {
-   "source": "probe-reyestr-search",
-   "ok": true,
-   "count": 0,
-   "via": "HTTP 200 310341B vin=42 mit=0 forms=[(None, 'dialog'), ('/', 'get'), ('/export/xlsx', 'post')] fields=['case_numb:search', 'cat:checkbox', 'court:checkbox', 'cq:search', 'cs:checkbox', 'ins:checkbox', 'jq:search', 'kq:search', 'law:text', 'q:search', 'qd___R__:checkbox', 'qdn___R__:number', 'qo___R__:hidden', 'qr:hidden', 'qt___R__:input', 'qx___R__:checkbox', 'rank:checkbox', 'reg:text', 'reg_numb:search', 'region:checkbox', 'rv:radio', 'side:checkbox', 'sort:radio', 'vr:checkbox'] title=ЄДРСР · Пошук судових рішень",
-   "sec": 1.2,
-   "ts": 1797424733
+   "via": "HTTP 200 284008B {_id,_score,documents:[{datePublished,documentType,_ds_scope,format,dateModified,id,title:{uk_UA},url,hash,documentOf,_ds_id}],rectificationPeriod:{endDate,startDate},accessDetails:{uk_UA},saleType,_protect_level,bankAccounts:[{accountType,accounts:[{accountIdentifications,accountHolder,description,bankName,currency,id,paymentPurpose}]}],questions:[],_meta:{systemDateModified},description:{uk_UA},guarantee:{amount,currency},questionPeriod:{endDate,startDate},title:{uk_UA},contracts:[],archiveId,_protected,enquiryPeriod:{endDate,startDate},sellingMethod,valueAddedTaxCharged,auctionPeriod:{startDate},transferPriorityPeriod:{endDate,startDate},tenderPeriod:{endDate,startDate},value:{amount,valueAddedTaxIncluded,currency},x_documentRequirements:{uk_UA},owner,additionalInformation:[],minimalStep:{amount,currency},registrationFee:{amount,currency},expertMonetaryValuation:{amount,currency},dateModified,lotId,datePublished,cancellations:[],auctionId,x_platformLegalDetails,disqualifiedBids:[],metaInfo:{directions:[],categories:[],auctionTypes:[]},sellingEntity:{identifier:{legalName:{en_US,uk_UA},scheme,id},address:{streetAddress:{en_US,uk_UA},postalCode,locality:{en_US,uk_UA},countryName:{en_US,uk_UA},region:{en_US,uk_UA}},contactPoint:{name:{en_US,uk_UA},telephone,email},name:{en_US,uk_UA}},currentTenants:[{identifier:{legalName,scheme,id},address:{streetAddress,postalCode,locality,countryName,region},currentContractTime:{dateTill,dateFrom},name:{en_US,uk_UA},id,priority}],minNumberOfQualifiedBids,awards:[],tenderAttempts,conditions:{uk_UA},normativeMonetaryValuation:{amount,currency},items:[{additionalClassifications:[{scheme,description,id}],itemProps:{ownershipType,itemPropsType,hasEmphyteusisLease,cadastralNumber,hasJointOwnership,landArea,hasUtilitiesAvailability,hasEncumbrances},unit:{code,name},quantity,address:{streetAddress,postalCode,locality,countryName,region,addressID},description:{uk_UA},location:{elevation,latitude,longitude},id,classification:{scheme,description,id}}],numberOfCurrentTenants,status}",
+   "sec": 0.8,
+   "ts": 1797424997
   }
  ],
  "items": [
