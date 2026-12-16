@@ -212,16 +212,27 @@ def fetch_prozorro_sale(src):
             if n > src.get("max_pages", 500) or time.time() - t_start > src.get("budget_sec", 280):
                 complete = False
                 break
-            res = list(pool.map(page, range(n, n + 6)))
+            batch = list(range(n, n + 6))
+            res = list(pool.map(page, batch))
             n += 6
-            for r in res:
-                if r is None:
-                    complete = False
-                elif r:
+            last_data = max([i for i, r in enumerate(res) if r], default=-1)
+            for i, r in enumerate(res):
+                if r:
                     rows.extend(r)
                     pages += 1
-                else:
-                    done = True
+                elif r is None and i < last_data:
+                    for _ in range(2):                  # помилка посеред даних — повторюємо
+                        time.sleep(3)
+                        r = page(batch[i])
+                        if r is not None:
+                            break
+                    if r:
+                        rows.extend(r)
+                        pages += 1
+                    elif r is None:
+                        complete = False
+            if last_data < len(res) - 1:                # після останньої сторінки з даними — кінець (API на «зайві» сторінки може віддавати помилку)
+                done = True
     kyiv = ZoneInfo("Europe/Kyiv")
 
     def loc(d):
