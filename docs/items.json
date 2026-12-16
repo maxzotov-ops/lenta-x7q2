@@ -10,659 +10,659 @@
    "count": 10,
    "via": "rss",
    "sec": 0.7,
-   "ts": 1797368195
+   "ts": 1797411554
   },
   {
    "source": "vin.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 9.9,
-   "ts": 1797368204
+   "sec": 10.3,
+   "ts": 1797411563
   },
   {
    "source": "vinrda.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 5.7,
-   "ts": 1797368200
+   "sec": 6.6,
+   "ts": 1797411560
   },
   {
    "source": "vmr.gov.ua",
    "ok": false,
    "error": "HTTPSConnectionPool(host='vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='vmr.gov.ua'",
-   "sec": 25.3,
-   "ts": 1797368219
+   "sec": 25.4,
+   "ts": 1797411578
   },
   {
    "source": "vn.npu.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vn.npu.gov.ua/",
    "sec": 0.1,
-   "ts": 1797368194
+   "ts": 1797411553
   },
   {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 12.8,
-   "ts": 1797368207
+   "sec": 11.4,
+   "ts": 1797411564
   },
   {
    "source": "vin.gp.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://vin.gp.gov.ua/ua/",
    "sec": 0.1,
-   "ts": 1797368194
+   "ts": 1797411553
   },
   {
    "source": "cerkva.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.4,
-   "ts": 1797368196
+   "sec": 1.8,
+   "ts": 1797411555
   },
   {
    "source": "tulchin-rda.gov.ua",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "via": "html-auto",
-   "sec": 3.7,
-   "ts": 1797368198
+   "sec": 5.0,
+   "ts": 1797411558
   },
   {
    "source": "hram.ros.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 0.7,
-   "ts": 1797368195
+   "sec": 1.1,
+   "ts": 1797411554
   },
   {
    "source": "ivaniv-gromada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1797368199
+   "sec": 5.1,
+   "ts": 1797411559
   },
   {
    "source": "vn.ukrstat.gov.ua",
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.4,
-   "ts": 1797368197
+   "sec": 3.1,
+   "ts": 1797411557
   },
   {
    "source": "vntu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.4,
-   "ts": 1797368197
+   "sec": 1.8,
+   "ts": 1797411557
   },
   {
    "source": "niva-v.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.6,
-   "ts": 1797368206
+   "sec": 18.1,
+   "ts": 1797411575
   },
   {
    "source": "vinwood.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 5.7,
-   "ts": 1797368203
+   "sec": 4.7,
+   "ts": 1797411562
   },
   {
    "source": "vintest.org.ua",
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 4.9,
-   "ts": 1797368203
+   "sec": 5.3,
+   "ts": 1797411563
   },
   {
    "source": "news.donnu.edu.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 2.2,
-   "ts": 1797368201
+   "sec": 2.1,
+   "ts": 1797411561
   },
   {
    "source": "vtei.com.ua",
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 4.3,
-   "ts": 1797368204
+   "sec": 4.4,
+   "ts": 1797411564
   },
   {
    "source": "vki.vin.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 3.8,
-   "ts": 1797368205
+   "sec": 5.3,
+   "ts": 1797411566
   },
   {
    "source": "bplbrailov.com.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 2.9,
-   "ts": 1797368206
+   "sec": 2.4,
+   "ts": 1797411564
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://site.vintravel.vn.ua/feed/",
-   "sec": 7.9,
-   "ts": 1797368211
+   "sec": 7.0,
+   "ts": 1797411570
   },
   {
    "source": "chessvin.org.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 1.2,
-   "ts": 1797368205
+   "sec": 0.7,
+   "ts": 1797411564
   },
   {
    "source": "vsei.vn.ua",
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.4,
-   "ts": 1797368207
+   "sec": 2.9,
+   "ts": 1797411567
   },
   {
    "source": "agronomichna-gromada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 4.1,
-   "ts": 1797368209
+   "sec": 5.0,
+   "ts": 1797411569
   },
   {
    "source": "babchynecka-gromada.gov.ua",
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 3.4,
-   "ts": 1797368209
+   "sec": 3.0,
+   "ts": 1797411567
   },
   {
    "source": "bar-city.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 5.1,
-   "ts": 1797368211
+   "sec": 5.0,
+   "ts": 1797411569
   },
   {
    "source": "radabershad.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 3.7,
-   "ts": 1797368210
+   "sec": 4.7,
+   "ts": 1797411571
   },
   {
    "source": "bratslav-rada.gov.ua",
    "ok": true,
-   "count": 20,
-   "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 4.8,
-   "ts": 1797368211
+   "count": 3,
+   "via": "html-auto",
+   "sec": 35.4,
+   "ts": 1797411602
   },
   {
    "source": "vapnyarska-gromada.gov.ua",
    "ok": true,
    "count": 12,
    "via": "html-auto",
-   "sec": 4.1,
-   "ts": 1797368211
+   "sec": 4.7,
+   "ts": 1797411572
   },
   {
    "source": "vendichanska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 11.3,
-   "ts": 1797368220
+   "sec": 5.6,
+   "ts": 1797411575
   },
   {
    "source": "votg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 1.9,
-   "ts": 1797368211
+   "sec": 3.3,
+   "ts": 1797411573
   },
   {
    "source": "haisyn-municipality.gov.ua",
    "ok": true,
-   "count": 20,
-   "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 2.8,
-   "ts": 1797368212
+   "count": 3,
+   "via": "html-auto",
+   "sec": 34.8,
+   "ts": 1797411605
   },
   {
    "source": "gluhovecka-gromada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 22.0,
-   "ts": 1797368233
+   "sec": 12.5,
+   "ts": 1797411583
   },
   {
    "source": "gnivan-miskrada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 20.6,
-   "ts": 1797368232
+   "sec": 10.8,
+   "ts": 1797411583
   },
   {
    "source": "gosilrada.gov.ua",
    "ok": true,
    "count": 24,
    "via": "html-auto",
-   "sec": 22.4,
-   "ts": 1797368234
+   "sec": 17.5,
+   "ts": 1797411590
   },
   {
    "source": "dashiv-rada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 21.9,
-   "ts": 1797368233
+   "sec": 17.6,
+   "ts": 1797411592
   },
   {
    "source": "dzhulynska-gromada.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 24.4,
-   "ts": 1797368236
+   "sec": 19.8,
+   "ts": 1797411595
   },
   {
    "source": "dzhurynska-gromada.gov.ua",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "via": "html-auto",
-   "sec": 24.6,
-   "ts": 1797368237
+   "sec": 16.9,
+   "ts": 1797411595
   },
   {
    "source": "viitivtsi-gromada.gov.ua",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "via": "html-auto",
-   "sec": 25.8,
-   "ts": 1797368245
+   "sec": 17.7,
+   "ts": 1797411601
   },
   {
    "source": "zhmerinka-adm.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 5.8,
-   "ts": 1797368226
+   "sec": 4.9,
+   "ts": 1797411588
   },
   {
    "source": "illintsi-mrada.gov.ua",
    "ok": true,
-   "count": 20,
-   "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
-   "sec": 1.4,
-   "ts": 1797368227
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.4,
+   "ts": 1797411625
   },
   {
    "source": "kalynivska-objednana-gromada.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 43.4,
-   "ts": 1797368271
+   "sec": 30.2,
+   "ts": 1797411620
   },
   {
    "source": "komr.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 3.9,
-   "ts": 1797368235
+   "sec": 3.7,
+   "ts": 1797411596
   },
   {
    "source": "kopaygorod-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 24.3,
-   "ts": 1797368257
+   "sec": 18.3,
+   "ts": 1797411613
   },
   {
    "source": "krasnopilka-gromada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 24.3,
-   "ts": 1797368257
+   "sec": 17.9,
+   "ts": 1797411613
   },
   {
    "source": "krzgromada.gov.ua",
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 25.5,
-   "ts": 1797368259
+   "sec": 18.4,
+   "ts": 1797411614
   },
   {
    "source": "kunkivska-gromada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 24.5,
-   "ts": 1797368260
+   "sec": 18.7,
+   "ts": 1797411619
   },
   {
    "source": "ladrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 16.2,
-   "ts": 1797368252
+   "sec": 21.5,
+   "ts": 1797411624
   },
   {
    "source": "lyp.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 24.5,
-   "ts": 1797368261
+   "sec": 17.3,
+   "ts": 1797411622
   },
   {
    "source": "lityn-selrada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 25.6,
-   "ts": 1797368271
+   "sec": 22.2,
+   "ts": 1797411635
   },
   {
    "source": "lmotg.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 4.5,
-   "ts": 1797368257
+   "sec": 4.4,
+   "ts": 1797411618
   },
   {
    "source": "mahnivska-gromada.gov.ua",
    "ok": true,
    "count": 14,
    "via": "html-auto",
-   "sec": 28.2,
-   "ts": 1797368285
+   "sec": 24.2,
+   "ts": 1797411639
   },
   {
    "source": "mpmr.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 28.0,
-   "ts": 1797368285
+   "sec": 26.1,
+   "ts": 1797411644
   },
   {
    "source": "murafska-gromada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 28.2,
-   "ts": 1797368286
+   "sec": 26.0,
+   "ts": 1797411645
   },
   {
    "source": "murkur-gromada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 28.2,
-   "ts": 1797368287
+   "sec": 26.7,
+   "ts": 1797411647
   },
   {
    "source": "nemyriv-mrada.gov.ua",
    "ok": true,
    "count": 19,
    "via": "html-auto",
-   "sec": 27.6,
-   "ts": 1797368287
+   "sec": 26.5,
+   "ts": 1797411649
   },
   {
    "source": "obodivska-gromada.gov.ua",
    "ok": true,
    "count": 16,
    "via": "html-auto",
-   "sec": 27.7,
-   "ts": 1797368289
+   "sec": 27.3,
+   "ts": 1797411651
   },
   {
    "source": "olgopilska-gromada.gov.ua",
    "ok": true,
    "count": 11,
    "via": "html-auto",
-   "sec": 25.4,
-   "ts": 1797368296
+   "sec": 27.1,
+   "ts": 1797411652
   },
   {
    "source": "orativska-gromada.gov.ua",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "via": "html-auto",
-   "sec": 29.0,
-   "ts": 1797368300
+   "sec": 26.6,
+   "ts": 1797411662
   },
   {
    "source": "ps.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 33.2,
-   "ts": 1797368318
+   "sec": 42.6,
+   "ts": 1797411681
   },
   {
    "source": "pog-mrada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 1.6,
-   "ts": 1797368287
+   "sec": 2.2,
+   "ts": 1797411646
   },
   {
    "source": "raygorod-otg.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 25.4,
-   "ts": 1797368311
+   "sec": 26.6,
+   "ts": 1797411672
   },
   {
    "source": "samhorodotska.ukr.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.6,
-   "ts": 1797368291
+   "sec": 4.0,
+   "ts": 1797411650
   },
   {
    "source": "svrn.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 25.7,
-   "ts": 1797368313
+   "sec": 26.3,
+   "ts": 1797411673
   },
   {
    "source": "sobolivska-gromada.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 33.9,
-   "ts": 1797368321
+   "sec": 34.3,
+   "ts": 1797411683
   },
   {
    "source": "strada.vn.ua",
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 5.0,
-   "ts": 1797368294
+   "sec": 6.1,
+   "ts": 1797411656
   },
   {
    "source": "stryzhavska-rada.gov.ua",
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 29.0,
-   "ts": 1797368320
+   "sec": 26.5,
+   "ts": 1797411678
   },
   {
    "source": "studenyanska-gromada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 27.9,
-   "ts": 1797368322
+   "sec": 27.5,
+   "ts": 1797411679
   },
   {
    "source": "sutysky-rada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 28.1,
-   "ts": 1797368324
+   "sec": 28.5,
+   "ts": 1797411685
   },
   {
    "source": "teplyk-vin.gov.ua",
    "ok": true,
    "count": 13,
    "via": "html-auto",
-   "sec": 27.6,
-   "ts": 1797368328
+   "sec": 31.4,
+   "ts": 1797411693
   },
   {
    "source": "tyvriv-miskrada.gov.ua",
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 27.5,
-   "ts": 1797368338
+   "sec": 33.7,
+   "ts": 1797411706
   },
   {
    "source": "tomashpilska-gromada.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 36.5,
-   "ts": 1797368349
+   "sec": 35.3,
+   "ts": 1797411709
   },
   {
    "source": "trostyanec-gromada.gov.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 36.2,
-   "ts": 1797368354
+   "sec": 47.2,
+   "ts": 1797411725
   },
   {
    "source": "tulchynska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 35.7,
-   "ts": 1797368356
+   "sec": 44.2,
+   "ts": 1797411724
   },
   {
    "source": "turbivska.gromada.org.ua",
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 35.0,
-   "ts": 1797368356
+   "sec": 40.0,
+   "ts": 1797411721
   },
   {
    "source": "ulaniv-rada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 27.8,
-   "ts": 1797368350
+   "sec": 31.0,
+   "ts": 1797411714
   },
   {
    "source": "rada.ekhmilnyk.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://rada.ekhmilnyk.gov.ua/uk/articles/category/novini",
-   "sec": 0.5,
-   "ts": 1797368324
+   "sec": 1.9,
+   "ts": 1797411687
   },
   {
    "source": "chernivecka-gromada.gov.ua",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "via": "html-auto",
-   "sec": 27.5,
-   "ts": 1797368352
+   "sec": 27.3,
+   "ts": 1797411714
   },
   {
    "source": "chechelnytska-gromada.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 27.5,
-   "ts": 1797368355
+   "sec": 26.3,
+   "ts": 1797411720
   },
   {
    "source": "shargorod-miskrada.gov.ua",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "via": "html-auto",
-   "sec": 25.2,
-   "ts": 1797368364
+   "sec": 24.3,
+   "ts": 1797411730
   },
   {
    "source": "shpykivska-gromada.gov.ua",
    "ok": true,
    "count": 20,
    "via": "html-auto",
-   "sec": 20.5,
-   "ts": 1797368370
+   "sec": 23.9,
+   "ts": 1797411733
   },
   {
    "source": "yakushynecka-gromada.gov.ua",
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 3.5,
-   "ts": 1797368353
+   "sec": 4.3,
+   "ts": 1797411718
   },
   {
    "source": "yampil-miskrada.gov.ua",
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 20.5,
-   "ts": 1797368372
+   "sec": 22.6,
+   "ts": 1797411737
   },
   {
    "source": "yaryshivska.gromada.org.ua",
@@ -670,31 +670,31 @@
    "count": 0,
    "via": "html-auto",
    "sec": 23.6,
-   "ts": 1797368377
+   "ts": 1797411742
   },
   {
    "source": "gaysin-rda.gov.ua",
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 19.6,
-   "ts": 1797368374
+   "sec": 19.1,
+   "ts": 1797411739
   },
   {
    "source": "rda-hm.gov.ua",
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 19.4,
-   "ts": 1797368374
+   "sec": 17.9,
+   "ts": 1797411739
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
-   "count": 6,
+   "count": 9,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797368356
+   "sec": 0.9,
+   "ts": 1797411724
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
@@ -702,10 +702,21 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1797368357
+   "ts": 1797411725
   }
  ],
  "items": [
+  {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2027-01-25T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
   {
    "id": "00a8ad0172cb4000",
    "source": "radabershad.gov.ua",
@@ -716,6 +727,28 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "bc9e9be39e158097",
+   "source": "haisyn-municipality.gov.ua",
+   "title": "Про бюджет Гайсинської міської територіальної громади на 2027...",
+   "link": "https://haisyn-municipality.gov.ua/news/400841-pro-biudzet-gaisinskoyi-miskoyi-teritorialnoyi-gromadi-na-2027-rik",
+   "published": "2026-12-24T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "19104a0ed7eb235a",
+   "source": "kunkivska-gromada.gov.ua",
+   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
+   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
+   "published": "2026-12-21T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "ac2ce0b68a23e7e2",
@@ -749,6 +782,411 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "6968d85179a0b00f",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Вібулось чергове засідання районної комісії",
+   "link": "https://tulchin-rda.gov.ua/news/1797406360/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "4f6834bed16b7ccd",
+   "source": "bratslav-rada.gov.ua",
+   "title": "Мережа молодіжних культурних амбасадорів: можливість для украї...",
+   "link": "https://bratslav-rada.gov.ua/news/401670-mereza-molodiznix-kulturnix-ambasadoriv-mozlivist-dlia-ukrayinskoyi-molodi",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "eac9f3979b2b57d7",
+   "source": "vendichanska-gromada.gov.ua",
+   "title": "Слідкуйте за справністю електромережі",
+   "link": "https://vendichanska-gromada.gov.ua/news/1797404065/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "814a63a2e18fc90d",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "Пожежна та техногенна безпека під час різдвяних і новорічних свят: рекомендації ДСНС",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1797405293/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "1ca57e254f8fa88e",
+   "source": "kopaygorod-gromada.gov.ua",
+   "title": "ВІЧНА ПАМ'ЯТЬ І СЛАВА ГЕРОЮ!",
+   "link": "https://kopaygorod-gromada.gov.ua/news/1797402580/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "dab323a28989e849",
+   "source": "kopaygorod-gromada.gov.ua",
+   "title": "ВІЧНА ПАМ'ЯТЬ І СЛАВА ГЕРОЮ!",
+   "link": "https://kopaygorod-gromada.gov.ua/news/1797402536/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "dc389b71796de4c6",
+   "source": "ladrada.gov.ua",
+   "title": "Зміст питань, що виносяться на засідання виконавчого комітету у грудні",
+   "link": "https://ladrada.gov.ua/normatyvni-akty/proekty-rishen-vykonkomu/zmist-pytan-shcho-vynosiatsia-na-zasidannia-vykonavchoho-komitetu-u-hrudni.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "75d25998aff34fa2",
+   "source": "mpmr.gov.ua",
+   "title": "Безпека в осінньо-зимовий період: правила користування опалювальними приладами та генераторами",
+   "link": "https://mpmr.gov.ua/news/1797411090/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "550700933c7fec80",
+   "source": "mpmr.gov.ua",
+   "title": "НСЗУ: на Вінниччині майже 4,5 тисячі скористалися безоплатною стоматологічною допомогою для військовослужбовців та ветеранів війни",
+   "link": "https://mpmr.gov.ua/news/1797409870/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "60fa3721c9ee1e92",
+   "source": "mpmr.gov.ua",
+   "title": "«Незламна»: банківська картка з додатковою підтримкою для військовослужбовців, ВПО та ветеранів",
+   "link": "https://mpmr.gov.ua/news/1797407972/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "826596203d96cb60",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Як зберегти тепло в домі в холодну пору",
+   "link": "https://ulaniv-rada.gov.ua/news/1797410836/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "b76dcba49c8f2994",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Родина дочекалась! Герой відома!",
+   "link": "https://tulchin-rda.gov.ua/news/1797410657/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "c0faee97c2bebe8f",
+   "source": "tulchin-rda.gov.ua",
+   "title": "9:00 – Загальнонаціональна хвилина мовчання",
+   "link": "https://tulchin-rda.gov.ua/news/1795683614/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "c97d446fb26b729f",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Завтра очікуємо на другий етап обміну – звернення Президента",
+   "link": "https://tulchin-rda.gov.ua/news/1797402892/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "fe09201a10e78932",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Щаслива мить повернення додому",
+   "link": "https://tulchin-rda.gov.ua/news/1797402759/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "dfadfc36b9a69fc8",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Ще 500 українських Захисників повертаються додому з російського полону!",
+   "link": "https://tulchin-rda.gov.ua/news/1797402968/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "2000aa54987b1359",
+   "source": "viitivtsi-gromada.gov.ua",
+   "title": "Підтримка жінок, чиї близькі служать",
+   "link": "https://viitivtsi-gromada.gov.ua/news/1797323446/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "1c39230e9dd06ee7",
+   "source": "krzgromada.gov.ua",
+   "title": "Відбулося засідання Комісії з розгляду питань встановлення пам’ятних знаків, меморіальних та інформаційних дощок",
+   "link": "https://krzgromada.gov.ua/news/1797402736/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "d431dcedf1e931d5",
+   "source": "krzgromada.gov.ua",
+   "title": "ОГОЛОШЕННЯ Про необхідність своєчасної сплати земельного податку",
+   "link": "https://krzgromada.gov.ua/news/1797402612/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "4454c0cfcdd6743d",
+   "source": "krzgromada.gov.ua",
+   "title": "До уваги власників будинків та квартир, що розташовані на території Крижопільської територіальної громади!",
+   "link": "https://krzgromada.gov.ua/news/1797402538/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "747c37da4a3880c2",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Загальнонаціональна хвилина мовчання",
+   "link": "https://murkur-gromada.gov.ua/news/1796978280/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "f08c120af1f52b94",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Ще 500 українських Захисників повертаються додому з російського полону!",
+   "link": "https://murkur-gromada.gov.ua/news/1797403839/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "f99a8ea82ffd30f7",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Із глибоким сумом повідомляємо про загибель Захисника України, уродженця села Михайлівці Гайдука Олександра Володимировича",
+   "link": "https://murkur-gromada.gov.ua/news/1797404792/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "70be1d7a469e93ba",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Стартував XVII Всеукраїнський конкурс творчих робіт «Я – журналіст!»",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797403463/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "0e980b755b105242",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Увага! Погіршення погодніх умов",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797409368/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "74e50cf0bc16f6cb",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Шановні жителі Шаргородської громади!",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797407019/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "5452c432a98d5e67",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Вдалося узгодити припинення вогню на три періоди: Різдво, Новий рік та Різдво за старим стилем – звернення Президента",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797406720/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "00d940625ed4100f",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Всеукраїнський конкурс творчих робіт «Я — журналіст!»: запрошують до участі",
+   "link": "https://gaysin-rda.gov.ua/news/1797404984/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "2cdee0588f2b03ea",
+   "source": "Вінницька обласна рада",
+   "title": "Безпечні стійкі громади: Чернівецька громада передала військовим спецобладнання",
+   "link": "https://vinrada.gov.ua/bezpechni-stijki-gromadi-chernivecka-gromada-peredala-vijskovim-specobladnannya.htm",
+   "published": "2026-12-16T08:31:27+00:00",
+   "summary": "Чернівецька селищна рада закупила технічне оснащення для потреб Збройних Сил України. Громада взяла участь в конкурсі Вінницької обласної Ради «Безпечні стійкі громади» за напрямом «Безпека та оборона».",
+   "mentions": [
+    "вінницької",
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "794c60018d8aa6e5",
+   "source": "Вінницька обласна рада",
+   "title": "На надання матеріальної допомоги громадянам з обласного бюджету додатково спрямують 1 млн грн",
+   "link": "https://vinrada.gov.ua/na-nadannya-materialnoi-dopomogi-gromadyanam-z-oblasnogo-bjudzhetu-dodatkovo-spryamujut-1-mln-grn.htm",
+   "published": "2026-12-16T08:13:20+00:00",
+   "summary": "Галина Якубович провела засідання постійної комісії з питань економіки, фінансів та бюджету. Участь у роботі взяли заступниця керуючого справами обласної Ради Тетяна Яременко та працівники профільного управління виконавчого апарату обласної Ради.",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-15T19:31:29.484594+00:00"
+  },
+  {
+   "id": "3de136309f1d1043",
+   "source": "t.me/vinnpol",
+   "title": "🧊 Ожеледиця на дорогах: небезпека для пішоходів і водіїв 🚘 Зимова погода створює додаткові ризики для всіх учасників…",
+   "link": "https://t.me/vinnpol/37573",
+   "published": "2026-12-16T08:03:09+00:00",
+   "summary": "🧊 Ожеледиця на дорогах: небезпека для пішоходів і водіїв 🚘 Зимова погода створює додаткові ризики для всіх учасників дорожнього руху. Навіть тонкий шар льоду на асфальті може стати причиною падіння, заносу автомобіля чи дорожньо-транспортної пригоди. 👮‍♀️ Поліцейські Вінниччини закликають бути особливо уважними та дотримуватися правил безпеки. 🚶‍♀️ Пішоходам рекомендуємо: ▫️ Обирайте взуття з неслизькою підошвою. ▫️ Пересувайтеся повільно, невеликими кроками, злегка зігнувши ноги в колінах. ▫️ Н",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "2a7c816489543095",
+   "source": "vin.gov.ua",
+   "title": "Завтра очікуємо на другий етап обміну – звернення Президента",
+   "link": "https://www.vin.gov.ua/news/ostanni-novyny/81193-zavtra-ochikuiemo-na-druhyi-etap-obminu-zvernennia-prezydenta",
+   "published": "2026-12-16T07:00:00+00:00",
+   "summary": "Шановні українці, українки!",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "17591702211c3582",
+   "source": "t.me/vinnpol",
+   "title": "🕯️ Щоранку о 9:00 – загальнонаціональна хвилина мовчання за всіма, хто загинув через російське вторгнення. Пам’ятаємо...",
+   "link": "https://t.me/vinnpol/37572",
+   "published": "2026-12-16T06:59:01+00:00",
+   "summary": "🕯️ Щоранку о 9:00 – загальнонаціональна хвилина мовчання за всіма, хто загинув через російське вторгнення. Пам’ятаємо...",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "34208b2d9883f76e",
+   "source": "vtei.com.ua",
+   "title": "Студенти та викладачі кафедри туризму та готельно-ресторанної справи переглянули фільм «Скрудж і духи Різдва»",
+   "link": "http://www.vtei.com.ua/index.php/7216-studenti-ta-vikladachi-kafedri-turizmu-ta-gotel-no-restorannoji-spravi-pereglyanuli-fil-m-skrudzh-i-dukhi-rizdva",
+   "published": "2026-12-16T06:47:26+00:00",
+   "summary": "15 грудня 2026 року здобувачі вищої освіти за спеціальностями G13 Харчові технології, J2 Готельно-ресторанна справа та кейтеринг, J3 Туризм та рекреація разом із науково-педагогічними працівниками кафедри туризму та готельно-ресторанної справи завітали до кінотеатру «Родина» та переглянули художній фільм «Скрудж і духи Різдва». Детальніше...",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "0dbaaf76f4af15af",
+   "source": "vin.gov.ua",
+   "title": "2027 рік проголошений Роком економічної безбар’єрності – Олена Зеленська за результатами засідання Національної ради безбар’єрності",
+   "link": "https://www.vin.gov.ua/news/ostanni-novyny/81195-2027-rik-proholoshenyi-rokom-ekonomichnoi-bezbariernosti-olena-zelenska-za-rezultatamy-zasidannia-natsionalnoi-rady-bezbariernosti",
+   "published": "2026-12-16T06:45:00+00:00",
+   "summary": "Перша леді України Олена Зеленська взяла участь у засіданні Національної ради безбар’єрності, яке відбулося в Києві під головуванням Прем’єр-міністра України Сергія Корецького. На заході підсумували результати реалізації Національної стратегії зі створення безбар’єрного простору та зміни в суспільному сприйнятті безбар’єрності за 2025–2026 роки.",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "f980dd081e1c0466",
+   "source": "t.me/vinnpol",
+   "title": "Сьогодні вранці поліцейські Дніпропетровщини ліквідували чоловіка, якого розшукували за вбивство двох поліцейських…",
+   "link": "https://t.me/vinnpol/37571",
+   "published": "2026-12-16T06:38:52+00:00",
+   "summary": "Сьогодні вранці поліцейські Дніпропетровщини ліквідували чоловіка, якого розшукували за вбивство двох поліцейських та військовослужбовця Спеціальна операція тривала дві доби. До її проведення були залучені поліцейські не лише Дніпропетровської області, а й сусідніх регіонів - слідчі, криміналісти, аналітики, спецпідрозділ КОРД та батальйон поліції особливого призначення. Також працювали військовослужбовці Національної гвардії України. Загалом участь у розшуку взяли понад 200 працівників. Вони ві",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "c0cb11a29a28763f",
@@ -4292,6 +4730,19 @@
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
   },
   {
+   "id": "69e3734a159fffb5",
+   "source": "cerkva.vn.ua",
+   "title": "Митрополит Михаїл звершив чин заснування храму на честь Всіх святих землі Української м. Немирова",
+   "link": "https://cerkva.vn.ua/index.php/novyny/yeparkhialni-novyny/mytropolyt-mykhail-zvershyv-chyn-zasnuvannia-khramu-na-chest-vsikh-sviatykh-zemli-ukrainskoi-m-nemyrova",
+   "published": "2026-12-15T19:55:01+00:00",
+   "summary": "15 грудня 2026 року Високопреосвященний Михаїл, митрополит Вінницький і Тульчинський, прибув з архіпастирським візитом до м. Немирів, де звершив чин заснування храму на честь Всіх святих землі Української, який будує ВБО «Благодійний фонд Порошенка». На місці будівництва владику та 5-го Президента України Петра Порошенка привітали віршами діти та піднесли їм запашні короваї.",
+   "mentions": [
+    "вінницький"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "719cfc29a49c9ff5",
    "source": "t.me/SCzatoryVinnytsia",
    "title": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
@@ -4336,6 +4787,19 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
+  },
+  {
+   "id": "8e3b1ad915975463",
+   "source": "vin.gov.ua",
+   "title": "15 Захисників з Вінниччини повернулися з російського полону!",
+   "link": "https://www.vin.gov.ua/news/ostanni-novyny/81199-15-zakhysnykiv-z-vinnychchyny-povernulysia-z-rosiiskoho-polonu",
+   "published": "2026-12-15T15:44:22+00:00",
+   "summary": "За словами начальниці ОВА Наталі Заболотної додому повернулись: двоє Олександрів, двоє Юріїв, Микола, Іван, Дмитро, Віталій, двоє Василів, двоє Сергіїв, Артем, В’ячеслав та Віктор.",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "52508d1ffec34a3c",
@@ -4768,6 +5232,50 @@
    "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
+   "id": "691f92fa44bec8fb",
+   "source": "haisyn-municipality.gov.ua",
+   "title": "Увага! Ожеледиця: дотримуйтеся правил безпеки!",
+   "link": "https://haisyn-municipality.gov.ua/news/400951-uvaga-ozeledicia-dotrimuitesia-pravil-bezpeki",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "98feb1d9e3f96a31",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 258-ОС від 15.12.2026 року \"Про втрату чинності розпоряджень сільського голови\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1797410143/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "7b245ed213a8cc5a",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 257-ОС від 15.12.2026 року \"Про внесення змін в розпорядження № 184-ОС від 29.09.2023 \"Про функціонування Пункту незламності в Уланівській сільській територіальній громаді та визначення відповідальної особи\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1797410044/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "1f82bd79e7df3875",
+   "source": "ulaniv-rada.gov.ua",
+   "title": "Розпорядження № 256-ОС від 15.12.2026 року \"Про внесення змін до комісії з списання палива використаного на роботу генератора Пункту незламності Уланівської сільської ради, затвердженої розпорядженням № 111-ОС від 14.06.2024 (зі змінами)\"",
+   "link": "https://ulaniv-rada.gov.ua/news/1797409473/",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "c3fce692af38c896",
    "source": "vin.gov.ua",
    "title": "На Вінниччині цьогоріч понад 200 осіб добровільно поповнили лави Могилів-Подільського прикордонного загону",
@@ -4887,17 +5395,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "691f92fa44bec8fb",
-   "source": "haisyn-municipality.gov.ua",
-   "title": "Увага! Ожеледиця: дотримуйтеся правил безпеки!",
-   "link": "https://haisyn-municipality.gov.ua/news/400951-uvaga-ozeledicia-dotrimuitesia-pravil-bezpeki",
-   "published": "2026-12-15T07:35:00+00:00",
-   "summary": "У зв’язку з погіршенням погодних умов та утворенням ожеледиці закликаємо жителів громади бути особливо уважними й обережними на дорогах та тротуарах. Пішоходам рекомендуємо: обирати взуття з неслизькою підошвою; пересуватися повільно, невеликим ...",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "4a530c781aa4fb7d",
@@ -5141,17 +5638,6 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
-   "id": "f60fe12090b8c529",
-   "source": "bratslav-rada.gov.ua",
-   "title": "Ворог шукає інформацію. Захисти її.",
-   "link": "https://bratslav-rada.gov.ua/news/400811-vorog-sukaje-informaciiu-zaxisti-yiyi",
-   "published": "2026-12-14T14:52:00+00:00",
-   "summary": "Центр протидії дезінформації спільно з Апаратом Ради національної безпеки і оборони України запустив інформаційну кампанію, покликану нагадати про важливість відповідальної поведінки після російських атак. Фото, відео та навіть повідомлення в чатах мож ...",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
-  },
-  {
    "id": "68e1a662860053ca",
    "source": "vin.gov.ua",
    "title": "На Вінниччині відзначили ліквідаторів аварії на Чорнобильській АЕС",
@@ -5163,28 +5649,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-15T19:56:29.133942+00:00"
-  },
-  {
-   "id": "5fc0392d69d05036",
-   "source": "bratslav-rada.gov.ua",
-   "title": "В Україні з’явилася банківська картка для військових, переселенців та ветеранів",
-   "link": "https://bratslav-rada.gov.ua/news/400804-v-ukrayini-ziavilasia-bankivska-kartka-dlia-viiskovix-pereselenciv-ta-veteraniv",
-   "published": "2026-12-14T14:42:00+00:00",
-   "summary": "Ініціатор проєкту — Олександр Явтушенко, голова Ради з питань ВПО Київської області. За перше цільове зарахування Альянс Банк додає 200 грн, доповнюючи державну допомогу власними коштами. Рада з питань внутрішньо переміщених осіб Київської області спіл ...",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
-  },
-  {
-   "id": "1869b5724594c267",
-   "source": "haisyn-municipality.gov.ua",
-   "title": "14 грудня - День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
-   "link": "https://haisyn-municipality.gov.ua/news/400913-14-grudnia-den-vsanuvannia-ucasnikiv-likvidaciyi-naslidkiv-avariyi-na-cornobilskii-aes",
-   "published": "2026-12-14T14:29:00+00:00",
-   "summary": "14 грудня 2026 року, у Гайсинській міській територіальній громаді вшанували ліквідаторів - людей, чия мужність і самопожертва стали на захист мільйонів життів від наслідків Чорнобильської катастрофи. Представники міської влади, ліквідатори аварії на ЧА ...",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "b3939a86816d271e",
@@ -5275,12 +5739,34 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
-   "id": "bc9e9be39e158097",
+   "id": "f60fe12090b8c529",
+   "source": "bratslav-rada.gov.ua",
+   "title": "Ворог шукає інформацію. Захисти її.",
+   "link": "https://bratslav-rada.gov.ua/news/400811-vorog-sukaje-informaciiu-zaxisti-yiyi",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "5fc0392d69d05036",
+   "source": "bratslav-rada.gov.ua",
+   "title": "В Україні з’явилася банківська картка для військових, переселе...",
+   "link": "https://bratslav-rada.gov.ua/news/400804-v-ukrayini-ziavilasia-bankivska-kartka-dlia-viiskovix-pereselenciv-ta-veteraniv",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "1869b5724594c267",
    "source": "haisyn-municipality.gov.ua",
-   "title": "Про бюджет Гайсинської міської територіальної громади на 2027 рік",
-   "link": "https://haisyn-municipality.gov.ua/news/400841-pro-biudzet-gaisinskoyi-miskoyi-teritorialnoyi-gromadi-na-2027-rik",
-   "published": "2026-12-14T12:23:00+00:00",
-   "summary": "Р І Ш Е Н Н Я № __ 24 грудня 2026 року 108 сесія 8 скликання Про бюджет Гайсинської міської територіальної громади на 2027 рік (0255000000) (код бюджету) Керуючись Бюджетним кодек ...",
+   "title": "14 грудня - День вшанування учасників ліквідації наслідків ава...",
+   "link": "https://haisyn-municipality.gov.ua/news/400913-14-grudnia-den-vsanuvannia-ucasnikiv-likvidaciyi-naslidkiv-avariyi-na-cornobilskii-aes",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
@@ -5721,19 +6207,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
-  },
-  {
-   "id": "794c60018d8aa6e5",
-   "source": "Вінницька обласна рада",
-   "title": "На надання матеріальної допомоги громадянам з обласного бюджету додатково спрямують 1 млн грн",
-   "link": "https://vinrada.gov.ua/na-nadannya-materialnoi-dopomogi-gromadyanam-z-oblasnogo-bjudzhetu-dodatkovo-spryamujut-1-mln-grn.htm",
-   "published": "2026-12-14T10:24:44+00:00",
-   "summary": "Галина Якубович провела засідання постійної комісії з питань економіки, фінансів та бюджету. Участь у роботі взяли заступниця керуючого справами обласної Ради Тетяна Яременко та працівники профільного управління виконавчого апарату обласної Ради.",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-15T19:31:29.484594+00:00"
   },
   {
    "id": "dfd8d30d0625fdf5",
@@ -8981,5 +9454,5 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   }
  ],
- "updated": "2026-12-15T20:56:34.659223+00:00"
+ "updated": "2026-12-16T08:59:13.531446+00:00"
 }
