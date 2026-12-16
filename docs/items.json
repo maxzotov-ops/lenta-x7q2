@@ -31,6 +31,10 @@
   {
    "id": "auctions",
    "title": "Аукціони"
+  },
+  {
+   "id": "history",
+   "title": "Історія"
   }
  ],
  "status": [
@@ -1305,33 +1309,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797442074,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797442075,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 84,
-   "via": "prozorro: стрічка 3 стор., від 16.12 15:07Z, у регіоні 107, без деталей 0, повний прохід",
-   "sec": 24.8,
-   "ts": 1797442098,
-   "cursor": 1797442074
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 18,
@@ -1346,6 +1323,42 @@
    "error": "HTTPSConnectionPool(host='setam.net.ua', port=443): Max retries exceeded with url: /auctions/filters/region%3D2%3B/tab/upcoming (Caused by ConnectTimeoutError(<",
    "sec": 40.2,
    "ts": 1797442115,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 1.1,
+   "ts": 1797442297,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 1.0,
+   "ts": 1797442297,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 18,
+   "via": "prozorro: стрічка 1 стор., від 16.12 17:17Z, у регіоні 30, без деталей 0, повний прохід",
+   "sec": 7.4,
+   "ts": 1797442304,
+   "cursor": 1797442296
+  },
+  {
+   "source": "probe-hist",
+   "ok": true,
+   "count": 0,
+   "via": "HTTP 200 513109B [ЛЮТИЙ@61061/1] collapsed\" data-toggle=\"collapse\" data-target=\"#collapseFive3\" aria-expanded=\"false\" aria-controls=\"collapseFive3\"› ЛЮТИЙ‹span class=\"pull-right \"›‹i class=\"fa fa-angle-down fa-2x rotate-icon\"›‹/i›‹/span› ‹/button› ‹/h5› ‹/div› ‹div id=\"collapseFive3\" class=\"light-blue lighten-5 collapse\" aria-labelledby=\"headingFive3\" data-parent=\"#accordion\" style=\"\"› ‹div class=\"card-body\"› ‹p style=\"text-align: justify;\"›75 років від дня народження ‹strong›Миколи Пантелеймоновича Бондаря‹/strong› (02.02.1952, с. Люлинці, нині Вінниц. р-ну), літературознавця, поета, кандидата філологічних наук (1984). Лауреат Державної премії України в галузі науки і техніки (2014) за роботу в складі колективу з підготовки видання &laquo;Історія української культури&raquo; в п&rsquo;яти томах (у дев&rsquo;яти книгах).‹/p› ‹ ## [БЕРЕЗЕНЬ@169385/1] collapsed\" data-toggle=\"collapse\" data-target=\"#collapseFive4\" aria-expanded=\"false\" aria-controls=\"collapseFive4\"› БЕРЕЗЕНЬ‹span class=\"pull-right \"›‹i class=\"fa fa-angle-down fa-2x rotate-icon\"›‹/i›‹/span› ‹/button› ‹/h5› ‹/div› ‹div id=\"collapseFive4\" class=\"light-blue lighten-5 collapse\" aria-labelledby=\"headingFive4\" data-parent=\"#accordion\" style=\"\"› ‹div class=\"card-body\"› ‹p style=\"text-align: justify;\"›‹strong›1 ‹/strong›‹em›&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; День народження ‹strong›Явдохи Зуїхи‹/strong› (справж. ім&rsquo;я &ndash; Явдоха Микитівна Сивак) (01.03.1855, с. Кущинці, нині Гайсинського р-ну &ndash; 19.01.1935, с. Зятківці того ж р-ну), народної співачки, етнографа, носія українського фольклору. З її уст Г. Танцюра записав 1008 народних пісень, близько 400 при",
+   "sec": 1.2,
+   "ts": 1797442297,
    "cursor": null
   }
  ],
@@ -1387,6 +1400,76 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "10cff7ca059b00aa",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Комплект для реабілітаційної допомоги дорослим і дітям в амбулаторних умовах",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023441-a",
+   "published": "2026-12-16T17:31:12.109680+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 25,880 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:24:48.938719+00:00"
+  },
+  {
+   "id": "2917b9c80e7f0f7f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "ДК 021:2015: 09320000-8 Пара, гаряча вода та пов’язана продукція (Теплова енергія)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-08-021257-a",
+   "published": "2026-12-16T17:30:00.461524+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЛІЦЕЙ № 1 ІМ. Т.Г. ШЕВЧЕНКА КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 250,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:31:36.723483+00:00"
+  },
+  {
+   "id": "e139a54cd6209128",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "інформаційні послуги",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023497-a",
+   "published": "2026-12-16T17:29:28.132535+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЧЕРЕМОШНЕНСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ \" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 750 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:31:36.723483+00:00"
+  },
+  {
+   "id": "3b1bbf87d1b8eeb7",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Бензин А-95, дизельне паливо",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023351-a",
+   "published": "2026-12-16T17:28:02.554731+00:00",
+   "summary": "Комунальний заклад \"Серебрійська спеціальна школа\" Вінницької обласної Ради. Очікувана вартість: 4,554 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:24:48.938719+00:00"
+  },
+  {
+   "id": "8c4b395cec93360a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "НАЦІОНАЛЬНИЙ КЛАСИФІКАТОР УКРАЇНИ Єдиний закупівельний словник ДК 021:2015: 79710000-4 Охоронні послуги (Послуги по спеціалізованій постовій охороні)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023486-a",
+   "published": "2026-12-16T17:26:54.654967+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ ІМ. М.І. ПИРОГОВА ВІННИЦЬКОЇ ОБЛАСНОЇ РАДИ\". Очікувана вартість: 3,320,000 UAH. Подача пропозицій до 2027-01-01 10:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницька",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:31:36.723483+00:00"
   },
   {
    "id": "fb15015ad7d66d11",
@@ -1441,18 +1524,6 @@
    "first_seen": "2026-12-16T17:24:48.938719+00:00"
   },
   {
-   "id": "10cff7ca059b00aa",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Комплект для реабілітаційної допомоги дорослим і дітям в амбулаторних умовах",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023441-a",
-   "published": "2026-12-16T17:21:42.994520+00:00",
-   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 25,880 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T17:24:48.938719+00:00"
-  },
-  {
    "id": "7c8bbdaf909220d4",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Послуги шиномонтажу шкільних автобусів.",
@@ -1483,20 +1554,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023354-a",
    "published": "2026-12-16T17:12:12.954232+00:00",
    "summary": "Джуринський ліцей Джуринської сільської ради Вінницької області. Очікувана вартість: 2,790 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T17:24:48.938719+00:00"
-  },
-  {
-   "id": "3b1bbf87d1b8eeb7",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Бензин А-95, дизельне паливо",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023351-a",
-   "published": "2026-12-16T17:11:26.331327+00:00",
-   "summary": "Комунальний заклад \"Серебрійська спеціальна школа\" Вінницької обласної Ради. Очікувана вартість: 4,554 UAH. Статус: active.",
    "group": "procure",
    "mentions": [
     "вінницької"
@@ -18227,30 +18284,6 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "fcd6f56897d5a15d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Абразивні вироби (круги відрізні)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-009772-a",
-   "published": "2026-12-16T10:52:02.880316+00:00",
-   "summary": "Комунальне підприємство \"Калинівська центральна районна лікарня\" Калинівської міської ради. Очікувана вартість: 340 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "a4b954cedc5bf30c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Нагрівач проточний",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-009781-a",
-   "published": "2026-12-16T10:51:47.151291+00:00",
-   "summary": "СЕРБИНІВСЬКА ГІМНАЗІЯ СЕВЕРИНІВСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 784 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "6285025750331b77",
    "source": "dsns.gov.ua (ДСНС) · через Google",
    "title": "Запобігання корупції - Державна служба з надзвичайних ситуацій",
@@ -18273,20 +18306,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "66cba37dc108bbfd",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "ДК 021:2015 Код 41110000-3 Питна вода",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-009636-a",
-   "published": "2026-12-16T10:50:07.849790+00:00",
-   "summary": "ОПОРНИЙ КОМУНАЛЬНИЙ ЗАКЛАД \"ЛІЦЕЙ КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 33,750 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
    "id": "20b233eabd05483b",
@@ -36510,5 +36529,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-16T17:24:48.938719+00:00"
+ "updated": "2026-12-16T17:31:36.723483+00:00"
 }
