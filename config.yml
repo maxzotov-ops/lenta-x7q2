@@ -507,3 +507,10 @@ sources:
   group: history
   min_gap_minutes: 720
   url: https://webportal.nrada.gov.ua/usefullinks/kalendar-pam-yatnyh-dat-na-2027-rik/
+- name: "Історія: святкові й пам'ятні дні 2027 (закон)"
+  type: history
+  file: zakon2027.txt
+  year: 2027
+  group: history
+  min_gap_minutes: 720
+  url: https://zakon.rada.gov.ua/laws/main/days2027/name

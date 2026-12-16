@@ -318,6 +318,19 @@ def fetch_history(src):
     """«Історія»: пам'ятні дати на рік (статичні сторінки). Дата події = published; у вкладці показуємо за днем і місяцем."""
     import calendar
     year = src.get("year", 2027)
+    if src.get("file"):                                # статичний перелік у репозиторії (zakon.rada.gov.ua роботам закритий)
+        out = []
+        for line in (ROOT / src["file"]).read_text(encoding="utf-8").splitlines():
+            p = line.split("|")
+            if len(p) != 4 or not p[0].strip().isdigit():
+                continue
+            m, d = int(p[0]), int(p[1])
+            pub = dt.datetime(year, m, min(d, calendar.monthrange(year, m)[1]), 12, tzinfo=dt.timezone.utc).isoformat()
+            out.append(make_item(src["name"], p[2].strip(), "https://zakon.rada.gov.ua/laws/main/day" + p[3].strip(), pub, ""))
+        src["_via"] = f"history/file: подій {len(out)}"
+        if not out:
+            raise RuntimeError("порожній файл")
+        return out
     r = get(src["url"], timeout=60)
     soup = BeautifulSoup(r.content, "html.parser")
     out, per_month, bad, nonmono, undated, skipped = [], {}, 0, 0, 0, 0
