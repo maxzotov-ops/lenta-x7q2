@@ -1330,8 +1330,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1797442297,
+   "sec": 0.8,
+   "ts": 1797442453,
    "cursor": null
   },
   {
@@ -1339,26 +1339,26 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797442297,
+   "sec": 0.8,
+   "ts": 1797442453,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
    "count": 18,
-   "via": "prozorro: стрічка 1 стор., від 16.12 17:17Z, у регіоні 30, без деталей 0, повний прохід",
-   "sec": 7.4,
-   "ts": 1797442304,
-   "cursor": 1797442296
+   "via": "prozorro: стрічка 1 стор., від 16.12 17:21Z, у регіоні 30, без деталей 0, повний прохід",
+   "sec": 8.2,
+   "ts": 1797442460,
+   "cursor": 1797442452
   },
   {
    "source": "probe-hist",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 513109B [ЛЮТИЙ@61061/1] collapsed\" data-toggle=\"collapse\" data-target=\"#collapseFive3\" aria-expanded=\"false\" aria-controls=\"collapseFive3\"› ЛЮТИЙ‹span class=\"pull-right \"›‹i class=\"fa fa-angle-down fa-2x rotate-icon\"›‹/i›‹/span› ‹/button› ‹/h5› ‹/div› ‹div id=\"collapseFive3\" class=\"light-blue lighten-5 collapse\" aria-labelledby=\"headingFive3\" data-parent=\"#accordion\" style=\"\"› ‹div class=\"card-body\"› ‹p style=\"text-align: justify;\"›75 років від дня народження ‹strong›Миколи Пантелеймоновича Бондаря‹/strong› (02.02.1952, с. Люлинці, нині Вінниц. р-ну), літературознавця, поета, кандидата філологічних наук (1984). Лауреат Державної премії України в галузі науки і техніки (2014) за роботу в складі колективу з підготовки видання &laquo;Історія української культури&raquo; в п&rsquo;яти томах (у дев&rsquo;яти книгах).‹/p› ‹ ## [БЕРЕЗЕНЬ@169385/1] collapsed\" data-toggle=\"collapse\" data-target=\"#collapseFive4\" aria-expanded=\"false\" aria-controls=\"collapseFive4\"› БЕРЕЗЕНЬ‹span class=\"pull-right \"›‹i class=\"fa fa-angle-down fa-2x rotate-icon\"›‹/i›‹/span› ‹/button› ‹/h5› ‹/div› ‹div id=\"collapseFive4\" class=\"light-blue lighten-5 collapse\" aria-labelledby=\"headingFive4\" data-parent=\"#accordion\" style=\"\"› ‹div class=\"card-body\"› ‹p style=\"text-align: justify;\"›‹strong›1 ‹/strong›‹em›&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; День народження ‹strong›Явдохи Зуїхи‹/strong› (справж. ім&rsquo;я &ndash; Явдоха Микитівна Сивак) (01.03.1855, с. Кущинці, нині Гайсинського р-ну &ndash; 19.01.1935, с. Зятківці того ж р-ну), народної співачки, етнографа, носія українського фольклору. З її уст Г. Танцюра записав 1008 народних пісень, близько 400 при",
-   "sec": 1.2,
-   "ts": 1797442297,
+   "via": "HTTP 200 513109B kids=92 cards=14 ids=['topMenuCollapsibleNavbar', 'navbarSupportedContent2', 'navbarSupportedContent3', 'collapseFive1', 'collapseFive2', 'collapseFive3', 'collapseFive4', 'collapseFive5', 'collapseFive6', 'collapseFive7', 'collapseFive8', 'collapseFive9', 'collapseFive10', 'collapseFive11'] ## <p None> ‹p style=\"text-align: justify;\"›75 років від дня народження ‹strong›Миколи Пантелеймоновича Бондаря‹/strong› (02.02.1952, с. Люлинці, нині Вінниц. р-ну), літературознавця, поета, кандидата філологічних наук (1984). Лауреат Державн ## <p None> ‹p style=\"text-align: justify;\"›3 – 90 років від дня народження ‹strong›Василя Івановича Діденка‹/strong› (03.02.1937, Гуляйполе Запоріз. обл. – 13.04. 1990, м. Київ, перепохов. 26.06.1997 у м. Гуляйполе) – українського поета з ко ## <p None> ‹p style=\"text-align: justify;\"›‹strong›4‹/strong› 110 років від дня народження ‹strong›Григорія Лукича Бабухи‹/strong› (04.02.1917, с. Красненьке, нині Вінниц. р-ну – 17.02.1973, м. Київ), фахівця в галузі тепломасообміну в диспе ## <p None> ‹p style=\"text-align: justify;\"›‹strong›5 ‹/strong›90 років від дня народження ‹strong›Никанора Миколайовича Дубицького‹/strong› (05.02.1937, с. Ніверка Кам’янець-Поділ. р-ну Хмельниц. обл. – 4.07.2018, с-ще Муровані Курилівці, ни ## <p None> ‹p style=\"text-align: justify;\"›‹strong›6 ‹/strong›75 років тому народився ‹strong›Михайло Йосипович Бурбело‹/strong› (06.02.1952, с. Жадани Вінниц. р-ну), фахівець у галузі електропостачання, доктор технічних наук (2005), професо ## <ul None> ‹ul style=\"text-align: justify;\"› ‹li›70 років від дня народження ‹strong›Олександра Микитовича Дмитрука‹/strong› (06.02.1957, с. Лука-Мелешківська Вінниц. р-ну), письменника, кіносценариста, краєзнавця, заслуженого журналіста Укр ## <p None> ‹p style=\"text-align: justify;\"›‹strong›7‹/strong› 70 років від дня народження ‹strong›Андрія Вікторовича Сенченка‹/strong› (07.02.1957, с-ще Африканда Мурман. обл., рф – 24.08.2022, м. Вінниця), ромського співака, барда, культуро",
+   "sec": 1.3,
+   "ts": 1797442454,
    "cursor": null
   }
  ],
@@ -1400,6 +1400,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "fb15015ad7d66d11",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Килимова доріжка",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023471-a",
+   "published": "2026-12-16T17:32:09.382171+00:00",
+   "summary": "КИРНАСІВСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ №2(ЯСЛА-САДОК) \"СОНЕЧКО\" ТУЛЬЧИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,922 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T17:24:48.938719+00:00"
   },
   {
    "id": "10cff7ca059b00aa",
@@ -1470,20 +1484,6 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T17:31:36.723483+00:00"
-  },
-  {
-   "id": "fb15015ad7d66d11",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Килимова доріжка",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-023471-a",
-   "published": "2026-12-16T17:25:17.024985+00:00",
-   "summary": "КИРНАСІВСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ №2(ЯСЛА-САДОК) \"СОНЕЧКО\" ТУЛЬЧИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,922 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T17:24:48.938719+00:00"
   },
   {
    "id": "08545776631f3900",
@@ -36529,5 +36529,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-16T17:31:36.723483+00:00"
+ "updated": "2026-12-16T17:34:12.682799+00:00"
 }
