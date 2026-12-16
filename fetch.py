@@ -114,6 +114,51 @@ def fetch_trends(src):
     return out
 
 
+def fetch_prozorro(src):
+    """Нові закупівлі Prozorro для регіону: читаємо стрічку змін (від нових до старих) і беремо замовників із потрібної області."""
+    base = "https://public-api.prozorro.gov.ua/api/2.5/tenders"
+    region = src.get("region", "Вінниц")
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=src.get("lookback_minutes", 75))
+    url = base + "?descending=1&limit=1000&opt_fields=procuringEntity,tenderID,status,procurementMethodType"
+    found, pages = {}, 0
+    while url and pages < 40:
+        j = get(url, timeout=40).json()
+        pages += 1
+        rows = j.get("data", [])
+        for r in rows:
+            addr = (r.get("procuringEntity") or {}).get("address") or {}
+            if region in (addr.get("region") or ""):
+                found.setdefault(r["id"], r)
+        if not rows or dt.datetime.fromisoformat(rows[-1]["dateModified"]) < cutoff:
+            break
+        url = (j.get("next_page") or {}).get("uri")
+    def detail(tid):
+        try:
+            return get(f"{base}/{tid}", timeout=30).json()["data"]
+        except Exception:
+            return None
+    ids = list(found)[:src.get("limit", 120)]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        details = list(pool.map(detail, ids))
+    out = []
+    for tid, d in zip(ids, details):
+        if not d or not d.get("tenderID"):
+            continue
+        v = d.get("value") or {}
+        buyer = (d.get("procuringEntity") or {}).get("name", "")
+        end = ((d.get("tenderPeriod") or {}).get("endDate") or "")[:16].replace("T", " ")
+        pub = d.get("datePublished") or (d.get("tenderPeriod") or {}).get("startDate") or d.get("date")
+        try:
+            pub = dt.datetime.fromisoformat(pub).astimezone(dt.timezone.utc).isoformat()
+        except Exception:
+            pub = None
+        summ = f"{buyer}. " + (f"Очікувана вартість: {v.get('amount'):,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
+               (f"Подача пропозицій до {end}. " if end else "") + f"Статус: {d.get('status', '')}."
+        out.append(make_item(src["name"], d.get("title", d["tenderID"]), "https://prozorro.gov.ua/tender/" + d["tenderID"], pub, summ))
+    src["_via"] = f"prozorro: сторінок {pages}, у регіоні {len(found)}"
+    return out
+
+
 def fetch_probe(src):
     """Діагностика (тимчасово): результат у status.via."""
     r = get(src["url"])
@@ -142,6 +187,9 @@ def fetch_probe(src):
                 return "[" + (keys(o[0], d+1) if o else "") + "]"
             return ""
         info += keys(o)[:2300]
+    elif mode == "ids":
+        j = r.json()
+        info += f"n={len(j)} first={j[0].get('_id')} {j[0].get('_meta')} last={j[-1].get('_id')} {j[-1].get('_meta')} auctionId={j[0].get('auctionId')} keys={[k for k in j[0] if 'id' in k.lower() or 'url' in k.lower()]}"
     elif mode == "table":
         soup = BeautifulSoup(r.content, "html.parser")
         rows = soup.select("table tr")[:4]
@@ -314,7 +362,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro}
 
 
 # ---------- збірка ----------
@@ -360,7 +408,7 @@ def main():
     todo = []
     for src in cfg["sources"]:
         o = old_status.get(src["name"])
-        if (not offline and o and src.get("type") not in ("telegram", "probe") and o.get("ts")
+        if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro") and o.get("ts")
                 and time.time() - o["ts"] < MIN_GAP * 60):
             status.append(o)
         else:
