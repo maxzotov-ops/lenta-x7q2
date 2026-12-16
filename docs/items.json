@@ -39,33 +39,6 @@
  ],
  "status": [
   {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.0,
-   "ts": 1797443020,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.3,
-   "ts": 1797443020,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797446380,
-   "cursor": null
-  },
-  {
    "source": "Вінницька обласна рада",
    "ok": true,
    "count": 10,
@@ -1371,33 +1344,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797452738,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797452738,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 92,
-   "via": "prozorro: стрічка 1 стор., від 16.12 18:31Z, у регіоні 94, без деталей 0, повний прохід",
-   "sec": 13.5,
-   "ts": 1797452751,
-   "cursor": 1797452738
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 19,
@@ -1414,6 +1360,60 @@
    "sec": 13.2,
    "ts": 1797452751,
    "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.0,
+   "ts": 1797443020,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.3,
+   "ts": 1797443020,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797446380,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797454811,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797454811,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 80,
+   "via": "prozorro: стрічка 1 стор., від 16.12 20:15Z, у регіоні 84, без деталей 0, повний прохід",
+   "sec": 14.9,
+   "ts": 1797454825,
+   "cursor": 1797454811
   }
  ],
  "items": [
@@ -7339,6 +7339,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "8da074ab89916f1e",
+   "source": "chessvin.org.ua",
+   "title": "🏆 Запрошуємо на 14-й відкритий командний «Кубок Поділля» з шахів!",
+   "link": "https://chessvin.org.ua/publications/announcements/a7c14886-c762-4c0d-857b-acc97c4080ee/",
+   "published": "2026-12-19T12:00:00+00:00",
+   "summary": "",
+   "group": "city",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "5350a9874bcbc220",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Нежитлове приміщення (частина нежитлової будівлі), площею 49,5 кв.м, розташоване за адресою: 22436,Вінницька область,Хмільницький район, с. Павлівка, вул. Миру,209,перший поверх будівлі Павлівської амбулаторії загальної практики сімейної медицини",
@@ -7375,6 +7387,162 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "0404b37b0990f988",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "чай",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024836-a",
+   "published": "2026-12-16T20:59:09.564053+00:00",
+   "summary": "ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ \"ВЕСНЯНКА\" С. ЧЕЧЕЛІВКА ГАЙСИНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 800 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "8720d97a63cfbc82",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Підіймально-транспортувальне обладнання",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024861-a",
+   "published": "2026-12-16T20:55:55.141455+00:00",
+   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 4,671 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "98a7b194876aab78",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з відновлення, технічного обслуговування та заправка картриджів",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024855-a",
+   "published": "2026-12-16T20:55:27.121455+00:00",
+   "summary": "Відділ соціального захисту та охорони здоров'я Бабчинецької сільської ради Могилів-Подільського району Вінницької області. Очікувана вартість: 3,600 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "34fedab660dd3669",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Офісне устаткування та приладдя різне",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024814-a",
+   "published": "2026-12-16T20:52:14.934561+00:00",
+   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 7,952 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "81c7259815710e06",
+   "source": "t.me/SCzatoryVinnytsia",
+   "title": "‼️ ПОВІТРЯНА ТРИВОГА ‼️ Пройдіть в найближче укриття.",
+   "link": "https://t.me/SCzatoryVinnytsia/28935",
+   "published": "2026-12-16T20:50:45+00:00",
+   "summary": "‼️ ПОВІТРЯНА ТРИВОГА ‼️ Пройдіть в найближче укриття.",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "82a4af4be05a8a2c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електрична енергія (без розподілу)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024789-a",
+   "published": "2026-12-16T20:43:32.822316+00:00",
+   "summary": "РАХНІВСЬКО-ЛІСОВИЙ ЛІЦЕЙ З ДОШКІЛЬНИМ ВІДДІЛЕННЯМ, ПОЧАТКОВОЮ ШКОЛОЮ ТА ГІМНАЗІЄЮ ШПИКІВСЬКОЇ СЕЛИЩНОЇ РАДИ ТУЛЬЧИНСЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 178,750 UAH. Подача пропозицій до 2026-12-21 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "24f2a6d29ee15fc5",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Яйця",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024793-a",
+   "published": "2026-12-16T20:41:40.902920+00:00",
+   "summary": "Джуринський ліцей Джуринської сільської ради Вінницької області. Очікувана вартість: 1,557 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "8b23dfa2ba4feb15",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "канцелярські товари, папір офісний",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024777-a",
+   "published": "2026-12-16T20:38:58.261675+00:00",
+   "summary": "Відділ соціального захисту та охорони здоров'я Бабчинецької сільської ради Могилів-Подільського району Вінницької області. Очікувана вартість: 5,352 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "cb5b37b80eba1075",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Мастильні засоби",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024763-a",
+   "published": "2026-12-16T20:36:46.236517+00:00",
+   "summary": "Державний навчальний заклад \"Гущинецьке вище професійне училище\". Очікувана вартість: 13,750 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "9daa80877766fa7c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Запасні частини до вантажних транспортних засобів, фургонів та легкових автомобілів",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024726-a",
+   "published": "2026-12-16T20:36:02.916777+00:00",
+   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 2,855 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "97cf761cb4e0557b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Приправи, сіль, перець, ванілін, кунжут, лимонна кислота",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024729-a",
+   "published": "2026-12-16T20:31:37.356804+00:00",
+   "summary": "Джуринський ліцей Джуринської сільської ради Вінницької області. Очікувана вартість: 25,460 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T21:00:10.958675+00:00"
+  },
+  {
+   "id": "ff09039083542b2c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги щодо проведення навчання/переатестацію із охорони праці, електробезпека, пожежна безпека, ПОП на автомобільному транспорті",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-019527-a",
+   "published": "2026-12-16T20:30:30.124955+00:00",
+   "summary": "СИТКОВЕЦЬКИЙ ЛІЦЕЙ РАЙГОРОДСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 4,700 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:21:26.246492+00:00"
   },
   {
    "id": "da040ba05f9863e3",
@@ -11358,528 +11526,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "b7827007bbd37b05",
-   "source": "tulchin-rda.gov.ua",
-   "title": "Адвокати Вінниччини, долучайтеся до системи безоплатної правничої допомоги!",
-   "link": "https://tulchin-rda.gov.ua/news/1797429648/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "8da074ab89916f1e",
-   "source": "chessvin.org.ua",
-   "title": "🏆 Запрошуємо на 14-й відкритий командний «Кубок Поділля» з шахів!",
-   "link": "https://chessvin.org.ua/publications/announcements/a7c14886-c762-4c0d-857b-acc97c4080ee/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "city",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "cd3a2914458bf13a",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Фольклорний вокальний асамбль «Етнобарви» нашої громади отримав Диплом І премії у конкурсі до Всесвітнього Дня української хустки в номінації «Народний вокал»!",
-   "link": "https://murkur-gromada.gov.ua/news/1797429711/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "904e085b3d3c83b5",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Оголошення щодо подання звітності за формою № 1А-аквакультура",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797432715/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "652211d9acdd2c25",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Оголошення про проведення засідання комісії з розгляду питань щодо надання допомоги для вирішення житлового питання окремим категоріям внутрішньо переміщених осіб, що проживали на тимчасово окупованій території",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797319939/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "04584f42aba2f249",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Вінницька обласна Асоціація органів місцевого самоврядування інформує:",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797256278/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "336267096f087763",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "У Немирівській громаді вшанували мужність і подвиг ліквідаторів аварії на ЧАЕС",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797256004/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "57b1408da53779b0",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "В Україні з’явилася банківська картка для військових, переселенців та ветеранів",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797249905/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "18419331a1b34458",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Європейська Комісія оголосила конкурс на участь в новоствореній Мережі молодіжних культурних амбасадорів",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797237800/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "0f889366d8b0e022",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "14 грудня - День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
-   "link": "https://nemyriv-mrada.gov.ua/news/1797229741/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "3424ba8eed8756fa",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "У Немирівській громаді обговорили проєкт бюджету на 2027 рік",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796996177/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "3ed83c32861ccae2",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Війна змінила ваше професійне життя? Підтримка поруч",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796991271/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "6c7a7bed6a3f93e5",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Протокол громадських слухань на предмет \"Обговорення та схвалення проєкту Бюджету Немирівської міської територіальної громади на 2027 рік\"",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796983262/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "97a4a81727121e0a",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Підйомна допомога для дітей, які повернулися з ТОТ чи депортації: як отримати",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796970547/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "a3c3f65703281854",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Про проведену нормативну грошову оцінку земельних ділянок на території Немирівської міської територіальної громади",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796911022/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "bab2a79894aa77c2",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Вимоги до здійснення внутрішньогосподарського контролю під час зберігання насіння",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796799341/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "61f250aa77b7d212",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Міжнародний день пам’яті жертв злочину геноциду",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796799053/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "0f09d832b0b78035",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Вінницька обласна Асоціація органів місцевого самоврядування інформує:",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796644625/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "d6832b5910cc478d",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "7 грудня - День української хустки",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796630493/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "61ca4683c985b0d3",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "Вітаємо з Днем місцевого самоврядування!",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796630222/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "c6268a1c30b36502",
-   "source": "nemyriv-mrada.gov.ua",
-   "title": "З Днем Збройних Сил України!",
-   "link": "https://nemyriv-mrada.gov.ua/news/1796543290/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "4d045ca30965782a",
-   "source": "obodivska-gromada.gov.ua",
-   "title": "Підсумки конкурсу дитячої творчості «Різдвяне тепло для Захисника»",
-   "link": "https://obodivska-gromada.gov.ua/news/1797431295/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "f6403a41272d91ec",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Савченко Микола Анатолійович",
-   "link": "https://olgopilska-gromada.gov.ua/persons/930/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "dcd6d6a125bb7c81",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Конфлікт інтересів у місцевому самоврядуванні: як розпізнати і правильно діяти",
-   "link": "https://olgopilska-gromada.gov.ua/news/1797240245/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "a0426fa1899d4336",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Звернення голови громади до Дня вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
-   "link": "https://olgopilska-gromada.gov.ua/news/1797239219/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "c2c4a63753d221ff",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Олена Зеленська відвідала три укриття, які облаштувала її Фундація в межах проєкту «Безпечна школа»",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796987798/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "d18a22e6fb643346",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Маленький харків’янин Ромчик Співак потребує допомоги, щоб зберегти можливість ходити!",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796908176/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "c537644c5490d2ca",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Є більш ніж 5,5 мільярда гривень підтримки від партнерів на забезпечення громад мобільними укриттями",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796904915/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "b363ce31b6784b80",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Заходи пожежної безпеки під час проведення Новорічних та Різдвяних свят",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796714391/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "688c76d6554635dc",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "З Днем місцевого самоврядування",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796639080/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "7e499d706a293264",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Від доріг до соціального захисту: підсумки робочої наради в Ольгопільській громаді",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796037931/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "93990532c5e1269c",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Виробничий травматизм у зимовий період",
-   "link": "https://olgopilska-gromada.gov.ua/news/1796022572/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "7066847ac9a5a23e",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Ветеран заплатив за автоцивілку? Держава може повернути ці кошти.",
-   "link": "https://orativska-gromada.gov.ua/news/1797328155/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "0cfb67289718e3f1",
-   "source": "orativska-gromada.gov.ua",
-   "title": "СТРОК ДІЇ ВІДОМОСТЕЙ ПРО ЗАРЕЄСТРОВАНИХ У ЖИТЛОВОМУ ПРИМІЩЕННІ ОСІБ",
-   "link": "https://orativska-gromada.gov.ua/news/1797327984/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "6c1e9cd7fcea6acc",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Бути готовим — означає бути в безпеці.",
-   "link": "https://orativska-gromada.gov.ua/news/1797324246/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "7ff49be5d1ef3990",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Про оренду земельних ділянок комунальної власності в Оратівській селищній територіальній громаді за 2026 рік",
-   "link": "https://orativska-gromada.gov.ua/news/1797323576/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "38f1f9d463288eec",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Про стан розгляду звернень громадян в Оратівській селищній раді у 2026 році",
-   "link": "https://orativska-gromada.gov.ua/news/1797323397/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "ec4577df710025df",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Нова послуга в Дії: знаходьте найближче укриття в кілька кліків",
-   "link": "https://orativska-gromada.gov.ua/news/1797316054/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "eef89dea4e29b660",
-   "source": "stryzhavska-rada.gov.ua",
-   "title": "Виїзний день донора в Стрижавській громаді",
-   "link": "https://stryzhavska-rada.gov.ua/news/1797430661/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "7bad202408db8f11",
-   "source": "teplyk-vin.gov.ua",
-   "title": "У Теплицькій громаді обговорили проєкт Програми інформатизації на 2027-2029 роки",
-   "link": "https://teplyk-vin.gov.ua/news/1797433286/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "1fdce1c2670947ee",
-   "source": "shargorod-miskrada.gov.ua",
-   "title": "​Вічна пам’ять і слава Герою.",
-   "link": "https://shargorod-miskrada.gov.ua/news/1797430809/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "047fe9243e5a18ac",
-   "source": "shargorod-miskrada.gov.ua",
-   "title": "Завтра, 17 грудня, Шаргородщина прощатиметься з воїном ЗСУ Павлічуком Сергієм.",
-   "link": "https://shargorod-miskrada.gov.ua/news/1797429185/",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "ff1c4cfc5969c2cd",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "На Буковині трьох іноземців примусово повернули через порушення строків перебування в Україні",
-   "link": "https://dmsu.gov.ua/news/region/22438.html",
-   "published": "2026-12-16T15:05:28.157405+00:00",
-   "summary": "16.12.2026 Працівники УДМС у Чернівецькій області встановили три випадки недотримання іноземними громадянами дозволених строків перебування в Україні. Усіх неврегульованих мігрантів притягнули до адміністративної…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
    "id": "7228c46710bba6dc",
    "source": "СЕТАМ: аукціони Вінниччини",
    "title": "Конфісковане майно за рішенням суду: три гідрокостюми, два з яких суцільні чорного кольору з написами виробника \"AQUASTIC\" і \"O'NEILL\" з одн",
@@ -12769,6 +12415,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "7bad202408db8f11",
+   "source": "teplyk-vin.gov.ua",
+   "title": "У Теплицькій громаді обговорили проєкт Програми інформатизації на 2027-2029 роки",
+   "link": "https://teplyk-vin.gov.ua/news/1797433286/",
+   "published": "2026-12-16T15:00:26+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "a09eebc69a043fbf",
    "source": "tulchin-rda.gov.ua",
    "title": "Знову радісна подія в Городківській громаді",
@@ -13159,6 +12817,18 @@
     "вінниччини"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "904e085b3d3c83b5",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Оголошення щодо подання звітності за формою № 1А-аквакультура",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797432715/",
+   "published": "2026-12-16T14:49:09+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -14138,6 +13808,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "4d045ca30965782a",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Підсумки конкурсу дитячої творчості «Різдвяне тепло для Захисника»",
+   "link": "https://obodivska-gromada.gov.ua/news/1797431295/",
+   "published": "2026-12-16T14:27:14+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "5007460a2afe4c52",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Ринки для вазонів",
@@ -14443,6 +14125,18 @@
    "first_seen": "2026-12-16T14:13:02.923978+00:00"
   },
   {
+   "id": "1fdce1c2670947ee",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "​Вічна пам’ять і слава Герою.",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797430809/",
+   "published": "2026-12-16T14:19:37+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "0299712268cc41aa",
    "source": "dzhulynska-gromada.gov.ua",
    "title": "Межа між сусідами — це не лише лінія на землі, а й межа поваги до прав один одного!",
@@ -14453,20 +14147,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "ff09039083542b2c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги щодо проведення навчання/переатестацію із охорони праці, електробезпека, пожежна безпека, ПОП на автомобільному транспорті",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-019527-a",
-   "published": "2026-12-16T14:19:30.604377+00:00",
-   "summary": "СИТКОВЕЦЬКИЙ ЛІЦЕЙ РАЙГОРОДСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 4,700 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T14:21:26.246492+00:00"
   },
   {
    "id": "bf9950d1f53941af",
@@ -15864,6 +15544,20 @@
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
+   "id": "b7827007bbd37b05",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Адвокати Вінниччини, долучайтеся до системи безоплатної правничої допомоги!",
+   "link": "https://tulchin-rda.gov.ua/news/1797429648/",
+   "published": "2026-12-16T13:59:48+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "60822dda15fa0a6a",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Журнали",
@@ -15931,6 +15625,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "cd3a2914458bf13a",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Фольклорний вокальний асамбль «Етнобарви» нашої громади отримав Диплом І премії у конкурсі до Всесвітнього Дня української хустки в номінації «Народний вокал»!",
+   "link": "https://murkur-gromada.gov.ua/news/1797429711/",
+   "published": "2026-12-16T13:57:53+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "e3ccb9ed664cee1c",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Комплектуючі до комп'ютерної техніки (Системні блоки)",
@@ -15943,6 +15649,18 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "eef89dea4e29b660",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Виїзний день донора в Стрижавській громаді",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797430661/",
+   "published": "2026-12-16T13:56:41+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "ff785e051252529b",
@@ -16171,6 +15889,18 @@
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
+   "id": "047fe9243e5a18ac",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Завтра, 17 грудня, Шаргородщина прощатиметься з воїном ЗСУ Павлічуком Сергієм.",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797429185/",
+   "published": "2026-12-16T13:52:05+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "004b170f923ce8c2",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Кабелі та супутня продукція",
@@ -16346,30 +16076,6 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "42ac050e4f09dcca",
-   "source": "tulchin-rda.gov.ua",
-   "title": "Моніторинг закладу дошкільної освіти",
-   "link": "https://tulchin-rda.gov.ua/news/1797426601/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "bb1a0a928c8ac1de",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Вісім закладів Національної академії медичних наук досі не готові працювати за програмою медичних гарантій",
-   "link": "https://www.rada.gov.ua/news/news_kom/277555.html",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "9127de2bbc8d62c1",
    "source": "pfu.gov.ua (Пенсійний фонд)",
    "title": "Державне підприємство «Інформаційний центр персоніфікованого обліку Пенсійного фонду України»",
@@ -16394,54 +16100,6 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "e7aa09841638ba69",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронне звернення (аплікаційна форма)",
-   "link": "https://www.pfu.gov.ua/23131-elektronne-zvernennya-aplikatsijna-forma/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "b7fd1248666e51c2",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Зразок форми письмового звернення",
-   "link": "https://www.pfu.gov.ua/33914-zrazok-formy-pysmovogo-zvernennya/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "2c2fab09354add52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Перелік документів, якими керується Фонд у питаннях доступу до публічної інформації",
-   "link": "https://www.pfu.gov.ua/32316-perelik-dokumentiv-yakymy-keruyetsya-fond-u-pytannyah-dostupu-do-publichnoyi-informatsiyi/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "4f4f4544037b72a7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронний запит на публічну інформацію",
-   "link": "https://www.pfu.gov.ua/23418-elektronnyj-zapyt-na-publichnu-informatsiyu/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "6e62ef420e04f516",
    "source": "pfu.gov.ua (Пенсійний фонд)",
    "title": "Відкриті дані перелік позицій (набору даних), які можуть переглядати громадяни із посиланням на розміщення на сайті",
@@ -16454,106 +16112,10 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "8b35b842de211eb7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата допомоги на поховання",
-   "link": "https://www.pfu.gov.ua/1045-viplata-dopomogi-na-pohovannya/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "42ddb44a6a61b830",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата недоотриманих сум пенсій",
-   "link": "https://www.pfu.gov.ua/1043-viplata-nedootrimanih-sum-pensij/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "274fb3db1ecd1720",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Заробітна плата для обчислення пенсії",
-   "link": "https://www.pfu.gov.ua/33659-zarobitna-plata-dlya-obchyslennya-pensiyi-za-vikom/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "458b09f53f5fc828",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Надбавка за понаднормовий стаж",
-   "link": "https://www.pfu.gov.ua/35078-nadbavka-za-ponadnormovyj-stazh/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "1676012ff11f1a9a",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Мінімальний та максимальний розмір",
-   "link": "https://www.pfu.gov.ua/33665-minimalnyj-ta-maksymalnyj-rozmir/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "d0432be815debc49",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Розміри пенсії у зв’язку з втратою годувальника",
-   "link": "https://www.pfu.gov.ua/1413-rozmiri-pensiyi-po-vtrati-goduvalnik/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "686591a224ca2da0",
    "source": "pfu.gov.ua (Пенсійний фонд)",
    "title": "Підвищення до пенсій дітям війни",
    "link": "https://www.pfu.gov.ua/?p=35147",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "ca470270c2450c52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Підвищення пенсій за віком у разі відстрочки часу її призначення",
-   "link": "https://www.pfu.gov.ua/2680-pidvishhennya-pensij-za-vikom-u-razi-vids/",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "af32d9fbc86eda4d",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Умови призначення пенсії за вислугу років",
-   "link": "https://www.pfu.gov.ua/4337-umovy-pryznachennya-pensiyi/",
    "published": "2026-12-16T13:49:06.726317+00:00",
    "summary": "",
    "group": "state",
@@ -16578,18 +16140,6 @@
    "source": "pfu.gov.ua (Пенсійний фонд)",
    "title": "Куди звертатися (алгоритм дій)",
    "link": "https://www.pfu.gov.ua/?p=2218",
-   "published": "2026-12-16T13:49:06.726317+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "ab854dc5b7b7ce85",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Способи отримання інформації",
-   "link": "https://www.pfu.gov.ua/2799-sposobi-otrimannya-informatsiyi/",
    "published": "2026-12-16T13:49:06.726317+00:00",
    "summary": "",
    "group": "state",
@@ -18970,6 +18520,18 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
+   "id": "42ac050e4f09dcca",
+   "source": "tulchin-rda.gov.ua",
+   "title": "Моніторинг закладу дошкільної освіти",
+   "link": "https://tulchin-rda.gov.ua/news/1797426601/",
+   "published": "2026-12-16T13:09:01+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
    "id": "c3bd6a50b1132e8d",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "миючі засоби",
@@ -19917,162 +19479,6 @@
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
   },
   {
-   "id": "30f651a5301b00b9",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Мінсоцполітики затвердило методичні рекомендації з психосоціальної підтримки та психологічної допомоги в межах соціальних послуг",
-   "link": "https://murkur-gromada.gov.ua/news/1797423222/",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "b013d62495496603",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Гранти на енергопідтримку бізнесу: у Дії оновлено перелік потенційних отримувачів допомоги",
-   "link": "https://murkur-gromada.gov.ua/news/1797423050/",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "f65961f0051823b1",
-   "source": "obodivska-gromada.gov.ua",
-   "title": "Відбулося засідання виконавчого комітету сільської ради",
-   "link": "https://obodivska-gromada.gov.ua/news/1797425604/",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "944b05ca1452af6b",
-   "source": "obodivska-gromada.gov.ua",
-   "title": "Проведено позачергове засідання комісії з питань техногенно-екологічної безпеки та надзвичайних ситуацій",
-   "link": "https://obodivska-gromada.gov.ua/news/1797425156/",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "b8f578a2751f9615",
-   "source": "stryzhavska-rada.gov.ua",
-   "title": "Патронат над дитиною — тимчасова підтримка, яка дарує дитині сімейне тепло",
-   "link": "https://stryzhavska-rada.gov.ua/news/1797423437/",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "2498c95e2f2a6492",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Євроінтеграційні реформи та головування Литви в Раді ЄС: у Парламенті обговорили ключові кроки",
-   "link": "https://www.rada.gov.ua/news/news_kom/277552.html",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "bdea68f958077f1e",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Голова Комітету взяла участь у засіданні Ради безбар’єрності",
-   "link": "https://www.rada.gov.ua/news/news_kom/277550.html",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "a4081cc7df2bb3d4",
-   "source": "mindev.gov.ua (Мінрозвитку)",
-   "title": "Автомобільний та міський транспорт",
-   "link": "https://mindev.gov.ua/en/timeline?&type=all&tag=avtomobilniy-ta-miskiy-transport",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "a367d5a90cfedab6",
-   "source": "mindev.gov.ua (Мінрозвитку)",
-   "title": "Повідомлення про оприлюднення",
-   "link": "https://mindev.gov.ua/en/timeline?&type=all&tag=obgovorennya-normativnopravovih-aktiv",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "25069fa132f4eae8",
-   "source": "mva.gov.ua (Мінветеранів)",
-   "title": "Повідомити про корупцію",
-   "link": "https://mva.gov.ua/povidomiti-pro-koruptsiu",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "Уповноважений підрозділ з питань запобігання та виявлення корупції Міністерства у справах ветеранів України – Сектор з питань запобігання та виявлення корупції Мінветеранів Завідува...",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "fe3bcf1a48b5b751",
-   "source": "mva.gov.ua (Мінветеранів)",
-   "title": "Уточнення даних е-Посвідчення",
-   "link": "https://mva.gov.ua/forma-elektronnogo-zvernennya-gromadyan-1",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "Уточнення даних Електронному посвідченні ветерана (е-Посвідчення) Форма електронного уточнення даних в е-Посвідченні призначена виключно для подання інформації щодо помилок в персональних даних, ут...",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "f3cc1b0393c8a9fd",
-   "source": "mva.gov.ua (Мінветеранів)",
-   "title": "Запит на публічну інформацію",
-   "link": "https://mva.gov.ua/zapit-na-publichnu-informatsiu",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "До уваги запитувачів!Відповідно до положень статті 1 Закону України «Про доступ до публічної інформації» публічна інформація – це відображена та задокументована будь-якими засобами та на будь-яких ...",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
-   "id": "ac6f97f94a1fdf35",
-   "source": "mva.gov.ua (Мінветеранів)",
-   "title": "Форма електронного звернення громадян",
-   "link": "https://mva.gov.ua/forma-elektronnogo-zvernennya-gromadyan-2",
-   "published": "2026-12-16T12:52:32.076410+00:00",
-   "summary": "До уваги юридичних осіб! Форма електронного звернення громадянина призначена виключно для фізичних осіб – громадян. Відповідно до пункту 45 Типової інструкції з документування управлінської інформа...",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:52:32.076410+00:00"
-  },
-  {
    "id": "2f69bb0deb064ad9",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Продаж права оренди земельної ділянки промисловості, транспорту, електронних комунікацій, енергетики, оборони та іншого призначення площею 1,2264 га, кадастровий номер 0522255500:01:005:0716, для розміщення та експлуатації основних, підсобних і допоміжних будівель та споруд підприємств переробної, машинобудівної та іншої промисловості, включаючи об'єкти оброблення відходів, зокрема із енергогенеруючим блоком",
@@ -20502,6 +19908,18 @@
    "first_seen": "2026-12-16T12:48:12.318449+00:00"
   },
   {
+   "id": "f65961f0051823b1",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Відбулося засідання виконавчого комітету сільської ради",
+   "link": "https://obodivska-gromada.gov.ua/news/1797425604/",
+   "published": "2026-12-16T12:46:24+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
    "id": "3c0ccadf81772140",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Послуги з обробки даних та формування кваліфікованого сертифікату відкритого ключа на 1 рік, Надання права використання КП «Програмний комплекс «Варта» з правом використання до закінчення терміну дії кваліфікованого сертифікату електронного підпису",
@@ -20605,6 +20023,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:48:12.318449+00:00"
+  },
+  {
+   "id": "944b05ca1452af6b",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Проведено позачергове засідання комісії з питань техногенно-екологічної безпеки та надзвичайних ситуацій",
+   "link": "https://obodivska-gromada.gov.ua/news/1797425156/",
+   "published": "2026-12-16T12:44:41+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:52:32.076410+00:00"
   },
   {
    "id": "13648b8de4c28349",
@@ -21508,248 +20938,6 @@
    "first_seen": "2026-12-16T12:48:12.318449+00:00"
   },
   {
-   "id": "3c0f70e172d98c0a",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Доступність адміністративних послуг-важлива складова безбар’єрності",
-   "link": "https://dmsu.gov.ua/news/region/22437.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "16.12.2026 Доступність адміністративних послуг починається зі створення умов, за яких кожен відвідувач може безперешкодно звернутися до підрозділу міграційної служби та отримати необхідну послугу. Важливу роль…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "4d4bb60ae66aa7e3",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Перший паспорт у 14 років: важливий крок у доросле життя",
-   "link": "https://dmsu.gov.ua/news/region/22436.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "16.12.2026 Нещодавно Ілля відзначив своє 14-річчя, тож разом із новим етапом дорослішання прийшов час подбати про свій перший біометричний документ - паспорт громадянина України у формі ID-картки. Під…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "fb3933711f7c5b20",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Спільні дії - заради безпеки та захисту прав людини",
-   "link": "https://dmsu.gov.ua/news/region/22433.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "16.12.2026 Відбулася робоча зустріч фахівців мобільної бригади соціально-психологічної допомоги КЗ «ЦНСП» Носівської міської ради з представниками Носівського сектору Управління Державної міграційної служби України…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "19759202e257dfa6",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Міграційний контроль: порушення строків перебування має наслідки",
-   "link": "https://dmsu.gov.ua/news/region/22432.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "16.12.2026 Протидія нелегальній міграції залишається одним із ключових завдань Управління Державної міграційної служби України в Чернігівській області. Так, під час проведення заходів із контролю за дотриманням…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "000e2c3ee06d9c58",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Особистий візит до міграційної служби попри важке поранення",
-   "link": "https://dmsu.gov.ua/news/region/22431.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "16.12.2026 До Головного управління ДМС звернувся військовослужбовець із Миколаєва, який нині проходить лікування у лікарні неподалік. Попри важке поранення, він вирішив особисто прийти до підрозділу, щоб оформити…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "b3b31db0fa3ec4ee",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Документ, що відкриває шлях до міжнародних перемог!",
-   "link": "https://dmsu.gov.ua/news/region/22256.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "15.12.2026 За кожним виступом на міжнародній арені стоять наполеглива праця, талант, підготовка та мрія гідно представити свою країну. У Нововолинському відділі Міграційної служби Волині оформили паспорт…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "76b109c5b1b5d5ae",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Повага та вдячність тим, хто нас захищає!",
-   "link": "https://dmsu.gov.ua/news/region/22155.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "15.12.2026 До Головного управління Державної міграційної служби України в Одеській області звернувся військовослужбовець Олександр для оформлення паспорта громадянина України для виїзду за кордон. Для…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "caf07eb5b202f590",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Доступні послуги для кожного: документування представників ромської спільноти на Хмельниччині",
-   "link": "https://dmsu.gov.ua/news/region/22149.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "15.12.2026 Сьогодні велика родина Полякових стала власниками чергових біометричних документів – паспортів громадян України для виїзду за кордон. Задля отримання цієї адміністративної послуги сім’я звернулася…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "9f10a30c4dc3f415",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Шевченківський відділ посилює співпрацю з громадськими та релігійними організаціями",
-   "link": "https://dmsu.gov.ua/news/region/22127.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "15.12.2026 Співробітники Шевченківського відділу щоденно залучають інститути громадянського суспільства до реалізації політики безбар’єрності. До цієї роботи долучаються громадські організації, благодійні фонди,…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "c1c3afa784084857",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Коли паспорт - це більше, ніж документ",
-   "link": "https://dmsu.gov.ua/news/region/22430.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Є історії, які залишаються в пам'яті надовго. Тому що за звичайним оформленням документа стоїть ціле людське життя. До Костопільського відділу УДМС у Рівненській області звернулася пані Таїсія,…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "68396f83c097c68f",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Тиждень права у Золочеві: знайомство молоді з роботою міграційної служби",
-   "link": "https://dmsu.gov.ua/news/region/22429.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Студенти 2 курсу Золочівського фахового коледжу НУ «Львівська політехніка» у межах Тижня права відвідали Золочівський відділ Західного міжрегіонального управління ДМС. Під час зустрічі майбутні…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "dd333ac6abf99a2a",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Підтримка, розуміння та увага до тих, хто пройшов шлях війни",
-   "link": "https://dmsu.gov.ua/news/region/22428.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 У Міграційній службі Волині продовжують працювати над підтримкою ветеранів, які долучилися до колективу Служби в межах програми Міністерства внутрішніх справ України. Цього разу для ветеранів…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "7c7a883c67fa9965",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Виявлено громадянина Туреччини, який не виконав рішення про примусове повернення з України",
-   "link": "https://dmsu.gov.ua/news/region/22427.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Співробітники Головного управління Державної міграційної служби України в Одеській області виявили громадянина Туреччини, який не виконав рішення про примусове повернення з України, прийняте стосовно…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "94db907db78ec15c",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "35 кілометрів пішки з окупації: історія відвідувача ДМС у Києві",
-   "link": "https://dmsu.gov.ua/news/region/22424.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 До працівників Солом’янського відділу ЦМУ ДМС у м. Києві та Київській області звернувся Олександр, аби оформити паспорт громадянина України для виїзду за кордон. Від початку повномасштабного вторгнення…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "ec8ad80ce2982277",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Перший паспорт-перший крок до нових можливостей!",
-   "link": "https://dmsu.gov.ua/news/region/22423.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Міграційники Краснокутського відділу ГУ ДМС у Харківській області провели інформаційну зустріч із молоддю в Краснокутському молодіжному центрі, щоб розповісти про особливості оформлення першого паспорта…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "ddd587c181fd73eb",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Міграційна служба Волині долучилася до обговорення актуальних питань захисту прав людини",
-   "link": "https://dmsu.gov.ua/news/region/22421.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 11 грудня 2026 року у Волинському національному університеті імені Лесі Українки відбулася XIII Міжнародна науково-практична конференція «Проблеми забезпечення прав і свобод людини». Конференція…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "b8745d7cd1ddff19",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
-   "link": "https://dmsu.gov.ua/news/dms/22426.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 У День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС згадуємо тисячі людей, які ціною власного здоров’я та життя боролися з наслідками катастрофи. Серед них працівники системи…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "5cf5401cd56dd7c1",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Мобільні групи ДМС забезпечують доступність паспортних послуг у віддалених громадах Дніпропетровщини",
-   "link": "https://dmsu.gov.ua/news/region/22420.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Працівники Головного управління ДМС у Дніпропетровській області продовжують забезпечувати доступність адміністративних послуг для мешканців найвіддаленіших і найбільш небезпечних громад регіону. Особлива…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "113e14d7af027604",
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "title": "Дитина вважається постраждалою від домашнього насильства, навіть якщо вона є лише його свідком",
-   "link": "https://dmsu.gov.ua/news/dms/22419.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "14.12.2026 Перебування в домі, де відбувається домашнє насильство, може мати для дитини значні негативні психологічні наслідки. Для цього дитині не обов’язково бачити бійки. Так само травматичним для неї може…",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
-   "id": "abe8f620d98bb3eb",
-   "source": "dmsu.gov.ua (ДМС)",
-   "title": "Добровільне повернення, що це таке?",
-   "link": "https://dmsu.gov.ua/news/region/22402.html",
-   "published": "2026-12-16T12:24:59.193447+00:00",
-   "summary": "12.12.2026 Управління державної міграційної служби України у Вінницькій області продовжує реалізацію Стратегії міграційної служби, одним із ключових напрямків якого є інформування іноземців та осіб без громадянства…",
-   "group": "state",
-   "mentions": [
-    "вінницькій"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:24:59.193447+00:00"
-  },
-  {
    "id": "874e8be2450cf432",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Газове паливо (Природній газ)",
@@ -22121,6 +21309,18 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
+   "id": "b8f578a2751f9615",
+   "source": "stryzhavska-rada.gov.ua",
+   "title": "Патронат над дитиною — тимчасова підтримка, яка дарує дитині сімейне тепло",
+   "link": "https://stryzhavska-rada.gov.ua/news/1797423437/",
+   "published": "2026-12-16T12:14:26+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
    "id": "ec2f4f62aa9aed0b",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Фарби (емаль грунт)",
@@ -22258,6 +21458,18 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
+   "id": "30f651a5301b00b9",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Мінсоцполітики затвердило методичні рекомендації з психосоціальної підтримки та психологічної допомоги в межах соціальних послуг",
+   "link": "https://murkur-gromada.gov.ua/news/1797423222/",
+   "published": "2026-12-16T12:11:42+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
    "id": "02b55f9694f0d7c6",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Кабель АСБл",
@@ -22366,6 +21578,18 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "b013d62495496603",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Гранти на енергопідтримку бізнесу: у Дії оновлено перелік потенційних отримувачів допомоги",
+   "link": "https://murkur-gromada.gov.ua/news/1797423050/",
+   "published": "2026-12-16T12:08:50+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:52:32.076410+00:00"
   },
   {
    "id": "d1ae888b76c53979",
@@ -22723,6 +21947,78 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "ff1c4cfc5969c2cd",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "На Буковині трьох іноземців примусово повернули через порушення строків перебування в Україні",
+   "link": "https://dmsu.gov.ua/news/region/22438.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 Працівники УДМС у Чернівецькій області встановили три випадки недотримання іноземними громадянами дозволених строків перебування в Україні. Усіх неврегульованих мігрантів притягнули до адміністративної…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "3c0f70e172d98c0a",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Доступність адміністративних послуг-важлива складова безбар’єрності",
+   "link": "https://dmsu.gov.ua/news/region/22437.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 Доступність адміністративних послуг починається зі створення умов, за яких кожен відвідувач може безперешкодно звернутися до підрозділу міграційної служби та отримати необхідну послугу. Важливу роль…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "4d4bb60ae66aa7e3",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Перший паспорт у 14 років: важливий крок у доросле життя",
+   "link": "https://dmsu.gov.ua/news/region/22436.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 Нещодавно Ілля відзначив своє 14-річчя, тож разом із новим етапом дорослішання прийшов час подбати про свій перший біометричний документ - паспорт громадянина України у формі ID-картки. Під…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "fb3933711f7c5b20",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Спільні дії - заради безпеки та захисту прав людини",
+   "link": "https://dmsu.gov.ua/news/region/22433.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 Відбулася робоча зустріч фахівців мобільної бригади соціально-психологічної допомоги КЗ «ЦНСП» Носівської міської ради з представниками Носівського сектору Управління Державної міграційної служби України…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "19759202e257dfa6",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Міграційний контроль: порушення строків перебування має наслідки",
+   "link": "https://dmsu.gov.ua/news/region/22432.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 Протидія нелегальній міграції залишається одним із ключових завдань Управління Державної міграційної служби України в Чернігівській області. Так, під час проведення заходів із контролю за дотриманням…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "000e2c3ee06d9c58",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Особистий візит до міграційної служби попри важке поранення",
+   "link": "https://dmsu.gov.ua/news/region/22431.html",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "16.12.2026 До Головного управління ДМС звернувся військовослужбовець із Миколаєва, який нині проходить лікування у лікарні неподалік. Попри важке поранення, він вирішив особисто прийти до підрозділу, щоб оформити…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
   },
   {
    "id": "b63d58e6bcd87fa4",
@@ -23339,6 +22635,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "f83777279865d0f4",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "Результати поіменного голосування позачергової 66 сесії 8 скликання",
+   "link": "https://shpykivska-gromada.gov.ua/docs/2672197/",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "8949417ad8f53897",
    "source": "mod.gov.ua (Міноборони)",
    "title": "Міноборони спільно з Генштабом ЗСУ оновлює систему військової освіти та підготовки",
@@ -23385,634 +22693,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "344645339a07b43c",
-   "source": "tulchin-rda.gov.ua",
-   "title": "На Вінниччині організували заходи для ветеранів і родин полеглих Захисників",
-   "link": "https://tulchin-rda.gov.ua/news/1797412498/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "f655204e5d54fc96",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Відбулось засідання виконавчого комітету селищної ради",
-   "link": "https://murkur-gromada.gov.ua/news/1797422353/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "fd93d5843da14494",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Лицар науки та переможець епідемій: до 160-річчя від дня народження Данила Заболотного",
-   "link": "https://murkur-gromada.gov.ua/news/1797421604/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "2915ea2fd0088143",
-   "source": "murkur-gromada.gov.ua",
-   "title": "Інформація про виконання власних та делегованих повноважень у сфері соціального захисту населення на території Мурованокуриловецької селищної територіальної громади",
-   "link": "https://murkur-gromada.gov.ua/news/1797416191/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "44c0d814ea7cd2a0",
-   "source": "obodivska-gromada.gov.ua",
-   "title": "Робоча зустріч з представником БФ «Право на захист»",
-   "link": "https://obodivska-gromada.gov.ua/news/1797420163/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "cbb06f8039dba6c1",
-   "source": "olgopilska-gromada.gov.ua",
-   "title": "Про скликання позачергової 74 сесії сільської ради",
-   "link": "https://olgopilska-gromada.gov.ua/news/1797417873/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "c16fcaf600077a78",
-   "source": "shargorod-miskrada.gov.ua",
-   "title": "Відбулася 70-та позачергова сесія Шаргородської міської ради 8 скликання",
-   "link": "https://shargorod-miskrada.gov.ua/news/1797420420/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "f83777279865d0f4",
-   "source": "shpykivska-gromada.gov.ua",
-   "title": "Результати поіменного голосування позачергової 66 сесії 8 скликання",
-   "link": "https://shpykivska-gromada.gov.ua/docs/2672197/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "9e8e81533418d194",
-   "source": "rda-hm.gov.ua",
-   "title": "15 Захисників з Вінниччини повернулися з російського полону!",
-   "link": "https://rda-hm.gov.ua/news/1797416014/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "cb5e45ee0b32cd3a",
-   "source": "rda-hm.gov.ua",
-   "title": "2027 рік проголошений Роком економічної безбар’єрності – Олена Зеленська за результатами засідання Національної ради безбар’єрності",
-   "link": "https://rda-hm.gov.ua/news/1797415538/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "9ad40ffa3b5bb156",
-   "source": "rda-hm.gov.ua",
-   "title": "Завтра очікуємо на другий етап обміну – звернення Президента",
-   "link": "https://rda-hm.gov.ua/news/1797415453/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "ac144f8b8208cf0c",
-   "source": "rda-hm.gov.ua",
-   "title": "Ще 500 українських Захисників повертаються додому з російського полону!",
-   "link": "https://rda-hm.gov.ua/news/1797415898/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "3edd3e8b82f90bea",
-   "source": "rda-hm.gov.ua",
-   "title": "Працівники Калинівського і Козятинського судів прийняли вітання з професійним святом",
-   "link": "https://rda-hm.gov.ua/news/1797416354/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "dcf08941f3e058d8",
-   "source": "rda-hm.gov.ua",
-   "title": "Працівників Хмільницького районного суду привітали з професійним святом",
-   "link": "https://rda-hm.gov.ua/news/1797417509/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "aaed310738da52e8",
-   "source": "rda-hm.gov.ua",
-   "title": "Вдалося узгодити припинення вогню на три періоди: Різдво, Новий рік та Різдво за старим стилем – звернення Президента",
-   "link": "https://rda-hm.gov.ua/news/1797415625/",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "e43861631ca89e86",
-   "source": "vnmu.edu.ua (медуніверситет)",
-   "title": "Порядок дій у разі отримання сигналу «Повітряна тривога!» у навчальних корпусах та гуртожитках",
-   "link": "https://www.vnmu.edu.ua/новини/порядок-дій-у-разі-отримання-сигналу-«повітряна-тривога!»-у-навчальних-корпусах-та-гуртожитках",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "city",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "1cabc06125d8abe0",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Ключові показники МТД в Україні",
-   "link": "https://www.kmu.gov.ua/mtd-dashboard",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "36318aaf0e973a40",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Програми діяльності Кабінету Міністрів України",
-   "link": "https://www.kmu.gov.ua/programa-dij-uryadu",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "4b7cae3f0dd92f3a",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Пошук нормативно-правових актів",
-   "link": "https://www.kmu.gov.ua/npasearch",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "50d86dda8f8410d5",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Державне управління та врядування",
-   "link": "https://www.kmu.gov.ua/derzhavne-upravlinnia-ta-vriaduvannia",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "d7ab16f91e52c685",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Верховенство права (антикорупційна політика та суди)",
-   "link": "https://www.kmu.gov.ua/verkhovenstvo-prava-antykoruptsiina-polityka-ta-sudy",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "14c15f60352f5637",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Управління державними фінансами (Міжвідомча робоча група з питань розвитку системи управління державними фінансами України) / Управління державними інвестиціями (Міжвідомча робоча група з питань реформування системи управління публічними інвестиціями)",
-   "link": "https://www.kmu.gov.ua/upravlinnia-derzhavnymy-finansamy-upravlinnia-publichnymy-investytsiiamy",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "794a8c3cd152dbed",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Політика у справах ветеранів",
-   "link": "https://www.kmu.gov.ua/polityka-u-spravakh-veteraniv",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "6e4fbac5a087f3ed",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Економічне відновлення, промисловість та МСП",
-   "link": "https://www.kmu.gov.ua/ekonomichne-vidnovlennia-promyslovist-ta-msp",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "c5c04b04eb9d16a7",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Регіональний розвиток/Децентралізація",
-   "link": "https://www.kmu.gov.ua/rehionalnyi-rozvytokdetsentralizatsiia",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "d26c3a24795bd948",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Житлово-комунальне господарство",
-   "link": "https://www.kmu.gov.ua/zhytlovo-komunalne-hospodarstvo",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "23a5a74aefe1f7e9",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Клімат і зелений перехід / захист навколишнього середовища",
-   "link": "https://www.kmu.gov.ua/klimat-i-zelenyi-perekhid-zakhyst-navkolyshnoho-seredovyshcha",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "7711e2ecb3680bbf",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Відповіді кандидатів на посаду Голови Держмитслужби (професійні)",
-   "link": "https://www.kmu.gov.ua/vidpovidi-kandydativ-na-posadu-holovy-derzhmytsluzhby-profesiini",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "711bd7ced2ae2241",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Відповіді кандидатів на посаду Голови Держмитслужби (лідерські)",
-   "link": "https://www.kmu.gov.ua/vidpovidi-kandydativ-na-posadu-holovy-derzhmytsluzhby-liderski",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "dca03981dcf4deea",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Національний контролер: щодо правомірності визначення грошових зобов’язань в іноземній валюті, а також застосування офіційного курсу НБУ та/або інших валютних курсів під час укладання відповідних договорів і здійснення розрахунків",
-   "link": "https://www.kmu.gov.ua/natsionalnyi-kontroler-shchodo-pravomirnosti-vyznachennia-hroshovykh-zoboviazan-v-inozemnii-valiuti-a-takozh-zastosuvannia-ofitsiinoho-kursu-nbu-taabo-inshykh-valiutnykh-kursiv-pid-chas-ukladannia-vidpovidnykh-dohovoriv-i-zdiisnennia-rozrakhunkiv",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "f85c429674b20a6c",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Відповіді кандидатів на посаду Голови Держмитслужби (деанонімізовані професійні)",
-   "link": "https://www.kmu.gov.ua/vidpovidi-kandydativ-na-posadu-holovy-derzhmytsluzhby-deanonimizovani-profesiini",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "63a7a5062929db7a",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Соціальний захист у воєнний час: Комітет підтримав ключові ініціативи та план роботи на 2027 рік",
-   "link": "https://www.rada.gov.ua/news/news_kom/277549.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "c6a9bf3510a98048",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Посилення захисту бізнесу та його комерційної інформації: Комітет з питань економічного розвитку розглянув урядовий законопроєкт",
-   "link": "https://www.rada.gov.ua/news/news_kom/277547.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "5b213765cdfbae2c",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Семінар для ветеранів і ветеранок — учасників програми стажування в Апараті Верховної Ради України",
-   "link": "https://www.rada.gov.ua/news/Novyny/277546.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "f1fb54cef30a3900",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Комітет з питань гуманітарної та інформаційної політики проведе спільні з Комітетом з питань свободи слова комітетські слухання щодо стану свободи слова в Україні",
-   "link": "https://www.rada.gov.ua/news/news_kom/277543.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "dd88e4fd721b4dbf",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Комітет рекомендував ухвалити за основу законопроєкт, що розширює коло отримувачів допомоги за програмою \"єЯсла\"",
-   "link": "https://www.rada.gov.ua/news/news_kom/277542.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "839b2088a0f283fe",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Комітет схвалив пропозиції до Плану законопроєктної роботи Верховної Ради на 2027 рік",
-   "link": "https://www.rada.gov.ua/news/news_kom/277541.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "44c0b5e1532e894a",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Всебічна українсько-болгарська співпраця: відбулася зустріч голови Комітету з новопризначеним Послом Болгарії в Україні",
-   "link": "https://www.rada.gov.ua/news/news_kom/277540.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "859c87c87fae8023",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Підтримка України, євроінтеграція та посилення санкційного тиску на росію: Олександр Корнієнко провів зустріч із керівниками департаментів МЗС країн Нордично-Балтійської вісімки (NB8)",
-   "link": "https://www.rada.gov.ua/news/Top-novyna/277539.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "2d2a934d21a9f3f5",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Комітет ініціює невідкладний розгляд законопроєкту для збереження українських культурних цінностей за кордоном",
-   "link": "https://www.rada.gov.ua/news/news_kom/277536.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "af1d1ef0316665fa",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Дмитро Кисилевський: Наступного року значно більше українських підприємств зможуть застрахуватися за програмою страхування воєнних ризиків",
-   "link": "https://www.rada.gov.ua/news/news_fr/277533.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "d64cb7e1c45746df",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Комітет з питань гуманітарної та інформаційної політики розглянув низку законопроєктів та затвердив пропозиції до плану роботи на 2027 рік",
-   "link": "https://www.rada.gov.ua/news/news_kom/277532.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "8fd454a965450b75",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Законодавчі ініціативи: фокус на прозорість процесів та електронні реєстри",
-   "link": "https://www.rada.gov.ua/news/news_kom/277530.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "f13e2d5506464ae1",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "У Комітеті з питань освіти, науки та інновацій розглянули низку законопроєктів: основні рішення",
-   "link": "https://www.rada.gov.ua/news/news_kom/277508.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "6519e42a6fb408af",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Голова Комітету з питань інтеграції України до ЄС наголосила на важливості виконання домашніх завдань на шляху до Євросоюзу",
-   "link": "https://www.rada.gov.ua/news/news_kom/277501.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "6e9bf1f8e66757ba",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Євроінтеграція рибної галузі України: профільним Комітетом розглянуто законопроєкти щодо імплементації законодавства Європейського Союзу та удосконалення державного регулювання в галузі рибного господарства",
-   "link": "https://www.rada.gov.ua/news/news_kom/277500.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "750a3f89b5ceb7f6",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "На Хмельниччині обговорили посилення спроможності галузі рибного господарства на шляху вступу України до ЄС",
-   "link": "https://www.rada.gov.ua/news/news_kom/277499.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "27f0b8a682fc694b",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Тижневі освітянські та наукові новини",
-   "link": "https://www.rada.gov.ua/news/news_kom/277484.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "25237f209518d17a",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Федір Веніславський: Грошове забезпечення військових та закупівля озброєння для них – пріоритети фінансування сфери безпеки у оборони у 2027 році",
-   "link": "https://www.rada.gov.ua/news/news_fr/277483.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "427f2eb16c218d25",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Володимир Крейденко: На фінансування стійкості регіонів наступного року передбачено 60 млрд грн",
-   "link": "https://www.rada.gov.ua/news/news_fr/277482.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "16fe39342ea917f1",
-   "source": "rada.gov.ua (Верховна Рада)",
-   "title": "Галина Янченко: Цей рік показав, що Україна відіграє важливу роль у глобальній безпековій інфраструктурі й архітектурі",
-   "link": "https://www.rada.gov.ua/news/news_fr/277481.html",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "6e20207c6608b54c",
-   "source": "mindev.gov.ua (Мінрозвитку)",
-   "title": "Автомобільний та міський транспорт",
-   "link": "https://mindev.gov.ua/timeline?&type=all&tag=avtomobilniy-ta-miskiy-transport",
-   "published": "2026-12-16T11:59:08.770365+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
    "id": "52c1179f87670277",
@@ -24944,92 +23624,6 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "81e116f808e64014",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Медичні матеріали",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011830-a",
-   "published": "2026-12-16T11:49:15.117858+00:00",
-   "summary": "КУ Центр надання соціальних послуг Томашпільської селещної ради. Очікувана вартість: 3,450 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "15cfe5250b0cd86a",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Столярні вироби (лутка дерев’яна, лиштва дерев’яна)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011771-a",
-   "published": "2026-12-16T11:49:06.456938+00:00",
-   "summary": "Комунальне підприємство \"Калинівська центральна районна лікарня\" Калинівської міської ради. Очікувана вартість: 2,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "c9ef5f49ef8edc88",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Крейда біла \"1В\"",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011789-a",
-   "published": "2026-12-16T11:48:51.118364+00:00",
-   "summary": "Відокремлений структурний підрозділ \"Вінницький фаховий коледж Національного університету харчових технологій\". Очікувана вартість: 1,638 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "55515317768a0446",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Двигуни та їх частини згідно видаткових накладних та специфікацій до договору код ДК 021: 2015 34310000-3 Двигуни та їх частини",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011245-a",
-   "published": "2026-12-16T11:48:06.779625+00:00",
-   "summary": "Гайсинський ККП. Очікувана вартість: 36,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "ee53c9a246e23bb9",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Електрична енергія, без розподілу",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011668-a",
-   "published": "2026-12-16T11:47:52.557469+00:00",
-   "summary": "БРОДЕЦЬКИЙ ЛІЦЕЙ ГЛУХОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 705,000 UAH. Подача пропозицій до 2026-12-21 09:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "7cc4e252d8fb077c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Єдиний закупівельний словник ДК021:2015:50320000-4 Послуги з ремонту і технічного обслуговування персональних комп’ютерів (поточний ремонт системного блоку)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011681-a",
-   "published": "2026-12-16T11:46:52.093103+00:00",
-   "summary": "БЕРШАДСЬКА МІСЬКА РАДА. Очікувана вартість: 1,850 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "399c4115bd31c7fa",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "послуги лабораторії з перевірки технічного стану шкільного автобуса",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-010993-a",
-   "published": "2026-12-16T11:46:14.953845+00:00",
-   "summary": "Опорний заклад Теплицької селищної ради \"Теплицька загальноосвітня школа І-ІІІ ступенів №2\". Очікувана вартість: 4,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "b6e9d956731fbb1e",
    "source": "tax.gov.ua (ДПС) · через Google",
    "title": "Пільгу з плати за землю для ділянок зі знищеною нерухомістю продовжено - kyiv.tax.gov.ua",
@@ -25040,42 +23634,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
-  },
-  {
-   "id": "9a2b903598bd4725",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "31320000-5 — Електророзподільні кабелі",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011650-a",
-   "published": "2026-12-16T11:45:40.983549+00:00",
-   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ХМІЛЬНИЦЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ХМІЛЬНИЦЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 92,426 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "c259216e4afbe5d3",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Частини екскаваторів",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-011250-a",
-   "published": "2026-12-16T11:45:13.961780+00:00",
-   "summary": "Військова частина А0853. Очікувана вартість: 86,760 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "57d90dc21ce5bbd8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Технічне обслугогування вогнегасників",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-010422-a",
-   "published": "2026-12-16T11:45:05.724229+00:00",
-   "summary": "КУ \"Трудовий архів\" Чечельницької с/р. Очікувана вартість: 1,854 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
    "id": "d396e8a221e1a59a",
@@ -25102,6 +23660,18 @@
     "вінниці"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "fd93d5843da14494",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Лицар науки та переможець епідемій: до 160-річчя від дня народження Данила Заболотного",
+   "link": "https://murkur-gromada.gov.ua/news/1797421604/",
+   "published": "2026-12-16T11:43:44+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
@@ -25463,6 +24033,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "44c0d814ea7cd2a0",
+   "source": "obodivska-gromada.gov.ua",
+   "title": "Робоча зустріч з представником БФ «Право на захист»",
+   "link": "https://obodivska-gromada.gov.ua/news/1797420163/",
+   "published": "2026-12-16T11:08:08+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "c05896682a7eb616",
    "source": "thedigital.gov.ua (Мінцифри)",
    "title": "Створіть ШІ-рішення світового масштабу: реєструйтеся на Global AI Techathon 2027 для підлітків",
@@ -25785,6 +24367,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "cbb06f8039dba6c1",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Про скликання позачергової 74 сесії сільської ради",
+   "link": "https://olgopilska-gromada.gov.ua/news/1797417873/",
+   "published": "2026-12-16T10:39:33+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "f00b309b9546daf3",
    "source": "Google Новини: Вінницький",
    "title": "З російського полону звільнили жителя Тульчинської громади Івана Волинця. Читайте на UKR.NET - Ukr.net",
@@ -25964,6 +24558,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "c16fcaf600077a78",
+   "source": "shargorod-miskrada.gov.ua",
+   "title": "Відбулася 70-та позачергова сесія Шаргородської міської ради 8 скликання",
+   "link": "https://shargorod-miskrada.gov.ua/news/1797420420/",
+   "published": "2026-12-16T10:24:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "24ec1e3432685d42",
    "source": "customs.gov.ua (Митна служба) · через Google",
    "title": "97,8% посадових осіб митних органів підтвердили достатній рівень митних компетенцій - Державна Митна Служба",
@@ -26037,6 +24643,18 @@
     "вінниці"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "2915ea2fd0088143",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Інформація про виконання власних та делегованих повноважень у сфері соціального захисту населення на території Мурованокуриловецької селищної територіальної громади",
+   "link": "https://murkur-gromada.gov.ua/news/1797416191/",
+   "published": "2026-12-16T10:14:12+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
@@ -26124,6 +24742,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "f655204e5d54fc96",
+   "source": "murkur-gromada.gov.ua",
+   "title": "Відбулось засідання виконавчого комітету селищної ради",
+   "link": "https://murkur-gromada.gov.ua/news/1797422353/",
+   "published": "2026-12-16T10:01:14+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
    "id": "7ce728a97213ccc7",
@@ -26539,6 +25169,20 @@
    "mentions": [
     "вінниця",
     "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "344645339a07b43c",
+   "source": "tulchin-rda.gov.ua",
+   "title": "На Вінниччині організували заходи для ветеранів і родин полеглих Захисників",
+   "link": "https://tulchin-rda.gov.ua/news/1797412498/",
+   "published": "2026-12-16T09:13:58+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [
+    "вінниччині"
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
@@ -27903,6 +26547,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "9e8e81533418d194",
+   "source": "rda-hm.gov.ua",
+   "title": "15 Захисників з Вінниччини повернулися з російського полону!",
+   "link": "https://rda-hm.gov.ua/news/1797416014/",
+   "published": "2026-12-16T07:15:34+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "366759c6e6bfa864",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "ВАЖЛИВО: до уваги заявників та запитувачів інформації! - Офіс Генерального прокурора",
@@ -27925,6 +26583,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
+  },
+  {
+   "id": "cb5e45ee0b32cd3a",
+   "source": "rda-hm.gov.ua",
+   "title": "2027 рік проголошений Роком економічної безбар’єрності – Олена Зеленська за результатами засідання Національної ради безбар’єрності",
+   "link": "https://rda-hm.gov.ua/news/1797415538/",
+   "published": "2026-12-16T07:10:38+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
    "id": "1d868cb4017f9b6c",
@@ -27988,6 +26658,30 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
+   "id": "9ad40ffa3b5bb156",
+   "source": "rda-hm.gov.ua",
+   "title": "Завтра очікуємо на другий етап обміну – звернення Президента",
+   "link": "https://rda-hm.gov.ua/news/1797415453/",
+   "published": "2026-12-16T07:02:13+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "ac144f8b8208cf0c",
+   "source": "rda-hm.gov.ua",
+   "title": "Ще 500 українських Захисників повертаються додому з російського полону!",
+   "link": "https://rda-hm.gov.ua/news/1797415898/",
+   "published": "2026-12-16T07:01:57+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
    "id": "b4f835f518dd9a88",
@@ -33391,6 +32085,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "3edd3e8b82f90bea",
+   "source": "rda-hm.gov.ua",
+   "title": "Працівники Калинівського і Козятинського судів прийняли вітання з професійним святом",
+   "link": "https://rda-hm.gov.ua/news/1797416354/",
+   "published": "2026-12-15T12:34:14+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "270552f2f6b08825",
    "source": "vtei.com.ua",
    "title": "Благодійна акція #PowerCoins2026",
@@ -33464,6 +32170,54 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "b3b31db0fa3ec4ee",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Документ, що відкриває шлях до міжнародних перемог!",
+   "link": "https://dmsu.gov.ua/news/region/22256.html",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "15.12.2026 За кожним виступом на міжнародній арені стоять наполеглива праця, талант, підготовка та мрія гідно представити свою країну. У Нововолинському відділі Міграційної служби Волині оформили паспорт…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "76b109c5b1b5d5ae",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Повага та вдячність тим, хто нас захищає!",
+   "link": "https://dmsu.gov.ua/news/region/22155.html",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "15.12.2026 До Головного управління Державної міграційної служби України в Одеській області звернувся військовослужбовець Олександр для оформлення паспорта громадянина України для виїзду за кордон. Для…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "caf07eb5b202f590",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Доступні послуги для кожного: документування представників ромської спільноти на Хмельниччині",
+   "link": "https://dmsu.gov.ua/news/region/22149.html",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "15.12.2026 Сьогодні велика родина Полякових стала власниками чергових біометричних документів – паспортів громадян України для виїзду за кордон. Задля отримання цієї адміністративної послуги сім’я звернулася…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "9f10a30c4dc3f415",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Шевченківський відділ посилює співпрацю з громадськими та релігійними організаціями",
+   "link": "https://dmsu.gov.ua/news/region/22127.html",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "15.12.2026 Співробітники Шевченківського відділу щоденно залучають інститути громадянського суспільства до реалізації політики безбар’єрності. До цієї роботи долучаються громадські організації, благодійні фонди,…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
   },
   {
    "id": "7c2e9ac91dae5f20",
@@ -34268,6 +33022,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "dcf08941f3e058d8",
+   "source": "rda-hm.gov.ua",
+   "title": "Працівників Хмільницького районного суду привітали з професійним святом",
+   "link": "https://rda-hm.gov.ua/news/1797417509/",
+   "published": "2026-12-15T10:45:04+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "a2c27150d02a23f6",
    "source": "pog-mrada.gov.ua",
    "title": "Щира вдячність польським партнерам за підтримку українських захисників",
@@ -34549,6 +33315,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "7066847ac9a5a23e",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Ветеран заплатив за автоцивілку? Держава може повернути ці кошти.",
+   "link": "https://orativska-gromada.gov.ua/news/1797328155/",
+   "published": "2026-12-15T09:47:15+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "c33659bb1ffc855c",
    "source": "customs.gov.ua (Митна служба) · через Google",
    "title": "Скарби різних епох - у музейних колекціях України: митниця передала 27 культурних цінностей шістьом музеям - Державна Митна Служба",
@@ -34556,6 +33334,18 @@
    "published": "2026-12-15T09:46:24+00:00",
    "summary": "Скарби різних епох - у музейних колекціях України: митниця передала 27 культурних цінностей шістьом музеям Державна Митна Служба",
    "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "0cfb67289718e3f1",
+   "source": "orativska-gromada.gov.ua",
+   "title": "СТРОК ДІЇ ВІДОМОСТЕЙ ПРО ЗАРЕЄСТРОВАНИХ У ЖИТЛОВОМУ ПРИМІЩЕННІ ОСІБ",
+   "link": "https://orativska-gromada.gov.ua/news/1797327984/",
+   "published": "2026-12-15T09:45:24+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
@@ -34858,6 +33648,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "6c1e9cd7fcea6acc",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Бути готовим — означає бути в безпеці.",
+   "link": "https://orativska-gromada.gov.ua/news/1797324246/",
+   "published": "2026-12-15T08:39:32+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "98d6bba73463041f",
    "source": "Google Новини: Вінниця",
    "title": "Вивозили у переробленій на «швидку» машині: на Вінниччині викрили незаконний «трансфер» чоловіків на кордон - Суспільне | Новини",
@@ -34872,6 +33674,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "7ff49be5d1ef3990",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Про оренду земельних ділянок комунальної власності в Оратівській селищній територіальній громаді за 2026 рік",
+   "link": "https://orativska-gromada.gov.ua/news/1797323576/",
+   "published": "2026-12-15T08:30:56+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "72da05b442f8aee2",
    "source": "Google Новини: Вінниччина",
    "title": "Вінницькі патрульні допомогли громадянці, яка опинилась в безпорадному стані - Ukr.net",
@@ -34883,6 +33697,18 @@
     "вінницькі"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "38f1f9d463288eec",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Про стан розгляду звернень громадян в Оратівській селищній раді у 2026 році",
+   "link": "https://orativska-gromada.gov.ua/news/1797323397/",
+   "published": "2026-12-15T08:27:57+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -35136,6 +33962,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "652211d9acdd2c25",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Оголошення про проведення засідання комісії з розгляду питань щодо надання допомоги для вирішення житлового питання окремим категоріям внутрішньо переміщених осіб, що проживали на тимчасово окупованій території",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797319939/",
+   "published": "2026-12-15T07:29:44+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "9401cfd3901424aa",
    "source": "Google Новини: Вінницька область",
    "title": "Ціни: Вінницька область шоста за вартістю землі - News.vn.ua",
@@ -35234,6 +34072,18 @@
    "first_seen": "2026-12-16T14:25:31.604750+00:00"
   },
   {
+   "id": "aaed310738da52e8",
+   "source": "rda-hm.gov.ua",
+   "title": "Вдалося узгодити припинення вогню на три періоди: Різдво, Новий рік та Різдво за старим стилем – звернення Президента",
+   "link": "https://rda-hm.gov.ua/news/1797415625/",
+   "published": "2026-12-15T07:05:05+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
    "id": "f8590831e2e34a3d",
    "source": "Вінницька обласна рада",
    "title": "Вінниччина передала бійцям 77 окремої аеромобільної Наддніпрянської бригади технічні засоби",
@@ -35289,6 +34139,18 @@
     "вінниці"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "ec4577df710025df",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Нова послуга в Дії: знаходьте найближче укриття в кілька кліків",
+   "link": "https://orativska-gromada.gov.ua/news/1797316054/",
+   "published": "2026-12-15T06:25:55+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -35947,6 +34809,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "04584f42aba2f249",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Вінницька обласна Асоціація органів місцевого самоврядування інформує:",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797256278/",
+   "published": "2026-12-14T13:49:18+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "a82379e1e190868b",
    "source": "Google Новини: Вінниччина",
    "title": "Вифлеємський вогонь миру у Вінниці: де отримати - Це Вінниця, друже!",
@@ -35973,6 +34849,18 @@
     "вінницька"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "336267096f087763",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "У Немирівській громаді вшанували мужність і подвиг ліквідаторів аварії на ЧАЕС",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797256004/",
+   "published": "2026-12-14T13:44:24+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -36213,6 +35101,138 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "57b1408da53779b0",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "В Україні з’явилася банківська картка для військових, переселенців та ветеранів",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797249905/",
+   "published": "2026-12-14T12:02:05+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "c1c3afa784084857",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Коли паспорт - це більше, ніж документ",
+   "link": "https://dmsu.gov.ua/news/region/22430.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Є історії, які залишаються в пам'яті надовго. Тому що за звичайним оформленням документа стоїть ціле людське життя. До Костопільського відділу УДМС у Рівненській області звернулася пані Таїсія,…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "68396f83c097c68f",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Тиждень права у Золочеві: знайомство молоді з роботою міграційної служби",
+   "link": "https://dmsu.gov.ua/news/region/22429.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Студенти 2 курсу Золочівського фахового коледжу НУ «Львівська політехніка» у межах Тижня права відвідали Золочівський відділ Західного міжрегіонального управління ДМС. Під час зустрічі майбутні…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "dd333ac6abf99a2a",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Підтримка, розуміння та увага до тих, хто пройшов шлях війни",
+   "link": "https://dmsu.gov.ua/news/region/22428.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 У Міграційній службі Волині продовжують працювати над підтримкою ветеранів, які долучилися до колективу Служби в межах програми Міністерства внутрішніх справ України. Цього разу для ветеранів…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "7c7a883c67fa9965",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Виявлено громадянина Туреччини, який не виконав рішення про примусове повернення з України",
+   "link": "https://dmsu.gov.ua/news/region/22427.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Співробітники Головного управління Державної міграційної служби України в Одеській області виявили громадянина Туреччини, який не виконав рішення про примусове повернення з України, прийняте стосовно…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "94db907db78ec15c",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "35 кілометрів пішки з окупації: історія відвідувача ДМС у Києві",
+   "link": "https://dmsu.gov.ua/news/region/22424.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 До працівників Солом’янського відділу ЦМУ ДМС у м. Києві та Київській області звернувся Олександр, аби оформити паспорт громадянина України для виїзду за кордон. Від початку повномасштабного вторгнення…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "ec8ad80ce2982277",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Перший паспорт-перший крок до нових можливостей!",
+   "link": "https://dmsu.gov.ua/news/region/22423.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Міграційники Краснокутського відділу ГУ ДМС у Харківській області провели інформаційну зустріч із молоддю в Краснокутському молодіжному центрі, щоб розповісти про особливості оформлення першого паспорта…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "ddd587c181fd73eb",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Міграційна служба Волині долучилася до обговорення актуальних питань захисту прав людини",
+   "link": "https://dmsu.gov.ua/news/region/22421.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 11 грудня 2026 року у Волинському національному університеті імені Лесі Українки відбулася XIII Міжнародна науково-практична конференція «Проблеми забезпечення прав і свобод людини». Конференція…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "b8745d7cd1ddff19",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://dmsu.gov.ua/news/dms/22426.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 У День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС згадуємо тисячі людей, які ціною власного здоров’я та життя боролися з наслідками катастрофи. Серед них працівники системи…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "5cf5401cd56dd7c1",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Мобільні групи ДМС забезпечують доступність паспортних послуг у віддалених громадах Дніпропетровщини",
+   "link": "https://dmsu.gov.ua/news/region/22420.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Працівники Головного управління ДМС у Дніпропетровській області продовжують забезпечувати доступність адміністративних послуг для мешканців найвіддаленіших і найбільш небезпечних громад регіону. Особлива…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "113e14d7af027604",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Дитина вважається постраждалою від домашнього насильства, навіть якщо вона є лише його свідком",
+   "link": "https://dmsu.gov.ua/news/dms/22419.html",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "14.12.2026 Перебування в домі, де відбувається домашнє насильство, може мати для дитини значні негативні психологічні наслідки. Для цього дитині не обов’язково бачити бійки. Так само травматичним для неї може…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
   },
   {
    "id": "91def09ed8b2ca4a",
@@ -36896,6 +35916,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "dcd6d6a125bb7c81",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Конфлікт інтересів у місцевому самоврядуванні: як розпізнати і правильно діяти",
+   "link": "https://olgopilska-gromada.gov.ua/news/1797240245/",
+   "published": "2026-12-14T09:19:59+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "29012e83296a389a",
    "source": "Google Новини: Вінниця",
    "title": "Вінниця очолила рейтинг відкритості міст України у 2026 році - misto.vn.ua",
@@ -36964,6 +35996,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "a0426fa1899d4336",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Звернення голови громади до Дня вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://olgopilska-gromada.gov.ua/news/1797239219/",
+   "published": "2026-12-14T09:05:59+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "7d3ccf963fcc217c",
    "source": "Google Новини: Вінниця",
    "title": "Вінниця обійшла 49 міст України за рівнем відкритості влади - Це Вінниця, друже!",
@@ -37016,6 +36060,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "18419331a1b34458",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Європейська Комісія оголосила конкурс на участь в новоствореній Мережі молодіжних культурних амбасадорів",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797237800/",
+   "published": "2026-12-14T08:37:20+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "f94f365de73d717b",
@@ -37406,6 +36462,18 @@
     "вінниці"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "0f889366d8b0e022",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "14 грудня - День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://nemyriv-mrada.gov.ua/news/1797229741/",
+   "published": "2026-12-14T06:24:01+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -38163,6 +37231,20 @@
    "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
+   "id": "abe8f620d98bb3eb",
+   "source": "dmsu.gov.ua (ДМС)",
+   "title": "Добровільне повернення, що це таке?",
+   "link": "https://dmsu.gov.ua/news/region/22402.html",
+   "published": "2026-12-12T12:00:00+00:00",
+   "summary": "12.12.2026 Управління державної міграційної служби України у Вінницькій області продовжує реалізацію Стратегії міграційної служби, одним із ключових напрямків якого є інформування іноземців та осіб без громадянства…",
+   "group": "state",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
    "id": "3698953ad58bf95d",
    "source": "agronomichna-gromada.gov.ua",
    "title": "В Агрономічній громаді відбувся ІІ новорічний турнір з боксу",
@@ -38511,6 +37593,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "3424ba8eed8756fa",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "У Немирівській громаді обговорили проєкт бюджету на 2027 рік",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796996177/",
+   "published": "2026-12-11T13:31:17+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "fa0e7e2efd2185b2",
    "source": "Google: Господарський суд Вінницької області",
    "title": "На Вінниччині через завищення цін на м’ясо для шкіл переплатили понад 627 тисяч гривень - Ukr.net",
@@ -38605,6 +37699,18 @@
     "вінницькій"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "3ed83c32861ccae2",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Війна змінила ваше професійне життя? Підтримка поруч",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796991271/",
+   "published": "2026-12-11T12:12:31+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -38916,6 +38022,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "c2c4a63753d221ff",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Олена Зеленська відвідала три укриття, які облаштувала її Фундація в межах проєкту «Безпечна школа»",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796987798/",
+   "published": "2026-12-11T11:15:38+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "624517d7716709dd",
    "source": "votg.gov.ua",
    "title": "Відбулося засідання постійної комісії з питань соціально-економічного розвитку, планування, бюджету та цін.",
@@ -38967,6 +38085,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "6c7a7bed6a3f93e5",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Протокол громадських слухань на предмет \"Обговорення та схвалення проєкту Бюджету Немирівської міської територіальної громади на 2027 рік\"",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796983262/",
+   "published": "2026-12-11T09:53:29+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "0460035381b482be",
@@ -39274,6 +38404,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "97a4a81727121e0a",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Підйомна допомога для дітей, які повернулися з ТОТ чи депортації: як отримати",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796970547/",
+   "published": "2026-12-11T06:26:07+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "8a6b979c3139262b",
    "source": "vmr.gov.ua · через Google",
    "title": "Бібліотека рисунків - Ескізи - Вінницька міська рада",
@@ -39442,6 +38584,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "a3c3f65703281854",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Про проведену нормативну грошову оцінку земельних ділянок на території Немирівської міської територіальної громади",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796911022/",
+   "published": "2026-12-10T13:55:46+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "04445c07ec843a4c",
    "source": "gosilrada.gov.ua",
    "title": "ДО УВАГИ ЖИТЕЛІВ ГОРОДКІВСЬКОЇ ТЕРИТОРІАЛЬНОЇ ГРОМАДИ!",
@@ -39502,6 +38656,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "d18a22e6fb643346",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Маленький харків’янин Ромчик Співак потребує допомоги, щоб зберегти можливість ходити!",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796908176/",
+   "published": "2026-12-10T13:07:36+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "3153a71ebe840560",
    "source": "lyp.gov.ua",
    "title": "🐄 УВАГА! ДЕРЖАВНА ПІДТРИМКА — 7 000 ГРН НА КОЖНУ КОРОВУ!",
@@ -39546,6 +38712,18 @@
    "link": "https://haisyn-municipality.gov.ua/news/399561-cotiri-misiaci-miz-vidcajem-i-molitvoiu-u-kuni-poxovali-poleglogo-geroia-vitaliia-mazura",
    "published": "2026-12-10T12:14:00+00:00",
    "summary": "Сьогодні, 10 грудня 2026 року, Гайсинська громада в скорботі схилила голови. До Кунянського старостинського округу на щиті повернувся солдат Збройних Сил України - Віталій Аркадійович Мазур. Провести земляка в останню земну дорогу зійшлося все село. Уз ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "c537644c5490d2ca",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Є більш ніж 5,5 мільярда гривень підтримки від партнерів на забезпечення громад мобільними укриттями",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796904915/",
+   "published": "2026-12-10T12:13:00+00:00",
+   "summary": "",
    "group": "oblast",
    "mentions": [],
    "in_title": false,
@@ -40498,12 +39676,36 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "bab2a79894aa77c2",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Вимоги до здійснення внутрішньогосподарського контролю під час зберігання насіння",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796799341/",
+   "published": "2026-12-09T06:51:41+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "de14422ac2d87d35",
    "source": "haisyn-municipality.gov.ua",
    "title": "Гайсинська громада у жалобі...",
    "link": "https://haisyn-municipality.gov.ua/news/399035-gaisinska-gromada-u-zalobi",
    "published": "2026-12-09T06:49:00+00:00",
    "summary": "Кожна звістка про втрату Захисника глибоким болем відгукується у серцях жителіа усієї Гайсинської громади. На жаль, ще одна трагічна звістка надійшла із поля бою.... З глибоким сумом повідомляємо про втрату Захисника України - солдата, сапера 3-го інже ...",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "61f250aa77b7d212",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Міжнародний день пам’яті жертв злочину геноциду",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796799053/",
+   "published": "2026-12-09T06:48:53+00:00",
+   "summary": "",
    "group": "oblast",
    "mentions": [],
    "in_title": false,
@@ -40809,6 +40011,18 @@
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
+   "id": "b363ce31b6784b80",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Заходи пожежної безпеки під час проведення Новорічних та Різдвяних свят",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796714391/",
+   "published": "2026-12-08T07:17:51+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "1488a8ad2b846894",
    "source": "vn.dsns.gov.ua (ДСНС) · через Google",
    "title": "Оперативна інформація ДСНС щодо наслідків ведення бойових дій російською федерацією - ГУ ДСНС України у Вінницькій області",
@@ -41094,6 +40308,20 @@
    "first_seen": "2026-12-16T17:24:48.938719+00:00"
   },
   {
+   "id": "0f09d832b0b78035",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Вінницька обласна Асоціація органів місцевого самоврядування інформує:",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796644625/",
+   "published": "2026-12-07T11:55:05+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "daf11ec4c721bfa6",
    "source": "votg.gov.ua",
    "title": "У Вороновицькій громаді відбувся інструктаж з питань пожежної безпеки та цивільного захисту.",
@@ -41105,6 +40333,18 @@
     "вінницького",
     "вінницькій"
    ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "688c76d6554635dc",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "З Днем місцевого самоврядування",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796639080/",
+   "published": "2026-12-07T10:22:40+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
@@ -41233,6 +40473,30 @@
    "first_seen": "2026-12-16T20:22:47.279152+00:00"
   },
   {
+   "id": "d6832b5910cc478d",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "7 грудня - День української хустки",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796630493/",
+   "published": "2026-12-07T07:59:17+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "61ca4683c985b0d3",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "Вітаємо з Днем місцевого самоврядування!",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796630222/",
+   "published": "2026-12-07T07:55:10+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "d0d4529b95cdda86",
    "source": "mahnivska-gromada.gov.ua",
    "title": "День місцевого самоврядування в Україні",
@@ -41332,6 +40596,18 @@
     "вінницькій"
    ],
    "in_title": true,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "c6268a1c30b36502",
+   "source": "nemyriv-mrada.gov.ua",
+   "title": "З Днем Збройних Сил України!",
+   "link": "https://nemyriv-mrada.gov.ua/news/1796543290/",
+   "published": "2026-12-06T07:46:10+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -42434,6 +41710,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "7e499d706a293264",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Від доріг до соціального захисту: підсумки робочої наради в Ольгопільській громаді",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796037931/",
+   "published": "2026-11-30T11:21:31+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "4944e455056edddf",
    "source": "lmotg.gov.ua",
    "title": "ЯК ПРОЙТИ ІДЕНТИФІКАЦІЮ ДЛЯ ОТРИМАННЯ ПЕНСІЙ ТА СТРАХОВИХ ВИПЛАТ?",
@@ -42495,6 +41783,18 @@
     "вінницької",
     "вінницькій"
    ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "93990532c5e1269c",
+   "source": "olgopilska-gromada.gov.ua",
+   "title": "Виробничий травматизм у зимовий період",
+   "link": "https://olgopilska-gromada.gov.ua/news/1796022572/",
+   "published": "2026-11-30T07:08:32+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
@@ -43220,5 +42520,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-16T20:22:47.279152+00:00"
+ "updated": "2026-12-16T21:00:10.958675+00:00"
 }
