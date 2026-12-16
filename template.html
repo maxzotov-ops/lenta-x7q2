@@ -80,6 +80,10 @@ const isHist = i => i.group === 'history';           // «Історія» пр�
 const mdOf = k => k.slice(5);
 const histMd = {};
 DATA.items.forEach(i => { if (isHist(i)) { const m = mdOf(dkey(i.published)); histMd[m] = (histMd[m]||0) + 1; } else { const k = dkey(i.published); dayCounts[k] = (dayCounts[k]||0) + 1; } });
+const HY = '2027';                                  // «Історія» — календар 2027 року, дат 2026 року в ній не буває
+const toHY = k => HY + k.slice(4);
+const clampHY = k => k < HY + '-01-01' ? HY + '-01-01' : k > HY + '-12-31' ? HY + '-12-31' : k;
+let newsDay = todayKey;
 const cntDay = k => curGroup === 'history' ? (histMd[mdOf(k)]||0) : (dayCounts[k]||0);
 const n0 = k => k === todayKey ? 'Сьогодні' : dayLabel(k);
 const dayLabel = k => { const [y,m,d] = k.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('uk-UA',{weekday:'short',day:'numeric',month:'short'}); };
@@ -119,10 +123,12 @@ function render() {
     (!q || (i.title + ' ' + i.summary).toLowerCase().includes(q)));
   $('day').value = curDay; $('day').disabled = !byDay;
   $('all').classList.toggle('on', allMode);
-  $('next').disabled = !byDay || (curGroup !== 'history' && curDay >= todayKey);
-  $('prev').disabled = !byDay;
+  const H = curGroup === 'history';
+  $('day').min = H ? HY + '-01-01' : ''; $('day').max = H ? HY + '-12-31' : '';
+  $('next').disabled = !byDay || (H ? curDay >= HY + '-12-31' : curDay >= todayKey);
+  $('prev').disabled = !byDay || (H && curDay <= HY + '-01-01');
   // чипи останніх 7 днів із кількістю
-  $('chips').innerHTML = Array.from({length:7}, (_, n) => addDays(todayKey, -n)).map(k =>
+  $('chips').innerHTML = Array.from({length:7}, (_, n) => H ? addDays(toHY(todayKey), n) : addDays(todayKey, -n)).map(k =>
     `<button data-k="${k}" class="${byDay && k === curDay ? 'on' : ''}">${n0(k)} · ${cntDay(k)}</button>`).join('');
   const cg = GROUPS.find(g => g.id === curGroup) || {};
   const head = (cg.note || (cg.links||[]).length) ? `<div class="sub" style="margin:8px 0 14px;padding:10px 12px;border:1px solid #ddd;border-radius:8px">${cg.note ? '<p style="margin:0 0 6px">' + esc(cg.note) + '</p>' : ''}${(cg.links||[]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="margin-right:14px">${esc(l.title)}</a>`).join('')}</div>` : '';
@@ -138,11 +144,15 @@ function render() {
     (bad.length ? ` · <details style="display:inline"><summary class="err" style="display:inline;cursor:pointer">помилки джерел: ${bad.length}</summary><span class="err">${esc(bad.map(b => b.source).join(', '))}</span></details>` : '');
 }
 ['input','change'].forEach(ev => ['q','src','onlyhit'].forEach(id => $(id).addEventListener(ev, () => { shown = PAGE; render(); })));
-const go = k => { curDay = k; allMode = false; shown = PAGE; render(); };
-$('tabs').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (b) { curGroup = b.dataset.g; shown = PAGE; render(); } });
+const go = k => { curDay = curGroup === 'history' ? clampHY(k) : k; allMode = false; shown = PAGE; render(); };
+$('tabs').addEventListener('click', e => { const b = e.target.closest('button[data-g]'); if (b) {
+  const was = curGroup; curGroup = b.dataset.g; shown = PAGE;
+  if (curGroup === 'history' && was !== 'history') { newsDay = curDay; curDay = clampHY(toHY(curDay)); allMode = false; }
+  else if (was === 'history' && curGroup !== 'history') curDay = newsDay;
+  render(); } });
 $('prev').onclick = () => go(addDays(curDay, -1));
 $('next').onclick = () => go(addDays(curDay, 1));
-$('today').onclick = () => { $('q').value = ''; go(todayKey); };
+$('today').onclick = () => { $('q').value = ''; go(curGroup === 'history' ? toHY(todayKey) : todayKey); };
 $('all').onclick = () => { allMode = !allMode; shown = PAGE; render(); };
 $('day').addEventListener('change', e => { if (e.target.value) go(e.target.value); });
 $('chips').addEventListener('click', e => { const b = e.target.closest('button[data-k]'); if (b) { $('q').value = ''; go(b.dataset.k); } });
