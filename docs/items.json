@@ -735,6 +735,14 @@
    "ts": 1797422723
   },
   {
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://zhmr.gov.ua/rss.xml",
+   "sec": 1.2,
+   "ts": 1797423419
+  },
+  {
    "source": "new.vmr.gov.ua · через Google",
    "ok": true,
    "count": 2,
@@ -1170,31 +1178,273 @@
    "ts": 1797422521
   },
   {
-   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
    "ok": true,
    "count": 20,
-   "via": "rss: https://zhmr.gov.ua/rss.xml",
-   "sec": 1.2,
-   "ts": 1797423419
+   "via": "rss: https://dmsu.gov.ua/rss.xml",
+   "sec": 1.7,
+   "ts": 1797423900
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797423418
+   "sec": 1.1,
+   "ts": 1797423900
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797423418
+   "sec": 0.7,
+   "ts": 1797423899
   }
  ],
  "items": [
+  {
+   "id": "3c0f70e172d98c0a",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Доступність адміністративних послуг-важлива складова безбар’єрності",
+   "link": "https://dmsu.gov.ua/news/region/22437.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "16.12.2026 Доступність адміністративних послуг починається зі створення умов, за яких кожен відвідувач може безперешкодно звернутися до підрозділу міграційної служби та отримати необхідну послугу. Важливу роль…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "4d4bb60ae66aa7e3",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Перший паспорт у 14 років: важливий крок у доросле життя",
+   "link": "https://dmsu.gov.ua/news/region/22436.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "16.12.2026 Нещодавно Ілля відзначив своє 14-річчя, тож разом із новим етапом дорослішання прийшов час подбати про свій перший біометричний документ - паспорт громадянина України у формі ID-картки. Під…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "fb3933711f7c5b20",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Спільні дії - заради безпеки та захисту прав людини",
+   "link": "https://dmsu.gov.ua/news/region/22433.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "16.12.2026 Відбулася робоча зустріч фахівців мобільної бригади соціально-психологічної допомоги КЗ «ЦНСП» Носівської міської ради з представниками Носівського сектору Управління Державної міграційної служби України…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "19759202e257dfa6",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Міграційний контроль: порушення строків перебування має наслідки",
+   "link": "https://dmsu.gov.ua/news/region/22432.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "16.12.2026 Протидія нелегальній міграції залишається одним із ключових завдань Управління Державної міграційної служби України в Чернігівській області. Так, під час проведення заходів із контролю за дотриманням…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "000e2c3ee06d9c58",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Особистий візит до міграційної служби попри важке поранення",
+   "link": "https://dmsu.gov.ua/news/region/22431.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "16.12.2026 До Головного управління ДМС звернувся військовослужбовець із Миколаєва, який нині проходить лікування у лікарні неподалік. Попри важке поранення, він вирішив особисто прийти до підрозділу, щоб оформити…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "b3b31db0fa3ec4ee",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Документ, що відкриває шлях до міжнародних перемог!",
+   "link": "https://dmsu.gov.ua/news/region/22256.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "15.12.2026 За кожним виступом на міжнародній арені стоять наполеглива праця, талант, підготовка та мрія гідно представити свою країну. У Нововолинському відділі Міграційної служби Волині оформили паспорт…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "76b109c5b1b5d5ae",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Повага та вдячність тим, хто нас захищає!",
+   "link": "https://dmsu.gov.ua/news/region/22155.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "15.12.2026 До Головного управління Державної міграційної служби України в Одеській області звернувся військовослужбовець Олександр для оформлення паспорта громадянина України для виїзду за кордон. Для…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "caf07eb5b202f590",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Доступні послуги для кожного: документування представників ромської спільноти на Хмельниччині",
+   "link": "https://dmsu.gov.ua/news/region/22149.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "15.12.2026 Сьогодні велика родина Полякових стала власниками чергових біометричних документів – паспортів громадян України для виїзду за кордон. Задля отримання цієї адміністративної послуги сім’я звернулася…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "9f10a30c4dc3f415",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Шевченківський відділ посилює співпрацю з громадськими та релігійними організаціями",
+   "link": "https://dmsu.gov.ua/news/region/22127.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "15.12.2026 Співробітники Шевченківського відділу щоденно залучають інститути громадянського суспільства до реалізації політики безбар’єрності. До цієї роботи долучаються громадські організації, благодійні фонди,…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "c1c3afa784084857",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Коли паспорт - це більше, ніж документ",
+   "link": "https://dmsu.gov.ua/news/region/22430.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Є історії, які залишаються в пам'яті надовго. Тому що за звичайним оформленням документа стоїть ціле людське життя. До Костопільського відділу УДМС у Рівненській області звернулася пані Таїсія,…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "68396f83c097c68f",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Тиждень права у Золочеві: знайомство молоді з роботою міграційної служби",
+   "link": "https://dmsu.gov.ua/news/region/22429.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Студенти 2 курсу Золочівського фахового коледжу НУ «Львівська політехніка» у межах Тижня права відвідали Золочівський відділ Західного міжрегіонального управління ДМС. Під час зустрічі майбутні…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "dd333ac6abf99a2a",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Підтримка, розуміння та увага до тих, хто пройшов шлях війни",
+   "link": "https://dmsu.gov.ua/news/region/22428.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 У Міграційній службі Волині продовжують працювати над підтримкою ветеранів, які долучилися до колективу Служби в межах програми Міністерства внутрішніх справ України. Цього разу для ветеранів…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "7c7a883c67fa9965",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Виявлено громадянина Туреччини, який не виконав рішення про примусове повернення з України",
+   "link": "https://dmsu.gov.ua/news/region/22427.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Співробітники Головного управління Державної міграційної служби України в Одеській області виявили громадянина Туреччини, який не виконав рішення про примусове повернення з України, прийняте стосовно…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "94db907db78ec15c",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "35 кілометрів пішки з окупації: історія відвідувача ДМС у Києві",
+   "link": "https://dmsu.gov.ua/news/region/22424.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 До працівників Солом’янського відділу ЦМУ ДМС у м. Києві та Київській області звернувся Олександр, аби оформити паспорт громадянина України для виїзду за кордон. Від початку повномасштабного вторгнення…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "ec8ad80ce2982277",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Перший паспорт-перший крок до нових можливостей!",
+   "link": "https://dmsu.gov.ua/news/region/22423.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Міграційники Краснокутського відділу ГУ ДМС у Харківській області провели інформаційну зустріч із молоддю в Краснокутському молодіжному центрі, щоб розповісти про особливості оформлення першого паспорта…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "ddd587c181fd73eb",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Міграційна служба Волині долучилася до обговорення актуальних питань захисту прав людини",
+   "link": "https://dmsu.gov.ua/news/region/22421.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 11 грудня 2026 року у Волинському національному університеті імені Лесі Українки відбулася XIII Міжнародна науково-практична конференція «Проблеми забезпечення прав і свобод людини». Конференція…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "b8745d7cd1ddff19",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
+   "link": "https://dmsu.gov.ua/news/dms/22426.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 У День вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС згадуємо тисячі людей, які ціною власного здоров’я та життя боролися з наслідками катастрофи. Серед них працівники системи…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "5cf5401cd56dd7c1",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Мобільні групи ДМС забезпечують доступність паспортних послуг у віддалених громадах Дніпропетровщини",
+   "link": "https://dmsu.gov.ua/news/region/22420.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Працівники Головного управління ДМС у Дніпропетровській області продовжують забезпечувати доступність адміністративних послуг для мешканців найвіддаленіших і найбільш небезпечних громад регіону. Особлива…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "113e14d7af027604",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Дитина вважається постраждалою від домашнього насильства, навіть якщо вона є лише його свідком",
+   "link": "https://dmsu.gov.ua/news/dms/22419.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "14.12.2026 Перебування в домі, де відбувається домашнє насильство, може мати для дитини значні негативні психологічні наслідки. Для цього дитині не обов’язково бачити бійки. Так само травматичним для неї може…",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
+  {
+   "id": "abe8f620d98bb3eb",
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "title": "Добровільне повернення, що це таке?",
+   "link": "https://dmsu.gov.ua/news/region/22402.html",
+   "published": "2026-12-16T12:24:59.193447+00:00",
+   "summary": "12.12.2026 Управління державної міграційної служби України у Вінницькій області продовжує реалізацію Стратегії міграційної служби, одним із ключових напрямків якого є інформування іноземців та осіб без громадянства…",
+   "group": "state",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:24:59.193447+00:00"
+  },
   {
    "id": "c7d6f41a08d02bdf",
    "source": "dpsu.gov.ua (ДПСУ) · через Google",
@@ -19645,284 +19895,7 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "352c62ea57ae6a93",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратура - за ефективне наповнення бюджету - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVdTT2hjcjIyeUttQ1ZnNUlyUG1EVHZHMGJuOUVUaHlhcE81QUFWS2ZaSWhFY1h4VGdmVU9WOWtrSmdSdVBkSGtuSFBuV1hQVmlSOFIxbzF0MEdONlJqZHZwNGt3bm9UdkpoWnI5MnNmVFp6dFdkSTdSbEUwbkZfNEluYjZnWFpKUnc0?oc=5",
-   "published": "2026-12-13T02:03:27+00:00",
-   "summary": "Прокуратура - за ефективне наповнення бюджету Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "c533474f95953b6b",
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "title": "Поліклініка - mvs.gov.ua",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heW1KVTAxWldqV3JqT0FXYmc5V1JkQlc1Nkp0cEtfX3ZCcXd6M2RVNzNoVENMWW5WWXVlN2pHNm9NR2tDXzcxUnhiNGkxbXp2c2lWY0twMll6ZUpaY0RZTjA2NS1iZHhtQ0hkMkhZOF8?oc=5",
-   "published": "2026-12-13T01:30:05+00:00",
-   "summary": "Поліклініка mvs.gov.ua",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "73b70030416f9ba7",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Шахрайство за схемою «родич в біді»: судитимуть чоловіка, який видурив у вінничанки 154 тис. грн - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkp3cEoteVI3bk5zNXkySkxRTm44eEMxdThzNXJzYmxYVklwMHUxeXdscWQ5UUFJVm1XVktQOVNpenBtTTVuX2dMbmRkMV9NcnJjRU1Yck1NY0R2Z01fSG45YW55YUswcHNhRUhvaDBHTnpsd05sRnpGNU94VE9KUXFCLVViSWk0QVE?oc=5",
-   "published": "2026-12-13T01:12:05+00:00",
-   "summary": "Шахрайство за схемою «родич в біді»: судитимуть чоловіка, який видурив у вінничанки 154 тис. грн Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "42bcfb1f684b2756",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокурор Вінницької області О.М.Мрихин відповів на численні запитання журналістів під час прес-конференції. - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2tyUk5JNFF1dy1pblY3b0FwUVVHSHYwbmJnelZmeDREdlYtQ3RIWTNkdXhtcVpERWZYUVctTURqZDlKYXFYMkIzbVk0d29TMnZOUFpXbW9YU25QNmJENElGcjQ0NjV3eHRBNW85blQ0UkNEZGdUMV93WUlFOEhtbVJ4Y3ZXellEMjBV?oc=5",
-   "published": "2026-12-13T01:04:52+00:00",
-   "summary": "Прокурор Вінницької області О.М.Мрихин відповів на численні запитання журналістів під час прес-конференції. Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька",
-    "вінницької"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "92a88fcd18c7114e",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Судом задоволено погоджене прокурором клопотання та підозрюваного у вчиненні розпусних дій стосовно малолітніх осіб, виготовлення та збереження дитячої порнографії взято під варту - Новини та публікації - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbVR6M0w2eGE0V0JheHBDaVBQM2RCMllicnp1b2JVWlVHWms2ZHpyVUJiLUkwSEp2Q1FHYld4RXRRSXpqZDZXMnJoalpDdEpYQkhScTd6UmdNZGpJaUs5ckRjN242c0ZHVUtPT0YxRXpJY2lkMWRzVkZwSXlCMjkxd25idWxKejF0dXgw?oc=5",
-   "published": "2026-12-13T01:02:25+00:00",
-   "summary": "Судом задоволено погоджене прокурором клопотання та підозрюваного у вчиненні розпусних дій стосовно малолітніх осіб, виготовлення та збереження дитячої порнографії взято під варту - Новини та публікації Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "548a018b200fde62",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратурою Вінницької області викрито адвоката, яка отримала неправомірну вигоду. - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlEzdU5taV9PcHF3bnpQR1ZjZ1pKRld1YkJ0VllwVDQ0S3JGVFdSTEp1Rkd2dW9fdndmT2tfclpfdl9DU1A5YmJ1c2Y1WmhWTzJ5WHBBU1FjbDlXSFloNmVpTld6TFBfTHdacmtKaUowdWg1R3hmcGRHSEJCNE9RSUg3b01lU01tWGJZ?oc=5",
-   "published": "2026-12-13T01:01:25+00:00",
-   "summary": "Прокуратурою Вінницької області викрито адвоката, яка отримала неправомірну вигоду. Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька",
-    "вінницької"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "e1ba13d4997eb77e",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "До уваги журналістів! - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVnllRDR3dTJXWTNUUzh2Nmt2bVBIdXRxNlE5TFZ4ZEhBVmFpeHp0cDA2Z2E5MXhfNTFwdkFjNDFOQVl3VjJnMEk5MjBEQ294dzRVak9kRmtURkdIcjYyMWRyZ0s5ekREcTVMUGpUdkRmbURpQlVDaktzbzRnTXpGc1dTZUdLSzF0czdz?oc=5",
-   "published": "2026-12-13T00:56:32+00:00",
-   "summary": "До уваги журналістів! Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "895696030e0d6e75",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "За умисне вбивство жінки жителя м. Погребища засуджено до 11 років позбавлення волі - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV044NlFBUDVJVWwtdUdyaXNYOXFKYWxUM3N3VS1NUGlFM0hrYWF0UDZVWGFBREpQWG9iYmhURi05YnZORFdEdmVCOUtBUktMRGsxWkdWNHBKeHZRTlhjR1ppSkJURVJEMTFNOEExYm9zWjQ3WTNGaF9IU3g4UWhMd1NJNUdGVEE0YkVN?oc=5",
-   "published": "2026-12-13T00:18:14+00:00",
-   "summary": "За умисне вбивство жінки жителя м. Погребища засуджено до 11 років позбавлення волі Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "ed10c2a098c6f1e4",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Громадянину Росії, який у стані алкогольного сп’яніння спричинив ДТП, повідомлено про підозру - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnQ1c04wd0E0RloxcGNQMEhnNUFTcnMwYlBkR3ZvMmtHbldOVGh1ZnZpSnFHNEhQS01FY2IyUHN0VnVRV1lOZExhdUxPTmJ4cmRPd2ZnQVZLb042X3J2eW1BUUNqSXNwV0VmQjdmWG9aWVJGS2Y4Qkk3UGljTDBuMkg2YXpFWUl0U01V?oc=5",
-   "published": "2026-12-13T00:04:08+00:00",
-   "summary": "Громадянину Росії, який у стані алкогольного сп’яніння спричинив ДТП, повідомлено про підозру Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "872f58d01dbeab49",
-   "source": "president.gov.ua · через Google",
-   "title": "Укази - Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFFidDlnVHZHQVZ1VzBmSkdzWklkdnBKcFlDVDlFcXdGM1FMY2oxMWpaQTdJUUF3djB6OWYzNy02NW1nYkh5eWlaRVhEc0xsQ3BqdVByb1hCaGJYNlphRnJleGZmODdJdEwxejNXZll5X2hnZWQxRkN0a3RCc2M4RjlJZm9fM2EwdjB3MVJLQUNaV0xXNmRYVDR3?oc=5",
-   "published": "2026-12-12T21:51:11+00:00",
-   "summary": "Укази Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "b3c728e53b59e2ea",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Прокурор обласної прокуратури провів лекцію для студентів-правників - Львівська обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUm1tWHl6Y0dQNDJ5VW0zX1RQbVVPWHlIU0w2RDdJLWRaQ0NucEs2REFjOHZZQjRzWkhUWnRiVXNsWFpIbFRTREJkc1QzLTZ6SzVodHJPYUhZRVl4TXU5MjMwbm1HQy0tT0hmd2FwUFlIREVOTkRZTHQ5dW95UGllRHN4SndVVnItLV80ag?oc=5",
-   "published": "2026-12-12T21:31:24+00:00",
-   "summary": "Прокурор обласної прокуратури провів лекцію для студентів-правників Львівська обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "09d5efeaf6ef93e1",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Земельні махінації на суму понад 8 млн грн – прокурори повідомили про підозру колишньому сільському голові (ФОТО) - Новини та публікації - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWkdJQ0dWcVNLeW1DTENvUWxOSzQxX2FsLXBTUlE3Z2NheFhGckFCanJxeFRmSmVCQnBQZ2ZjVUp2NUZRSnB2RzFaVm81cEFNcTlLOGRxcHlsQnM4cTZaOTdvQTluOHNJR2h4QnlySjQyZFRLY196bW5qcGppYnVVWHBJUkh3SWdld3c?oc=5",
-   "published": "2026-12-12T19:42:46+00:00",
-   "summary": "Земельні махінації на суму понад 8 млн грн – прокурори повідомили про підозру колишньому сільському голові (ФОТО) - Новини та публікації Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "c1ac29e4a9e7b28d",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "За несплату нарахованих фінансових санкцій доведеться відповідати у суді - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2NoVmZCOUtaYTVGd2tPRUxzVU1tLXk1bElQS3JQbm5HODdSWUhDVkQ3aE5ac1FJUWdFdXJReWcybzEyUjlzUFJ6U01lcU1NY0FqS2NFZU9oeEtzR1c4UnRjZ2RYamhhZkpvQkhla2MzQjZ2OUdpOTRTM1ozdjRldnQ0OUdkaDNWTmVr?oc=5",
-   "published": "2026-12-12T19:41:34+00:00",
-   "summary": "За несплату нарахованих фінансових санкцій доведеться відповідати у суді Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "9841ab9a29465cc4",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратурою області вживаються заходи щодо захисту інтересів держави у сфері земельних відносин - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbFRaVWJvbDZONUt0czFZYkJDREZvN1VEWWFtMkJCMm1lVU5IUWhXM3RORS1rS0FNV2V1ZEhjSnVUOV9Cc2xRRk02T0hrdDFxSzBfU2NpWmpGckszTU1sTmMwNDNFMFhJWGV5X2hQdzYzWmJORHFCSUdjbWNhejFkMTIzQkg3RF96OV80?oc=5",
-   "published": "2026-12-12T19:25:57+00:00",
-   "summary": "Прокуратурою області вживаються заходи щодо захисту інтересів держави у сфері земельних відносин Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "7b9257081110df8f",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратура вимагає сплати податків - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFlnUjRCS2NpMG81aVlpTFhvRG0wVEZ2SXY2SVdpakxSOFRGQ01kRUVyTU9ob21YNjlqbWo5YUVkTHZzQnVwYm0zMk9oZDNqemNqUGpBTTEzSzRxZVFrNFdRWFFXTjZ0Y1FZYzdYR0M3c2ViZERJal90ay16X3dIMXhjYXJoRFhsbEJr?oc=5",
-   "published": "2026-12-12T19:25:38+00:00",
-   "summary": "Прокуратура вимагає сплати податків Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "4edd8d10f283666d",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратура на захисті інтересів держави - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYktPSGVMVHpQVE40am1fSGZhWVJac1IyTFBGX0dVcUZkV0tkc2x1Skp2blVIZXB0VTlobm8tb0huYkZwaklOaGhlaWZPT0tUYTE5ZE9QRzZWYk1taDh4Rkp4SE1KX0tKUTNNOFFFRzE4cEd2TXNVdFhmMmY2TXYwZ1Qxa2hEVUFuMzdJ?oc=5",
-   "published": "2026-12-12T19:25:31+00:00",
-   "summary": "Прокуратура на захисті інтересів держави Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "88c7e55be5feb4c9",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Прокуратура не залишає без відповіді жодного інформаційного запиту - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclgtalJNVjEwYzdBdHg5ZERkb043NUJvUEJZRTV1bWphVFhqV2lJZm9wTXB2anpxM041WmRGWFY3SExZLURPbkdMNEx1VmN6SDVLbmUyWGZPUHlKaGFnSDE3YVNXS214alpfM2pYNUFqempFOVZibWYxR0d2dGNjeFhwejF1QVFGOGhR?oc=5",
-   "published": "2026-12-12T19:23:03+00:00",
-   "summary": "Прокуратура не залишає без відповіді жодного інформаційного запиту Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "02e72ac123096f58",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "Незаконне набуття права власності на будівлі і споруди на 11,5 млн грн – державному реєстратору повідомлено про підозру (ФОТО) - Новини та публікації - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzRwWEUxMUg2Tl9DcVN5NXQ0dGVPMGVqWktSZm1PMDdtQmFfNXF0WDlrNl9sb3cwZzZZNy1LaWlkdEFZRThhZUpyRWJSdERZRXhlUk5tazVucDQyMWxQYlJmaG02dUdSZ3J2ZTBUNy1mVzlsZmdYVDAxNlZfV0l1bXBnVmExNnpUdnc?oc=5",
-   "published": "2026-12-12T19:11:27+00:00",
-   "summary": "Незаконне набуття права власності на будівлі і споруди на 11,5 млн грн – державному реєстратору повідомлено про підозру (ФОТО) - Новини та публікації Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "96e77c431c1c5737",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "За одержання від інваліда неправомірної винагороди, лікар постане перед судом - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajc0aTVfNWxJSmRIOVNCcnlfZUdST3Y3bEhwMXh3a05XX2hQTEZuOGRDekplRkYyN0t3elFKYVQ4bmNHa1RnQjQtTmxZNTJ4ZkkydHoyajhOb0Jaa2JTUHhISnZJSFVzSy1vQmlPNnhrZ3pTSEM0TE81aGZwUDRhcXpJb216MkgxMjQw?oc=5",
-   "published": "2026-12-12T18:55:10+00:00",
-   "summary": "За одержання від інваліда неправомірної винагороди, лікар постане перед судом Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "062813a88aa7e862",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "На Вінниччині засуджено трьох осіб за озброєний напад та заволодіння автомобілем - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2oxMkdnY1JWZ1l5cEZ1TlFObS1fWU9JWGllRHBaNDhlMHJkbm9LMV9TLVhyTmFrUUdzU1FJYnAzUzhqUEFudmM1aWVPMTFuSDNNdnNqcmM5dTRfNG9JMmlZQ1N5bFdMM2E1RXJKLXB3X2dwY25rdFpGMGxRV3hkS0R6bHZiSjlzczBF?oc=5",
-   "published": "2026-12-12T18:34:45+00:00",
-   "summary": "На Вінниччині засуджено трьох осіб за озброєний напад та заволодіння автомобілем Вінницька обласна прокуратура",
-   "group": "orgs",
-   "mentions": [
-    "вінницька",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   }
  ],
- "updated": "2026-12-16T12:16:57.994632+00:00"
+ "updated": "2026-12-16T12:24:59.193447+00:00"
 }
