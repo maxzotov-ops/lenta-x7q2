@@ -15,8 +15,7 @@ max_age_days: 30
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
   - {id: oblast, title: "Область"}
-  - {id: city, title: "Місто Вінниця"}
-  - {id: orgs, title: "Установи"}
+  - {id: city, title: "Місто"}
   - {id: state, title: "Держава"}
   - {id: google, title: "Google Новини"}
   - {id: trends, title: "Тренди Google"}
@@ -46,62 +45,62 @@ sources:
   type: rss
 - name: vn.npu.gov.ua · через Google
   url: https://news.google.com/rss/search?q=site%3Avn.npu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
-  group: orgs
+  group: city
   type: rss
 - name: vn.cdc.gov.ua
   url: https://vn.cdc.gov.ua/news/
-  group: orgs
+  group: city
 - name: vin.gp.gov.ua · через Google
   url: https://news.google.com/rss/search?q=site%3Avin.gp.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
-  group: orgs
+  group: city
   type: rss
 - name: cerkva.vn.ua
   url: https://cerkva.vn.ua/
-  group: orgs
+  group: city
 - name: tulchin-rda.gov.ua
   url: https://tulchin-rda.gov.ua/
 - name: hram.ros.ua
   url: https://hram.ros.ua/
-  group: orgs
+  group: city
 - name: ivaniv-gromada.gov.ua
   url: https://ivaniv-gromada.gov.ua/
 - name: vn.ukrstat.gov.ua
   url: https://www.vn.ukrstat.gov.ua/
-  group: orgs
+  group: city
 - name: vntu.edu.ua
   url: https://vntu.edu.ua/
-  group: orgs
+  group: city
   insecure: true
 - name: niva-v.com.ua
   url: https://www.niva-v.com.ua/
-  group: orgs
+  group: city
 - name: vinwood.gov.ua
   url: https://vinwood.gov.ua/
-  group: orgs
+  group: city
 - name: vintest.org.ua
   url: https://vintest.org.ua/
-  group: orgs
+  group: city
 - name: news.donnu.edu.ua
   url: https://news.donnu.edu.ua/
-  group: orgs
+  group: city
 - name: vtei.com.ua
   url: http://www.vtei.com.ua/
-  group: orgs
+  group: city
 - name: vki.vin.ua
   url: https://vki.vin.ua/
-  group: orgs
+  group: city
 - name: bplbrailov.com.ua
   url: https://bplbrailov.com.ua/
-  group: orgs
+  group: city
 - name: vintravel.vn.ua
   url: https://site.vintravel.vn.ua/
-  group: orgs
+  group: city
 - name: chessvin.org.ua
   url: https://chessvin.org.ua/
-  group: orgs
+  group: city
 - name: vsei.vn.ua
   url: https://vsei.vn.ua/
-  group: orgs
+  group: city
 - name: agronomichna-gromada.gov.ua
   url: https://agronomichna-gromada.gov.ua/
 - name: babchynecka-gromada.gov.ua
@@ -241,27 +240,27 @@ sources:
   type: rss
 - name: library.vn.ua (обласна бібліотека)
   url: https://library.vn.ua/news-and-events/novini
-  group: orgs
+  group: city
 - name: filarm.vn.ua (філармонія)
   url: https://filarm.vn.ua/
-  group: orgs
+  group: city
 - name: vn.dsns.gov.ua (ДСНС) · через Google
   url: https://news.google.com/rss/search?q=site%3Avn.dsns.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
-  group: orgs
+  group: city
   type: rss
 - name: voe.com.ua (Вінницяобленерго) · через Google
   url: https://news.google.com/rss/search?q=site%3Avoe.com.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
-  group: orgs
+  group: city
   type: rss
 - name: vnmu.edu.ua (медуніверситет)
   url: https://www.vnmu.edu.ua/
-  group: orgs
+  group: city
 - name: vspu.edu.ua (педуніверситет)
   url: https://vspu.edu.ua/
-  group: orgs
+  group: city
 - name: vsau.org (аграрний університет)
   url: https://www.vsau.org/
-  group: orgs
+  group: city
 - name: kmu.gov.ua (Кабмін)
   url: https://www.kmu.gov.ua/news
   group: state
