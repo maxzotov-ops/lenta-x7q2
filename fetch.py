@@ -127,7 +127,7 @@ def fetch_prozorro(src):
         rows = j.get("data", [])
         for r in rows:
             addr = (r.get("procuringEntity") or {}).get("address") or {}
-            if region in (addr.get("region") or ""):
+            if region in (addr.get("region") or "") and r.get("status") not in ("cancelled", "unsuccessful"):
                 found.setdefault(r["id"], r)
         if not rows or dt.datetime.fromisoformat(rows[-1]["dateModified"]) < cutoff:
             break
@@ -138,7 +138,7 @@ def fetch_prozorro(src):
         except Exception:
             return None
     ids = list(found)[:src.get("limit", 120)]
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         details = list(pool.map(detail, ids))
     out = []
     for tid, d in zip(ids, details):
@@ -152,10 +152,64 @@ def fetch_prozorro(src):
             pub = dt.datetime.fromisoformat(pub).astimezone(dt.timezone.utc).isoformat()
         except Exception:
             pub = None
+        if pub and dt.datetime.fromisoformat(pub) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=src.get("max_age_days", 3)):
+            continue
         summ = f"{buyer}. " + (f"Очікувана вартість: {v.get('amount'):,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
                (f"Подача пропозицій до {end}. " if end else "") + f"Статус: {d.get('status', '')}."
         out.append(make_item(src["name"], d.get("title", d["tenderID"]), "https://prozorro.gov.ua/tender/" + d["tenderID"], pub, summ))
     src["_via"] = f"prozorro: сторінок {pages}, у регіоні {len(found)}"
+    return out
+
+
+def fetch_prozorro_sale(src):
+    """Аукціони Prozorro.Sale (оренда/продаж майна, земля, митні аукціони) з регіону. Список змін від дати, 10 на сторінку."""
+    from zoneinfo import ZoneInfo
+    region = src.get("region", "Вінниц")
+    days = src.get("lookback_days", 1)
+    start = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%d")
+    base = f"https://procedure.prozorro.sale/api/search/byDateModified/{start}"
+    def page(n):
+        try:
+            return get(f"{base}?page={n}", timeout=40).json()
+        except Exception:
+            return None
+    rows, pages = [], 0
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for chunk in range(0, src.get("max_pages", 120), 8):
+            res = list(pool.map(page, range(chunk + 1, chunk + 9)))
+            for r in res:
+                if r:
+                    rows.extend(r)
+                    pages += 1
+            if not res[-1]:
+                break
+    kyiv = ZoneInfo("Europe/Kyiv")
+    def uk(v):
+        return (v or {}).get("uk_UA", "") if isinstance(v, dict) else (v or "")
+    def loc(d):
+        t = dt.datetime.fromisoformat(d.replace("Z", "+00:00")).astimezone(kyiv)
+        return t.strftime("%d.%m.%Y %H:%M")
+    seen, out = set(), []
+    for a in rows:
+        aid = a.get("auctionId")
+        se = a.get("sellingEntity") or {}
+        regs = [uk((se.get("address") or {}).get("region"))] + [uk((i.get("address") or {}).get("region")) for i in a.get("items", [])]
+        if not aid or aid in seen or not any(region in x for x in regs):
+            continue
+        seen.add(aid)
+        pub = (a.get("tenderPeriod") or {}).get("startDate")
+        pub = dt.datetime.fromisoformat(pub.replace("Z", "+00:00")).isoformat() if pub else None
+        if pub and dt.datetime.fromisoformat(pub) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=src.get("max_age_days", 3)):
+            continue
+        sid = (se.get("identifier") or {}).get("id", "")
+        v = a.get("value") or {}
+        tag = "Митний аукціон. " if sid == "43997544" else ""
+        seller = uk(se.get("name"))
+        ap = (a.get("auctionPeriod") or {}).get("startDate")
+        summ = tag + f"{seller}. " + (f"Стартова ціна: {v['amount']:,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
+               (f"Аукціон: {loc(ap)}. " if ap else "") + uk(a.get("description"))
+        out.append(make_item(src["name"], uk(a.get("title")) or aid, "https://prozorro.sale/auction/" + aid, pub, summ))
+    src["_via"] = f"sale: сторінок {pages}, записів {len(rows)}, у регіоні {len(out)}"
     return out
 
 
@@ -362,7 +416,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale}
 
 
 # ---------- збірка ----------

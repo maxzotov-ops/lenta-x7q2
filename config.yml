@@ -21,6 +21,7 @@ groups:
   - {id: google, title: "Google Новини"}
   - {id: trends, title: "Тренди Google"}
   - {id: procure, title: "Закупівлі"}
+  - {id: auctions, title: "Аукціони"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
@@ -481,34 +482,11 @@ sources:
   group: procure
   region: Вінниц
   lookback_minutes: 75
-  limit: 120
-- name: probe-reyestr-region
-  url: https://reyestr.court.gov.ua/?region=3
-  type: probe
-  mode: table
-  group: state
-  limit: 1
-- name: probe-reyestr-court
-  url: https://reyestr.court.gov.ua/?court=861
-  type: probe
-  mode: table
-  group: state
-  limit: 1
-- name: probe-sale-p1
-  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-16
-  type: probe
-  mode: ids
-  group: state
-  limit: 1
-- name: probe-sale-p2
-  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-16?page=2
-  type: probe
-  mode: ids
-  group: state
-  limit: 1
-- name: probe-sale-offset
-  url: https://procedure.prozorro.sale/api/search/byDateModified/2026-12-16?offset=10
-  type: probe
-  mode: ids
-  group: state
-  limit: 1
+  limit: 300
+- name: 'Prozorro.Sale: аукціони Вінниччини'
+  url: https://prozorro.sale/
+  type: prozorro_sale
+  group: auctions
+  region: Вінниц
+  lookback_days: 1
+  max_pages: 120
