@@ -320,7 +320,7 @@ def fetch_history(src):
     year = src.get("year", 2027)
     r = get(src["url"], timeout=60)
     soup = BeautifulSoup(r.content, "html.parser")
-    out, per_month, bad, nonmono = [], {}, 0, 0
+    out, per_month, bad, nonmono, undated = [], {}, 0, 0, 0
 
     def add(m, d, text, idx):
         d = max(1, min(d, calendar.monthrange(year, m)[1]))
@@ -348,10 +348,26 @@ def fetch_history(src):
         card = soup.select_one(btn["data-target"]) if m else None
         if not card:
             continue
-        day = None
+        day, tail, seen = None, False, set()
         for p in card.find_all(["p", "li"]):
             txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).replace(" ,", ",").replace(" .", ".")
             if len(txt) < 15:
+                continue
+            if re.match(r"^Цього\s+місяця", txt):   # далі йде перелік ювілеїв без прив'язки до дня
+                tail = True
+                continue
+            if tail:
+                dm = re.search(r"(?<!\d)(\d{1,2})\.(\d{2})\.(?:\s*)\d{4}", txt)
+                key = re.sub(r"\W+", "", txt.lower())[:50]
+                if dm and int(dm.group(2)) == m and 1 <= int(dm.group(1)) <= 31 and key not in seen:
+                    seen.add(key)
+                    idx += 1
+                    add(m, int(dm.group(1)), txt, idx)
+                elif key not in seen:
+                    seen.add(key)
+                    undated += 1
+                    idx += 1
+                    add(m, 1, "(без точної дати в місяці) " + txt, idx)
                 continue
             lead, rest = None, txt
             strong = p.find(["strong", "b"])
@@ -375,9 +391,10 @@ def fetch_history(src):
                 else:
                     day = 1
                     bad += 1
+            seen.add(re.sub(r"\W+", "", txt.lower())[:50])
             idx += 1
             add(m, day, rest, idx)
-    src["_via"] = f"history/library: подій {len(out)}, по місяцях {[per_month.get(i, 0) for i in range(1, 13)]}, без дня {bad}, збій порядку {nonmono}"
+    src["_via"] = f"history/library: подій {len(out)}, по місяцях {[per_month.get(i, 0) for i in range(1, 13)]}, без дня {bad}, збій порядку {nonmono}, без точної дати (на 1-ше число) {undated}"
     if not out:
         raise RuntimeError("не знайдено жодної події")
     return out
@@ -644,6 +661,8 @@ def main():
     if store_path.exists():
         for it in json.loads(store_path.read_text(encoding="utf-8")).get("items", []):
             if it.get("group") == "courts":      # вкладку «Суди» прибрано
+                continue
+            if it.get("group") == "history":     # ОДНОРАЗОВО: перезбираємо «Історію» з виправленим розбором
                 continue
             if it.get("group") == "orgs":        # «Установи» об'єднано з «Місто»
                 it["group"] = "city"

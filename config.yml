@@ -498,12 +498,12 @@ sources:
   parser: library
   year: 2027
   group: history
-  min_gap_minutes: 1440
+  min_gap_minutes: 0
   url: https://library.vn.ua/e-library/katalog/znamenni-i-pamyatni-dati-2027-roku
 - name: "Історія: календар пам'ятних дат 2027 (Нацрада)"
   type: history
   parser: nrada
   year: 2027
   group: history
-  min_gap_minutes: 1440
+  min_gap_minutes: 0
   url: https://webportal.nrada.gov.ua/usefullinks/kalendar-pam-yatnyh-dat-na-2027-rik/
