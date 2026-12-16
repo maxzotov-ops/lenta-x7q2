@@ -486,8 +486,7 @@ sources:
   type: prozorro_sale
   group: auctions
   region: Вінниц
-- name: probe-setam-list
+- name: 'СЕТАМ: аукціони Вінниччини'
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
-  type: probe
-  mode: links
-  group: state
+  type: setam
+  group: auctions

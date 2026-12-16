@@ -269,6 +269,42 @@ def fetch_prozorro_sale(src):
     return out
 
 
+def fetch_setam(src):
+    """СЕТАМ (setam.net.ua): список лотів із фільтром регіону. Беремо картки з посиланнями /auction/<id>, ідемо за пагінацією."""
+    from urllib.parse import urljoin
+    url, seen, out, pages, followed = src["url"], set(), [], 0, {src["url"]}
+    queue = [src["url"]]
+    while queue and pages < src.get("max_pages", 15):
+        u = queue.pop(0)
+        r = get(u, timeout=40)
+        pages += 1
+        soup = BeautifulSoup(r.content, "html.parser")
+        for a in soup.find_all("a", href=True):
+            h = urljoin(u, a["href"])
+            if re.search(r"/auctions/.*/page/\d+$|/auctions/page/\d+$|[?&]page=\d+", h) and h not in followed and "/sort/" not in h and "/date/" not in h:
+                followed.add(h)
+                queue.append(h)
+            m = re.search(r"/auction/(\d+)", h)
+            if not m or m.group(1) in seen:
+                continue
+            node = a
+            for _ in range(8):                      # піднімаємося до «картки» з осмисленим текстом
+                node = node.parent
+                if node is None or node.name in ("body", "html"):
+                    break
+                if 60 <= len(node.get_text(" ", strip=True)) <= 900:
+                    break
+            if node is None:
+                continue
+            txt = re.sub(r"\s+", " ", node.get_text(" ", strip=True))
+            if len(txt) < 20:
+                continue
+            seen.add(m.group(1))
+            out.append(make_item(src["name"], txt[:140], "https://setam.net.ua/auction/" + m.group(1), None, txt))
+    src["_via"] = f"setam: сторінок {pages}, лотів {len(out)}"
+    return out
+
+
 def fetch_probe(src):
     """Діагностика (тимчасово): результат у status.via."""
     r = get(src["url"])
@@ -487,7 +523,7 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale}
+FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam}
 
 
 # ---------- збірка ----------
