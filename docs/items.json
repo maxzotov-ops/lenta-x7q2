@@ -66,12 +66,39 @@
    "cursor": null
   },
   {
+   "source": "vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 44,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "vn.npu.gov.ua · через Google",
+   "ok": true,
+   "count": 6,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "vn.cdc.gov.ua",
    "ok": true,
    "count": 21,
    "via": "html-auto",
    "sec": 12.3,
    "ts": 1797428959,
+   "cursor": null
+  },
+  {
+   "source": "vin.gp.gov.ua · через Google",
+   "ok": true,
+   "count": 36,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -695,6 +722,15 @@
    "cursor": null
   },
   {
+   "source": "rada.ekhmilnyk.gov.ua · через Google",
+   "ok": true,
+   "count": 4,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "chernivecka-gromada.gov.ua",
    "ok": true,
    "count": 8,
@@ -776,12 +812,39 @@
    "cursor": null
   },
   {
+   "source": "rda-m-p.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 4.2,
+   "ts": 1797429450,
+   "cursor": null
+  },
+  {
+   "source": "zhmerynka-rda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
+   "sec": 2.7,
+   "ts": 1797429449,
+   "cursor": null
+  },
+  {
    "source": "zhmr.gov.ua (Жмеринська міськрада)",
    "ok": true,
    "count": 20,
    "via": "rss: https://zhmr.gov.ua/rss.xml",
    "sec": 1.4,
    "ts": 1797429089,
+   "cursor": null
+  },
+  {
+   "source": "new.vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 3,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -800,6 +863,24 @@
    "via": "html-auto",
    "sec": 2.9,
    "ts": 1797429093,
+   "cursor": null
+  },
+  {
+   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 39,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "voe.com.ua (Вінницяобленерго) · через Google",
+   "ok": true,
+   "count": 17,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -839,12 +920,30 @@
    "cursor": null
   },
   {
+   "source": "president.gov.ua · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "rada.gov.ua (Верховна Рада)",
    "ok": true,
    "count": 20,
    "via": "rss: https://www.rada.gov.ua/rss",
    "sec": 3.5,
    "ts": 1797429100,
+   "cursor": null
+  },
+  {
+   "source": "mvs.gov.ua (МВС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -866,12 +965,48 @@
    "cursor": null
   },
   {
+   "source": "mon.gov.ua (МОН) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "mfa.gov.ua (МЗС) · через Google",
+   "ok": true,
+   "count": 73,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "minfin.gov.ua (Мінфін) · через Google",
+   "ok": true,
+   "count": 36,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "me.gov.ua (Мінекономіки)",
    "ok": true,
    "count": 20,
    "via": "rss: https://me.gov.ua/rss.xml",
    "sec": 1.6,
    "ts": 1797429103,
+   "cursor": null
+  },
+  {
+   "source": "mev.gov.ua (Міненерго) · через Google",
+   "ok": true,
+   "count": 29,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -899,6 +1034,15 @@
    "via": "rss: https://mcsc.gov.ua/feed",
    "sec": 5.6,
    "ts": 1797429110,
+   "cursor": null
+  },
+  {
+   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
+   "ok": true,
+   "count": 59,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -938,12 +1082,39 @@
    "cursor": null
   },
   {
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "ssu.gov.ua (СБУ) · через Google",
+   "ok": true,
+   "count": 15,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "npu.gov.ua (Нацполіція)",
    "ok": true,
    "count": 0,
    "via": "html-auto",
    "sec": 3.2,
    "ts": 1797429111,
+   "cursor": null
+  },
+  {
+   "source": "dpsu.gov.ua (ДПСУ) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -960,6 +1131,24 @@
    "error": "502 Server Error: Bad Gateway for url: https://dmsu.gov.ua/news/region.html",
    "sec": 1.0,
    "ts": 1797429110,
+   "cursor": null
+  },
+  {
+   "source": "ukrstat.gov.ua (Держстат) · через Google",
+   "ok": true,
+   "count": 14,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "ua.energy (Укренерго) · через Google",
+   "ok": true,
+   "count": 1,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -981,12 +1170,39 @@
    "cursor": null
   },
   {
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
+   "source": "customs.gov.ua (Митна служба) · через Google",
+   "ok": true,
+   "count": 24,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "bank.gov.ua (НБУ)",
    "ok": true,
    "count": 10,
    "via": "html-auto",
    "sec": 2.6,
    "ts": 1797429112,
+   "cursor": null
+  },
+  {
+   "source": "uz.gov.ua (Укрзалізниця) · через Google",
+   "ok": true,
+   "count": 22,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -999,12 +1215,30 @@
    "cursor": null
   },
   {
+   "source": "energoatom.com.ua · через Google",
+   "ok": true,
+   "count": 25,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
+   "cursor": null
+  },
+  {
    "source": "naftogaz.com",
    "ok": true,
    "count": 9,
    "via": "html-auto",
    "sec": 29.6,
    "ts": 1797429139,
+   "cursor": null
+  },
+  {
+   "source": "ukrposhta.ua · через Google",
+   "ok": true,
+   "count": 36,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -1023,6 +1257,24 @@
    "via": "html-auto",
    "sec": 2.2,
    "ts": 1797429113,
+   "cursor": null
+  },
+  {
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797429448,
+   "cursor": null
+  },
+  {
+   "source": "nabu.gov.ua · через Google",
+   "ok": true,
+   "count": 15,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797429447,
    "cursor": null
   },
   {
@@ -1098,264 +1350,12 @@
    "cursor": null
   },
   {
-   "source": "vmr.gov.ua · через Google",
-   "ok": true,
-   "count": 44,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "vn.npu.gov.ua · через Google",
-   "ok": true,
-   "count": 6,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "vin.gp.gov.ua · через Google",
-   "ok": true,
-   "count": 36,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "rada.ekhmilnyk.gov.ua · через Google",
-   "ok": true,
-   "count": 4,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "rda-m-p.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 4.2,
-   "ts": 1797429450,
-   "cursor": null
-  },
-  {
-   "source": "zhmerynka-rda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
-   "sec": 2.7,
-   "ts": 1797429449,
-   "cursor": null
-  },
-  {
-   "source": "new.vmr.gov.ua · через Google",
-   "ok": true,
-   "count": 3,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 39,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "voe.com.ua (Вінницяобленерго) · через Google",
-   "ok": true,
-   "count": 17,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "president.gov.ua · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "mon.gov.ua (МОН) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "ok": true,
-   "count": 73,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "minfin.gov.ua (Мінфін) · через Google",
-   "ok": true,
-   "count": 36,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "mev.gov.ua (Міненерго) · через Google",
-   "ok": true,
-   "count": 29,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "ok": true,
-   "count": 59,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "ssu.gov.ua (СБУ) · через Google",
-   "ok": true,
-   "count": 15,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "dpsu.gov.ua (ДПСУ) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "ukrstat.gov.ua (Держстат) · через Google",
-   "ok": true,
-   "count": 14,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "ua.energy (Укренерго) · через Google",
-   "ok": true,
-   "count": 1,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "tax.gov.ua (ДПС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "customs.gov.ua (Митна служба) · через Google",
-   "ok": true,
-   "count": 24,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "uz.gov.ua (Укрзалізниця) · через Google",
-   "ok": true,
-   "count": 22,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "energoatom.com.ua · через Google",
-   "ok": true,
-   "count": 25,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "ukrposhta.ua · через Google",
-   "ok": true,
-   "count": 36,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797429448,
-   "cursor": null
-  },
-  {
-   "source": "nabu.gov.ua · через Google",
-   "ok": true,
-   "count": 15,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797429447,
-   "cursor": null
-  },
-  {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1797429448,
+   "sec": 0.7,
+   "ts": 1797429792,
    "cursor": null
   },
   {
@@ -1364,25 +1364,25 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797429448,
+   "ts": 1797429792,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 100,
-   "via": "prozorro: стрічка 2 стор., від 16.12 13:41Z, у регіоні 115, без деталей 0, повний прохід",
-   "sec": 24.7,
-   "ts": 1797429472,
-   "cursor": 1797429447
+   "count": 87,
+   "via": "prozorro: стрічка 2 стор., від 16.12 13:47Z, у регіоні 103, без деталей 0, повний прохід",
+   "sec": 22.6,
+   "ts": 1797429813,
+   "cursor": 1797429791
   },
   {
-   "source": "probe-setam-robots",
+   "source": "probe-setam-list",
    "ok": true,
    "count": 0,
-   "via": "HTTP 200 438B  User-agent: * Disallow: */files/* Disallow: */css/* Disallow: */js/* Disallow: */fonts/* Disallow: */objects/* Disallow: */captcha/* Disallow: */swfobject/* Disallow: */templates/* Disallow: */themes/* Disallow: */login/* Disallow: */restore/* Disallow: */core/* Disallow: */register/* Disallow: */profile/* Disallow: */sort/* Disallow: */date/* Disallow: */project/* Disallow: */auth/* Disallow: */global-search/* Host: setam.net.ua ",
-   "sec": 0.9,
-   "ts": 1797429448,
+   "via": "HTTP 200 109824B  <!DOCTYPE html> <html class=\"app\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html;charset=UTF-8\" /><title>Список лотів - setam.net.ua</title> <meta class=\"viewport\" name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <!-- Font --> <link href='https://fonts.googleapis.com/css?family=Ubuntu:400,300italic,300,400italic,500,500italic,700,700italic&subset=latin,cyrillic-ext,cyrillic,latin-ext' rel='stylesheet' type='text/css' /> <link href='https://fonts.googleapis.com/css?family=Comfortaa:400,700,300&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css' /> <link href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&subset=latin,cyrillic-ext' rel='stylesheet' type='text/css' /> <link rel=\"stylesheet\" href=\"/design/css/bootstrap.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/animate.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/font-awesome.min.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/font.css\" type=\"text/css\" /> <link rel=\"stylesheet\" href=\"/design/css/app.css\" type=\"text/css\"/> <link rel=\"stylesheet\" href=\"/design/css/style.css\" type=\"text/css\" /> <!--[if lt IE 9]> <script src=\"/js/ie/html5shiv.js\"></script> <script src=\"/js/ie/respond.min.js\"></script> <script src=\"/js/ie/excanvas.js\"></script> <![endif]--> <link href=\"/design/css/jquery.rs.carousel.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/design/css/jslider.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /> <link href=\"/adm/css/anytime.css\" media=\"screen\" rel=\"stylesheet\" type=\"text/css\" /></head> <body class=\"static-footer\"> <section class=\"content-wrapper\" data-layout=\"main\"> <header class=\"header main-header navbar navbar-fix",
+   "sec": 1.6,
+   "ts": 1797429793,
    "cursor": null
   }
  ],
@@ -1434,6 +1434,316 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
+   "id": "b732c40f6be58fcf",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Компютерна мишка REAL-EL RM-208 USB",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018086-a",
+   "published": "2026-12-16T14:03:14.717659+00:00",
+   "summary": "КУ Центр фінансово-господарського обслуговування комунальних закладів Самгородоцької сільської ради. Очікувана вартість: 460 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "04d7a7e331d92d89",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Риба свіжоморожена хек",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018714-a",
+   "published": "2026-12-16T14:03:08.211563+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Заклад дошкільної освіти № 18 ВІННИЦЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 3,780 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "3ebb2f9e815ff907",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Роботи з технічного нагляду на об’єкті: Капітальний ремонт приміщення Головного управління Пенсійного фонду України у Вінницькій області, розміщеного за адресою: вул. Нестерчука В., 32, м. Калинівка Вінницької області (1 пусковий комплекс)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018726-a",
+   "published": "2026-12-16T14:02:53.613488+00:00",
+   "summary": "Головне управління Пенсійного фонду України у Вінницькій області. Очікувана вартість: 12,900 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької",
+    "вінницькій"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "c7de5ce2bf1ba10c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Змішувач для мийки, змішувач для вмивальника, шланг для змішувача",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018651-a",
+   "published": "2026-12-16T14:02:45.474922+00:00",
+   "summary": "ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ №1 (ЯСЛА-САДОК) \"ПРОЛІСОК\" М. ХМІЛЬНИКА. Очікувана вартість: 5,940 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "4290b03f761baace",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Картриджі з тонером",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018670-a",
+   "published": "2026-12-16T14:02:44.375589+00:00",
+   "summary": "УПРАВЛІННЯ СЛУЖБИ БЕЗПЕКИ УКРАЇНИ У ВІННИЦЬКІЙ ОБЛАСТІ. Очікувана вартість: 11,965 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "aaef1510e1560648",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Продукція для чищення (Містер Пропер для підлоги 1,5 л., Доместос 1 л., Містер Мускул (скло) 0,5 л., Шантеклер ч/ засіб 0,5л., Порошок для прання 4л., Порошок для прання 4л., Засіб для чистки килимів 1л., Білизна) Комунальна установа \"Літературний музей Степана Руданського\"",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-016244-a",
+   "published": "2026-12-16T14:02:34.120059+00:00",
+   "summary": "КУ \"Літературний музей Степана Руданського\". Очікувана вартість: 4,415 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "18f4afa18f10a856",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги шиномонтажу",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018717-a",
+   "published": "2026-12-16T14:02:33.945434+00:00",
+   "summary": "Центр надання соціальних послуг Джулинської сільської ради. Очікувана вартість: 1,700 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "bd3b85aff108e26f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Пензлик плоский,валик",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018667-a",
+   "published": "2026-12-16T14:02:27.622044+00:00",
+   "summary": "Липовецький ліцей №1 ім. В. Липківського Липовецької міської ради Вінницької області. Очікувана вартість: 194 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "154eeb70bba416ed",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Бензин Євро",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018701-a",
+   "published": "2026-12-16T14:02:18.922981+00:00",
+   "summary": "ВЕНДИЧАНСЬКЕ СЕЛИЩНЕ ЖИТЛОВО-КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КОМУНАЛЬНИК\". Очікувана вартість: 29,991 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "ab4601d8518574d7",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "вироби з дроту",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017894-a",
+   "published": "2026-12-16T14:02:14.461047+00:00",
+   "summary": "КП \"Джулинкакомунсервіс\" Джулинської сільської ради. Очікувана вартість: 3,510 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "59399ea8db270052",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги кваліфікованого електронного підпису",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018652-a",
+   "published": "2026-12-16T14:01:31.368780+00:00",
+   "summary": "Вінницьке вище професійне училище Департаменту поліції охорони. Очікувана вартість: 390 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницьке"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "788dd9db15ebec58",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "панель, автомати 25А",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018377-a",
+   "published": "2026-12-16T14:01:28.968138+00:00",
+   "summary": "Шпиківська селищна рада. Очікувана вартість: 800 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "c2d736937cc5de53",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Картридж для принтера Canon LBP/6000/6020/MF3010",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018664-a",
+   "published": "2026-12-16T14:01:26.233469+00:00",
+   "summary": "Служба у справах дітей Барської міської ради. Очікувана вартість: 650 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "53aeced553524bb3",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Цемент М-500",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018405-a",
+   "published": "2026-12-16T14:01:04.163796+00:00",
+   "summary": "ЛІЦЕЙ №2 КАЛИНІВСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,100 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "91ead0f4d5a92e71",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Мастильні засоби",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018539-a",
+   "published": "2026-12-16T14:01:04.144632+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КРИЖОПІЛЬБЛАГОУСТРІЙ\". Очікувана вартість: 1,015 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "3876eab3474df00a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з проведення попередніх, періодичних та позачергових психіатричних оглядів, у тому числі на предмет вживання психоактивних речовин",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018644-a",
+   "published": "2026-12-16T14:01:02.392193+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ТРАНСПОРТНА КОМПАНІЯ\". Очікувана вартість: 161,463 UAH. Подача пропозицій до 2027-01-01 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "0213656860ce5e8c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Монітори для комп'ютера",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018573-a",
+   "published": "2026-12-16T14:01:00.877621+00:00",
+   "summary": "ВІННИЦЬКА РЕГІОНАЛЬНА ФІЛІЯ ДЕРЖАВНОЇ УСТАНОВИ \"УКРАЇНСЬКІ ГІДРОМЕЛІОРАТИВНІ СИСТЕМИ\". Очікувана вартість: 14,940 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "163b7cfac489cc06",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "засоби для миття та чищення",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018318-a",
+   "published": "2026-12-16T14:00:32.905664+00:00",
+   "summary": "Шпиківська селищна рада. Очікувана вартість: 1,475 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "18703db1fddee191",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "гофри та шланга згідно специфікації до договору код національного класифікатора України ДК 021:2015 44160000-9 Магістралі, трубопроводи, труби, обсадні труби, тюбінги та супутні вироби",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018474-a",
+   "published": "2026-12-16T14:00:21.786873+00:00",
+   "summary": "Гайсинський ККП. Очікувана вартість: 12,705 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "11eb639396531e26",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Матеріал контрольний ВС-30 (норма) 3мл",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018209-a",
+   "published": "2026-12-16T13:59:54.961890+00:00",
+   "summary": "КП Комунальне некомерційне підприємство \"Центр первинної медико-санітарної допомоги Студенянської сільської ради Вінницької області\". Очікувана вартість: 1,566 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "11a0cc5db025bbfe",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електричні інструменти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018552-a",
+   "published": "2026-12-16T13:59:30.763623+00:00",
+   "summary": "Військова частина А0853. Очікувана вартість: 80,492 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
+  },
+  {
+   "id": "60822dda15fa0a6a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Журнали",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-004344-a",
+   "published": "2026-12-16T13:59:25.517867+00:00",
+   "summary": "Погребищенський медичний фаховий коледж. Очікувана вартість: 7,180 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
+   "id": "dcd60d92ea6e07cb",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "запасні частини бензопили",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017714-a",
+   "published": "2026-12-16T13:59:24.466861+00:00",
+   "summary": "КП \"Джулинкакомунсервіс\" Джулинської сільської ради. Очікувана вартість: 2,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "bbaa2afbf0468491",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Чорнило Epson L3100 CW",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018482-a",
+   "published": "2026-12-16T13:59:07.436444+00:00",
+   "summary": "ВІДДІЛ ОСВІТИ ЛИПОВЕЦЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 400 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T14:03:11.400569+00:00"
   },
   {
    "id": "1c97e017a12b26d8",
@@ -1515,18 +1825,6 @@
    "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
-   "id": "788dd9db15ebec58",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "панель, автомати 25А",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018377-a",
-   "published": "2026-12-16T13:56:19.507796+00:00",
-   "summary": "Шпиківська селищна рада. Очікувана вартість: 800 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
-  },
-  {
    "id": "ac9a4a37fc13c09e",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "ДК 021:2015: 09130000-9 Нафта і дистиляти ( Дизельне паливо).",
@@ -1565,18 +1863,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "163b7cfac489cc06",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "засоби для миття та чищення",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018318-a",
-   "published": "2026-12-16T13:54:59.062746+00:00",
-   "summary": "Шпиківська селищна рада. Очікувана вартість: 1,475 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
    "id": "2ee1e1134aefc408",
@@ -1663,20 +1949,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018189-a",
    "published": "2026-12-16T13:52:55.133248+00:00",
    "summary": "Липовецький ліцей №1 ім. В. Липківського Липовецької міської ради Вінницької області. Очікувана вартість: 55 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
-  },
-  {
-   "id": "11eb639396531e26",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Матеріал контрольний ВС-30 (норма) 3мл",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018209-a",
-   "published": "2026-12-16T13:52:45.862181+00:00",
-   "summary": "КП Комунальне некомерційне підприємство \"Центр первинної медико-санітарної допомоги Студенянської сільської ради Вінницької області\". Очікувана вартість: 1,566 UAH. Статус: active.",
    "group": "procure",
    "mentions": [
     "вінницької"
@@ -1823,18 +2095,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017998-a",
    "published": "2026-12-16T13:50:36.205390+00:00",
    "summary": "НЕПЕДІВСЬКИЙ ЛІЦЕЙ ГЛУХОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 225,000 UAH. Подача пропозицій до 2026-12-21 09:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "b732c40f6be58fcf",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Компютерна мишка REAL-EL RM-208 USB",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-018086-a",
-   "published": "2026-12-16T13:50:32.174671+00:00",
-   "summary": "КУ Центр фінансово-господарського обслуговування комунальних закладів Самгородоцької сільської ради. Очікувана вартість: 460 UAH. Статус: active.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
@@ -2315,18 +2575,6 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
-   "id": "ab4601d8518574d7",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "вироби з дроту",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017894-a",
-   "published": "2026-12-16T13:47:00.764459+00:00",
-   "summary": "КП \"Джулинкакомунсервіс\" Джулинської сільської ради. Очікувана вартість: 3,510 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
    "id": "63a01b58467b7503",
    "source": "bratslav-rada.gov.ua",
    "title": "Один необережний клік може відкрити шахраям доступ до ваших даних. Як цього уникнути?",
@@ -2458,18 +2706,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017680-a",
    "published": "2026-12-16T13:43:38.203401+00:00",
    "summary": "УПРАВЛІННЯ МІСТОБУДУВАННЯ , АРХІТЕКТУРИ , ЗЕМЕЛЬНИХ РЕСУРСІВ , КОМУНАЛЬНОГО МАЙНА , ЕКОЛОГІЇ , БЛАГОУСТРОЮ , ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА МУРАФСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 65,000 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "dcd60d92ea6e07cb",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "запасні частини бензопили",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-017714-a",
-   "published": "2026-12-16T13:43:24.104284+00:00",
-   "summary": "КП \"Джулинкакомунсервіс\" Джулинської сільської ради. Очікувана вартість: 2,000 UAH. Статус: active.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
@@ -3842,18 +4078,6 @@
     "вінницяобленерго"
    ],
    "in_title": true,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "aaef1510e1560648",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Продукція для чищення (Містер Пропер для підлоги 1,5 л., Доместос 1 л., Містер Мускул (скло) 0,5 л., Шантеклер ч/ засіб 0,5л., Порошок для прання 4л., Порошок для прання 4л., Засіб для чистки килимів 1л., Білизна) Комунальна установа \"Літературний музей Степана Руданського\"",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-016244-a",
-   "published": "2026-12-16T13:18:14.973558+00:00",
-   "summary": "КУ \"Літературний музей Степана Руданського\". Очікувана вартість: 4,415 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
@@ -13747,18 +13971,6 @@
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
   },
   {
-   "id": "60822dda15fa0a6a",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Журнали",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-004344-a",
-   "published": "2026-12-16T08:41:07.158923+00:00",
-   "summary": "Погребищенський медичний фаховий коледж. Очікувана вартість: 7,180 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
-  },
-  {
    "id": "342b9084c2983ef5",
    "source": "tax.gov.ua (ДПС) · через Google",
    "title": "Увага, не працюють телефони! - zp.tax.gov.ua",
@@ -20037,203 +20249,7 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "95e23724e2dad306",
-   "source": "president.gov.ua · через Google",
-   "title": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1227/2026 — Офіційне інтернет-представництво Президента України - Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSDZWMTNuZFY0dUdsSks2LWtwbGpFYkVrSkMtMllLM3VWVlJuTlZPQ2d2YW5rLWdxemdPWURsY1dLeU0zSXY4alZ4SEFncEZrcHZEMlJNT1JwSVVyRjhtUVYtUQ?oc=5",
-   "published": "2026-12-15T18:55:04+00:00",
-   "summary": "УКАЗ ПРЕЗИДЕНТА УКРАЇНИ №1227/2026 — Офіційне інтернет-представництво Президента України Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "5b479db9c0d91c38",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Запрошуємо долучатися до інформаційної спільноти КДКП - Донецька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN21Db3k5U2g3cU1RUTJIZ0RVSnVQREFBY3lBZDlqUEc0ZTRjQlFzVU5fQUpRYi1palpHQlp1QlBHV3h4NTBJZDMzS2xGZDJtcVRITkc2aE1sTGZxeWJ5SE5vbWVBd0dZekVNMTBXcFl4SFZ0MnVpSnhjTEdGTHZFUA?oc=5",
-   "published": "2026-12-15T18:53:23+00:00",
-   "summary": "Запрошуємо долучатися до інформаційної спільноти КДКП Донецька обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "51f64c3cc9342505",
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "title": "Громади зможуть отримати гранти на розвиток послуги реінтеграції дітей та молоді - Міністерство соціальної політики, сім'ї та єдності України",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85X1JvZERTdmZPYjROd3ZxeTFxSVFlY18yci1fUmVoMnpnbE9ITXM0NW5raFJkb0JPWV9MMU1UMHZwTXlsdF9nN0hvNk03OXZoYTN4MEp1WHBOdC00a0hDdm9SU3U4VDlzbFFCWW1kVmd4WllnUUpZ?oc=5",
-   "published": "2026-12-15T18:52:46+00:00",
-   "summary": "Громади зможуть отримати гранти на розвиток послуги реінтеграції дітей та молоді Міністерство соціальної політики, сім'ї та єдності України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "4503d02a448d5180",
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "title": "МВС презентувало нові рішення на засіданні Ради безбар’єрності - mvs.gov.ua",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaW9memxjeEkxZUFYcEtOUkdTcTRWd05PZHZHOGVhNEs4bjRGeEJIdTIzZEhqUnFtQ1o4YXhhb2FOZlp6NUxEelBGQjgzT1VyVFFWQUNablA5VFg4WHFBZkhhdWxCMkZNcEtJSlFBbF9TMVg4azZULWdrZFNsMGdCTUJvcFNRRF9SUndpNnZrUi14Zw?oc=5",
-   "published": "2026-12-15T18:35:00+00:00",
-   "summary": "МВС презентувало нові рішення на засіданні Ради безбар’єрності mvs.gov.ua",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "0c8a05e9e65c9e19",
-   "source": "president.gov.ua · через Google",
-   "title": "Завтра очікуємо на другий етап обміну – звернення Президента - Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2NCUnNkUjNsc0VlUFhpT2IxQlRaWGZSbVBFZkN6NEdZdkhEbGtYU3pkUTFNbTVBS3pfbm5oMXdBeDJZa0g4dk1JY1RzZVc0V0NGZzN5Q2Z4dkdJVmtwT2l3ekZRb2dHbW1BakZkZWVaRTduWE12WXdOV254Y3pvVVk5dTRTaHYzS0t3WVBWenNDYjAzd2hYdTMtVXhnQk5TTU1v?oc=5",
-   "published": "2026-12-15T18:34:00+00:00",
-   "summary": "Завтра очікуємо на другий етап обміну – звернення Президента Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "d577b9b135433f4b",
-   "source": "president.gov.ua · через Google",
-   "title": "Завтра очікуємо на другий етап обміну – звернення Президента - Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM283TXJTclNHODlHUDJ1eTFma0czSVpaT3VMZXA1dEQ4dmp1UmwwUUoyY0N5YUJhc3BBSlZWLWU4bHNmbXd4Sm5zenU1OFpHTUtnc2wyVFBWUFhuRVBvUkV2a0tPaHh0WGR2T19qSkExbnRCSVRmMy1PTnF5SlJlalItRGVmcUY4M3BySkQwako4M2VkYm5mZExJSEQwandiNHdN?oc=5",
-   "published": "2026-12-15T18:32:00+00:00",
-   "summary": "Завтра очікуємо на другий етап обміну – звернення Президента Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "30fb72113350a0dc",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Щомісячна «абонплата» за право порушувати закон: на Львівщині судитимуть ексдепутата та його брата за надання неправомірної вигоди - Львівська обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81NlA1MVB0UzJjZTBQWTdYTFpZZW9nVGNDZVpqb0IwZ1VmekdpZGpRamcxcERfR25DM0VRampvS3F2cklBOW1xQUtTazQxSHJoWk5wZGo2dzJwT19ORTc5ZjJNZ1hYOWRlSVNMZTllRXhiV1FQTUZR?oc=5",
-   "published": "2026-12-15T18:08:51+00:00",
-   "summary": "Щомісячна «абонплата» за право порушувати закон: на Львівщині судитимуть ексдепутата та його брата за надання неправомірної вигоди Львівська обласна прокуратура",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "220de89181d0372f",
-   "source": "Google Новини: Вінниччина",
-   "title": "З російського полону повернули 15 жителів Вінниччини. Читайте на UKR.NET - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2bk83U01WMm5IWjVnaklIMTRXQXRJUGczWlhYV1dVd2tiaHNBalVBMU5pYTVlRHVkaFFPV1dRSmE5NG1BZFF3dWoyN0FyQXkwUXZuMlNobXRUOUNWSHBCeXBRYU42aVp1?oc=5",
-   "published": "2026-12-15T18:01:01+00:00",
-   "summary": "З російського полону повернули 15 жителів Вінниччини. Читайте на UKR.NET Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "d5d9b4f16e459890",
-   "source": "Prozorro.Sale: аукціони Вінниччини",
-   "title": "Комплекс будівель у складі: приміщення пункту, А-1 загальною площею 165,2 кв. м; погріб, Б-1 загальною площею 10,4 кв. м; хлів, В-1 загальною площею 32,0 кв. м, за адресою: Хмельницька область, Хмельницький район, с. Лісоводи, вул. Українська, 22.",
-   "link": "https://prozorro.sale/auction/SPD001-UA-20261215-45933",
-   "published": "2026-12-15T18:00:03.629000+00:00",
-   "summary": "РЕГІОНАЛЬНЕ ВІДДІЛЕННЯ ФОНДУ ДЕРЖАВНОГО МАЙНА УКРАЇНИ ПО ВІННИЦЬКІЙ ТА ХМЕЛЬНИЦЬКІЙ ОБЛАСТЯХ. Стартова ціна: 121,908 UAH. Аукціон: 24.12.2026 09:45. Об’єкт приватизації – комплекс будівель у складі: – приміщення пункту, А-1 з прибудовою а та сходами а1, а2 загальною площею 165,2 кв. м, рік побудови – 1960, (фундамент – камінь; стіни – шлакобетон, цегла; перекриття – дранка; покрівля – шифер; підлога – дерев’яна, цементна КП); наявне електропостачання; – погріб, Б-1 загальною площею 10,4 кв. м, р",
-   "group": "auctions",
-   "mentions": [
-    "вінницькій"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "0b0f228e5c3334d7",
-   "source": "dpsu.gov.ua (ДПСУ) · через Google",
-   "title": "(ВІДЕО) Прикордонники на Лиманському напрямку знищили піхоту, логістику та транспорт противника - ДПСУ",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXpzSUxDMVo1YTN3VVdVRTh4WlFWTC1taXhyUF9JSHU0VDEtQXBlS0lIdkxGM2VYSU9ZVlNHNGNjaEVURExXTl9oenNfdXVWbXBEZ184SW5ja19QWnlzTUtRanVqZUx2MVk1cF81TU9DQmdCcHlfN01qV1h6QjVWT2VrRjhaMjROME1uc3Q3SzNMT3RQVWhPMWhvWGxkM2d0NmcyRjdvX0FfaHgtRVFSejMwb2xTWlVBRkp3T2E4UTRzeGdiNmc?oc=5",
-   "published": "2026-12-15T18:00:00+00:00",
-   "summary": "(ВІДЕО) Прикордонники на Лиманському напрямку знищили піхоту, логістику та транспорт противника ДПСУ",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "677830c25b46bb04",
-   "source": "thedigital.gov.ua (Мінцифри)",
-   "title": "Месенджери та навігація через Starlink Direct to Cell тепер доступні й на iPhone",
-   "link": "https://thedigital.gov.ua/news/how-tos/mesendzery-ta-navihatsiia-cherez-starlink-direct-to-cell-teper-dostupni-y-na-iphone",
-   "published": "2026-12-15T17:50:50+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "8523e194de81499d",
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "title": "Після окупації Криму почали служити російській спецслужбі: трьох колишніх співробітників СБУ підозрюють у держзраді - Офіс Генерального прокурора",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVpBNmR6Rk1HdFR5a1BNTTZNZXZEM29xWHFiQnJBdnpFNjEwSVlqQUlDT3RYdk51QjZpOVlWNk1nRE9ZeHl5Z29oUVY2dDhRWEZ6X0Fhb1BKU050aHVKSnVzRWQ4dUdUZGtQX3B3dy1iUU8wMGJ1RUpXZl9mX0VxVw?oc=5",
-   "published": "2026-12-15T17:49:12+00:00",
-   "summary": "Після окупації Криму почали служити російській спецслужбі: трьох колишніх співробітників СБУ підозрюють у держзраді Офіс Генерального прокурора",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:04:36.039127+00:00"
-  },
-  {
-   "id": "c011d29a6502e33b",
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "title": "Євген Перебийніс взяв участь у 53-му засіданні Ради міністрів закордонних справ держав-членів ОЧЕС - Міністерство закордонних справ України",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN1ZVakp3d01HUmR2NFdSUzlxUEM0U2dRYUo5ejhHeUNxUzgxRTgxaFVlYmx2bDBmWnQtOEJzcVZsVjVaWUphZFk5RXVkYmtMVnVaQ1hyYVg3cGU0cDlqd3pEZ0dHSFZGeTk0Mm1CWkNwbzZrS2lWRXIxZU02OWFLQkdnWmk4VkwxdmptN0xYamhNZUpKRVEwQzZpNzlTSmVacGRLZng1SHBqbVc5TTFkN296R1JvbzlHYVVydHp2YU94dThrZVE?oc=5",
-   "published": "2026-12-15T17:49:00+00:00",
-   "summary": "Євген Перебийніс взяв участь у 53-му засіданні Ради міністрів закордонних справ держав-членів ОЧЕС Міністерство закордонних справ України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "d6ea9be2432637b5",
-   "source": "mkip.gov.ua (Мінкульт)",
-   "title": "Тетяна Бережна та Посол Швеції Мартін Оберг підбили підсумки співпраці й обговорили подальше партнерство у сфері культури",
-   "link": "https://mincult.gov.ua/news/tetyana-berezhna-ta-posol-shvecziyi-martin-oberg-pidbyly-pidsumky-spivpraczi-j-obgovoryly-podalshe-partnerstvo-u-sferi-kultury/?utm_source=rss&utm_medium=rss&utm_campaign=tetyana-berezhna-ta-posol-shvecziyi-martin-oberg-pidbyly-pidsumky-spivpraczi-j-obgovoryly-podalshe-partnerstvo-u-sferi-kultury",
-   "published": "2026-12-15T17:40:24+00:00",
-   "summary": "Віцепрем’єр-міністерка України з гуманітарної політики України — Міністерка культури України Тетяна Бережна, Перший заступник Міністра культури України Іван Вербицький та Запис Тетяна Бережна та Посол Швеції Мартін Оберг підбили підсумки співпраці й обговорили подальше партнерство у сфері культури спершу з'явиться на Міністерство культури України .",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "e11d866308de3f07",
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "title": "Євген Перебийніс провів зустріч із новопризначеним генеральним секретарем МЗС Естонії Таймаром Петеркопом - Міністерство закордонних справ України",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVHZRWXhCZnhxVlpid1dsM3lZY0ZlZ0pUQzdoWkI4YU04ZmRZdFU4aXpZSjZpX1RWckNMM1VfcWhFeEdaeDVFQ08wNVJxYzRuYXMwYTRKTHhqM0ozRWczdU5KdHRHUHF2QkFkWXZVUFFueGp5UWJkY0VGbW55bFdyOXZscUswbHUtQnJDdG5rWnFDeVRyZ3BNeXNjVGdGbzNwUEpWRzVKdjE2YUdOaUZGeGRrdFhISDFkRzFLV2hwWmtVTW93dkVJNktWaTE?oc=5",
-   "published": "2026-12-15T17:39:00+00:00",
-   "summary": "Євген Перебийніс провів зустріч із новопризначеним генеральним секретарем МЗС Естонії Таймаром Петеркопом Міністерство закордонних справ України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "1fabd6f5e6260f9c",
-   "source": "mod.gov.ua (Міноборони)",
-   "title": "Військові можуть переглядати і автоматично заповнювати свої службові відомості в Армія+",
-   "link": "https://mod.gov.ua/news/viiskovi-mozhut-perehliadaty-i-avtomatychno-zapovniuvaty-svoi-sluzhbovi-vidomosti-v-armiia",
-   "published": "2026-12-15T17:38:48+00:00",
-   "summary": "В Армія+ 4.5.0 зʼявилася вкладка «Службове»: військові ЗСУ та ДССТ можуть переглядати звання, посаду й місце служби та автозаповнювати їх у рапортах.",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   }
  ],
- "updated": "2026-12-16T13:57:26.782868+00:00"
+ "updated": "2026-12-16T14:03:11.400569+00:00"
 }
