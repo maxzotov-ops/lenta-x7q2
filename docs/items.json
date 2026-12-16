@@ -1363,8 +1363,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797434049,
+   "sec": 0.9,
+   "ts": 1797434137,
    "cursor": null
   },
   {
@@ -1372,18 +1372,63 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797434049,
+   "sec": 0.9,
+   "ts": 1797434137,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 32,
-   "via": "prozorro: стрічка 1 стор., від 16.12 15:01Z, у регіоні 34, без деталей 0, повний прохід",
-   "sec": 9.2,
-   "ts": 1797434057,
-   "cursor": 1797434048
+   "count": 35,
+   "via": "prozorro: стрічка 1 стор., від 16.12 15:04Z, у регіоні 37, без деталей 0, повний прохід",
+   "sec": 6.3,
+   "ts": 1797434142,
+   "cursor": 1797434136
+  },
+  {
+   "source": "Google: Вінницький міський суд",
+   "ok": true,
+   "count": 10,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797434136,
+   "cursor": null
+  },
+  {
+   "source": "Google: апеляційний суд Вінниччини",
+   "ok": true,
+   "count": 3,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797434136,
+   "cursor": null
+  },
+  {
+   "source": "Google: суд, вирок, Вінниччина",
+   "ok": true,
+   "count": 10,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797434136,
+   "cursor": null
+  },
+  {
+   "source": "Google: Вінницький окружний адмінсуд",
+   "ok": true,
+   "count": 4,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797434136,
+   "cursor": null
+  },
+  {
+   "source": "Google: Господарський суд Вінницької області",
+   "ok": true,
+   "count": 6,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797434136,
+   "cursor": null
   }
  ],
  "items": [
@@ -1434,6 +1479,59 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
+  },
+  {
+   "id": "0f8f6bdc92c86b77",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Фармацевтична продукція за кодом CPV за ДК 021:2015-33600000-6 (Digoxin (Дигоксін, розчин для ін'єкцій, 0,25 мг/мл, по 1 мл))",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021677-a",
+   "published": "2026-12-16T15:15:06.139704+00:00",
+   "summary": "комунальне некомерційне підприємство \"Могилів-Подільська окружна лікарня інтенсивного лікування\" Могилів-Подільської міської ради. Очікувана вартість: 36,808 UAH. Подача пропозицій до 2026-12-21 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "a5d3619477e1abfd",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Єдиний закупівельний словник ДК 021:2015: 75240000-0 - Послуги із забезпечення громадської безпеки, охорони правопорядку та громадського порядку (Послуги з охорони території та приміщень Комунального некомерційного підприємства «Вінницька обласна дитяча клінічна лікарня Вінницької обласної Ради»)).",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021778-a",
+   "published": "2026-12-16T15:14:54.436410+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ОБЛАСНА ДИТЯЧА КЛІНІЧНА ЛІКАРНЯ ВІННИЦЬКОЇ ОБЛАСНОЇ РАДИ\". Очікувана вартість: 1,460,000 UAH. Подача пропозицій до 2027-01-01 10:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницька",
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "f29d191af3c4072e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електричні інструменти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021774-a",
+   "published": "2026-12-16T15:14:43.808179+00:00",
+   "summary": "Комунальний заклад \"Жмеринська дитячо-юнацька спортивна школа\". Очікувана вартість: 9,800 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "d6afae8152a74d28",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Монтажні та пусконалагоджувальні роботи зі встановлення акумуляторних батарей",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-020789-a",
+   "published": "2026-12-16T15:14:28.364332+00:00",
+   "summary": "КЗ ТУЛЬЧИНСЬКИЙ ЛІЦЕЙ №3 ТУЛЬЧИНСЬКОЇ МІСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 16,667 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "80440e64d5b0c80d",
@@ -1541,6 +1639,20 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T15:11:47.094497+00:00"
+  },
+  {
+   "id": "4a4318fa899985e5",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Опори контактної мережі, металеві оцинковані (згідно креслень)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-021587-a",
+   "published": "2026-12-16T15:08:36.042858+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ТРАНСПОРТНА КОМПАНІЯ\" . Очікувана вартість: 1,892,910 UAH. Подача пропозицій до 2027-01-01 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "61be0be6b24ad624",
@@ -3721,20 +3833,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-020768-a",
    "published": "2026-12-16T14:46:20.211648+00:00",
    "summary": "Лучинецька гімназія Вендичанської селищної ради Могилів-Подільського району Вінницької обасті. Очікувана вартість: 710 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "d6afae8152a74d28",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Монтажні та пусконалагоджувальні роботи зі встановлення акумуляторних батарей",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-020789-a",
-   "published": "2026-12-16T14:45:52.977289+00:00",
-   "summary": "КЗ ТУЛЬЧИНСЬКИЙ ЛІЦЕЙ №3 ТУЛЬЧИНСЬКОЇ МІСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 16,667 UAH. Статус: active.",
    "group": "procure",
    "mentions": [
     "вінницької"
@@ -8432,6 +8530,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
+  },
+  {
+   "id": "a383b62820d6a5a1",
+   "source": "Google: Вінницький міський суд",
+   "title": "Головна бухгалтерка вінницького оборонного заводу знову уникла кримінальної відповідальності - Ми Вінничани",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNXQ3NGl2cllEZjJlcl8yWGdVVUFJb0VMdGZucU16dzR3djNPMHZ0Qm5rTGhFeUpPMkNIM2RrTTlRNFZ6aXF5aVNNckhLUzhQZGI0QkZ0OTVMOUoyaEgxQ1ZzOFliZC1IUkpCdVZVTVFTMlA0UFJKcjNxTlgwMmc2U0QwMENENXhKSWt2RHA4aHp4YXZ5TEdSSVlkdHhDQ3pTdW9RUUJHbjFjZ0dHY3Y3X01jRG9DTzVJZ1JHQ01vS29fcWdH?oc=5",
+   "published": "2026-12-16T13:20:05+00:00",
+   "summary": "Головна бухгалтерка вінницького оборонного заводу знову уникла кримінальної відповідальності Ми Вінничани",
+   "group": "google",
+   "mentions": [
+    "вінницького"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "2e8debd756211074",
@@ -17084,6 +17196,20 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
+   "id": "20b233eabd05483b",
+   "source": "Google: Вінницький міський суд",
+   "title": "У Вінниці засудили майора, який після окупації Криму перейшов на службу до росіян - Ми Вінничани",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ19rZERoMzUyLXlRb2ZtOHpJdDNMUVhBWDV5ek94UUREM0xoVVZFS21GQzV4LTdBTmYwS1d1U2NNUV95d1dwbEVFVGtUbE83TUVGRDgzOHJXNFJPT3VOazhyWlFtem5ReVQ0NEYyNE1mYjJYblE3SFlPYklMMGdrMnRSMy1NdDd4Tm82c2ZOdDN0NDlEbDV0eTFUTUxMR21rVjNXVTFwVG5aQUdJblQ4V3hSZlliMVZHYkc4cGlGTQ?oc=5",
+   "published": "2026-12-16T10:49:18+00:00",
+   "summary": "У Вінниці засудили майора, який після окупації Криму перейшов на службу до росіян Ми Вінничани",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "f2a314277223e224",
    "source": "Google Новини: Вінниця",
    "title": "У Вінниці відкрили виставку робіт переможців конкурсу «Юний імпресіоніст-2026» - Вінниця Преспоінт",
@@ -17912,6 +18038,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
+  },
+  {
+   "id": "7c6d24f9acedd741",
+   "source": "Google: Вінницький міський суд",
+   "title": "Цілувались під час перегляду фільму: у Вінниці суд покарав чоловіка через секс із сусідкою - ТСН",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdURsX2NLczFpdjZXem5lOVNiQ09BVXE0Rm5PNG4yNUg2U0xMMjlFU2EtZm9BN09kNGIxLXBsM3BrNnlZYThBTWZxVDJiOHFvQWNKTThYOWhSUlZuY2VvNENVUDBLUF9lb3gydFA4WXZ3WG0yVUxKak5ONFhseFJ6a21nNGc2VlgtbjVCUE9nb2x1Um5uZzQ40gGcAUFVX3lxTE94M3pXbmt5WVRvWGI4cnQ4Q3BOUVpRQzRCNEdTUGZwZW55MnRRaGRBTEJhUmc5VWZzdnNQbS1qOTlVZzF5NGlXZG5BQWM1bG9MQlM5dXJHZE5NUUJPaVkzZkVTYmJMbThieTBjQ09VYTVXblM3c25XV1N4b21hR29HaE0xUXRLbGdlalcyZDJXLXkyTXNCcXZVYi1JVA?oc=5",
+   "published": "2026-12-16T09:04:46+00:00",
+   "summary": "Цілувались під час перегляду фільму: у Вінниці суд покарав чоловіка через секс із сусідкою ТСН",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "5a5bfebd211569ab",
@@ -20517,6 +20657,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
+  },
+  {
+   "id": "6241b5e034e148bc",
+   "source": "Google: Вінницький міський суд",
+   "title": "Поліція не довела «добровільну» поїздку до ТЦК через несправну бодікамеру: суд присудив чоловікові 30 тисяч грн - Судово-юридична газета",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTZZRmJ4NzB5dGhSNU1CN0R3ZnBTaUMwdFg1OEx1bjU0cEc1M1BHOEVHVkFWSGhnWnRNMUdRbmxreWVtck04N2VVOUZZNDZoMWgxbVc2N3dEdzdZVTVLYWdzdmpmN1lTV3o2VlVIcFMwZVNuWGh1cmZrakZkUEJnM2plVFhNZWxzREF6U0hyc0FESW9mTUl4b3ZoVmtyQ3hKYXh4QVp2Njl0WmFSVzl2ajU2d2haZ0FzTU9jd3RqTFdsMmxuRTBmNzd3aV9KLWhkSlg4UDdJb0xTVWZJXzUwRWFUcWtOb0o3bXNWUQ?oc=5",
+   "published": "2026-12-15T22:00:00+00:00",
+   "summary": "Поліція не довела «добровільну» поїздку до ТЦК через несправну бодікамеру: суд присудив чоловікові 30 тисяч грн Судово-юридична газета",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "2bf25937fb491565",
@@ -24504,6 +24656,21 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "56462c0210c98348",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "Вісім років за земельну схему на 17 га: екскерівник Держгеокадастру Вінниччини не домігся зупинення вироку - 20 хвилин - Новини Вінниці",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeWh6MlAxRk5YMFU2b3g1el9Dc0E0Sl9EWXVBdWhVNkRjelN1ZVdGNGtPbTVxSVhOZnZudmctWFpTb3BEQ3labWRBZkxuTVBub0ZhQVllTnVvcG8xdWotanJpVGMtQjhlc29lc2plZFNrOVY4cEJlZk9NeU8xam9Bd0Vzei05VnBXczZqUkxwM0Q5M2dKU2F4c3ZPcEdwbTQ0WGxoSkRPLThZNG05S2JHUERZTlJJUQ?oc=5",
+   "published": "2026-12-15T16:02:00+00:00",
+   "summary": "Вісім років за земельну схему на 17 га: екскерівник Держгеокадастру Вінниччини не домігся зупинення вироку 20 хвилин - Новини Вінниці",
+   "group": "google",
+   "mentions": [
+    "вінниці",
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "5ad9dc0c70e6516d",
@@ -28575,6 +28742,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "102f98435a8d286a",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "Росіяни атакували Вінниччину: пошкоджені приватні будинки. Читайте на UKR.NET - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IX3drYjZkRU9kU2loWFVpQXQ4SWhaMWlNNVd3N1VyMG85S29nanJyMjIwb2E5TllfT0RGeEVXOVYxNUxxOEhwY2hWVUVRdkF2U2JPZEN1dnh5WUstaXpRakNfNi1Bb1Zl?oc=5",
+   "published": "2026-12-15T02:16:42+00:00",
+   "summary": "Росіяни атакували Вінниччину: пошкоджені приватні будинки. Читайте на UKR.NET Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччину"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "19ee815f977c53db",
    "source": "t.me/SCzatoryVinnytsia",
    "title": "‼️ ПОВІТРЯНА ТРИВОГА ‼️ Пройдіть в найближче укриття.",
@@ -28687,6 +28868,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "c6fb99696c626554",
+   "source": "Google: Вінницький окружний адмінсуд",
+   "title": "Відстрочка через службу дружини: ТЦК відмовив чоловіку через відсутність одного документа, але суд скасував рішення - Судово-юридична газета",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeXlSc2c3Uk1HR3JVMmZDNVpVX1lzZTQ5UlJiVjFjelZnVW5adVRlelp5TExpZ19TOWZfWXBibElmaEtVN0Z4aDI2OUxGeENBNVJjdXFCOXlRYUplT2toSWlwbklPMjBVNGVaVG1hLWdrRjc0QU5pdVZBME41V0F4QW83Z2xBS0V3QlBfX0JMY29ZRUttWC1aU1Q1WVBHWWs3ekRFRUZLQnNDUHc2Ym92dTByYm1WZ3hrM21MWHU4Vm5pRnFTcHZiTlRJemVLZlVycmhvUTBFOHlxSHhHVk5reF9POFZvVE1icUs1YzBacW5xUWdkOWc?oc=5",
+   "published": "2026-12-14T22:00:00+00:00",
+   "summary": "Відстрочка через службу дружини: ТЦК відмовив чоловіку через відсутність одного документа, але суд скасував рішення Судово-юридична газета",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "5fc3f43960983052",
@@ -29317,6 +29510,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "90bbb37adbc32ce0",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "Водій електроскутера врізався в авто у Тернополі: є потерпілі. Читайте на UKR.NET - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IQWppOVE2eS0zcm1zMnNJZW9zaE5WUFdnVjV6MUZYQTluMi02NUJ6M3RZS2Q4WEZqU3dYcXFJbVF4Q00yRFFrVDNjUVdONjZuMGJCLTlzMEs5eDA4QkpjdVN4RFdIT2s?oc=5",
+   "published": "2026-12-14T12:56:00+00:00",
+   "summary": "Водій електроскутера врізався в авто у Тернополі: є потерпілі. Читайте на UKR.NET Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "2946f5946a0806c4",
@@ -31209,6 +31414,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "fed84e4c1c714771",
+   "source": "Google: Вінницький окружний адмінсуд",
+   "title": "Держава проти держави: як замовники захищають підряди Максима Шкіля - Spilno",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTg0bXBENXlYeUR0am9NZnVXbHlyVW9NWEt3YkNzRzgxYUdZQjZXZ1RvaWZYNWdQNWVvQU1GNkxMR3l3UmYwMVVha3d3X21MYmdERlFWTTVvNkVRV2ExTEtZQU12LUwwYktXQWp1ZVc3S2MybXRZT0g0YjJGOHlucEhCLXU0YktpV3VTdzJHdk5vdnBPX1pXZk1vcC1aM3lGNlVLdHRjMC1HbFlvclRB?oc=5",
+   "published": "2026-12-12T14:35:00+00:00",
+   "summary": "Держава проти держави: як замовники захищають підряди Максима Шкіля Spilno",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "ec6064c3e9429f08",
    "source": "vin.gp.gov.ua · через Google",
    "title": "За незаконне захоплення земель історико-культурного призначення прийдеться відповідати перед законом - Вінницька обласна прокуратура",
@@ -31221,6 +31438,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "257cc60c5b919da3",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "80 ударів ножем: у Харкові юнака засудили за вбивство однокласника через ревнощі - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRc2ktajM4Ykt2U0hDaG1SV1EwN0VBa1VHcEo1dHBCZkJlaXhSaFRabGVGWWh6SEt1dlVsNFNDWTA1N29JdWw3UTdMT3lPbFgzQU55MmdlWVVBS0s2MENaMW1BcVlFUQ?oc=5",
+   "published": "2026-12-12T12:23:00+00:00",
+   "summary": "80 ударів ножем: у Харкові юнака засудили за вбивство однокласника через ревнощі Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "3698953ad58bf95d",
@@ -31425,6 +31654,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "a5fa5c11d2b0ed89",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "Завищені ціни на постачанні м’яса до закладів освіти - на Вінниччині прокуратура повертає кошти - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIVE1CV25oc25WSkpsbE84T0FkcHdOUHN3S2thSkRsdDNCWVpNU0tCTkZhUHIwTmloWjJvdzE2ZXR6YktNdUZlaUk1NE82djNvZl85MHh4RlhFVWdlZE44SjhZZmxfQnd4UDdtOQ?oc=5",
+   "published": "2026-12-12T02:20:58+00:00",
+   "summary": "Завищені ціни на постачанні м’яса до закладів освіти - на Вінниччині прокуратура повертає кошти Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "f6a597ad38d9888d",
    "source": "voe.com.ua (Вінницяобленерго) · через Google",
    "title": "Введення ГПВ - Вінницяобленерго",
@@ -31439,6 +31682,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "0cd86220c471887d",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "Понад 600 тис. грн переплатили за м’ясо в закладах освіти - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUnExSkFXZ05Ma3pTdjVmbmJya194d0xJd1ZJRTJsQVlqVTdJOE9TeDMxcDd1VUR4cHl4Rk1tbjdRbGFTX29GOHRaT0F6N1hudDBJeE84VDg1SjFJY3V3Q2xEUllIdlY5aWNmN2c1c3poWEhWWXpuS1VKNlJKVm1yWDNqYlptUkFTYVM5RjdCbkJwdVlNWkVaUENEU3d6NFpnckE?oc=5",
+   "published": "2026-12-11T19:22:36+00:00",
+   "summary": "Понад 600 тис. грн переплатили за м’ясо в закладах освіти Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "b81977530efbdae0",
    "source": "voe.com.ua (Вінницяобленерго) · через Google",
    "title": "Інформаційно-консультаційний центр - Вінницяобленерго",
@@ -31451,6 +31708,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "e718d0a6dfa5c3ad",
+   "source": "Google: Вінницький окружний адмінсуд",
+   "title": "Після поранення під Авдіївкою військовий почав чути голоси та висловлювати суїцидальні думки: суд зобов’язав ВЛК визнати психічну хворобу пов’язаною із захистом Батьківщини - Судово-юридична газета",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPRXBuWnNNRWZKOVg3cERlaGJxM1g5RUxSdG95WTRicm5TRUs5dVRLd1ppWE1QUnRhWHlTRFlzQ1lqQlJ4ZFotbHBmNFBUUGJCb1RlNW5fSFdRZDlnWW0zMDM4T24tcGtFZ2dwblA3RWxfZklEcHZ3Qjd0RDA5Z3lzRU5XVGtaUm5KVmJyWWV0dU9MUWxpS2VIUmh0Q2hiRm9iODdhRVZxLV9aenJERm1DeFgyRmdOTGs3a2UzaWhDc0F2MnlIQ0xzT2kxZFhWVVJ3SWE1cGhHWWNZcV9PWlBUY21kS3pneXBpRGFBNWE2MTZtaHF5VlVFU3dZbU1qeVZzaERYLVNsdUpBaVZaaU9INjdTYklQR3c3LUIzU3U0dTBQcFRHemJVcXl6cWxFTEZGMmpnQy1OOUJZNjBhTjF1T0FNTVBXd3BOVFFoekNB?oc=5",
+   "published": "2026-12-11T17:17:00+00:00",
+   "summary": "Після поранення під Авдіївкою військовий почав чути голоси та висловлювати суїцидальні думки: суд зобов’язав ВЛК визнати психічну хворобу пов’язаною із захистом Батьківщини Судово-юридична газета",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "e9fd9bd976e8d652",
@@ -31507,6 +31776,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "fa0e7e2efd2185b2",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "На Вінниччині через завищення цін на м’ясо для шкіл переплатили понад 627 тисяч гривень - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQ0pnNEQ0YXlyTEotVFhLTVplTEtlUkRnZENfU2pSSXJSZWIzTmFfaG1fN1pfbE1QdVpPOEpDNDNLbjdwMjlheFJ4ejNGTkJweXpQdElKbnlZdGQyQVpXaHBYZVhRcFE2?oc=5",
+   "published": "2026-12-11T13:04:01+00:00",
+   "summary": "На Вінниччині через завищення цін на м’ясо для шкіл переплатили понад 627 тисяч гривень Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "2b98ec1df2c8bf91",
    "source": "vmr.gov.ua · через Google",
    "title": "Вінниця очолила рейтинг відкритості міст України за результатами дослідження Transparency International Ukraine - Вінницька міська рада",
@@ -31520,6 +31803,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "e98f6be44fc78d47",
+   "source": "Google: Вінницький міський суд",
+   "title": "Нова стаття проти шахрайських кол-центрів запрацювала на повну - Закон і Бізнес",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aU2xGU09xRnFHZHFJS3g2VWtqN2RNaHJ1QXFKU0RZaGxCMThrM0g4UU1MUW9RRW9zcWNvZG11RHkzOGpsdGRCYQ?oc=5",
+   "published": "2026-12-11T12:34:00+00:00",
+   "summary": "Нова стаття проти шахрайських кол-центрів запрацювала на повну Закон і Бізнес",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "c15161c599d31baf",
@@ -31822,6 +32117,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "e65122f6828ebda9",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "На Вінниччині через суд до бюджету Барської громади змусили повернути кошти по «м’ясній» справі - NaПарижі",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWFdyN1F0X0RZTjNibFFvQVNvRlNLb0hrZlN2bGR4azc2TFJSWURYblQyY093MDM4Ym5wTXp6a3ZHQXhHTzhYV09XZUdvVW0zcDRmOVBtTUZ0aDhVcFVWVTNVZFUwVmtDZWFRdE1CaGRucTVDU3FUd0V6eVFRXzEzZUFtemZzc1FyckJTWVA3eDh6MHEzUmdleDFWOWwwc24wOWlzb2xGWjdUblpRSDhWWWRMek9jaFNwVXAzTU13?oc=5",
+   "published": "2026-12-11T11:07:00+00:00",
+   "summary": "На Вінниччині через суд до бюджету Барської громади змусили повернути кошти по «м’ясній» справі NaПарижі",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "0264cfaf45edff40",
    "source": "new.vmr.gov.ua · через Google",
    "title": "У Вінниці роз’яснили, хто відповідає за утримання прибудинкових територій та внутрішньодворових проїздів - Вінницька міська рада",
@@ -31847,6 +32156,32 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "2d6fe914f6d1ff93",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "На Житомирщині затримано 40-річного провідника пасажирського поїзда з Вінниччини - Перший Житомирський",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFliSWtfYTZtOVhWbmNqdndLdE1SRzFJbEI2ZzFsZFYyMDJiYWlkSTQ5eHFuNkxwZEZuUlFabDBNUGViQl9YcTl6bVZVMlRYMHZXU0JGXzdWa0lub1lMN1ROeXB0QWwwT2hsUV9QSElJcm9HcUVmXy1FWS1LZzEwaGlycU5ia3pibDlERWdjSQ?oc=5",
+   "published": "2026-12-11T09:36:44+00:00",
+   "summary": "На Житомирщині затримано 40-річного провідника пасажирського поїзда з Вінниччини Перший Житомирський",
+   "group": "google",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "ef9f47b1c74dc4ec",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "У Житомирі суд виніс вирок чоловіку за побиття співмешканки - Перший Житомирський",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3NKQXQ0NWdYdHlmcnI2eFB5YmgtS09BQTZ1Vlk3bjBpbkE0Y3UtR1V3QnJSN3o5Z0FwLVp5WFlRTWhGUTBJWW0yMEQwOFFobGhXSHl3bE5EV0tPQ3VMeWhWVzRPaTJfQ0VWUlFuQ2cxYlB5UV90SGtBa1JpYVZSRXFxUHctRWEzT1FGNDkyM0dtRXpURkZFVVBNSEUxZk0?oc=5",
+   "published": "2026-12-11T09:19:23+00:00",
+   "summary": "У Житомирі суд виніс вирок чоловіку за побиття співмешканки Перший Житомирський",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "a1ff280b3277fe99",
@@ -32082,6 +32417,20 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "67e656301b8427e1",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "Зарізав односельця через сварку: на Вінниччині чоловік намагався сховати тіло. Суд виніс вирок - Телеканал ВІТА ТБ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QUjA4bEtxa3B4QkFzWHljODEyRm5MS3pIUGo0d19GYmZ5UUZqY3BNZ2NDbDQ1eWZsU2lFLTRJdFFHdDRXbkRtMWZxR1BadXJ2dUJENjZmLXhNeHI4Z0RLaDZMWFVmanZ0cU5tc2N2WGVMZTlOR3RhdDNB?oc=5",
+   "published": "2026-12-10T22:22:20+00:00",
+   "summary": "Зарізав односельця через сварку: на Вінниччині чоловік намагався сховати тіло. Суд виніс вирок Телеканал ВІТА ТБ",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "423718016ceba5c4",
@@ -32387,6 +32736,21 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "a04de57f5d63258f",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "Цех із «вертольотом»: у Вінниці засудили трьох ділків за незаконне виробництво тютюну - Вінниця.інфо",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1N2OFBDbXA4R1A1dEppTG1HZm1TUlpNbGNBNGlBT0ZPcVYyRm1Ia0JMTzVScFdMSWpUdTBUbU5aYzVWZUhaRHRYbWhST0dNVjFvaUQyZWdlLWM5am5QLUlRWnFZRktTYUotTnZZSjJmYVBVdzFNQUdmV1YtNzgzMU1wR0NZSl94d1RBQzItLVFHdU01U2JPdkd1cWRYeHJnaG1wVDd6Z3RaSXBEOVdUYVpjUWcxTTkz?oc=5",
+   "published": "2026-12-10T10:09:00+00:00",
+   "summary": "Цех із «вертольотом»: у Вінниці засудили трьох ділків за незаконне виробництво тютюну Вінниця.інфо",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "b20f93e087dc48a7",
    "source": "lmotg.gov.ua",
    "title": "Увага! Сесія!",
@@ -32397,6 +32761,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "77dcb3f1b8f4b94b",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "Вбив односельця та намагався сховати тіло. Суд виніс вирок жителю Могилів-Подільського району - 20 хвилин - Новини Вінниці",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3RYVWs5dE5GVjdmVmVFcUMtMngxLVRvNkJHRmNnbnU3OFBrUHQ3WmRVNVNzaDVEN2xPeUxRZ211Ni1fYWJ0ZmR4bkVCclNTTWdwMDdsaGh0b192MHd2dF8yV05uZjE3UExxeWpVYXJ1Mi1TOEtwV3dsMGR1NHh4RGw2TnZHZzNSdERiQXNpQXpBV0pQSXRqa28xYjNoTGJVWlRwc2FtZWk2N1JCQXMycEplR3JFZw?oc=5",
+   "published": "2026-12-10T09:21:00+00:00",
+   "summary": "Вбив односельця та намагався сховати тіло. Суд виніс вирок жителю Могилів-Подільського району 20 хвилин - Новини Вінниці",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "8b648edba12c6703",
@@ -32411,6 +32789,34 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "08e0164bf1d8bae3",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "На Вінниччині 61-річного чоловіка засудили за вбивство односельця ножем - Суспільне | Новини",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWtxT1dzRkJsa0JyZnJQUXV3TV9sa0FybmVGZVNkZmFBb2lxajIyTjNUN2RRM3ZfRzVzTGJxeUdYaDZ6N01sNGxxSE5iMng0NWF2M2Z0aDN1UU5kd01nWi1Ib1dBS3k2cW9DRm5la2VEYnllME0yVWo1V2Z3TEk3NFI2a3dhb1RDYVdhdFBEM09MbVhRcjFQOUVNaUQ1ZTRJSWJwY2dPekJGS2s4S1RobGp30gG3AUFVX3lxTE9nMTBsN2txY05iVkpVRzM3YkdLUmx5QzBxbHRPNm1NazU3c3k4N2hQdVUzUm5UZVM1N0lmejRuUlNISEN1aVhXMWd5T2gyUVdLZVBWRXRXV0lpc1BWZVkxdDBJbE94VlZSWG51Rml4akFoWmF5MGkyZi1lRmtSNFJ5R2NtZzFWOUNKbl9kRUJHakxCeFBrcXQ1ejlVZzc4V1NGOW1tSDBBQ080NlM1emJrOC1paVhKNA?oc=5",
+   "published": "2026-12-10T08:44:54+00:00",
+   "summary": "На Вінниччині 61-річного чоловіка засудили за вбивство односельця ножем Суспільне | Новини",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "2425b30fa168face",
+   "source": "Google: суд, вирок, Вінниччина",
+   "title": "За вбивство односельця на Вінниччині чоловіка засудили до 8 років ув’язнення - NaПарижі",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmQyd25vcUV0bDZQSldYLUVBaElkU243MEJRbU1Wc3dqVVNiOW9LZ18zbU5NZVpxSXViVkZhWHBKY0hPNjRIV2lyZFFNZHF3SzQ4QTNOX0E3a3FUMUNaRFVnTk5KWWVDU3lCZ0UtOGFtSi1vVmdxeExGMXVPWWZVTkQxdV95Z19QdU80aGVic1JkZDV3U09OdGNZMVhPcy1NbEstaTF3?oc=5",
+   "published": "2026-12-10T08:41:00+00:00",
+   "summary": "За вбивство односельця на Вінниччині чоловіка засудили до 8 років ув’язнення NaПарижі",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "853d41f8c0ada4e5",
@@ -32435,6 +32841,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "89c7a7b2a359397e",
+   "source": "Google: апеляційний суд Вінниччини",
+   "title": "У Козятині конфлікт в ОСББ дійшов до суду: голову зобов’язали виплатити 12 тисяч гривень за недоведені звинувачення - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRDZreF9DUGdfSlQ1ak9yUGpSLXUtZHNUbWdWY3NsNkpJY0Nhb1VMWjdlVHFfZnJXX1djc0ZmUWNrSEVGSXBxQm45aDFMdGFBQkswbkVPRU9aOE1vUUlBUFdaQlRyMHI0NU9wNg?oc=5",
+   "published": "2026-12-10T08:34:00+00:00",
+   "summary": "У Козятині конфлікт в ОСББ дійшов до суду: голову зобов’язали виплатити 12 тисяч гривень за недоведені звинувачення Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "d845820c41c816fd",
@@ -32518,6 +32936,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "89c0d3d0566b6832",
+   "source": "Google: Вінницький міський суд",
+   "title": "У Вінниці жінці, яка стала «прокурором днр», присудили до 15 років позбавлення волі - Телеканал ВІТА ТБ",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pREh2UDZYVXZVQ3FVZ3d2cHZRRE9LV3JtZkdadWVmb0lidFBGMmhvTHluY2owOTFrSjl4aEZIMXAwa3Y1REF0bG8wYzVWMjZOa3M4Qjh0ak5UT2pwZERvSEFJSEplcEl5dEZDVTNsVzJWandfV2plNlFPaw?oc=5",
+   "published": "2026-12-10T05:00:00+00:00",
+   "summary": "У Вінниці жінці, яка стала «прокурором днр», присудили до 15 років позбавлення волі Телеканал ВІТА ТБ",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "54494bc916d7ff0e",
    "source": "voe.com.ua (Вінницяобленерго) · через Google",
    "title": "Введення ГПВ - Вінницяобленерго",
@@ -32557,6 +32989,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "e8075c4932f09aaf",
+   "source": "Google: Вінницький міський суд",
+   "title": "У Вінниці засудили до 15 років ув'язнення жінку, яка працювала на «ДНР» - Суспільне | Новини",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1BqN3E2ZjFMMnU2R3VBQjdENmpSUWRIcEVFZVBaV2w4c2c1TElNa2FQelo1R0t1M01DUzRnQzB3bkt0ZkZNWGN4QlVHckRPQ0dDNE81UkxTRk1yVmwzdkVQZ3JVZGdJYU9TZmt0Qm9iaUNMTEZ6QV9wYXpDM3IxeGxmV1VoUUQ1SEowT2dkYXFOREI0OTJNZlBibFFLdFlhcGZEa0VyQWh1RjlWbEHSAbMBQVVfeXFMUEtic0xHWndIWjhETy05ODJSazhsNFFTaVZXeWRMdWZSY3lGMVljV0d1SjdhM0VIajctUjNobExUZHpZWGpVanh6a1E0MGFyYjZXNUMzZ3FBRW1wYW4xeWJ2bjM3TGM0MVRpNjF0bWU5MzFiSUxaWGpiTVFpREh2OXNKLVhkX3I2Ql84N21wZ0pEY3gyNHkwc1JWQUhBdm13QURfenAybUZGU2NLSVFZME16blE?oc=5",
+   "published": "2026-12-09T13:46:27+00:00",
+   "summary": "У Вінниці засудили до 15 років ув'язнення жінку, яка працювала на «ДНР» Суспільне | Новини",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "0ad0babe919581ea",
@@ -32793,6 +33239,20 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "094791337719ff03",
+   "source": "Google: Вінницький міський суд",
+   "title": "Бухгалтера заводу «Укроборонпрому» в Вінниці звільнили від покарання за ухилення від сплати податків - 368.media",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR3JpLThYWl9wZjlhV1k1azhnNVFIb0lmSXFSM0EteDZpRnpESV9lbGhZX2loQW1OMHNtMXd6S2MwNllESXRncGRPVGRrWHdNSWJXVDNGa0VtWV9PcW4wZi1xd0ZZR2FoNzhMbVFWdVZRdE15NnNpdDF2LXpsVGN2a0daS2E2VW52ZkpUcFlaZWE5dDJIU0kzdFRXQnB6SkZuaVJlRjRHSzRqczJnYVFqWE1URFNXamotdzlGWE8zS2tLZk1PQlpSRHlKOFdJYkN6VkI1aw?oc=5",
+   "published": "2026-12-09T10:03:40+00:00",
+   "summary": "Бухгалтера заводу «Укроборонпрому» в Вінниці звільнили від покарання за ухилення від сплати податків 368.media",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "f1fac46e6df9073d",
    "source": "strada.vn.ua",
    "title": "Звіт про використання води за формою 2-ТП (водгосп)",
@@ -32829,6 +33289,30 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "82c08c7791c52e59",
+   "source": "Google: Вінницький міський суд",
+   "title": "15 років позбавлення волі з конфіскацією майна за участь у терористичній організації - Судова влада України",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzTFR5VlVtSTViQmItc2lva1hQRFBRbzM2bkdqZWZuOFBLWUNEU2FtUGJNVUV2eTlHeElrMFVRMkZ3SlR5Vm5PLXNXMVpZaEVvLW5vQk9MeG5FX1lfSE85dVU4UQ?oc=5",
+   "published": "2026-12-09T08:42:00+00:00",
+   "summary": "15 років позбавлення волі з конфіскацією майна за участь у терористичній організації Судова влада України",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "fafe51e8637458b5",
+   "source": "Google: апеляційний суд Вінниччини",
+   "title": "Перемогу на Кубку України зі змішаних єдиноборств ММА-2026 здобула Адріана Чонка з Хмільника - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wV0tMSTlmQmJNak9fWWd5eS14N3JITVdRdXF4NVlueUprMWFhWFlPNklodms5Z0NpTEtHbkZya3ZSS2FpaFJNVmZ6MHptVUIxTUFiaW4yX1F4SkFxRzFzakxHTkNtOERuaUIwVw?oc=5",
+   "published": "2026-12-09T08:20:58+00:00",
+   "summary": "Перемогу на Кубку України зі змішаних єдиноборств ММА-2026 здобула Адріана Чонка з Хмільника Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "de14422ac2d87d35",
@@ -33157,6 +33641,20 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "b7864d6c89f95d9b",
+   "source": "Google: Господарський суд Вінницької області",
+   "title": "День української хустки: як на Вінниччині зберігають і популяризують народні традиції - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yWngzWnVoRlN3TXlINlRrNTdlOTQ0a1E5dEEwNS13SFdrNzZ2cUhYaUV5dDRaTWU5NmlCX0FwYkpVRThaT1ZiZTliODN3TDBkUU01Z3ZtZXpwMkREektoTklJZmFxVjI3?oc=5",
+   "published": "2026-12-07T13:59:00+00:00",
+   "summary": "День української хустки: як на Вінниччині зберігають і популяризують народні традиції Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "f36873426089f678",
@@ -33540,6 +34038,21 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "2686bb9aaa4d3d3f",
+   "source": "Google: Вінницький міський суд",
+   "title": "Малєц, Глушко, Тимофєєв: за що засуджували найвідоміших вінницьких злочинців - 20 хвилин - Новини Вінниці",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbExpQlNET1JPWUktUDZCcEZER3FnR1F4TWstT0RiWW83SmpIWUl6MjFYTDF6cWxoYW1qdHFuM2dJUVI5cWZteEVWVDFhNmtPRi1KdUNGM1V2WUg2V1hnY1dWSVRtVEpWMTBscUFqM1BRVlpFRGtMSDU2QXI3MHVISmV3V0hHckIwcUNVS0g0bkFNaTk0VXRfV3NmRDR2YTBmNmZYWmxkMEM5MkRENndEM2RhMUI?oc=5",
+   "published": "2026-12-04T16:18:00+00:00",
+   "summary": "Малєц, Глушко, Тимофєєв: за що засуджували найвідоміших вінницьких злочинців 20 хвилин - Новини Вінниці",
+   "group": "google",
+   "mentions": [
+    "вінницьких",
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
    "id": "c3ca7e036e67009b",
    "source": "illintsi-mrada.gov.ua",
    "title": "Підтримка та увага: в Іллінецькій громаді надали допомогу родинам з дітьми з інвалідністю",
@@ -33822,6 +34335,32 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "2e53b79d51c7c1af",
+   "source": "Google: апеляційний суд Вінниччини",
+   "title": "Марина Порошенко викупила у сина акції свого банку, який отримала в рамках поділу майна з чоловіком - NV Бизнес",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWVp0NFhLWXI4NkVFYzRqLUJOXzd5OHRMTkIxcVh4TDVrTnJZMmJhLURaamhsVjlOQWxBSlhIY3pXdXdfcUZCekhMc3FMVHBoTlU5aXdRYTZiS0VibDFJQzZuWTh6YjRoRnhWaFhBMmZQbnJKc3NhbTRNWjRIemwxeTF6NjRfTHROODZLamFYREJ0VVMtMmM2Qkh0NTJZNnFiZVl6WXNabkdEd0Y2UlVmTGFaWkpCRDNXTXU4ZUp0c0VoSG5WNHpEUGFOSGRycjh2YmFuNFJfMk_SAdMBQVVfeXFMT2lBYkZJRnlHVVBxVHRSZjBzSWZndEl2WFY5am1EaHBMdEdQVWhBZlM0VjZPRTRzOEhZVWhLY0dQeEp5S1lNeXl1QlZvSGtCNklPSlhueXgtbEFTVXFHUUlRVEhIbnVlbmpIT3hrVndYX3pDOE5janpnOW10RXJTOVlIZ2pMVlVROVpDWUg0TDMtUDRRQllZZGFDa1ZGem5lNTZURUxSU3BfQk1mMkJfcXRRV1h0TXBpMnNtUWRMUGZwc3pScG1XS1lSdFhYdzBqQk9fTQ?oc=5",
+   "published": "2026-12-03T08:00:00+00:00",
+   "summary": "Марина Порошенко викупила у сина акції свого банку, який отримала в рамках поділу майна з чоловіком NV Бизнес",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
+  },
+  {
+   "id": "890f2c957bee4b65",
+   "source": "Google: Вінницький окружний адмінсуд",
+   "title": "У Жмеринці та Браїлові знову хочуть підвищити тарифи на воду: скільки платять в інших містах Вінниччини - Ми Вінничани",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVlBJeE85ZHNoZDdZTFIzQ3dNR3QyNkpSVExsTGs2S3E3YkRoUHhDb2Y2UUY4WThRV3Q1ZTZ4MHBzbjljQnZfYUpsazJBTE1vNzVFWGU5dzBMdGJJSnpYVnpVS25lQWotMk1ETEQ5Qkl3cVFIZGpyRHVYT1VKcHR2OXZ4ejc1M2dBSFRmTUhCdHhld2doTHhvUHQ5OVloUWJvRER0UW0wYXpuZ21lWXowd2ctS1NGbEFNQnJGb1hOaGtXZkNxM3UyLUx3RTJ2RnFBVWR6ZHVNdTBxVW5YdWZDMHRB?oc=5",
+   "published": "2026-12-03T08:00:00+00:00",
+   "summary": "У Жмеринці та Браїлові знову хочуть підвищити тарифи на воду: скільки платять в інших містах Вінниччини Ми Вінничани",
+   "group": "google",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-16T15:15:36.542381+00:00"
   },
   {
    "id": "4c09efcbbcc4b2a1",
@@ -34804,5 +35343,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-16T15:14:08.371751+00:00"
+ "updated": "2026-12-16T15:15:36.542381+00:00"
 }
