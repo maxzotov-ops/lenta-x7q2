@@ -668,8 +668,6 @@ def main():
         for it in json.loads(store_path.read_text(encoding="utf-8")).get("items", []):
             if it.get("group") == "courts":      # вкладку «Суди» прибрано
                 continue
-            if it.get("group") == "history":     # ОДНОРАЗОВО: перезбираємо «Історію» з виправленим розбором
-                continue
             if it.get("group") == "orgs":        # «Установи» об'єднано з «Місто»
                 it["group"] = "city"
             old[it["id"]] = it
