@@ -665,6 +665,116 @@ def fetch_auto(src):
 FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
+DATE_TYPES = ("auto", "html", "rss")      # джерела, де дата може бути невідомою → читаємо її зі сторінки статті
+
+
+def page_date(url):
+    """Дата публікації зі сторінки статті. Повертає ISO UTC або None (сторінка є, дати немає). Мережева помилка → виняток."""
+    from zoneinfo import ZoneInfo
+    r = get(url, timeout=15)
+    soup = BeautifulSoup(r.content, "html.parser")
+    now = dt.datetime.now(dt.timezone.utc)
+
+    def parse(v):
+        v = (v or "").strip()
+        if not v:
+            return None
+        try:
+            d = dt.datetime.fromisoformat(v.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=ZoneInfo("Europe/Kyiv")) if len(v) > 10 else d.replace(hour=12, tzinfo=dt.timezone.utc)
+        d = d.astimezone(dt.timezone.utc)
+        return d.isoformat() if d <= now + dt.timedelta(days=1) else None
+    cands = []
+    for m in soup.find_all("meta"):
+        key = (m.get("property") or m.get("name") or m.get("itemprop") or "").lower()
+        if key in ("article:published_time", "og:article:published_time", "og:published_time", "datepublished",
+                   "pubdate", "publishdate", "date", "dc.date.issued", "dc.date"):
+            cands.append(m.get("content"))
+    cands += re.findall(r'"datePublished"\s*:\s*"([^"]+)"', r.text)
+    for t in soup.find_all(attrs={"itemprop": "datePublished"}):
+        cands.append(t.get("datetime") or t.get("content"))
+    t = soup.find("time", attrs={"datetime": True})
+    if t is not None:
+        cands.append(t["datetime"])
+    for c in cands:
+        out = parse(c)
+        if out:
+            return out
+    h = soup.find("h1")                       # останній шанс: дата текстом поруч із заголовком
+    node = h
+    for _ in range(3):
+        if node is None:
+            break
+        txt = node.get_text(" ", strip=True)[:600]
+        mu = UK_DATE.search(txt)
+        if mu and uk_date(mu):
+            return uk_date(mu)
+        m = DATE_RX.search(txt)
+        if m:
+            try:
+                d_, mo, y = map(int, m.groups())
+                return parse(f"{y:04d}-{mo:02d}-{d_:02d}")
+            except ValueError:
+                pass
+        node = node.parent
+    return None
+
+
+def resolve_dates(cfg, fresh, old, now):
+    """Новини без власної дати не вважаємо «щойно з'явилися»: беремо дату зі статті; немає дати — не показуємо."""
+    stype = {s["name"]: s.get("type", "auto") for s in cfg["sources"]}
+    skip_groups = ("history", "trends", "procure", "auctions")
+    for it in fresh:                          # дату вже з'ясовано раніше — беремо збережену
+        o = old.get(it["id"])
+        if not it["published"] and o and o.get("published") and o["published"] != o.get("first_seen"):
+            it["published"] = o["published"]
+    targets = [it for it in fresh if not it["published"] and stype.get(it["source"]) in DATE_TYPES]
+    tids = {t["id"] for t in targets}
+    for it in old.values():                   # міграція: раніше такі отримували дату першого побачення
+        if (it.get("published") == it.get("first_seen") and stype.get(it["source"]) in DATE_TYPES
+                and it.get("group") not in skip_groups and it.get("id") not in tids):
+            targets.append(it)
+    cap = cfg.get("date_lookups_per_run", 150)
+    targets = targets[:cap]
+    t0, res = time.time(), {}
+
+    def one(it):
+        if time.time() - t0 > 150:
+            return it["id"], "skip"
+        try:
+            return it["id"], page_date(it["link"]) or "none"
+        except Exception:
+            return it["id"], "skip"
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for i, v in pool.map(one, targets):
+            res[i] = v
+    dropped = fixed = 0
+    keep = []
+    for it in fresh:
+        v = res.get(it["id"])
+        if it["published"] or v is None:
+            keep.append(it)
+        elif v not in ("none", "skip"):
+            it["published"] = v
+            fixed += 1
+            keep.append(it)
+        else:
+            dropped += 1                      # дати немає/не вдалось прочитати — не публікуємо (спробуємо наступного разу)
+    fresh[:] = keep
+    for i, v in res.items():
+        if i in old:
+            if v == "none":
+                del old[i]
+                dropped += 1
+            elif v != "skip":
+                old[i]["published"] = v
+                fixed += 1
+    print(f"[дати] перевірено {len(res)}, виправлено {fixed}, відкинуто {dropped}", file=sys.stderr)
+
+
 # ---------- збірка ----------
 def main():
     cfg = yaml.safe_load((ROOT / "config.yml").read_text(encoding="utf-8"))
@@ -731,6 +841,7 @@ def main():
             print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
     ex.shutdown(wait=False, cancel_futures=True)
 
+    resolve_dates(cfg, fresh, old, now)
     for it in fresh:
         full = it.pop("_full")
         found = sorted({m.group(0) for m in rx.finditer(norm(it["title"] + " " + it["summary"] + " " + full))})
