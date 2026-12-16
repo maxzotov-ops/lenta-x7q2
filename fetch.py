@@ -114,14 +114,26 @@ def fetch_trends(src):
     return out
 
 
+def _uk(v):
+    return (v or {}).get("uk_UA", "") if isinstance(v, dict) else (v or "")
+
+
 def fetch_prozorro(src):
-    """Нові закупівлі Prozorro для регіону: читаємо стрічку змін (від нових до старих) і беремо замовників із потрібної області."""
+    """Закупівлі Prozorro для регіону. Читаємо стрічку змін від нових до старих аж до «курсора» —
+    моменту останнього ПОВНОГО проходу, тому пропуски запусків (GitHub-розклад нерегулярний) наздоганяються."""
     base = "https://public-api.prozorro.gov.ua/api/2.5/tenders"
     region = src.get("region", "Вінниц")
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=src.get("lookback_minutes", 75))
+    t_start = time.time()
+    now = dt.datetime.now(dt.timezone.utc)
+    cur = src.get("_cursor_old")
+    since = dt.datetime.fromtimestamp(cur - 600, dt.timezone.utc) if cur else now - dt.timedelta(minutes=src.get("lookback_minutes", 180))
+    since = max(since, now - dt.timedelta(hours=src.get("max_catchup_hours", 48)))
     url = base + "?descending=1&limit=1000&opt_fields=procuringEntity,tenderID,status,procurementMethodType"
-    found, pages = {}, 0
-    while url and pages < 40:
+    found, pages, complete = {}, 0, True
+    while url:
+        if pages >= src.get("max_pages", 150) or time.time() - t_start > src.get("feed_budget_sec", 240):
+            complete = False
+            break
         j = get(url, timeout=40).json()
         pages += 1
         rows = j.get("data", [])
@@ -129,23 +141,27 @@ def fetch_prozorro(src):
             addr = (r.get("procuringEntity") or {}).get("address") or {}
             if region in (addr.get("region") or "") and r.get("status") not in ("cancelled", "unsuccessful"):
                 found.setdefault(r["id"], r)
-        if not rows or dt.datetime.fromisoformat(rows[-1]["dateModified"]) < cutoff:
+        if not rows or dt.datetime.fromisoformat(rows[-1]["dateModified"]) < since:
             break
         url = (j.get("next_page") or {}).get("uri")
+
     def detail(tid):
         try:
             return get(f"{base}/{tid}", timeout=30).json()["data"]
         except Exception:
             return None
-    ids = list(found)[:src.get("limit", 120)]
-    details = []
-    t0 = time.time()
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        for k in range(0, len(ids), 8):          # порціями, з бюджетом часу
-            details.extend(pool.map(detail, ids[k:k + 8]))
-            if time.time() - t0 > src.get("budget_sec", 200):
+    ids = list(found)
+    details, t1 = [], time.time()
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        for k in range(0, len(ids), 10):          # порціями, з бюджетом часу
+            if time.time() - t1 > src.get("detail_budget_sec", 240):
+                complete = False
                 break
-    ids = ids[:len(details)]
+            details.extend(pool.map(detail, ids[k:k + 10]))
+    skipped = len(ids) - len(details)
+    failed = sum(1 for d in details if not d)
+    if failed:
+        complete = False
     out = []
     for tid, d in zip(ids, details):
         if not d or not d.get("tenderID"):
@@ -158,67 +174,87 @@ def fetch_prozorro(src):
             pub = dt.datetime.fromisoformat(pub).astimezone(dt.timezone.utc).isoformat()
         except Exception:
             pub = None
-        if pub and dt.datetime.fromisoformat(pub) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=src.get("max_age_days", 3)):
+        if pub and dt.datetime.fromisoformat(pub) < now - dt.timedelta(days=src.get("max_age_days", 3)):
             continue
         summ = f"{buyer}. " + (f"Очікувана вартість: {v.get('amount'):,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
                (f"Подача пропозицій до {end}. " if end else "") + f"Статус: {d.get('status', '')}."
         out.append(make_item(src["name"], d.get("title", d["tenderID"]), "https://prozorro.gov.ua/tender/" + d["tenderID"], pub, summ))
-    src["_via"] = f"prozorro: сторінок {pages}, у регіоні {len(found)}"
+    if complete:
+        src["_cursor_new"] = int(t_start)
+    src["_via"] = (f"prozorro: стрічка {pages} стор., від {since:%d.%m %H:%M}Z, у регіоні {len(found)}, "
+                   f"без деталей {skipped + failed}, {'повний прохід' if complete else 'НЕПОВНИЙ (наздоженемо наступним запуском)'}")
     return out
 
 
 def fetch_prozorro_sale(src):
-    """Аукціони Prozorro.Sale (оренда/продаж майна, земля, митні аукціони) з регіону. Список змін від дати, 10 на сторінку."""
+    """Аукціони Prozorro.Sale з регіону. Список змін від дати (10 на сторінку, за зростанням часу).
+    Читаємо від дати курсора до кінця; якщо не вклалися в бюджет — курсор не зсуваємо."""
     from zoneinfo import ZoneInfo
     region = src.get("region", "Вінниц")
-    days = src.get("lookback_days", 1)
-    start = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%d")
-    base = f"https://procedure.prozorro.sale/api/search/byDateModified/{start}"
+    t_start = time.time()
+    now = dt.datetime.now(dt.timezone.utc)
+    cur = src.get("_cursor_old")
+    since = dt.datetime.fromtimestamp(cur, dt.timezone.utc) - dt.timedelta(hours=3) if cur else now - dt.timedelta(days=src.get("lookback_days", 1))
+    since = max(since, now - dt.timedelta(days=src.get("max_catchup_days", 5)))
+    base = f"https://procedure.prozorro.sale/api/search/byDateModified/{since:%Y-%m-%d}"
+
     def page(n):
-        try:
-            return get(f"{base}?page={n}", timeout=40).json()
-        except Exception:
-            return None
-    rows, pages = [], 0
-    t0 = time.time()
+        for _ in range(2):
+            try:
+                return get(f"{base}?page={n}", timeout=40).json()
+            except Exception:
+                time.sleep(2)
+        return None   # None = помилка; [] = кінець
+    rows, pages, complete, n = [], 0, True, 1
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for chunk in range(0, src.get("max_pages", 120), 6):
-            if time.time() - t0 > src.get("budget_sec", 240):
+        done = False
+        while not done:
+            if n > src.get("max_pages", 500) or time.time() - t_start > src.get("budget_sec", 280):
+                complete = False
                 break
-            res = list(pool.map(page, range(chunk + 1, chunk + 7)))
+            res = list(pool.map(page, range(n, n + 6)))
+            n += 6
             for r in res:
-                if r:
+                if r is None:
+                    complete = False
+                elif r:
                     rows.extend(r)
                     pages += 1
-            if not res[-1]:
-                break
+                else:
+                    done = True
     kyiv = ZoneInfo("Europe/Kyiv")
-    def uk(v):
-        return (v or {}).get("uk_UA", "") if isinstance(v, dict) else (v or "")
+
     def loc(d):
-        t = dt.datetime.fromisoformat(d.replace("Z", "+00:00")).astimezone(kyiv)
-        return t.strftime("%d.%m.%Y %H:%M")
+        return dt.datetime.fromisoformat(d.replace("Z", "+00:00")).astimezone(kyiv).strftime("%d.%m.%Y %H:%M")
     seen, out = set(), []
     for a in rows:
         aid = a.get("auctionId")
+        if not aid or aid in seen:
+            continue
         se = a.get("sellingEntity") or {}
-        regs = [uk((se.get("address") or {}).get("region"))] + [uk((i.get("address") or {}).get("region")) for i in a.get("items", [])]
-        if not aid or aid in seen or not any(region in x for x in regs):
+        addrs = [se.get("address") or {}] + [i.get("address") or {} for i in a.get("items", [])] + \
+                [(t.get("address") or {}) for t in a.get("currentTenants", [])]
+        ok = any(region in _uk(x.get("region")) or region in _uk(x.get("locality")) for x in addrs)
+        if not ok and not any(_uk(x.get("region")) for x in addrs):       # регіону немає зовсім → шукаємо слово в тексті
+            ok = region in (_uk(a.get("title")) + " " + _uk(a.get("description")) + " " + _uk(se.get("name")))
+        if not ok:
             continue
         seen.add(aid)
         pub = (a.get("tenderPeriod") or {}).get("startDate")
         pub = dt.datetime.fromisoformat(pub.replace("Z", "+00:00")).isoformat() if pub else None
-        if pub and dt.datetime.fromisoformat(pub) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=src.get("max_age_days", 3)):
+        if pub and dt.datetime.fromisoformat(pub) < now - dt.timedelta(days=src.get("max_age_days", 3)):
             continue
         sid = (se.get("identifier") or {}).get("id", "")
         v = a.get("value") or {}
         tag = "Митний аукціон. " if sid == "43997544" else ""
-        seller = uk(se.get("name"))
         ap = (a.get("auctionPeriod") or {}).get("startDate")
-        summ = tag + f"{seller}. " + (f"Стартова ціна: {v['amount']:,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
-               (f"Аукціон: {loc(ap)}. " if ap else "") + uk(a.get("description"))
-        out.append(make_item(src["name"], uk(a.get("title")) or aid, "https://prozorro.sale/auction/" + aid, pub, summ))
-    src["_via"] = f"sale: сторінок {pages}, записів {len(rows)}, у регіоні {len(out)}"
+        summ = tag + f"{_uk(se.get('name'))}. " + (f"Стартова ціна: {v['amount']:,.0f} {v.get('currency', '')}. " if v.get("amount") else "") + \
+               (f"Аукціон: {loc(ap)}. " if ap else "") + _uk(a.get("description"))
+        out.append(make_item(src["name"], _uk(a.get("title")) or aid, "https://prozorro.sale/auction/" + aid, pub, summ))
+    if complete:
+        src["_cursor_new"] = int(t_start)
+    src["_via"] = (f"sale: від {since:%d.%m}, сторінок {pages}, записів {len(rows)}, у регіоні {len(out)}, "
+                   f"{'повний прохід' if complete else 'НЕПОВНИЙ (наздоженемо наступним запуском)'}")
     return out
 
 
@@ -458,11 +494,11 @@ def main():
                 it["group"] = src.get("group", "oblast")
             return src, items, {"source": src["name"], "ok": True, "count": len(items),
                                 "via": src.get("_via", src.get("type", "auto")), "sec": round(time.time() - t0, 1),
-                                "ts": int(time.time())}
+                                "ts": int(time.time()), "cursor": src.get("_cursor_new", src.get("_cursor_old"))}
         except Exception as ex:  # одне джерело не валить решту
             print(f"[!] {src['name']}: {ex}", file=sys.stderr)
             return src, [], {"source": src["name"], "ok": False, "error": str(ex)[:160], "sec": round(time.time() - t0, 1),
-                                         "ts": int(time.time())}
+                                         "ts": int(time.time()), "cursor": src.get("_cursor_old")}
 
     from concurrent.futures import wait as fwait
     ex = ThreadPoolExecutor(max_workers=12)
@@ -471,10 +507,11 @@ def main():
     todo = []
     for src in cfg["sources"]:
         o = old_status.get(src["name"])
-        if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro") and o.get("ts")
+        if (not offline and o and src.get("type") not in ("telegram", "probe", "prozorro", "prozorro_sale") and o.get("ts")
                 and time.time() - o["ts"] < MIN_GAP * 60):
             status.append(o)
         else:
+            src["_cursor_old"] = (o or {}).get("cursor")
             todo.append(src)
     futs = {ex.submit(run, s): s for s in todo}
     done, pending = fwait(futs, timeout=600)  # загальний ліміт, щоб один «завислий» сайт не блокував усе
@@ -484,7 +521,8 @@ def main():
             status.append(st)
             fresh += items
         else:
-            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 600})
+            status.append({"source": futs[f]["name"], "ok": False, "error": "timeout (завис)", "sec": 600,
+                           "cursor": futs[f].get("_cursor_old")})
             print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
     ex.shutdown(wait=False, cancel_futures=True)
 
