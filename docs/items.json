@@ -43,738 +43,6 @@
  ],
  "status": [
   {
-   "source": "ulaniv-rada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 36.8,
-   "ts": 1797529630,
-   "cursor": null
-  },
-  {
-   "source": "chernivecka-gromada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 37.0,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "chechelnytska-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 37.0,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "shargorod-miskrada.gov.ua",
-   "ok": true,
-   "count": 18,
-   "via": "html-auto",
-   "sec": 35.9,
-   "ts": 1797529635,
-   "cursor": null
-  },
-  {
-   "source": "shpykivska-gromada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 34.7,
-   "ts": 1797529636,
-   "cursor": null
-  },
-  {
-   "source": "yampil-miskrada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 34.4,
-   "ts": 1797529638,
-   "cursor": null
-  },
-  {
-   "source": "yaryshivska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 37.1,
-   "ts": 1797529642,
-   "cursor": null
-  },
-  {
-   "source": "gaysin-rda.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 32.7,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "rda-hm.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 27.4,
-   "ts": 1797529640,
-   "cursor": null
-  },
-  {
-   "source": "new.vmr.gov.ua · через Google",
-   "ok": true,
-   "count": 7,
-   "via": "rss",
-   "sec": 7.5,
-   "ts": 1797529626,
-   "cursor": null
-  },
-  {
-   "source": "vnmu.edu.ua (медуніверситет)",
-   "ok": true,
-   "count": 1,
-   "via": "html-auto",
-   "sec": 5.8,
-   "ts": 1797529629,
-   "cursor": null
-  },
-  {
-   "source": "vspu.edu.ua (педуніверситет)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.4,
-   "ts": 1797529628,
-   "cursor": null
-  },
-  {
-   "source": "vsau.org (аграрний університет)",
-   "ok": true,
-   "count": 15,
-   "via": "html-auto",
-   "sec": 13.6,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "kmu.gov.ua (Кабмін)",
-   "ok": true,
-   "count": 15,
-   "via": "html-auto",
-   "sec": 7.9,
-   "ts": 1797529636,
-   "cursor": null
-  },
-  {
-   "source": "president.gov.ua · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529629,
-   "cursor": null
-  },
-  {
-   "source": "rada.gov.ua (Верховна Рада)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://www.rada.gov.ua/rss",
-   "sec": 4.5,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "mvs.gov.ua (МВС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529631,
-   "cursor": null
-  },
-  {
-   "source": "mod.gov.ua (Міноборони)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://www.mod.gov.ua/feed",
-   "sec": 1.6,
-   "ts": 1797529633,
-   "cursor": null
-  },
-  {
-   "source": "moz.gov.ua (МОЗ)",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 6.6,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "mon.gov.ua (МОН) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "mfa.gov.ua (МЗС) · через Google",
-   "ok": true,
-   "count": 76,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "minfin.gov.ua (Мінфін) · через Google",
-   "ok": true,
-   "count": 46,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529634,
-   "cursor": null
-  },
-  {
-   "source": "me.gov.ua (Мінекономіки)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://me.gov.ua/rss.xml",
-   "sec": 2.8,
-   "ts": 1797529637,
-   "cursor": null
-  },
-  {
-   "source": "mev.gov.ua (Міненерго) · через Google",
-   "ok": true,
-   "count": 31,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529635,
-   "cursor": null
-  },
-  {
-   "source": "mindev.gov.ua (Мінрозвитку)",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 11.9,
-   "ts": 1797529646,
-   "cursor": null
-  },
-  {
-   "source": "mepr.gov.ua (Мінприроди)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://mepr.gov.ua/feed/",
-   "sec": 2.0,
-   "ts": 1797529637,
-   "cursor": null
-  },
-  {
-   "source": "mkip.gov.ua (Мінкульт)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://mcsc.gov.ua/feed",
-   "sec": 7.3,
-   "ts": 1797529642,
-   "cursor": null
-  },
-  {
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "ok": true,
-   "count": 61,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529636,
-   "cursor": null
-  },
-  {
-   "source": "thedigital.gov.ua (Мінцифри)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='thedigital.gov.ua', port=443): Read timed out. (read timeout=25)",
-   "sec": 26.4,
-   "ts": 1797529662,
-   "cursor": null
-  },
-  {
-   "source": "minjust.gov.ua (Мін'юст)",
-   "ok": true,
-   "count": 5,
-   "via": "rss: https://minjust.gov.ua/rss/rss.xml",
-   "sec": 9.5,
-   "ts": 1797529646,
-   "cursor": null
-  },
-  {
-   "source": "mva.gov.ua (Мінветеранів)",
-   "ok": true,
-   "count": 4,
-   "via": "rss: https://mva.gov.ua/rss",
-   "sec": 2.2,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "mms.gov.ua (Мінмолодьспорт)",
-   "ok": true,
-   "count": 2,
-   "via": "html-auto",
-   "sec": 10.0,
-   "ts": 1797529647,
-   "cursor": null
-  },
-  {
-   "source": "dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.6,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "ssu.gov.ua (СБУ) · через Google",
-   "ok": true,
-   "count": 23,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "npu.gov.ua (Нацполіція)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1797529643,
-   "cursor": null
-  },
-  {
-   "source": "dpsu.gov.ua (ДПСУ) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529639,
-   "cursor": null
-  },
-  {
-   "source": "dmsu.gov.ua (ДМС)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://dmsu.gov.ua/rss.xml",
-   "sec": 2.1,
-   "ts": 1797529641,
-   "cursor": null
-  },
-  {
-   "source": "dmsu.gov.ua (ДМС, регіони)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://dmsu.gov.ua/rss.xml",
-   "sec": 2.0,
-   "ts": 1797529641,
-   "cursor": null
-  },
-  {
-   "source": "ukrstat.gov.ua (Держстат) · через Google",
-   "ok": true,
-   "count": 15,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529640,
-   "cursor": null
-  },
-  {
-   "source": "ua.energy (Укренерго) · через Google",
-   "ok": true,
-   "count": 1,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529640,
-   "cursor": null
-  },
-  {
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 11.2,
-   "ts": 1797529651,
-   "cursor": null
-  },
-  {
-   "source": "dpss.gov.ua (Держпродспоживслужба)",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 8.7,
-   "ts": 1797529649,
-   "cursor": null
-  },
-  {
-   "source": "tax.gov.ua (ДПС) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.7,
-   "ts": 1797529641,
-   "cursor": null
-  },
-  {
-   "source": "customs.gov.ua (Митна служба) · через Google",
-   "ok": true,
-   "count": 29,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529641,
-   "cursor": null
-  },
-  {
-   "source": "bank.gov.ua (НБУ)",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 2.6,
-   "ts": 1797529644,
-   "cursor": null
-  },
-  {
-   "source": "uz.gov.ua (Укрзалізниця) · через Google",
-   "ok": true,
-   "count": 30,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529642,
-   "cursor": null
-  },
-  {
-   "source": "ukrhydroenergo.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://uhe.gov.ua/rss.xml",
-   "sec": 2.1,
-   "ts": 1797529643,
-   "cursor": null
-  },
-  {
-   "source": "energoatom.com.ua · через Google",
-   "ok": true,
-   "count": 24,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529642,
-   "cursor": null
-  },
-  {
-   "source": "naftogaz.com",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 34.7,
-   "ts": 1797529677,
-   "cursor": null
-  },
-  {
-   "source": "ukrposhta.ua · через Google",
-   "ok": true,
-   "count": 63,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529642,
-   "cursor": null
-  },
-  {
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 25.3,
-   "ts": 1797529668,
-   "cursor": null
-  },
-  {
-   "source": "nszu.gov.ua (НСЗУ)",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 3.0,
-   "ts": 1797529645,
-   "cursor": null
-  },
-  {
-   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.7,
-   "ts": 1797529644,
-   "cursor": null
-  },
-  {
-   "source": "nabu.gov.ua · через Google",
-   "ok": true,
-   "count": 19,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529644,
-   "cursor": null
-  },
-  {
-   "source": "cvk.gov.ua (ЦВК)",
-   "ok": true,
-   "count": 15,
-   "via": "html-auto",
-   "sec": 4.9,
-   "ts": 1797529649,
-   "cursor": null
-  },
-  {
-   "source": "Google Новини: Вінниця",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529644,
-   "cursor": null
-  },
-  {
-   "source": "Google Новини: Вінниччина",
-   "ok": true,
-   "count": 100,
-   "via": "rss",
-   "sec": 0.7,
-   "ts": 1797529645,
-   "cursor": null
-  },
-  {
-   "source": "Google Новини: Вінницька область",
-   "ok": true,
-   "count": 19,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529645,
-   "cursor": null
-  },
-  {
-   "source": "Google Новини: Вінницький",
-   "ok": true,
-   "count": 17,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529645,
-   "cursor": null
-  },
-  {
-   "source": "Google Trends: Вінницька область",
-   "ok": true,
-   "count": 8,
-   "via": "trends",
-   "sec": 1.2,
-   "ts": 1797529646,
-   "cursor": null
-  },
-  {
-   "source": "Google Trends: Україна",
-   "ok": true,
-   "count": 10,
-   "via": "trends",
-   "sec": 0.2,
-   "ts": 1797529645,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro.Sale: аукціони Вінниччини",
-   "ok": true,
-   "count": 15,
-   "via": "sale: від 17.12, сторінок 146, записів 1453, у регіоні 15, повний прохід",
-   "sec": 25.5,
-   "ts": 1797529671,
-   "cursor": 1797529646
-  },
-  {
-   "source": "СЕТАМ: аукціони Вінниччини",
-   "ok": true,
-   "count": 25,
-   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
-   "sec": 14.4,
-   "ts": 1797529661,
-   "cursor": null
-  },
-  {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.2,
-   "ts": 1797512193,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.7,
-   "ts": 1797512194,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797512193,
-   "cursor": null
-  },
-  {
-   "source": "Chip Praxistipps (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 3.1,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
-   "source": "t-online Leben (DE)",
-   "ok": true,
-   "count": 29,
-   "via": "rss: https://www.t-online.de/leben/feed.rss",
-   "sec": 0.7,
-   "ts": 1797529648,
-   "cursor": null
-  },
-  {
-   "source": "Mein schöner Garten (DE)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 6.3,
-   "ts": 1797529655,
-   "cursor": null
-  },
-  {
-   "source": "Onet Kobieta Dom (PL)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://kobieta.onet.pl/.feed",
-   "sec": 0.7,
-   "ts": 1797529649,
-   "cursor": null
-  },
-  {
-   "source": "Interia Zielony (PL)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
-   "sec": 0.9,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
-   "source": "Lifehacker (US)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://lifehacker.com/feed/rss",
-   "sec": 1.7,
-   "ts": 1797529651,
-   "cursor": null
-  },
-  {
-   "source": "Stern Lifestyle (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "GEO Wissen (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
-   "sec": 0.3,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Frankfurter Rundschau Ratgeber (DE)",
-   "ok": true,
-   "count": 25,
-   "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1797531985,
-   "cursor": null
-  },
-  {
-   "source": "Öko-Test (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 9.3,
-   "ts": 1797531990,
-   "cursor": null
-  },
-  {
-   "source": "Interia Porady (PL)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://kobieta.interia.pl/feed",
-   "sec": 3.1,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
-   "source": "Beszamel (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 2.7,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
-   "source": "Poradnik Zdrowie (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.0,
-   "ts": 1797531985,
-   "cursor": null
-  },
-  {
-   "source": "Better Homes and Gardens (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Serious Eats (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Consumer Reports (US)",
-   "ok": true,
-   "count": 2,
-   "via": "html-auto",
-   "sec": 2.6,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
    "source": "Вінницька обласна рада",
    "ok": true,
    "count": 10,
@@ -1531,12 +799,725 @@
    "cursor": null
   },
   {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.2,
+   "ts": 1797512193,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.7,
+   "ts": 1797512194,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797512193,
+   "cursor": null
+  },
+  {
+   "source": "Chip Praxistipps (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 3.1,
+   "ts": 1797529650,
+   "cursor": null
+  },
+  {
+   "source": "t-online Leben (DE)",
+   "ok": true,
+   "count": 29,
+   "via": "rss: https://www.t-online.de/leben/feed.rss",
+   "sec": 0.7,
+   "ts": 1797529648,
+   "cursor": null
+  },
+  {
+   "source": "Mein schöner Garten (DE)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 6.3,
+   "ts": 1797529655,
+   "cursor": null
+  },
+  {
+   "source": "Onet Kobieta Dom (PL)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://kobieta.onet.pl/.feed",
+   "sec": 0.7,
+   "ts": 1797529649,
+   "cursor": null
+  },
+  {
+   "source": "Interia Zielony (PL)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
+   "sec": 0.9,
+   "ts": 1797529650,
+   "cursor": null
+  },
+  {
+   "source": "Lifehacker (US)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://lifehacker.com/feed/rss",
+   "sec": 1.7,
+   "ts": 1797529651,
+   "cursor": null
+  },
+  {
+   "source": "Stern Lifestyle (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "GEO Wissen (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
+   "sec": 0.3,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "ok": true,
+   "count": 25,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Öko-Test (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 9.3,
+   "ts": 1797531990,
+   "cursor": null
+  },
+  {
+   "source": "Interia Porady (PL)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://kobieta.interia.pl/feed",
+   "sec": 3.1,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Beszamel (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 2.7,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Poradnik Zdrowie (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.0,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Better Homes and Gardens (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Serious Eats (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Consumer Reports (US)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 2.6,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "ulaniv-rada.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 22.6,
+   "ts": 1797533089,
+   "cursor": null
+  },
+  {
+   "source": "chernivecka-gromada.gov.ua",
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 23.3,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "chechelnytska-gromada.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 21.7,
+   "ts": 1797533088,
+   "cursor": null
+  },
+  {
+   "source": "shargorod-miskrada.gov.ua",
+   "ok": true,
+   "count": 18,
+   "via": "html-auto",
+   "sec": 21.2,
+   "ts": 1797533088,
+   "cursor": null
+  },
+  {
+   "source": "shpykivska-gromada.gov.ua",
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 15.0,
+   "ts": 1797533082,
+   "cursor": null
+  },
+  {
+   "source": "yampil-miskrada.gov.ua",
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 22.2,
+   "ts": 1797533089,
+   "cursor": null
+  },
+  {
+   "source": "yaryshivska.gromada.org.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 26.6,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "gaysin-rda.gov.ua",
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 24.4,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "rda-hm.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 24.0,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "new.vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 7,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797533067,
+   "cursor": null
+  },
+  {
+   "source": "vnmu.edu.ua (медуніверситет)",
+   "ok": true,
+   "count": 1,
+   "via": "html-auto",
+   "sec": 11.4,
+   "ts": 1797533078,
+   "cursor": null
+  },
+  {
+   "source": "vspu.edu.ua (педуніверситет)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797533070,
+   "cursor": null
+  },
+  {
+   "source": "vsau.org (аграрний університет)",
+   "ok": true,
+   "count": 15,
+   "via": "html-auto",
+   "sec": 16.1,
+   "ts": 1797533083,
+   "cursor": null
+  },
+  {
+   "source": "kmu.gov.ua (Кабмін)",
+   "ok": true,
+   "count": 15,
+   "via": "html-auto",
+   "sec": 7.4,
+   "ts": 1797533077,
+   "cursor": null
+  },
+  {
+   "source": "president.gov.ua · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797533078,
+   "cursor": null
+  },
+  {
+   "source": "rada.gov.ua (Верховна Рада)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://www.rada.gov.ua/rss",
+   "sec": 3.2,
+   "ts": 1797533081,
+   "cursor": null
+  },
+  {
+   "source": "mvs.gov.ua (МВС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797533078,
+   "cursor": null
+  },
+  {
+   "source": "mod.gov.ua (Міноборони)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://www.mod.gov.ua/feed",
+   "sec": 1.4,
+   "ts": 1797533080,
+   "cursor": null
+  },
+  {
+   "source": "moz.gov.ua (МОЗ)",
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 3.9,
+   "ts": 1797533084,
+   "cursor": null
+  },
+  {
+   "source": "mon.gov.ua (МОН) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533081,
+   "cursor": null
+  },
+  {
+   "source": "mfa.gov.ua (МЗС) · через Google",
+   "ok": true,
+   "count": 77,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797533082,
+   "cursor": null
+  },
+  {
+   "source": "minfin.gov.ua (Мінфін) · через Google",
+   "ok": true,
+   "count": 49,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797533082,
+   "cursor": null
+  },
+  {
+   "source": "me.gov.ua (Мінекономіки)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='me.gov.ua', port=443): Read timed out. (read timeout=25)",
+   "sec": 25.4,
+   "ts": 1797533107,
+   "cursor": null
+  },
+  {
+   "source": "mev.gov.ua (Міненерго) · через Google",
+   "ok": true,
+   "count": 32,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797533082,
+   "cursor": null
+  },
+  {
+   "source": "mindev.gov.ua (Мінрозвитку)",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 9.0,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "mepr.gov.ua (Мінприроди)",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://mepr.gov.ua/feed/",
+   "sec": 1.6,
+   "ts": 1797533084,
+   "cursor": null
+  },
+  {
+   "source": "mkip.gov.ua (Мінкульт)",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://mcsc.gov.ua/feed",
+   "sec": 6.5,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
+   "ok": true,
+   "count": 61,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533085,
+   "cursor": null
+  },
+  {
+   "source": "thedigital.gov.ua (Мінцифри)",
+   "ok": true,
+   "count": 12,
+   "via": "html-auto",
+   "sec": 6.5,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "minjust.gov.ua (Мін'юст)",
+   "ok": true,
+   "count": 5,
+   "via": "rss: https://minjust.gov.ua/rss/rss.xml",
+   "sec": 5.8,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "mva.gov.ua (Мінветеранів)",
+   "ok": true,
+   "count": 4,
+   "via": "rss: https://mva.gov.ua/rss",
+   "sec": 1.9,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "mms.gov.ua (Мінмолодьспорт)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 8.6,
+   "ts": 1797533097,
+   "cursor": null
+  },
+  {
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "ssu.gov.ua (СБУ) · через Google",
+   "ok": true,
+   "count": 23,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "npu.gov.ua (Нацполіція)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "dpsu.gov.ua (ДПСУ) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533090,
+   "cursor": null
+  },
+  {
+   "source": "dmsu.gov.ua (ДМС)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://dmsu.gov.ua/rss.xml",
+   "sec": 1.6,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "dmsu.gov.ua (ДМС, регіони)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://dmsu.gov.ua/rss.xml",
+   "sec": 1.5,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "ukrstat.gov.ua (Держстат) · через Google",
+   "ok": true,
+   "count": 16,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "ua.energy (Укренерго) · через Google",
+   "ok": true,
+   "count": 1,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "nerc.gov.ua (НКРЕКП)",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 9.7,
+   "ts": 1797533100,
+   "cursor": null
+  },
+  {
+   "source": "dpss.gov.ua (Держпродспоживслужба)",
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 7.6,
+   "ts": 1797533098,
+   "cursor": null
+  },
+  {
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "customs.gov.ua (Митна служба) · через Google",
+   "ok": true,
+   "count": 27,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797533091,
+   "cursor": null
+  },
+  {
+   "source": "bank.gov.ua (НБУ)",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 2.9,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "uz.gov.ua (Укрзалізниця) · через Google",
+   "ok": true,
+   "count": 30,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "ukrhydroenergo.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://uhe.gov.ua/rss.xml",
+   "sec": 1.3,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "energoatom.com.ua · через Google",
+   "ok": true,
+   "count": 23,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "naftogaz.com",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 34.2,
+   "ts": 1797533126,
+   "cursor": null
+  },
+  {
+   "source": "ukrposhta.ua · через Google",
+   "ok": true,
+   "count": 60,
+   "via": "rss",
+   "sec": 0.4,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "pfu.gov.ua (Пенсійний фонд)",
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 24.6,
+   "ts": 1797533116,
+   "cursor": null
+  },
+  {
+   "source": "nszu.gov.ua (НСЗУ)",
+   "ok": false,
+   "error": "504 Server Error: Gateway Timeout for url: https://nszu.gov.ua/novini",
+   "sec": 0.3,
+   "ts": 1797533092,
+   "cursor": null
+  },
+  {
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "nabu.gov.ua · через Google",
+   "ok": true,
+   "count": 20,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "cvk.gov.ua (ЦВК)",
+   "ok": true,
+   "count": 15,
+   "via": "html-auto",
+   "sec": 3.6,
+   "ts": 1797533097,
+   "cursor": null
+  },
+  {
+   "source": "Google Новини: Вінниця",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.5,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "Google Новини: Вінниччина",
+   "ok": true,
+   "count": 100,
+   "via": "rss",
+   "sec": 0.6,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "Google Новини: Вінницька область",
+   "ok": true,
+   "count": 18,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797533093,
+   "cursor": null
+  },
+  {
+   "source": "Google Новини: Вінницький",
+   "ok": true,
+   "count": 17,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "Google Trends: Вінницька область",
+   "ok": true,
+   "count": 8,
+   "via": "trends",
+   "sec": 0.4,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
+   "source": "Google Trends: Україна",
+   "ok": true,
+   "count": 10,
+   "via": "trends",
+   "sec": 0.4,
+   "ts": 1797533094,
+   "cursor": null
+  },
+  {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 3.1,
-   "ts": 1797532753,
+   "sec": 0.6,
+   "ts": 1797533094,
    "cursor": null
   },
   {
@@ -1544,18 +1525,36 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 2.3,
-   "ts": 1797532753,
+   "sec": 0.7,
+   "ts": 1797533094,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 54,
-   "via": "prozorro: стрічка 1 стор., від 17.12 18:16Z, у регіоні 61, без деталей 0, повний прохід",
-   "sec": 10.3,
-   "ts": 1797532762,
-   "cursor": 1797532751
+   "count": 55,
+   "via": "prozorro: стрічка 1 стор., від 17.12 18:29Z, у регіоні 61, без деталей 0, повний прохід",
+   "sec": 10.2,
+   "ts": 1797533104,
+   "cursor": 1797533094
+  },
+  {
+   "source": "Prozorro.Sale: аукціони Вінниччини",
+   "ok": true,
+   "count": 16,
+   "via": "sale: від 17.12, сторінок 179, записів 1781, у регіоні 16, повний прохід",
+   "sec": 13.9,
+   "ts": 1797533108,
+   "cursor": 1797533094
+  },
+  {
+   "source": "СЕТАМ: аукціони Вінниччини",
+   "ok": true,
+   "count": 25,
+   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
+   "sec": 11.8,
+   "ts": 1797533106,
+   "cursor": null
   }
  ],
  "items": [
@@ -7481,12 +7480,64 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "dfba8c9351824748",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "горох",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024243-a",
+   "published": "2026-12-17T18:44:16.909983+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЖМЕРИНСЬКИЙ ЛІЦЕЙ №5\". Очікувана вартість: 96 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "78b60e4c2fa7e504",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Серветки столові \"Kiwi\" (450шт) Барна білі Еко №0019(9) Рушник паперовий \"Buroclean\" (160шт) зелений №10100102/10100102 К(25) Туалетний папір \"Диво Premio Naturale\" 3шар. (4шт) білий №3056(20) Рушник паперовий \"Buroclean\" (160шт) Z-подібний біли Туалетний папір \"Кохавинка\" Велетень 900 відривів, сірий (8)й №10100116(20)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024237-a",
+   "published": "2026-12-17T18:44:03.569005+00:00",
+   "summary": "УПРАВЛІННЯ СПІЛЬНОЇ КОМУНАЛЬНОЇ ВЛАСНОСТІ ТЕРИТОРІАЛЬНИХ ГРОМАД ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 5,280 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "610b2fc53a1dff94",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Рукавиці гумові \"Помічниця\" Supreme, М, фуксія №7/4223(72)(144) Рукавиці гумові \"Помічниця\" Supreme, L, фуксія №8/4216(12)(72)(144)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024220-a",
+   "published": "2026-12-17T18:41:19.938882+00:00",
+   "summary": "УПРАВЛІННЯ СПІЛЬНОЇ КОМУНАЛЬНОЇ ВЛАСНОСТІ ТЕРИТОРІАЛЬНИХ ГРОМАД ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,230 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "704ca09faa2d6bdb",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "розкладачки",
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024215-a",
-   "published": "2026-12-17T18:39:00.832501+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Лука-Мелешківський заклад дошкільної освіти \"ВЕСЕЛКА\" Лука-Мелешківської сільської ради Вінницького району Вінницької області\". Очікувана вартість: 79,500 UAH. Статус: active.",
+   "published": "2026-12-17T18:39:48.355657+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Лука-Мелешківський заклад дошкільної освіти \"ВЕСЕЛКА\" Лука-Мелешківської сільської ради Вінницького району Вінницької області\". Очікувана вартість: 79,500 UAH. Статус: complete.",
    "group": "procure",
    "mentions": [
     "вінницького",
@@ -7629,6 +7680,30 @@
    "first_seen": "2026-12-17T18:21:03.540051+00:00"
   },
   {
+   "id": "ddb277e6d2733979",
+   "source": "Google Trends: Україна",
+   "title": "михаил мудрик",
+   "link": "https://www.google.com/search?hl=uk&q=%D0%BC%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%20%D0%BC%D1%83%D0%B4%D1%80%D0%B8%D0%BA",
+   "published": "2026-12-17T18:20:00+00:00",
+   "summary": "Пошуків: 100+. Пишуть: «С нетерпением жду твоей игры в сборной»: Михаил Мудрик обратился к Ярмоленко",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "3649b0484f108f22",
+   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
+   "title": "Ілона Гавронська: Збереження зв’язку з українцями за кордоном – необхідна передумова того, що людина розглядатиме можливість повернення - Міністерство соціальної політики, сім'ї та єдності України",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXdSdlFPeTVsNW51U2xqWUZielNSWFZGRUNaU1Ezdjl1Sk9naUhCeWxKTEMwSTFpM01RYkcxbXRNdlk3Wlo4U2Y2eHhjVGpOdFFkOWpOZHhFTWdaQTFTYmZSWFdrZWhHWC0ybHpHMUpBakFqYWZxNUdRbFhHYk1YSi1aTmFPc2s?oc=5",
+   "published": "2026-12-17T18:18:47+00:00",
+   "summary": "Ілона Гавронська: Збереження зв’язку з українцями за кордоном – необхідна передумова того, що людина розглядатиме можливість повернення Міністерство соціальної політики, сім'ї та єдності України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "ee3b8786cb778cc9",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Картридж до принтера",
@@ -7674,6 +7749,32 @@
    "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
+   "id": "9ca806f6a5df0674",
+   "source": "Google Новини: Вінниччина",
+   "title": "Іспанська плитка та мавританський стиль: як родина Мерінгів планує рятувати палац на Вінниччині - misto.vn.ua",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTdOWDVaZVAzSldpSlJaNVZKblJtSHV2YktOcmNja2FodlZRZzl0aHVHQ3RpelJjMnRzWklyUmRRaFowRmI3N0JubUxlaFJmUVU4WmlnTHl1bktQaFRQNllnSWs4QllVYzhMMTRmekZUWkRXVkFGV2k2aHNBX1oybFVtRjJrMHhJRnZHd3pfb1B1R0RnWUtabElRQlpRM056VVl3WDBQOFJjNGdOOTcwaGNXWWFRbHdDQWloMTdpVC13QQ?oc=5",
+   "published": "2026-12-17T18:13:42+00:00",
+   "summary": "Іспанська плитка та мавританський стиль: як родина Мерінгів планує рятувати палац на Вінниччині misto.vn.ua",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "ac65c57c81a5c6b8",
+   "source": "president.gov.ua · через Google",
+   "title": "Президент України провів першу розмову з новим Прем’єр-міністром Ізраїлю - Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkxTeFRGallNTTlBclVIZk8tSUxVSHFqLTR2eXZCNGppV0k2MTZPZmRiankwbGFpY3hzOEhCVHdDUG1DS05RVXJWR3JMaWxFYThwSWNJNFctUUg2cUMxM0lqeXJiSlRrX2FNWkJwNGYwVXVDVkd3YU9hei0ydmJUUHJLQzJ2eXJKU1ZYR1RETnp1dzB6QTVTd1h6WE5iS09jWWtv?oc=5",
+   "published": "2026-12-17T18:12:00+00:00",
+   "summary": "Президент України провів першу розмову з новим Прем’єр-міністром Ізраїлю Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "8aec45a77ef40790",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "ДК 021:2015: 15131700-2 сардельки",
@@ -7684,6 +7785,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T18:21:03.540051+00:00"
+  },
+  {
+   "id": "82b58f66ce84d8ae",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "На Рівненщині запрацювала ще одна добровільна пожежна команда - Державна служба з надзвичайних ситуацій",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdEczcVprYW9xTDNYMUltU3BqdHhxbE5fSWV3bzZYXzQwT0VrTVd1NnJINDlYbmxmVldwNXdyeDJaZ1pvenJhcHY2UU8zU1loTWxrdm83QnNSUlFPRlRUQkVqUnlLTVVSSTdveW9jVlNmRnljQjJ3LTlMd1dPZUZOTmgzREhRQ2laVUd6Z3F0UmZncVJ6SDVvNVpyLXBmazBiTGQtWTMtMGFpOW8?oc=5",
+   "published": "2026-12-17T18:06:00+00:00",
+   "summary": "На Рівненщині запрацювала ще одна добровільна пожежна команда Державна служба з надзвичайних ситуацій",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "53101601c4a985f6",
@@ -7710,6 +7823,33 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T18:21:03.540051+00:00"
+  },
+  {
+   "id": "f9aeded9bfc27e08",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "У Києві відкрили перше мобільне укриття від Коаліції укриттів цивільного захисту для України - Державна служба з надзвичайних ситуацій",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY09ROFlYZkw2Nl9jaEo4XzVBeFdheE9nSEZ2Qm11NmpIM3FGVTJBNW9EWnpET3VwamVvSDE1ay11Vkl4LXVsUUtYTTFpOU1zTk5vandqNEVnME9paEJoX3NvWXJNVFpvcEZKNVVUVUJQclVzVnk1eC1jNmNkMlRjSnhjcjlEbXh4T0FXTGpoTTdnaU5icWh4NWtVZWlrUjRQS2h6SHlhQlJlLWdXQmZlZURPTlJCRXN6UGoxczNxdm1EU2lpV0lQTW9LWFNLUmVY?oc=5",
+   "published": "2026-12-17T18:01:00+00:00",
+   "summary": "У Києві відкрили перше мобільне укриття від Коаліції укриттів цивільного захисту для України Державна служба з надзвичайних ситуацій",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "fcdb857f4c0aaadc",
+   "source": "Prozorro.Sale: аукціони Вінниччини",
+   "title": "Ветеринарна лікарня з прибудовами «А» загальною площею 112,5 кв.м, сарай «Б» загальною площею 62,8 кв.м, огорожа,1, за адресою: Вінницька обл., Жмеринський р-н, с. Сербинівці, вул. Миру,2",
+   "link": "https://prozorro.sale/auction/SPD001-UA-20261217-98548",
+   "published": "2026-12-17T18:00:05.167000+00:00",
+   "summary": "РЕГІОНАЛЬНЕ ВІДДІЛЕННЯ ФОНДУ ДЕРЖАВНОГО МАЙНА УКРАЇНИ ПО ВІННИЦЬКІЙ ТА ХМЕЛЬНИЦЬКІЙ ОБЛАСТЯХ. Стартова ціна: 25,819 UAH. Аукціон: 28.12.2026 09:50. До складу об’єкта приватизації входять: - одноповерхова нежитлова будівля ветеринарної лікарні з прибудовами літ. «А» загальною площею 112,5 кв. м, 1919 року побудови. Фундамент – бутовий камінь, стіни – цегляні, підлога – дощата, перекриття – дерев’яне, покрівля – шифер. Підведено електропостачання, опалення пічне. Будівля тривалий час не використов",
+   "group": "auctions",
+   "mentions": [
+    "вінницька",
+    "вінницькій"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "80a3b23ef2754d97",
@@ -7852,6 +7992,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "07dc215308644c43",
+   "source": "mfa.gov.ua (МЗС) · через Google",
+   "title": "Марʼяна Беца взяла участь у засіданні круглого столу «Стратегічна автономія Європи як фактор безпеки України - Міністерство закордонних справ України",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX05SMVVvOW9QdzdpS3pwaHdHcjNZenZEcVl3VDNwRjJqSU1TcmNnV0J4dnpZM0xONlgtbDhXQ2RILV8wTjhBNnFGYXJJaXNDbFppcDNDQUllTDMzQXEzcl9SM1BwS0lnR0tTZWg5Y0E4YW1aNlRBWmw0QnpIUzBhT21sYWZwZUFoN240SGttSTlMQm9yMjNfalBVTXM2RTJTeVpoLTNRNzRpdmxXSTBSS0Y5a1hQUXdQcnRvcnhPQi1sSVBMRUxqbTNqSTNXOEVKYlZJ?oc=5",
+   "published": "2026-12-17T17:45:00+00:00",
+   "summary": "Марʼяна Беца взяла участь у засіданні круглого столу «Стратегічна автономія Європи як фактор безпеки України Міністерство закордонних справ України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "c47308af55446d83",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "ДК 021:2015 :31320000-1 Електророзподільні кабелі (Провода ВВ 402 дв.)",
@@ -7901,6 +8053,30 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "f2e103987b1e357d",
+   "source": "Google Trends: Україна",
+   "title": "транспорт",
+   "link": "https://www.google.com/search?hl=uk&q=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82",
+   "published": "2026-12-17T17:40:00+00:00",
+   "summary": "Пошуків: 500+. Пишуть: Київ таки переходить на безплатний транспорт. Коли і які умови",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "2f3e6afe3094ad4d",
+   "source": "Google Trends: Україна",
+   "title": "суспільне кропивницький",
+   "link": "https://www.google.com/search?hl=uk&q=%D1%81%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%BA%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9",
+   "published": "2026-12-17T17:40:00+00:00",
+   "summary": "Пошуків: 200+. Пишуть: У Кропивницькому внаслідок атаки 16 грудня загинула 12-річна дівчинка та її батьки",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "51f5e975e9b22806",
@@ -7953,6 +8129,18 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "33988acebb471d9a",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nYWpOMzQyZFpDZnlheDFrVTVSLVhYcUJCNnh3MkstNFVuS1FtRW5vT0lTdnVJX01UeUIzQ2ZYa19QUk9qYnpORlVtY3lRY1drcDVVTXJxRTNQc2plOXdRY0JSUlJtN2hMQ3hXVllvT0thYk0?oc=5",
+   "published": "2026-12-17T17:36:18+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "f1d32cd228bc2e40",
@@ -8086,6 +8274,30 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "5751676945a02994",
+   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
+   "title": "Forma_zayavi_04_06_e5d712f8... - Міністерство соціальної політики - Міністерство соціальної політики, сім'ї та єдності України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUFBzVW8tNTFpMXFlY2NZb2tXUG9Ud2RqMHlidWtLamlodVkyamktSGE4UHdxTHBvN0pwRWpqX2dpYkl2V25zUV9wOS1wdEhveW5rRHppTExGZExMM0xyc3YzSUctMW5xSHlQTkVVckUyYTQ?oc=5",
+   "published": "2026-12-17T17:22:18+00:00",
+   "summary": "Forma_zayavi_04_06_e5d712f8... - Міністерство соціальної політики Міністерство соціальної політики, сім'ї та єдності України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:05:21.367558+00:00"
+  },
+  {
+   "id": "25f66fc34beb77a1",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "Безпідставно підвищили ціну на електроенергію для лікарні: за позовом прокуратури Дрогобицькій громаді повернуть майже 280 тис. грн - Львівська обласна прокуратура",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1RGFzMjVFWENUZVpqNFFUV0kzQ042Wnl3RDdGWFRnbnVuZFpZN2hxSHVnWXBZMG9obUxYNERWajhkS1ZlZzFVb0hsanYzVWpnWlJGMExOS3NhOW5Na0ZHb1lQU1M3U19sN2VSeEJRTUZ0Mmx2ZGhF?oc=5",
+   "published": "2026-12-17T17:22:17+00:00",
+   "summary": "Безпідставно підвищили ціну на електроенергію для лікарні: за позовом прокуратури Дрогобицькій громаді повернуть майже 280 тис. грн Львівська обласна прокуратура",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "bc752804b3848eb1",
    "source": "Interia Porady (PL)",
    "title": "Prosta przekąska na świątecznym stole. Mocny konkurent smażonego karpia",
@@ -8138,6 +8350,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "4e298a63a4e10f6c",
+   "source": "uz.gov.ua (Укрзалізниця) · через Google",
+   "title": "CT-0058_Instrukciya_po_remontu_tormoznogo_oborudovaniya_TPS.pdf - Укрзалізниця - Укрзалізниця",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOGc1akxUQ2t1RFZNUkNxRnZqeXgxZ2pST0xOaC1sRk5UNUZjRmZPVlpqNEZSRW1KMVpwM0J6WnVyc2JjaEJ2REtkbDFuZGo1aXJ3V3YxOC1KenFidnFtcXBXR0U2Zy1GaUZVd19EdDZLdThYSnFKMlQtMTZjLWtKT0l0RnpKN2kzVXNNWWhJS0FMNnlGYTJPYTlFUFE2OWxmdlhRYndFRmZjeUJRNWZPQ2xfOFZ4LUpreFItMF9FUl9Xcm13ZDJKSlhNVmNBbF9pcGhOdA?oc=5",
+   "published": "2026-12-17T17:16:46+00:00",
+   "summary": "CT-0058_Instrukciya_po_remontu_tormoznogo_oborudovaniya_TPS.pdf - Укрзалізниця Укрзалізниця",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
    "id": "83317f65b3d3785a",
@@ -8339,6 +8563,42 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "dcf12ba5ccc36fb6",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "На Куп’янщині внаслідок атаки БпЛА на авто загинула людина, є поранений - Харківська обласна прокуратура",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xT0xuN1dfa3F0MmxuNmVKMWpnTUo1b2EzNUNVRnU0VjBRYm1hcHVwNXZoWlE3WVdFU0U0bVZFdGtFZGpXcEFFZTdqaGg1V2MyNDRPTFVSWjEyWE1HckljZEVvZC1HM2xOSEJPZDFhQVVRaHRnWVJJ?oc=5",
+   "published": "2026-12-17T16:49:55+00:00",
+   "summary": "На Куп’янщині внаслідок атаки БпЛА на авто загинула людина, є поранений Харківська обласна прокуратура",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "248eaabb631e853f",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "Прокуратура повертає громаді на Харківщині 5,1 га землі - Харківська обласна прокуратура",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54T24tdFluX19keDI5NVozN2RIaWtLdzQ1OVl1dzJ0azNNSVhYdTZnZ2p2Z3k0TkxJdjh5VUtkYkR0ZFhxdkNtSHhDZ3B2WU8tQndMbkhUUGJWN0dEb1hsTnpybm9IYWlZd1gwQnBnT0g4UmVUWkw4?oc=5",
+   "published": "2026-12-17T16:49:55+00:00",
+   "summary": "Прокуратура повертає громаді на Харківщині 5,1 га землі Харківська обласна прокуратура",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "9627a6587cd3cf00",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "Здійснювали псевдосудочинство від імені рф: двох колишніх суддів АР Крим заочно засуджено за державну зраду - Прокуратура Автономної Республіки Крим та міста Севастополя",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yT3JJOU91Q3lES2NXbFVBeG80c0g3UkVxS3EzcFhRWXFZYXJnd3pWX2QtWnI5YlU0ajM1d1BFNFotSmd4NU41bm9qek5KRUZTYVFQbHZNRVZ1WXFna1ZHQnR0M2FHTExZanFQUnhTWUFhZllESnc?oc=5",
+   "published": "2026-12-17T16:49:53+00:00",
+   "summary": "Здійснювали псевдосудочинство від імені рф: двох колишніх суддів АР Крим заочно засуджено за державну зраду Прокуратура Автономної Республіки Крим та міста Севастополя",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "6e3065a695e23c31",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Засоби для чищення",
@@ -8414,6 +8674,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "0a62c639eda93627",
+   "source": "ukrposhta.ua · через Google",
+   "title": "Кар’єра в Укрпошті - Ukrposhta",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeU1aY2FrTVRkellJN0tDR0M1ZTVqaXZyUXhxMGw3YmZobUVhMllWRDd1QXppR1lpdzVWU2ZCaGJaTzBOaTlXVmsxX0ZyRW5qazllM3czV29adGJHMFNTQm1venJuM19ZOVpQQmFWakNPekQ1dTUwZXFlQk9xMFh3QU56a3c5VWx1ZHBLNW1MV2RjTjNRQVNzdE5yNlBKT004aFktdFNxMnVrWmdrNkVqazJaOTJ3cDVsWkE?oc=5",
+   "published": "2026-12-17T16:43:52+00:00",
+   "summary": "Кар’єра в Укрпошті Ukrposhta",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "96bc69b7effe3344",
@@ -8642,7 +8914,7 @@
    "title": "волейбол",
    "link": "https://www.google.com/search?hl=uk&q=%D0%B2%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D0%BE%D0%BB",
    "published": "2026-12-17T16:30:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Волейболисты «Зенит-Казань» победили «Факел Ямал» в матче Суперлиги",
+   "summary": "Пошуків: 100+. Пишуть: Волейболисты московского «Динамо» обыграли «Нову» в матче Суперлиги",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -8662,6 +8934,18 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "20cd93ba0fa2948b",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "У Запоріжжі попрощалися з Тетяною Риженковою, яка загинула внаслідок російського удару - ГУ ДСНС України у Запорізькій області",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWxaS2tOOU9HcG5IUi0xX2tMTWltMzV2eFE4bVZTTkdsWnFfN1FRV0JHOVVScWtnVzNNWGtRUm4xbHBhX0pnS0NkZHVkRTZtLUJBc0ZyWDJPQ05UcktEa3piUk15Tk9faVByejFhR3FMaXRLYUVBejFZQU9lWnhfQ2V2dE9LeVU4NXdSRmh1dlYyeFQwdHF0XzVySU8tU2J6YlpER1hlMURpeExRVXBRM0RoaFA5WTA5S1gtZzRxeU1KdXlpM08xdzQzLXlCYXM?oc=5",
+   "published": "2026-12-17T16:29:00+00:00",
+   "summary": "У Запоріжжі попрощалися з Тетяною Риженковою, яка загинула внаслідок російського удару ГУ ДСНС України у Запорізькій області",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "b44ac510195246d2",
@@ -8727,6 +9011,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "ea92e107eff8a5a4",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xeXYycV9YUldwS0picnNCUWplY09IMWlFOWdzbW9Sbl9rYXc0VjY0R2JoM25rUG9yT3llcE5SbXJlZ004aFlnWXpDWnpyV1dXdEpyNlNtZVhGZk9mQ0tFOU9LZjlwN0FDSEQ4WS1nVkpBcXc?oc=5",
+   "published": "2026-12-17T16:22:47+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "41595ab651013a10",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Шафа холодильна HURAKAN HKN-RCS510V",
@@ -8776,6 +9072,32 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "a19c4b43702253fd",
+   "source": "Google Новини: Вінниця",
+   "title": "Графік відключень світла у місті Вінниці на 17 грудня 2026 року - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sQlIydjVKd2ZBTkNwVDFZRThiMUtJazN1bElQVG5CTzdKOW9jTnV0SWVJcC1ZSzZyQUN3aS04VkFBZ3M4cDh2NnFMZlJwaFdpb2pwSXZkOUVlTDdSakVodG9JUmhqVjVjMkNvMkw4b0h6U25NNE5sM2xR?oc=5",
+   "published": "2026-12-17T16:20:02+00:00",
+   "summary": "Графік відключень світла у місті Вінниці на 17 грудня 2026 року Без світла",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "909eabc776dcc8a2",
+   "source": "Google Trends: Україна",
+   "title": "прекращение огня",
+   "link": "https://www.google.com/search?hl=uk&q=%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%B3%D0%BD%D1%8F",
+   "published": "2026-12-17T16:20:00+00:00",
+   "summary": "Пошуків: 1000+. Пишуть: В Кремле отреагировали на заявление Зеленского о готовности уйти в отставку",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "7b113beb8e516b65",
@@ -9055,7 +9377,7 @@
    "title": "поховання",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BF%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F",
    "published": "2026-12-17T16:00:00+00:00",
-   "summary": "Пошуків: 500+.",
+   "summary": "Пошуків: 500+. Пишуть: Двох полеглих захисників провели на вічний спочинок у Черкасах",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -10235,6 +10557,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "22c4921b56013cc6",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "На Харківщині рятувальники провели практичне заняття з членами добровільної пожежної охорони - ГУ ДСНС України у Харківській області",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeklyUi1ZOVZod2YtQk9PZTE0cXhJTklRaktrTTN1WEVtYl9uc1BvY1ZqUUtkZ0tVMmJURlpkTUtuZHlpbWo1aUJZWU5vd2E4ZzBQd3J3a3lyaC03dVlOVXlJUEhHSGtlVHJ2NnpZN2I2XzUwdHB4bzRyMFBKY0V5ZGcyM2xzcFdIRWN4eE50N2pZcmdqQ1gxemlMSkRzeXoyYkx2c1hUWmZaX2d2dmlETXJZWENnWk5DT1ZVOEN4VlBsZVptd2lKWEltTXYxTkVwZWNlNUMyVQ?oc=5",
+   "published": "2026-12-17T15:23:00+00:00",
+   "summary": "На Харківщині рятувальники провели практичне заняття з членами добровільної пожежної охорони ГУ ДСНС України у Харківській області",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "8f76c56f5abc1959",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Крохмаль",
@@ -10875,6 +11209,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "1852926f95afdf7d",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "Краматорський район: вогнеборці ліквідували пожежі, спричинені ворожими атаками - ГУ ДСНС України у Донецькій області",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT1V3aERNZnczMEtTaF9rTWFPc3NraUlTNEIwVEYzOHplRU5aVGVxMDI0akc2ellGMVFzUjdNUWxIcEdEOGozMFlhV3NrN3ZHQ1pBTjg3U3ZJNkhaN1JYcU12bWRuQ2xKTGxFQ1lXQmhKVElrUTF6bXdFWFVrdXZRNVdzejdfb1o1clAtRFo4OVNINXpzdTNfbGNUVEhQNEdKWmJYNTBFSlNraW9pdll4WTRlakhfY1ppWHRFLVpINHM?oc=5",
+   "published": "2026-12-17T15:03:00+00:00",
+   "summary": "Краматорський район: вогнеборці ліквідували пожежі, спричинені ворожими атаками ГУ ДСНС України у Донецькій області",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "af0f6c6162ddd3c1",
@@ -13282,6 +13628,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "b35e712322f3f707",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Платники єдиного податку спрямували понад 16,7 млрд грн до бюджету міста Києва - kyiv.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91bExfclVOWmdDd3c2YUYwY0F5d0dzMzFXbUtsMHZPLVdlMXJhdVpaVWtqV0ZBcVBWZ3BQNV9oMHZrdGtmSGRENDRfTVkxaEhqU3d0Q0xBN1RNVzZmTnlSaVNwRGFQQQ?oc=5",
+   "published": "2026-12-17T14:05:32+00:00",
+   "summary": "Платники єдиного податку спрямували понад 16,7 млрд грн до бюджету міста Києва kyiv.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "a3503380670d575d",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Труба профільна",
@@ -13474,6 +13832,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "9658b155df1a98af",
+   "source": "minfin.gov.ua (Мінфін) · через Google",
+   "title": "anons_na_22122026__na_sait-3b1590.docx - Міністерство Фінансів України - Міністерство Фінансів України",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZVB3WURCVUx6d25jUElxNThGZUo3UVMweHVweVF0OVVjQ3lNMjdoUU53WWxqazBmQlRqbGxlV3J6MTFyOWs4Z0pmVVhINGg1YXJlVnUtWHRxZndLOUE4LXJTdWxQOTlTQnIzcGhsRmVIUkVORGU2TUFpd2pxY1VYbzdleUxwQQ?oc=5",
+   "published": "2026-12-17T13:58:27+00:00",
+   "summary": "anons_na_22122026__na_sait-3b1590.docx - Міністерство Фінансів України Міністерство Фінансів України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "6dc816630b29f9e8",
@@ -14289,7 +14659,7 @@
    "title": "17 грудня",
    "link": "https://www.google.com/search?hl=uk&q=17%20%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F",
    "published": "2026-12-17T13:40:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Обстріл Харкова 17 грудня: відео моменту удару",
+   "summary": "Пошуків: 100+. Пишуть: Графік знеструмлень Львівщини на 17 грудня",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -14301,7 +14671,7 @@
    "title": "ракета",
    "link": "https://www.google.com/search?hl=uk&q=%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%B0",
    "published": "2026-12-17T13:40:00+00:00",
-   "summary": "Пошуків: 1000+. Пишуть: Сорван госзаказ на Искандеры и Ярсы - Генштаб",
+   "summary": "Пошуків: 1000+. Пишуть: Охота на пусковые. Как работают комплексы Искандер, которые методично уничтожает Украина в борьбе с российской баллистикой — инфографика NV",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -15712,6 +16082,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "e28e7454ddad9bc2",
+   "source": "dsns.gov.ua (ДСНС) · через Google",
+   "title": "Вифлеємський вогонь миру — світло, що об’єднує серця - ГУ ДСНС у Чернівецькій області",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYk13VVlrbi00bkp3d0dpcWR4T1Q3OHRLWkwwSDV6Q3J2TmFYNmJGdVZpMHNncHpHN3BQdDR1czJ6bWZqNV93amlQRmhBODdCSzdFbFhqTTF2dVZoQzdSX1BDMlFsSkRHYXo4QzJodXhaMEc5UW1uaklDWEp3SXNCLWdGS1pHR1RLOXBONFFDbTlnMlJRTmhoTEZ4OA?oc=5",
+   "published": "2026-12-17T12:59:00+00:00",
+   "summary": "Вифлеємський вогонь миру — світло, що об’єднує серця ГУ ДСНС у Чернівецькій області",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "ee61c3c442238f70",
    "source": "mvs.gov.ua (МВС) · через Google",
    "title": "ЗАТВЕРДЖЕНО Наказ Міністерства внутрішніх справ України ___ грудня 2026 - mvs.gov.ua",
@@ -15988,30 +16370,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "cefeb61f1c1073e3",
-   "source": "orativska-gromada.gov.ua",
-   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
-   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "c22d12d4cf7660cb",
    "source": "Google Новини: Вінниця",
    "title": "З Реєстру виключили один з індустріальних парків у Вінниці | Всі Новини Вінниці - Vinbazar.com",
@@ -16059,6 +16417,18 @@
    "published": "2026-12-17T12:52:10.400659+00:00",
    "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО ТЕПЛИЦЬКОЇ СЕЛИЩНОЇ РАДИ \"ТЕПЛИЦЬКА МІСЬКА ЛІКАРНЯ\". Очікувана вартість: 9,250 UAH. Подача пропозицій до 2026-12-22 00:00. Статус: active.tendering.",
    "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "1d074e6c7d5c978e",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JNE5VT05sVWZYOUxqYlYxQWU4V3NEMmZaUDBvQjFGeGFRRzhVel9rWmI5WmRaOUkzOG9LeXduMFFld25Za3Bwa19zVFd2dnNzVmxTYXhEeU1UNk4xcERTbEpVZWhlbTV2MklTQUhaOUVjME0?oc=5",
+   "published": "2026-12-17T12:52:05+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -17478,6 +17848,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "56c89675db60d80a",
+   "source": "mon.gov.ua (МОН) · через Google",
+   "title": "ЗАТВЕРДЖЕНО Наказ Міністерства освіти і науки України ____________ 20__ № _____ - Міністерство освіти і науки України",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmJBa3NRQ1ZGR1BXRVRod0dVNlpuRDQtNk9YUDlKWFhHZ2FWTm01Qy1KY3V4SWNZc18xWGl5RHdieGl3ZjFmemhSTGtHNl90TmFPME1ZVGRLUGRNQ3FRTE1FMlVoUEVWamVTMXdDZ253XzdlMjN4ekxMSUFRWHRVSGhGTzFaMWUyb29jLXljYXI3Vl9YUWpaT0FMODlzWXpFamN3bUc4dEZVT3U5VFdNOFN4TmdBSU9NQ1E?oc=5",
+   "published": "2026-12-17T12:16:42+00:00",
+   "summary": "ЗАТВЕРДЖЕНО Наказ Міністерства освіти і науки України ____________ 20__ № _____ Міністерство освіти і науки України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "b6c963d50cd5b0d9",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Офісне устаткування та приладдя",
@@ -17891,6 +18273,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "d1b15ab8f7162243",
+   "source": "mon.gov.ua (МОН) · через Google",
+   "title": "СТАНДАРТ ФАХОВОЇ ПЕРЕДВИЩОЇ ОСВІТИ - Міністерство освіти і науки України",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRThFVVhXZVItV25jNTlZU1BkS3RFXzVOYUtFSDBBcDN0MDlvWUw5WjJIWkZNM0gxSWlDSWZXWW9fdURwWnhweGhBQ2xfOENwMmpleDViSThrTmRlT0ZEMkI1QlpQNk5NUklsUlZYdGxWTm1pV19yb1ljdUlnUm1pN2t6T0staWFGT0l3a0ZmN1dINW5TXzJLTmtKSFhVend1OHRFOWNyV2hSaWJmR0NFbHRISVZBTnRweVVGVUR4MEFaTEJDY3I1R1I4S0FKTjBmeFE?oc=5",
+   "published": "2026-12-17T12:01:42+00:00",
+   "summary": "СТАНДАРТ ФАХОВОЇ ПЕРЕДВИЩОЇ ОСВІТИ Міністерство освіти і науки України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "9ab24f54d167465b",
@@ -18999,6 +19393,30 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "62a809774869a6a8",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Огіївка 19.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekJUVDRSX1kxYjZUMm5ZMWJZaUZOcEp3WEhDaWR6NWp0R0EyUVpILTlSN01ENHZEUTcxRXB6WFBackJsNFBtWm9lNEdsUjVSUWZpQWVJR1BSYmZVRG40R1piM0h4Sm9PM2l1dWRsNzVJN1lnemtjUlQ5azRXQWJGd1BxbFExQkdLdGFUX1NhVENNX2Yx?oc=5",
+   "published": "2026-12-17T11:57:18+00:00",
+   "summary": "Світло у с. Огіївка 19.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "b561d40e0cc05d13",
+   "source": "ukrstat.gov.ua (Держстат) · через Google",
+   "title": "Відпрацьований робочий час штатних працівників по районах у 2026 році - Головне управління статистики у Черкаській області",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jWmtFd1BKOVh0ZU5GY1J1bmI4cmVyNHpmYkE2QWZSaTdlazQ4Uk5iWUNmb3k4bTZrZWdTVndlRTN4aW9nMEstOEFBcjRPOGh1UFZRaXpudkJRTWozR2FnZlBkT0ZIRUk4NUEyZw?oc=5",
+   "published": "2026-12-17T11:55:29+00:00",
+   "summary": "Відпрацьований робочий час штатних працівників по районах у 2026 році Головне управління статистики у Черкаській області",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "299e14f52132a4a1",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Теплова енергія",
@@ -19162,6 +19580,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "d7240eccff37986e",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SRm5NeWNxX0pSNDB3VHNIb3M5NUR5M0tXMXFFUjFfMGZveTlMeVdhUnZSXzNzT3lqaTVrVlRYUWUwUUVoSDBLV1FJLS0yZjRrcHlacXBRek5xRTh2TmFCU1NfSGh5ZktSLVYtUmJ6TTdtOVE?oc=5",
+   "published": "2026-12-17T11:49:19+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "32a551e673b08c86",
@@ -21795,40 +22225,14 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "8a45fc328fa2780e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Вироби для ванної кімнати та кухні",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-010043-a",
-   "published": "2026-12-17T10:37:41.125664+00:00",
-   "summary": "ДЕРЖАВНА РЕАБІЛІТАЦІЙНА УСТАНОВА \"ЦЕНТР КОМПЛЕКСНОЇ РЕАБІЛІТАЦІЇ ДЛЯ ДІТЕЙ З ІНВАЛІДНІСТЮ \"ПРОМІНЬ\". Очікувана вартість: 600 UAH. Статус: complete.",
-   "group": "procure",
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T10:35:32+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "22f0d8284e4bcf9b",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Товари для дому та господарства (код за ДК 021-2015 (CPV) 39220000-0 - Кухонне приладдя, товари для дому та господарства і приладдя для закладів громадського харчування)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009731-a",
-   "published": "2026-12-17T10:37:14.661955+00:00",
-   "summary": "БРАЦЛАВСЬКИЙ ЛІЦЕЙ №1 БРАЦЛАВСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 185 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "956ce0d379c086c1",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "іграшки для створення інклюзивно-ресурсної кімнати",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-010006-a",
-   "published": "2026-12-17T10:36:19.852576+00:00",
-   "summary": "Ліцей с. Городище Літинської селищної ради Вінницької області. Очікувана вартість: 12,850 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
@@ -22300,6 +22704,20 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "b8db410212a46470",
+   "source": "Google Новини: Вінниччина",
+   "title": "У шести населених пунктах Вінниччини сталися пожежі: подробиці від рятувальників - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85TzEzNmhwUlVtUl9xaTRBdW9aUWZDWGVKTm5SZm1VbVJYR0NaMkZpRFY3OVh1Q00xeEk5SXl4NTNFUzREY05oSHpmTHVPaEpzMmd4bXgzX3hQTGRTa2prMkNMXzBGZW5x?oc=5",
+   "published": "2026-12-17T09:44:01+00:00",
+   "summary": "У шести населених пунктах Вінниччини сталися пожежі: подробиці від рятувальників Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "4c05753f12f6b451",
@@ -22842,6 +23260,20 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "4f2e0921999315bf",
+   "source": "Google Новини: Вінниця",
+   "title": "Ще 25 військових з Вінниччини звільнено з російського полону - today.vn.ua",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVdZdEl1TUpkbmVBbEhKVVRWc19ydll5aU9SMVRJWXNvLVRKSjkyRUh2Z0JWejRVTGJoblhDbVg2algxLWs5YXRoWHhhUmJRQWFFNEltQnR0VG90d0h3Y1BSeDZIbEtxNFFnT2ttOWdmSnFmLUhhRmJvNDhtV1ljXy1LdkVfLUtQWGc?oc=5",
+   "published": "2026-12-17T08:49:00+00:00",
+   "summary": "Ще 25 військових з Вінниччини звільнено з російського полону today.vn.ua",
+   "group": "google",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "33c5989ffd87f56a",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Повістки про виклик, повідомлення про підозру та відомості щодо підозрюваних, стосовно яких надано дозвіл на здійснення спеціального досудового розслідування - Офіс Генерального прокурора",
@@ -22978,18 +23410,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "b974bc573bc363a6",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WcjdVRUZaZ3hFWS13NGNfQXpzcmxSZEtQY3VIRkNnMzJLUEdzRVVtTDRzY3ZSLUttTDlSY28wcE9NMEw3VVVGdWU2YnpCV3Q5dC1iVVJEeG1hbFdKUXdoZllYUFRWM0FfSi1nSDNfV0tkOG8?oc=5",
-   "published": "2026-12-17T08:39:00+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "20ba05bed70f7bc6",
@@ -23195,6 +23615,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "2c5d4d4d03480957",
+   "source": "minfin.gov.ua (Мінфін) · через Google",
+   "title": "Міністерство Фінансів УКРАЇНИ - Міністерство Фінансів України",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ2lsVFlxTWl0Wk9NOWR5d2IwTk9zRGVQUmFIMDlCLWRQUU1MZ05PLXFycTRLMU02X2hYN0VKcnVCdk5LeEpmb1FTTHoyQXJQUlJ5enQ0bmxSNGxmdWRpaXpYaGREMUZ4d19IOE42RFF6V3ZyNDE4WVdsQkMxS2RaOXBBaWlFSEREODBWb0dRQ1dDNzQtY0tEa2F4V2xMcWlZT2ZGbUFXdHQzLVBzbkdJanFCMjg2OHFtSkF4Y3ozN1JDejdRUHNGR3ZRdEV2d3RHdVFNVEJn?oc=5",
+   "published": "2026-12-17T08:12:58+00:00",
+   "summary": "Міністерство Фінансів УКРАЇНИ Міністерство Фінансів України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "65beadb706567ee1",
    "source": "Google Новини: Вінницька область",
    "title": "Ворог завдав удару по енергетичній інфраструктурі Вінниччини - RegioNews.ua",
@@ -23243,6 +23675,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "a937ae74ae7d0902",
+   "source": "Google Новини: Вінниччина",
+   "title": "На Алеї Слави у Вінниці запалили Вифлеємський вогонь миру - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmazVXalBfck5kckthdWdEQXR1U3VMczFzdWlnQmZGN1h1Zy1Ec3h0WVJlX0xuN3FCeFdHbGU1QmY5VnhiMVh0MmpFRXFWeTNqWHRxSUpyRlAtWUd5V3dpQUpaMVlCNFMtd01qdA?oc=5",
+   "published": "2026-12-17T08:05:01+00:00",
+   "summary": "На Алеї Слави у Вінниці запалили Вифлеємський вогонь миру Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "fe75a88d17a73ea5",
@@ -23309,6 +23755,20 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "6c70f4e0e5e6bd4c",
+   "source": "Google Новини: Вінниччина",
+   "title": "Вінниця 17 грудня прощається з оборонцем України Романом Курнюком - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMXBZY3dTV2x1MGF3eGtqRHlpNTQ5ektVeHBqN2E4SnpUSXZCNUJEXzlZYWZZVTNINElFQlhVQV8yZnhMMHFxZDQ1LXhqOVpvLWYxNDI4Q0RBUVVGWmxLS1ZlNFR6MGlN?oc=5",
+   "published": "2026-12-17T08:01:00+00:00",
+   "summary": "Вінниця 17 грудня прощається з оборонцем України Романом Курнюком Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "b80781e4701057a1",
    "source": "Google Новини: Вінницька область",
    "title": "РФ масовано вдарила по одній із центральних областей: які наслідки - ТСН",
@@ -23355,6 +23815,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "84776c1760bda7fd",
+   "source": "Google Новини: Вінницька область",
+   "title": "Росія масовано атакувала енергетичну інфраструктуру Вінниччини: наслідки ліквідують - АНТИКОР",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVGxrU3VjaGxMaVF4YnlHM0RPbkZLQlpZeUZUQ205X2xGV2dHRlVOdVEzNTVZU25lTF9CZkkyRnJNNlQ4Sy10aUJrN2s3UGxobWRYVTNSdnFwdTdqRkFjV29yaC0xYkpwM3V1MWZDSEFwX1NHYkdSRHNpem1RTzlHbWFoNm1yNlFleS1LdkN0aGwxcEpIalhLQTFqeWxTSXVMNVdmMHc0b1RSSFJ2RXBHS0Z0X0hhSmE1RFRsZm1sbkJYUVBWeTFZdEY4YUZFU1NOR3MyUHRqVGFEUGpW?oc=5",
+   "published": "2026-12-17T07:57:11+00:00",
+   "summary": "Росія масовано атакувала енергетичну інфраструктуру Вінниччини: наслідки ліквідують АНТИКОР",
+   "group": "google",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "2f8f2572824e602f",
@@ -23690,6 +24164,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "b0c28627289de0d8",
+   "source": "mvs.gov.ua (МВС) · через Google",
+   "title": "Press Center - mvs.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDRlRG9Xbks1UTZYTV9KNy1SZGk3X2gxeWhPbnlBRlZPNkFCZ1U4RGJsRjRuaWQtdlZOZkNsaGQzaHB6TlI1dHhXYVlqek9YVmg0dXA3MUtxUDc1MGs2NDlGUlBlU0VYX0l4ZmtOT2lCUlRpUnMyaTlkZ1RuN3htMkVBaHJrWmVfT1ZyMmlucGVKY1l1aTAta1JPamdxSE9aX0dSY2Q2OEYzT0hfNExWcmwzZGVzS3d1YzJRdg?oc=5",
+   "published": "2026-12-17T07:27:08+00:00",
+   "summary": "Press Center mvs.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "07bd30297096ec4b",
    "source": "Google Новини: Вінниця",
    "title": "У Вінниці 17 грудня ремонтують мережі: де не буде води, тепла та світла - Суспільне | Новини",
@@ -23702,6 +24188,20 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "56cdcecd3c653f2b",
+   "source": "Google Новини: Вінниччина",
+   "title": "Росіяни атакували Вінниччину, є пошкодження енергооб’єктів - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qSGR3UUNPaklMbDlTWDRWWU5PNmtWM2xtc3lBaFJURWV1em1zSURqQzlvMmkzZWRldVRPTk5CcXdCcUdId1E3LThsNEs0dDgyeUxDSlcwSHhQczRvWGhZcF9tNndUT1Nt?oc=5",
+   "published": "2026-12-17T07:24:00+00:00",
+   "summary": "Росіяни атакували Вінниччину, є пошкодження енергооб’єктів Ukr.net",
+   "group": "google",
+   "mentions": [
+    "вінниччину"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "82a7673f51471431",
@@ -23738,7 +24238,7 @@
    "title": "полон",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BF%D0%BE%D0%BB%D0%BE%D0%BD",
    "published": "2026-12-17T07:20:00+00:00",
-   "summary": "Пошуків: 2000+. Пишуть: В результате масштабного обмена пленными в Украину вернулся телеоператор Суспільне Николаев Василий Филимон",
+   "summary": "Пошуків: 2000+. Пишуть: 68 защитников из Николаевской области вернулись из российского плена за два дня",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -24200,18 +24700,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "4e298a63a4e10f6c",
-   "source": "uz.gov.ua (Укрзалізниця) · через Google",
-   "title": "CT-0058_Instrukciya_po_remontu_tormoznogo_oborudovaniya_TPS.pdf - Укрзалізниця - Укрзалізниця",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOGc1akxUQ2t1RFZNUkNxRnZqeXgxZ2pST0xOaC1sRk5UNUZjRmZPVlpqNEZSRW1KMVpwM0J6WnVyc2JjaEJ2REtkbDFuZGo1aXJ3V3YxOC1KenFidnFtcXBXR0U2Zy1GaUZVd19EdDZLdThYSnFKMlQtMTZjLWtKT0l0RnpKN2kzVXNNWWhJS0FMNnlGYTJPYTlFUFE2OWxmdlhRYndFRmZjeUJRNWZPQ2xfOFZ4LUpreFItMF9FUl9Xcm13ZDJKSlhNVmNBbF9pcGhOdA?oc=5",
-   "published": "2026-12-17T06:43:25+00:00",
-   "summary": "CT-0058_Instrukciya_po_remontu_tormoznogo_oborudovaniya_TPS.pdf - Укрзалізниця Укрзалізниця",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
    "id": "b1a136ae982b9cd4",
    "source": "t.me/SCzatoryVinnytsia",
    "title": "🟦 ЗАТОРИ: 17/12/26 08:42 год - значно збільшилась кількість машин на Пирогова: майже від перехрестя з вулицею…",
@@ -24230,6 +24718,18 @@
    "link": "https://t.me/SCzatoryVinnytsia/28947",
    "published": "2026-12-17T06:38:59+00:00",
    "summary": "🟦 ЗАТОРИ: 17/12/26 08:38 год - тягучка на підйомі від київського моста у напрямку вулиці Театральної.",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "cefeb61f1c1073e3",
+   "source": "orativska-gromada.gov.ua",
+   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
+   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
+   "published": "2026-12-17T06:37:58+00:00",
+   "summary": "",
    "group": "oblast",
    "mentions": [],
    "in_title": false,
@@ -24320,18 +24820,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "5751676945a02994",
-   "source": "msp.gov.ua (Мінсоцполітики) · через Google",
-   "title": "Forma_zayavi_04_06_e5d712f8... - Міністерство соціальної політики - Міністерство соціальної політики, сім'ї та єдності України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WUFBzVW8tNTFpMXFlY2NZb2tXUG9Ud2RqMHlidWtLamlodVkyamktSGE4UHdxTHBvN0pwRWpqX2dpYkl2V25zUV9wOS1wdEhveW5rRHppTExGZExMM0xyc3YzSUctMW5xSHlQTkVVckUyYTQ?oc=5",
-   "published": "2026-12-17T06:29:12+00:00",
-   "summary": "Forma_zayavi_04_06_e5d712f8... - Міністерство соціальної політики Міністерство соціальної політики, сім'ї та єдності України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
    "id": "55f0acb593a4224d",
@@ -24566,6 +25054,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "935e596e6ad8c68d",
+   "source": "nabu.gov.ua · через Google",
+   "title": "- НАБУ офіційний вебсайт",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UUVpfNkp6NVN6WVRUSzR6TGZTcnpzc0w0c3RrOVNtTWJHX3dlT29aZ19hMW9DV2NGM2VFem55NmhQWnhqcEE?oc=5",
+   "published": "2026-12-17T05:12:17+00:00",
+   "summary": "НАБУ офіційний вебсайт",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "9ee3cf2189d6e885",
    "source": "Google Новини: Вінниччина",
    "title": "На Вінниччині обговорили розвиток патронатного виховання - News.vn.ua",
@@ -24654,7 +25154,7 @@
    "title": "переговори",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8",
    "published": "2026-12-17T04:30:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Зеленський відреагував на слова Трампа про те, що він не хоче закінчення війни",
+   "summary": "Пошуків: 100+. Пишуть: \"Заяви Трампа - це нонсенс\". Що ще розказав Зеленський в інтервʼю французьким ЗМІ",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -24711,6 +25211,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "24bfc04efb5fbad5",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "- Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону - Офіс Генерального прокурора",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAySkRodTRpNkozVllaVTlWVVo4bGh5bUtzTHpKRlVOdUdJZ1l6Wm9XLXo4REhwYW8ySEk1ZFFYNlAxeDEtdnBqdWR4aHoxbzJJTXQwWXQwdk13aUJESnhma0FNenBraXJ2VS02V0xMMDBCdk9RdVdoOEpqWmRsZw?oc=5",
+   "published": "2026-12-17T03:33:50+00:00",
+   "summary": "- Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону Офіс Генерального прокурора",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "049f2e2eb7010554",
    "source": "mvs.gov.ua (МВС) · через Google",
    "title": "Публічна інформація - mvs.gov.ua",
@@ -24765,18 +25277,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "145a9aba210dbb3f",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3QW4ySTBZc29FWk92RXVCQk1raUdVb0wwb1V0dG9ydndJUmpTSm1QcmFWdTVzWngxMGlSY3M0cEpSLVJBcE1PN1RmYlIwRk9nbE9fT0hvWFduTDc5a0syRFg5N3hKWU5FUmtsTTNHbVo?oc=5",
-   "published": "2026-12-17T02:50:57+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
    "id": "29fe834bce751123",
@@ -24881,6 +25381,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "e350d2fde7c799f4",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oRTM3Mml3YU9EM3Z4SGRGdGlxWTFMWFZzNklQcXd6dE9kN3NGNG5HX1REQWJKX1BzWE8xQ1IxMjdmelF6Qko4MldjNDV0V2RxUENnam5LRDZ0QktvbWUyTHNEY0I2XzhVTF94QWIwVTRyMk0?oc=5",
+   "published": "2026-12-17T01:09:40+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "a8ba1eaf4cb58c17",
    "source": "mvs.gov.ua (МВС) · через Google",
    "title": "Press Center - mvs.gov.ua",
@@ -24903,18 +25415,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
-  },
-  {
-   "id": "8ba1cdf40d617e93",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MRWx4QjhGdENGM3E2NlBSelVWU2ZNeFBPQVVUYW56OVFGcUNQZDRSTlo3Z2JOUzBCNlg3dFdWLU1xOWVMSXltMl9ZdHhJRWN4b0RiWm9QbU1IUHRYUEoxelRuelFHT3NBakloRmRwbDlXZUk?oc=5",
-   "published": "2026-12-17T00:46:29+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T13:57:26.782868+00:00"
   },
   {
    "id": "9dbad24768936952",
@@ -25075,6 +25575,18 @@
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
   },
   {
+   "id": "11dfc967fb766021",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "ДЕНЬ ГЕРОЇВ - Луганська обласна прокуратура",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNG5mUUpRbXpzbjFkZlhnLVN1a1Bya1hTNFM4d1ZQRW1KcDFDd1dmQlkxcEhtMy10VTB0WlVRcWtoRWljS3BXcW1BX0tRZXJvRU5rN0RZd01VYUE2b3NTZFRkNExqZkdWaElsUFpkSGY0UF9weFJnUlpFV0hFMEM0c21fY1hNRlplOGc?oc=5",
+   "published": "2026-12-16T22:59:15+00:00",
+   "summary": "ДЕНЬ ГЕРОЇВ Луганська обласна прокуратура",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "8671086a27e08817",
    "source": "mvs.gov.ua (МВС) · через Google",
    "title": "Новини - mvs.gov.ua",
@@ -25147,24 +25659,24 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "b974bc573bc363a6",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WcjdVRUZaZ3hFWS13NGNfQXpzcmxSZEtQY3VIRkNnMzJLUEdzRVVtTDRzY3ZSLUttTDlSY28wcE9NMEw3VVVGdWU2YnpCV3Q5dC1iVVJEeG1hbFdKUXdoZllYUFRWM0FfSi1nSDNfV0tkOG8?oc=5",
+   "published": "2026-12-16T21:02:14+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
    "id": "4c717cecc97e3e32",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону - Офіс Генерального прокурора",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb1JHNDUtTV9GbTZJc0k1OUhiV0NsLTZsUk4ta0hqV29fOTFPWGpsRjV1cTFVbklrX3QxNVFnNGE4Mkt4c1lXa0NEbUI5S2xLUGZpOTNWRm95d2pxYzdQeUtqc2gyNWlwdVNqN1VqRzlUNW9NWmtneGpOc3A3TWNWQ3VqdmMycDF6Mm14OFZJN0ZuQ2FWS3hBLXBuSFZtbFdnUld3TkhtZTN5QmpqeW5iLXVHd3M3d3NvUnhqR3VRd2ozR0k2cWlnLUZuUUQ4eWcxcDdsQXlJbS16cnZqRHhjOHV1bDdEVWxlTzREcU1VQnBkTy1xWlVwN2x3?oc=5",
    "published": "2026-12-16T20:51:55+00:00",
    "summary": "Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону Офіс Генерального прокурора",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "1d074e6c7d5c978e",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JNE5VT05sVWZYOUxqYlYxQWU4V3NEMmZaUDBvQjFGeGFRRzhVel9rWmI5WmRaOUkzOG9LeXduMFFld25Za3Bwa19zVFd2dnNzVmxTYXhEeU1UNk4xcERTbEpVZWhlbTV2MklTQUhaOUVjME0?oc=5",
-   "published": "2026-12-16T20:51:32+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
    "group": "state",
    "mentions": [],
    "in_title": false,
@@ -25195,6 +25707,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "63f6d9e9df59b3d0",
+   "source": "ukrposhta.ua · через Google",
+   "title": "Type of employment: Full-time - Ukrposhta",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBa3VZVFJKYjM5Zk1hUWIzb2t1Ul93T256NHN0ek9lZ1pGdXFERllUMnhleFRYUWlsVjlnYmJFMjhrMnRiV1B0c0swcnJvSXJ4NmRVNm1IcTJKQ3NRUk1HT1JJU3Azc0s4MDN5bVV2VmtWdw?oc=5",
+   "published": "2026-12-16T20:44:53+00:00",
+   "summary": "Type of employment: Full-time Ukrposhta",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "c68de1496f20a612",
@@ -25687,20 +26211,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T20:22:47.279152+00:00"
-  },
-  {
-   "id": "a19c4b43702253fd",
-   "source": "Google Новини: Вінниця",
-   "title": "Графік відключень світла у місті Вінниці на 17 грудня 2026 року - Без світла",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sQlIydjVKd2ZBTkNwVDFZRThiMUtJazN1bElQVG5CTzdKOW9jTnV0SWVJcC1ZSzZyQUN3aS04VkFBZ3M4cDh2NnFMZlJwaFdpb2pwSXZkOUVlTDdSakVodG9JUmhqVjVjMkNvMkw4b0h6U25NNE5sM2xR?oc=5",
-   "published": "2026-12-16T18:36:19+00:00",
-   "summary": "Графік відключень світла у місті Вінниці на 17 грудня 2026 року Без світла",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
    "id": "6762c4e5b3d76fd9",
@@ -26311,6 +26821,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "145a9aba210dbb3f",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3QW4ySTBZc29FWk92RXVCQk1raUdVb0wwb1V0dG9ydndJUmpTSm1QcmFWdTVzWngxMGlSY3M0cEpSLVJBcE1PN1RmYlIwRk9nbE9fT0hvWFduTDc5a0syRFg5N3hKWU5FUmtsTTNHbVo?oc=5",
+   "published": "2026-12-16T16:35:48+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
    "id": "311e05a00a50dcfe",
    "source": "dsns.gov.ua (ДСНС) · через Google",
    "title": "Увага! На Львівщині 17 грудня очікується туман та ожеледиця - ГУ ДСНС України у Львівській області",
@@ -26420,6 +26942,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
+  },
+  {
+   "id": "4fb4d18564945ce5",
+   "source": "Google Новини: Вінниччина",
+   "title": "З російського полону повернувся 46-річний Захисник із Чернівецької громади Олександр Адамчук - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaGwxWkNkVjVlX2tjZ2JSazFrdXBMTV9wSUFlS2tLWU1QVDlzbEU3eUlKRkx1NVNDVnZtOXRDRlN6dEtHNlJjM0VURmtKYi1XdFpjX3lJRk9jVVg0eE9GSXRiaHlKRjBmeFBCVQ?oc=5",
+   "published": "2026-12-16T16:17:01+00:00",
+   "summary": "З російського полону повернувся 46-річний Захисник із Чернівецької громади Олександр Адамчук Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "2f5e0655e2a34387",
@@ -29522,6 +30056,18 @@
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
   },
   {
+   "id": "8ba1cdf40d617e93",
+   "source": "president.gov.ua · через Google",
+   "title": "- Офіційне інтернет-представництво Президента України",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MRWx4QjhGdENGM3E2NlBSelVWU2ZNeFBPQVVUYW56OVFGcUNQZDRSTlo3Z2JOUzBCNlg3dFdWLU1xOWVMSXltMl9ZdHhJRWN4b0RiWm9QbU1IUHRYUEoxelRuelFHT3NBakloRmRwbDlXZUk?oc=5",
+   "published": "2026-12-16T13:15:55+00:00",
+   "summary": "Офіційне інтернет-представництво Президента України",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T13:57:26.782868+00:00"
+  },
+  {
    "id": "6df7709b86c2717f",
    "source": "dpsu.gov.ua (ДПСУ) · через Google",
    "title": "Лоти від прикордонників допомогли зібрати 810 000 грн для бойових підрозділів Східного регіонального управління ДПСУ - ДПСУ",
@@ -29544,18 +30090,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:49:06.726317+00:00"
-  },
-  {
-   "id": "e350d2fde7c799f4",
-   "source": "president.gov.ua · через Google",
-   "title": "- Офіційне інтернет-представництво Президента України",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oRTM3Mml3YU9EM3Z4SGRGdGlxWTFMWFZzNklQcXd6dE9kN3NGNG5HX1REQWJKX1BzWE8xQ1IxMjdmelF6Qko4MldjNDV0V2RxUENnam5LRDZ0QktvbWUyTHNEY0I2XzhVTF94QWIwVTRyMk0?oc=5",
-   "published": "2026-12-16T13:14:15+00:00",
-   "summary": "Офіційне інтернет-представництво Президента України",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
    "id": "7240344967115d22",
@@ -33190,10 +33724,10 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
-   "id": "19104a0ed7eb235a",
-   "source": "kunkivska-gromada.gov.ua",
-   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
-   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
    "published": "2026-12-16T08:59:13.531446+00:00",
    "summary": "",
    "group": "oblast",
@@ -34357,6 +34891,18 @@
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
+   "id": "19104a0ed7eb235a",
+   "source": "kunkivska-gromada.gov.ua",
+   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
+   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
+   "published": "2026-12-16T07:06:30+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "814365d6aa956d8c",
    "source": "tax.gov.ua (ДПС) · через Google",
    "title": "Загальний фонд держбюджету від платників Дніпропетровщини за спецвикористання води поповнився рентною платою на понад 104,1 млн гривень - dp.tax.gov.ua",
@@ -34442,18 +34988,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T07:01:47+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "b4f835f518dd9a88",
@@ -34762,6 +35296,30 @@
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
   },
   {
+   "id": "3548bb7daa559f93",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Як податкова звітність отримує ознаку «Історія подання» і коли подавати «Звітну», «Нову звітну» або «Уточнюючу» декларацію - poltava.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BekdSaUJxekR6ejdSeVlMd243Qm5BR2thNFExcFZqQUM4SnhkekF3azlzVF8zMmR5MWs3Mzcxb2dMcVJxcjROMGwzOHBsVUJFRXE5T1ZVUDZsOEp4cWlwZ0EyWkl0SmZkNlE?oc=5",
+   "published": "2026-12-16T06:26:27+00:00",
+   "summary": "Як податкова звітність отримує ознаку «Історія подання» і коли подавати «Звітну», «Нову звітну» або «Уточнюючу» декларацію poltava.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "db8d9f0d05d0d356",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Повернути помилково або надміру сплачені кошти можна онлайн через Електронний кабінет - poltava.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mRmJsT0F1NnplaHljNy1KWlZzNnlJdDc3ZXpoR2Z5b1pXbGFVSzZ4bUhHTHlBM29vZTVZR3NRYldvSHVNMnVsYVR3Nk5welJiLXNBakVYUk5ZQjJsNFZZTU1jQ081U1U4eEE?oc=5",
+   "published": "2026-12-16T06:25:42+00:00",
+   "summary": "Повернути помилково або надміру сплачені кошти можна онлайн через Електронний кабінет poltava.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "fe4e008f48a15b46",
    "source": "Google Новини: Вінниця",
    "title": "У Вінниці прощаються з оборонцем Олександром Гайдуком - Суспільне | Новини",
@@ -34791,6 +35349,18 @@
    "first_seen": "2026-12-16T12:52:32.076410+00:00"
   },
   {
+   "id": "c2d2115576b3716c",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "15 років ув’язнення: засуджено військовослужбовця, який після окупації Криму перейшов на бік ворога - Офіс Генерального прокурора",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNGl0bVdnRjNoRnVjckppRGg1OElRTnBEZUNwYVRId1dPa1RLdGNzVDFIYzVPcjUxejhvZjhWaDhmVUNZLVUyanZBT3BLTGdPd25HVHFlRTRlbzk1OU1vZmpMWTdaNXpRbXExRWJmQlN3elRyY3NTY2NBZnJnZllUVUdKSFRUTzRWMHpN?oc=5",
+   "published": "2026-12-16T06:21:46+00:00",
+   "summary": "15 років ув’язнення: засуджено військовослужбовця, який після окупації Криму перейшов на бік ворога Офіс Генерального прокурора",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "a37d66fa625054d7",
    "source": "Google Новини: Вінниччина",
    "title": "Мокрий сніг і дощ накриють Вінниччину: чого очікувати від погоди 16 грудня - Вінниця Сьогодні",
@@ -34806,6 +35376,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "507f4ef5c06c0c03",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Як здійснити онлайн реєстрацію для отримання послуг та консультацій у центрах обслуговування платників ДПІ ГУ ДПС у Львівській області - lv.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92MkM0ZHdYOWd5N3BVZGh4eEpHOC1tSXE2bEJ2eElPeGhsT0NybnhRX0dEOWt3ZkhDWFlJcEdGZlk5bkF1ZW1ydUlObHkzTHBIbUVOdHd0dGxNbGlCQWJBQWlUUQ?oc=5",
+   "published": "2026-12-16T06:17:57+00:00",
+   "summary": "Як здійснити онлайн реєстрацію для отримання послуг та консультацій у центрах обслуговування платників ДПІ ГУ ДПС у Львівській області lv.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
    "id": "0e980b755b105242",
    "source": "stryzhavska-rada.gov.ua",
    "title": "Увага! Погіршення погодніх умов",
@@ -34816,6 +35398,42 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
+   "id": "d080705653fb0ca6",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Єдиний податок: понад 16,7 млрд грн перерахували столичні платники до бюджету Києва - kyiv.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83NlNiN2JWclVNbDNVT1JJQzh5cWJDNUloa2U4R19NY3RYTTAxTDNYU1VBaFVoY2JBR1NWTHpzNkZIWENKS2J0U0E1elg0bE5OejY3MUJxaGVYWDlNTGQ1X2ZHandrdw?oc=5",
+   "published": "2026-12-16T06:15:06+00:00",
+   "summary": "Єдиний податок: понад 16,7 млрд грн перерахували столичні платники до бюджету Києва kyiv.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "d6a230cfda8a4c4d",
+   "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
+   "title": "Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону - Офіс Генерального прокурора",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hc0k5RkFJNFdxWXJ3N2J4VzdEaThSXzMteUp1aW1xMFVjMlNja2Q0cWlvc3JMUll1TXJuODdfdG9EY3hwUk96TUxOR0RMVXhnWU5nako4SFFORVc1aWd0RXdR?oc=5",
+   "published": "2026-12-16T06:05:22+00:00",
+   "summary": "Новини та публікації - Спеціалізована прокуратура у військовій та оборонній сфері Центрального регіону Офіс Генерального прокурора",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
+  },
+  {
+   "id": "fe23274e643690ad",
+   "source": "tax.gov.ua (ДПС) · через Google",
+   "title": "Податковий календар бухгалтера: що потрібно встигнути зробити до 16 грудня 2026 року - kherson.tax.gov.ua",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pODJsLWV2a2llcUdPYkQyRkthczBWUHY4NnlfblVSRkF2dl9wdHAtNHVTeDQ5MG5zUUtEQWN1NXpkWUoyYkFNdFpMVlNxWFJJSFJ4WDNWR1BqT3E3YUxjUjcxUmFnbVJOWXc?oc=5",
+   "published": "2026-12-16T06:00:45+00:00",
+   "summary": "Податковий календар бухгалтера: що потрібно встигнути зробити до 16 грудня 2026 року kherson.tax.gov.ua",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "9fd92906a4fee1d9",
@@ -34832,6 +35450,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "3ab1a3213dcd0c26",
+   "source": "mod.gov.ua (Міноборони)",
+   "title": "Бойові втрати ворога на 16 грудня 2026 року",
+   "link": "https://mod.gov.ua/news/bojovi-vtrati-voroga-na-16-grudnya-2026-roku",
+   "published": "2026-12-16T05:21:19+00:00",
+   "summary": "Втрати ворога за 15 грудня 2026 року: знищено 1 570 російських військових, 563 БПЛА, 6 артилерійських систем.",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:44:27.011603+00:00"
   },
   {
    "id": "4a369546fbcb7a7e",
@@ -34968,7 +35598,7 @@
   },
   {
    "id": "18198b18c9f88dec",
-   "source": "vmr.gov.ua · через Google",
+   "source": "new.vmr.gov.ua · через Google",
    "title": "Оплата лише за матеріали. До 15 грудня внутрішньо переміщені особи у Вінниці можуть скористатися послугами фарбування та кератинового відновлення волосся - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcDB2WXZGQzQ2VTltQVVzM0Z4Ym5hQ0R6QU1mSUJ5Q25vVWk0NW5XdVdVSE9jVktsdmdrRTB3aTRnUVcwWUEtTk50bThIZVJTb0hObGxzbFBxWld3cTNIc0trYWt2UndJQmUyUVN3emY3aFFIMjVISTNaMHcxWk4xajQwYVdMQVhXZ05oOVNtckRSQ2hFbXRralI0SG1YSExqRkxpblBLWmpYTl9aRy0tYmxDTHdvQXVRRzZjZ0xnQk1FM1FabTd6Ti1FTms4WW1KVlBvcGNRUjZ5YVM2SFR5eTM5UVh5MGlydXhTb2J3bmI3ZHlZanAza3JocnlCS2xHN1Qzd29vZXdDUDhaUXV6UkwzZw?oc=5",
    "published": "2026-12-15T23:00:43+00:00",
@@ -35089,18 +35719,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -36968,7 +37586,7 @@
   },
   {
    "id": "b910979f4f313c61",
-   "source": "vmr.gov.ua · через Google",
+   "source": "new.vmr.gov.ua · через Google",
    "title": "Військові 79-ї десантно-штурмової бригади та 131-го розвідбату отримали чергову допомогу від команди Міжрегіонального координаційного гуманітарного штабу - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQUFXNUVoUnhEWHZPUWVQNFFKaDRNTkh2X1JVZm5RbUJ1OVZkemx4QU9hVXVpQzVPZ29CTVJ3YnhkTVN2TVdNNzNZT241dmhTRU44OGN5RFBoUWUyR3dfRlZ3RUlJSVlfZjF1NnkzcFFrc1dOYW1KS19SSmVmbEMxY2ZoSGVIcTZhanFWajk0dVBNQXJ1dk5zQTFmcUhnTVVmUkVNMm5TTU1WRmp3Q2hMYXNmRkVTLXg1UFR0VVdaM0N1bTNZYzRYelJYWGdMSmhkWnFmQTBLU2QxMGlEX1NncFNCQnRWbGtIYjVpV2J4MWRrUkhYemd3NWRvSzZBaV9MSTJScXg1WjQtRUU?oc=5",
    "published": "2026-12-15T10:01:00+00:00",
@@ -38931,21 +39549,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "1ed158cb78e7b8ca",
-   "source": "vin.gp.gov.ua · через Google",
-   "title": "На Вінниччині чоловіка підозрюють в експлуатації двох братів з ментальними порушеннями для створення жорстокого відеоконтенту - Вінницька обласна прокуратура",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYktLbmFKUnUwRjk2dGVKRDR3VG11d25BaDBsQ3FOVVozYVdMNzZTVjR2cnliQVZjUWp3d1FVenFVVDdJM1Z0VkZjODRwMnAzUHhzNHVTNnRkbUtSV3R1SVlxeV9iZ2t1VFhHWTk1RnFhSkVmNHZoYm1jSEEycGdiRw?oc=5",
-   "published": "2026-12-14T13:15:21+00:00",
-   "summary": "На Вінниччині чоловіка підозрюють в експлуатації двох братів з ментальними порушеннями для створення жорстокого відеоконтенту Вінницька обласна прокуратура",
-   "group": "city",
-   "mentions": [
-    "вінницька",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
-  },
-  {
    "id": "af1e759f238c71a0",
    "source": "votg.gov.ua",
    "title": "Відбулося засідання виконавчого комітету Вороновицької селищної ради",
@@ -39027,7 +39630,7 @@
   },
   {
    "id": "f3064a6295f78715",
-   "source": "vmr.gov.ua · через Google",
+   "source": "new.vmr.gov.ua · через Google",
    "title": "У Вінницькій міській раді відзначили спортсменів, тренерів та представників боксерської спільноти - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFY3NVJ4RzEwZHhPWHVfcnBsZ3NjSnNsVXk5dzQzQjVpWkJoR0lEa0lpVExweGNJdTJ0V0I5UGpSM2llM2QzS3FIRDhFQzVWeHlFYkNMU2UwOFl3Z3p1VGVsT1k0VWxHUEFwVW1fcF9xaEJBeVJxZXo4RTktM3YxTmtoRENWWkNpTy1TaVc2NHE4TVpHUTRLd0Fhcl9lZDFfZDZzNFd1ZnZNZ2NTYU9ValBqeWE0dFNQ?oc=5",
    "published": "2026-12-14T13:00:00+00:00",
@@ -40079,44 +40682,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "f58432bf9684ec68",
-   "source": "Google Новини: Вінниччина",
-   "title": "Нічна атака на Вінниччину - у приватному секторі пошкоджені житлові будинки, минулося без постраждалих - informator.ua",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbmZkM1E4N01hRE9VaDRwTFFFb2ZDaDZ2NW9ZeTRiUXBGMXE0SEI5TVNHQ1B4SjRLYS1wXzhtMHB1clM0ZzV2X0l4c1czUWt2OU9pSUhaTkhnMml0WUNVRXltc1lvcHFpei1PVHNQcU4zRS1RYlNGUjUzeUhXRXlsWTc3YUJmZTQwTlpWVzFzVFozMjN5eVo4eGJzUG9KcE5uOWp3Yml1Q2RSdHZKZFpTZ0pRVmRkelA2LU9aS25oUmMtQ0hlcS0tcXZvOTc?oc=5",
-   "published": "2026-12-14T09:09:37+00:00",
-   "summary": "Нічна атака на Вінниччину - у приватному секторі пошкоджені житлові будинки, минулося без постраждалих informator.ua",
-   "group": "google",
-   "mentions": [
-    "вінниччину"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "deb8087ab2864a89",
-   "source": "Google Новини: Вінницький",
-   "title": "У Ладижині почали відновлювати теплопостачання після російських атак. Читайте на UKR.NET - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GRm5XamUwNEl6bFJMblN5U2hGeHg2ZEVid2pvcGRYMXVQNlpEWS12VkhibjlsOEdIR0gzZncydmRBR3oxRXRNZXUyWUdneE5uWnl0dnh4V2xnOGNPeDdZZU1xWWNaMXFqeDZ5bA?oc=5",
-   "published": "2026-12-14T09:06:02+00:00",
-   "summary": "У Ладижині почали відновлювати теплопостачання після російських атак. Читайте на UKR.NET Ukr.net",
-   "group": "google",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "853a48ae9a45ba93",
-   "source": "Google Новини: Вінницький",
-   "title": "На Гайсинщині водолази за допомогою підводного дрона знайшли потопельника - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ZUhzR2wxeDV2ODc1c09EbmZpVzJOdGtUdVdhLVZ1UjU1SUExTXNsZjFjYjl6aTVPMTNWZmpSY09XTGlrMEo4M2FOc0dMR1UzRXFwYU1FcFlGTG43M0Q2NGtqU3N6V2dj?oc=5",
-   "published": "2026-12-14T09:06:02+00:00",
-   "summary": "На Гайсинщині водолази за допомогою підводного дрона знайшли потопельника Ukr.net",
-   "group": "google",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
    "id": "a0426fa1899d4336",
    "source": "olgopilska-gromada.gov.ua",
    "title": "Звернення голови громади до Дня вшанування учасників ліквідації наслідків аварії на Чорнобильській АЕС",
@@ -40129,20 +40694,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "7d3ccf963fcc217c",
-   "source": "Google Новини: Вінниця",
-   "title": "Вінниця обійшла 49 міст України за рівнем відкритості влади - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnJLQ1pvd2JlTE45Y3A5NmlwVFJXUjRqSEZuRFVWN1ZKWHI4dXJMZHEzQk5oakJVby1JYXVDeVFDcUNYZ0Npc2tHWWxsZXp3MFU1WVZ6d1U0NWZBNVc5WU1jQS1rS3RjVmxJMnJqUGFpb21UZFlHOHJPQi11dmlZdkI3eWFOMUYtRlE?oc=5",
-   "published": "2026-12-14T09:03:11+00:00",
-   "summary": "Вінниця обійшла 49 міст України за рівнем відкритості влади Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
    "id": "f83a223daa442b0d",
    "source": "vin.gp.gov.ua · через Google",
    "title": "Офіційні сторінки кваліфікаційно-дисциплінарної комісії прокурорів в соціальних мережах. - Вінницька обласна прокуратура",
@@ -40152,20 +40703,6 @@
    "group": "city",
    "mentions": [
     "вінницька"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "0ab2b2eb245b3823",
-   "source": "Google Новини: Вінницька область",
-   "title": "На Вінниччині розкрили перші подробиці нічної ворожої атаки (фото) - РБК-Україна",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHNFVWpWZWw0aTAzYWNmOHEya0plRFFYZDNaVW1FWTJIbk5HTTl1Ml82UVRDamxtanBFRDRGeXA2VjNDZTM2dnhFYktrbjl5aW50bmNHWm5UM3RFbHgtQjg2LXpDSEk3Y1NCakFTbTB2VkI5eTFnN3hTZVgxOE12N1VEMC0zUmJiR0JOOFZuUkRtczkwSHdr0gGcAUFVX3lxTE5JRXZMTldfQm1jV2xOd2p4WDdON2ZET21lcFRZVUJXYzBsODFvWUduaXh1a21wTjU0ZkprMEFYNGplR2YzS1FxUGR5SnNPVVRGakk4enFnRUVUNnZreUc0emtUVXoxS3RtZXZBLVFqWWRnV2V5T0VsRnBQYTFwZndoOHlORmxrOElMZmNqa1FhVkx4V1plZ2Q2a3NkSg?oc=5",
-   "published": "2026-12-14T08:44:00+00:00",
-   "summary": "На Вінниччині розкрили перші подробиці нічної ворожої атаки (фото) РБК-Україна",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
@@ -40216,63 +40753,6 @@
    "group": "oblast",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "b6fb5b6904b4531b",
-   "source": "Google Новини: Вінниця",
-   "title": "700 гімнасток з усієї України змагалися у Вінниці - Суспільне | Новини",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYnlxM1lFbWxZcmd5a0xqY0FXTEJJRWtxSWxIbmZRWjZZRVQ3Sjc2X1F1M3hKY1JFN0xlRS1JQUlMbnhIRVJiVW5aUl9jakExYVdzOE5lNHJibGd3Y1ZwVHlEaklzUmdRd0ptTFZ2eGJZMldJaWh1bnhGZFpITUZFVmRNS2sxTm9LaXVDNERuOFBnME1JWnfSAZsBQVVfeXFMTXFQa3FxR2tieVpUaExGLU5LR0h3anJFZWVsVHJpcHdoOEdaY3hjTWJKeU5VVE50SjZPY2ZGYWhXYTZVSHJvVjhaMWZGQ3QwMktyalpEaGpiMkFFWW5uTlRXY19acVJGS0lKVjJCaXkycjdvODdDaHhhNmNFVEJyZFplODlha1c5X0dZa1VTQ2o4SFkzWE9LcFNKenM?oc=5",
-   "published": "2026-12-14T08:29:40+00:00",
-   "summary": "700 гімнасток з усієї України змагалися у Вінниці Суспільне | Новини",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "81a131f2bf7ffaf9",
-   "source": "Google Новини: Вінниччина",
-   "title": "Після нічної атаки РФ на Вінниччині пошкоджені будинки: як допоможуть власникам - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnYTZNd2lYcmtjcWt0bjY4aUlHemlsd1puekFnMnhSOEdqck9zUzNNXzc0cUdLT3ZWcDRobjBTMlN5cV9aLUkwbkhOSzdWbnl2Uk9Lb1ZqbnhLMFZGQTJDSDVOVDloUnphandWdQ?oc=5",
-   "published": "2026-12-14T08:23:00+00:00",
-   "summary": "Після нічної атаки РФ на Вінниччині пошкоджені будинки: як допоможуть власникам Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "0dcfdf9c5f7248cd",
-   "source": "Google Новини: Вінниччина",
-   "title": "На Вінниччині ДБР викрило військового на хабарі за «захист» від ТЦК - Вінниця.інфо",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGFtTFB0U09qX2RoRmFmTW9HWWFNdVZNUjBXa1dRS0pQeVRmYWxSQW90VFI0T2dyMU9GMzRWS29KWnFWdW5SdTcxbldzNXpZTktVZjdpMl8wSGUxcUhYRDhSMFl6dzF2RUg2U184Z2Z0WV9xTk1zWkx3cmpPemVWTVRTM2IxOUhEVWxuODBHNzRoRldBT2I1ZVJRNzdaaTBm?oc=5",
-   "published": "2026-12-14T08:22:00+00:00",
-   "summary": "На Вінниччині ДБР викрило військового на хабарі за «захист» від ТЦК Вінниця.інфо",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "93b0868e00e41515",
-   "source": "Google Новини: Вінницька область",
-   "title": "На Вінниччині — нові руйнування від обстрілів: вночі росіяни пошкодили житлові будинки (ФОТО) - DSNews",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMU9lQ3pGU3l4R2JjMXBVS1liY0JZUVk4NEQ4S0dTS3VnQUVqNVluZkFEbE1HZkkyeld4SHhpSkxUX3h2N2VTV2F5QzdxeFVPRy16RGdydXdleDhlU0w5OFZ4VHRhRGxjcEQzVHZYd0dDSFhsNXlTM1RxUWZLTmhub1d5c3hhSzFXYlFZeGV5TnRMWVBDZkctR0xtakQ4NnBmNVc5cVE3SDV4YVlzRUp5SU05ZjlhaHE2M01rWnFxbmVwTG5mcnNaamxUbFltbU43MjV4VV9oS2dnVjhPTnBJ0gHkAUFVX3lxTE5iYXloU09vbXAzQnNKV19jcktMODlqcF9RUGs3cGVVUkNudFg1LWtDdjZSTGR6cl9rSFk4bVlIZkYzZTE5Z3lvLTROR3pIUHZWMlpCX3hjVXBMNS1JSnFrYXYxNF8tNEZuNGh4WG9Zbk5QR0dzMVp4dG5ad1ZPWUpnblktV0NXaFFuWEo4RVVEdlVVTTRHZjBfa29rQTJaZFkzZ1pNdzlBdGhJa3BIOW5qOFpPbGhlSl9EN2pmRlRyZnNSWTFxLW5ZRmlIS2pROW4tQ2dkdTk3NWRzclNGZ09Na2lHSg?oc=5",
-   "published": "2026-12-14T08:19:48+00:00",
-   "summary": "На Вінниччині — нові руйнування від обстрілів: вночі росіяни пошкодили житлові будинки (ФОТО) DSNews",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
@@ -41820,7 +42300,7 @@
   },
   {
    "id": "0264cfaf45edff40",
-   "source": "vmr.gov.ua · через Google",
+   "source": "new.vmr.gov.ua · через Google",
    "title": "У Вінниці роз’яснили, хто відповідає за утримання прибудинкових територій та внутрішньодворових проїздів - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWduUC1BSkk4VU9KbV80MGcyWFhnaWgzSEVQMjQ3YnFwa1FUNF9ZMk1nX3RPZklzMGtkOE9EQ1FyNWZVRVpIeWdra1BEQUNLZkhWMldaeFI4bWJCQm1zdDJINEJyYUZjSFJUVnJ3Zl9mSFU2M3h5RmRpWjMxeFJ5Q3JVTm9XVWhlZ1FaaUFUR1dqRjR4Ml9wbUpKNVFha291QlA0OEMzbjRlcnVVOXZXSjFuTFVFb2RRdFo0QlpHVlAxTGtrQ3N5RWNaVVVBUQ?oc=5",
    "published": "2026-12-11T10:23:00+00:00",
@@ -44619,18 +45099,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "430864019a0c1065",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "6 груд. 2026 11:00 Національний банк ввів у обіг пам’ятну монету до 35-річчя Збройних Сил України",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-vviv-u-obig-pamyatnu-monetu-do-35-richchya-zbroynih-sil-ukrayini",
-   "published": "2026-12-06T12:00:00+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
    "id": "ec5d06db7bd8b974",
    "source": "rda-hm.gov.ua",
    "title": "Богдан КУЗНЕЦ: З Днем Збройних Сил України!",
@@ -45307,30 +45775,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "9a035885af651341",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "3 груд. 2026 15:00 Національний банк розпочав реалізацію плану зі зміни валюти курсоутворення",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-rozpochav-realizatsiyu-planu-zi-zmini-valyuti-kursoutvorennya",
-   "published": "2026-12-03T12:00:00+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "da3a43f422fb874a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "3 груд. 2026 15:00 10 запитань та відповідей про плани НБУ щодо зміни валюти курсоутворення",
-   "link": "https://bank.gov.ua/ua/news/all/10-zapitan-ta-vidpovidey-pro-plani-nbu-schodo-zmini-valyuti-kursoutvorennya",
-   "published": "2026-12-03T12:00:00+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
    "id": "7d1fb757f7a52dd1",
@@ -47062,5 +47506,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-17T18:37:03.614325+00:00"
+ "updated": "2026-12-17T18:44:27.011603+00:00"
 }
