@@ -509,21 +509,21 @@ sources:
   url: https://setam.net.ua/auctions/filters/region%3D2%3B/tab/upcoming
   type: setam
   group: auctions
-- name: "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)"
+- name: 'Історія: знаменні й пам''ятні дати Вінниччини 2027 (бібліотека)'
   type: history
   parser: library
   year: 2027
   group: history
   min_gap_minutes: 720
   url: https://library.vn.ua/e-library/katalog/znamenni-i-pamyatni-dati-2027-roku
-- name: "Історія: календар пам'ятних дат 2027 (Нацрада)"
+- name: 'Історія: календар пам''ятних дат 2027 (Нацрада)'
   type: history
   parser: nrada
   year: 2027
   group: history
   min_gap_minutes: 720
   url: https://webportal.nrada.gov.ua/usefullinks/kalendar-pam-yatnyh-dat-na-2027-rik/
-- name: "Історія: святкові й пам'ятні дні 2027 (закон)"
+- name: 'Історія: святкові й пам''ятні дні 2027 (закон)'
   type: history
   file: zakon2027.txt
   year: 2027
@@ -537,11 +537,6 @@ sources:
   min_gap_minutes: 120
 - name: t-online Leben (DE)
   url: https://www.t-online.de/leben/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Focus Praxistipps (DE)
-  url: https://praxistipps.focus.de/
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
@@ -560,18 +555,58 @@ sources:
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
-- name: The Spruce (US)
-  url: https://www.thespruce.com/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
 - name: Lifehacker (US)
   url: https://lifehacker.com/
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
-- name: Real Simple (US)
-  url: https://www.realsimple.com/
+- name: Stern Lifestyle (DE)
+  url: https://www.stern.de/lifestyle/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: GEO Wissen (DE)
+  url: https://www.geo.de/wissen/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Frankfurter Rundschau Ratgeber (DE)
+  url: https://www.fr.de/ratgeber/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Öko-Test (DE)
+  url: https://www.oekotest.de/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Interia Porady (PL)
+  url: https://porady.interia.pl/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Beszamel (PL)
+  url: https://beszamel.se.pl/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Poradnik Zdrowie (PL)
+  url: https://www.poradnikzdrowie.pl/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Better Homes and Gardens (US)
+  url: https://www.bhg.com/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Serious Eats (US)
+  url: https://www.seriouseats.com/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Consumer Reports (US)
+  url: https://www.consumerreports.org/
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
