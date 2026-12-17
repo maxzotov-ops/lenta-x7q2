@@ -43,696 +43,12 @@
  ],
  "status": [
   {
-   "source": "Вінницька обласна рада",
-   "ok": true,
-   "count": 10,
-   "via": "rss",
-   "sec": 0.8,
-   "ts": 1797529473,
-   "cursor": null
-  },
-  {
-   "source": "vin.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 10.3,
-   "ts": 1797529483,
-   "cursor": null
-  },
-  {
-   "source": "vinrda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 8.8,
-   "ts": 1797529481,
-   "cursor": null
-  },
-  {
-   "source": "vmr.gov.ua · через Google",
-   "ok": true,
-   "count": 67,
-   "via": "rss",
-   "sec": 0.5,
-   "ts": 1797529473,
-   "cursor": null
-  },
-  {
-   "source": "vn.npu.gov.ua · через Google",
-   "ok": true,
-   "count": 5,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797529473,
-   "cursor": null
-  },
-  {
-   "source": "vn.cdc.gov.ua",
-   "ok": true,
-   "count": 21,
-   "via": "html-auto",
-   "sec": 11.5,
-   "ts": 1797529484,
-   "cursor": null
-  },
-  {
-   "source": "vin.gp.gov.ua · через Google",
-   "ok": true,
-   "count": 25,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797529473,
-   "cursor": null
-  },
-  {
-   "source": "cerkva.vn.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.1,
-   "ts": 1797529475,
-   "cursor": null
-  },
-  {
-   "source": "tulchin-rda.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 5.1,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "hram.ros.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://hram.ros.ua/feed/",
-   "sec": 1.2,
-   "ts": 1797529474,
-   "cursor": null
-  },
-  {
-   "source": "ivaniv-gromada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 5.4,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "vn.ukrstat.gov.ua",
-   "ok": true,
-   "count": 1,
-   "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.3,
-   "ts": 1797529476,
-   "cursor": null
-  },
-  {
-   "source": "vntu.edu.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.9,
-   "ts": 1797529475,
-   "cursor": null
-  },
-  {
-   "source": "niva-v.com.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 9.0,
-   "ts": 1797529482,
-   "cursor": null
-  },
-  {
-   "source": "vinwood.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 4.4,
-   "ts": 1797529477,
-   "cursor": null
-  },
-  {
-   "source": "vintest.org.ua",
-   "ok": true,
-   "count": 5,
-   "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 5.2,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "news.donnu.edu.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 4.1,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "vtei.com.ua",
-   "ok": true,
-   "count": 6,
-   "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 4.0,
-   "ts": 1797529479,
-   "cursor": null
-  },
-  {
-   "source": "vki.vin.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 6.5,
-   "ts": 1797529481,
-   "cursor": null
-  },
-  {
-   "source": "bplbrailov.com.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 2.5,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "vintravel.vn.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://vintravel.vn.ua/feed/",
-   "sec": 7.9,
-   "ts": 1797529485,
-   "cursor": null
-  },
-  {
-   "source": "chessvin.org.ua",
-   "ok": true,
-   "count": 18,
-   "via": "rss: https://chessvin.org.ua/feed.xml",
-   "sec": 0.4,
-   "ts": 1797529478,
-   "cursor": null
-  },
-  {
-   "source": "vsei.vn.ua",
-   "ok": true,
-   "count": 16,
-   "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.7,
-   "ts": 1797529480,
-   "cursor": null
-  },
-  {
-   "source": "agronomichna-gromada.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 4.8,
-   "ts": 1797529483,
-   "cursor": null
-  },
-  {
-   "source": "babchynecka-gromada.gov.ua",
-   "ok": true,
-   "count": 1,
-   "via": "html-auto",
-   "sec": 4.6,
-   "ts": 1797529482,
-   "cursor": null
-  },
-  {
-   "source": "bar-city.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 4.9,
-   "ts": 1797529483,
-   "cursor": null
-  },
-  {
-   "source": "radabershad.gov.ua",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 5.4,
-   "ts": 1797529484,
-   "cursor": null
-  },
-  {
-   "source": "bratslav-rada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.5,
-   "ts": 1797529480,
-   "cursor": null
-  },
-  {
-   "source": "vapnyarska-gromada.gov.ua",
-   "ok": true,
-   "count": 12,
-   "via": "html-auto",
-   "sec": 15.5,
-   "ts": 1797529496,
-   "cursor": null
-  },
-  {
-   "source": "vendichanska-gromada.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 20.3,
-   "ts": 1797529501,
-   "cursor": null
-  },
-  {
-   "source": "votg.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: http://votg.gov.ua/feed",
-   "sec": 3.6,
-   "ts": 1797529485,
-   "cursor": null
-  },
-  {
-   "source": "haisyn-municipality.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.5,
-   "ts": 1797529483,
-   "cursor": null
-  },
-  {
-   "source": "gluhovecka-gromada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 33.4,
-   "ts": 1797529515,
-   "cursor": null
-  },
-  {
-   "source": "gnivan-miskrada.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 33.6,
-   "ts": 1797529516,
-   "cursor": null
-  },
-  {
-   "source": "gosilrada.gov.ua",
-   "ok": true,
-   "count": 24,
-   "via": "html-auto",
-   "sec": 37.5,
-   "ts": 1797529520,
-   "cursor": null
-  },
-  {
-   "source": "dashiv-rada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 35.0,
-   "ts": 1797529518,
-   "cursor": null
-  },
-  {
-   "source": "dzhulynska-gromada.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 39.0,
-   "ts": 1797529522,
-   "cursor": null
-  },
-  {
-   "source": "dzhurynska-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 38.0,
-   "ts": 1797529521,
-   "cursor": null
-  },
-  {
-   "source": "viitivtsi-gromada.gov.ua",
-   "ok": true,
-   "count": 13,
-   "via": "html-auto",
-   "sec": 39.1,
-   "ts": 1797529523,
-   "cursor": null
-  },
-  {
-   "source": "zhmerinka-adm.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 5.3,
-   "ts": 1797529489,
-   "cursor": null
-  },
-  {
-   "source": "illintsi-mrada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
-   "sec": 5.1,
-   "ts": 1797529490,
-   "cursor": null
-  },
-  {
-   "source": "kalynivska-objednana-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 38.3,
-   "ts": 1797529524,
-   "cursor": null
-  },
-  {
-   "source": "komr.gov.ua",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 4.0,
-   "ts": 1797529493,
-   "cursor": null
-  },
-  {
-   "source": "kopaygorod-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 41.2,
-   "ts": 1797529531,
-   "cursor": null
-  },
-  {
-   "source": "krasnopilka-gromada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 39.1,
-   "ts": 1797529532,
-   "cursor": null
-  },
-  {
-   "source": "krzgromada.gov.ua",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 39.6,
-   "ts": 1797529535,
-   "cursor": null
-  },
-  {
-   "source": "kunkivska-gromada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 35.5,
-   "ts": 1797529536,
-   "cursor": null
-  },
-  {
-   "source": "ladrada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 35.6,
-   "ts": 1797529551,
-   "cursor": null
-  },
-  {
-   "source": "lyp.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 38.6,
-   "ts": 1797529555,
-   "cursor": null
-  },
-  {
-   "source": "lityn-selrada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 38.5,
-   "ts": 1797529556,
-   "cursor": null
-  },
-  {
-   "source": "lmotg.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 4.2,
-   "ts": 1797529524,
-   "cursor": null
-  },
-  {
-   "source": "mahnivska-gromada.gov.ua",
-   "ok": true,
-   "count": 14,
-   "via": "html-auto",
-   "sec": 37.8,
-   "ts": 1797529559,
-   "cursor": null
-  },
-  {
-   "source": "mpmr.gov.ua",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 38.0,
-   "ts": 1797529560,
-   "cursor": null
-  },
-  {
-   "source": "murafska-gromada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 37.7,
-   "ts": 1797529561,
-   "cursor": null
-  },
-  {
-   "source": "murkur-gromada.gov.ua",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 38.5,
-   "ts": 1797529562,
-   "cursor": null
-  },
-  {
-   "source": "nemyriv-mrada.gov.ua",
-   "ok": true,
-   "count": 19,
-   "via": "html-auto",
-   "sec": 38.3,
-   "ts": 1797529563,
-   "cursor": null
-  },
-  {
-   "source": "obodivska-gromada.gov.ua",
-   "ok": true,
-   "count": 16,
-   "via": "html-auto",
-   "sec": 39.4,
-   "ts": 1797529570,
-   "cursor": null
-  },
-  {
-   "source": "olgopilska-gromada.gov.ua",
-   "ok": true,
-   "count": 11,
-   "via": "html-auto",
-   "sec": 39.8,
-   "ts": 1797529572,
-   "cursor": null
-  },
-  {
-   "source": "orativska-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 39.5,
-   "ts": 1797529575,
-   "cursor": null
-  },
-  {
-   "source": "ps.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 38.0,
-   "ts": 1797529574,
-   "cursor": null
-  },
-  {
-   "source": "pog-mrada.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.2,
-   "ts": 1797529553,
-   "cursor": null
-  },
-  {
-   "source": "raygorod-otg.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 40.8,
-   "ts": 1797529594,
-   "cursor": null
-  },
-  {
-   "source": "samhorodotska.ukr.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.4,
-   "ts": 1797529559,
-   "cursor": null
-  },
-  {
-   "source": "svrn.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 41.0,
-   "ts": 1797529597,
-   "cursor": null
-  },
-  {
-   "source": "sobolivska-gromada.gov.ua",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 40.2,
-   "ts": 1797529599,
-   "cursor": null
-  },
-  {
-   "source": "strada.vn.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://strada.vn.ua/rss",
-   "sec": 6.5,
-   "ts": 1797529566,
-   "cursor": null
-  },
-  {
-   "source": "stryzhavska-rada.gov.ua",
-   "ok": true,
-   "count": 4,
-   "via": "html-auto",
-   "sec": 41.5,
-   "ts": 1797529601,
-   "cursor": null
-  },
-  {
-   "source": "studenyanska-gromada.gov.ua",
-   "ok": true,
-   "count": 8,
-   "via": "html-auto",
-   "sec": 41.0,
-   "ts": 1797529602,
-   "cursor": null
-  },
-  {
-   "source": "sutysky-rada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 34.2,
-   "ts": 1797529596,
-   "cursor": null
-  },
-  {
-   "source": "teplyk-vin.gov.ua",
-   "ok": true,
-   "count": 13,
-   "via": "html-auto",
-   "sec": 41.0,
-   "ts": 1797529604,
-   "cursor": null
-  },
-  {
-   "source": "tyvriv-miskrada.gov.ua",
-   "ok": true,
-   "count": 3,
-   "via": "html-auto",
-   "sec": 40.5,
-   "ts": 1797529606,
-   "cursor": null
-  },
-  {
-   "source": "tomashpilska-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 42.3,
-   "ts": 1797529613,
-   "cursor": null
-  },
-  {
-   "source": "trostyanec-gromada.gov.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 41.5,
-   "ts": 1797529614,
-   "cursor": null
-  },
-  {
-   "source": "tulchynska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 41.7,
-   "ts": 1797529616,
-   "cursor": null
-  },
-  {
-   "source": "turbivska.gromada.org.ua",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 41.4,
-   "ts": 1797529616,
-   "cursor": null
-  },
-  {
    "source": "ulaniv-rada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
    "sec": 36.8,
    "ts": 1797529630,
-   "cursor": null
-  },
-  {
-   "source": "rada.ekhmilnyk.gov.ua · через Google",
-   "ok": true,
-   "count": 1,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529597,
    "cursor": null
   },
   {
@@ -772,15 +88,6 @@
    "cursor": null
   },
   {
-   "source": "yakushynecka-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1797529605,
-   "cursor": null
-  },
-  {
    "source": "yampil-miskrada.gov.ua",
    "ok": true,
    "count": 8,
@@ -817,75 +124,12 @@
    "cursor": null
   },
   {
-   "source": "rda-m-p.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 5.9,
-   "ts": 1797529620,
-   "cursor": null
-  },
-  {
-   "source": "zhmerynka-rda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
-   "sec": 2.4,
-   "ts": 1797529618,
-   "cursor": null
-  },
-  {
-   "source": "zhmr.gov.ua (Жмеринська міськрада)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://zhmr.gov.ua/rss.xml",
-   "sec": 2.4,
-   "ts": 1797529619,
-   "cursor": null
-  },
-  {
    "source": "new.vmr.gov.ua · через Google",
    "ok": true,
    "count": 7,
    "via": "rss",
    "sec": 7.5,
    "ts": 1797529626,
-   "cursor": null
-  },
-  {
-   "source": "library.vn.ua (обласна бібліотека)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.0,
-   "ts": 1797529623,
-   "cursor": null
-  },
-  {
-   "source": "filarm.vn.ua (філармонія)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.6,
-   "ts": 1797529623,
-   "cursor": null
-  },
-  {
-   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529623,
-   "cursor": null
-  },
-  {
-   "source": "voe.com.ua (Вінницяобленерго) · через Google",
-   "ok": true,
-   "count": 19,
-   "via": "rss",
-   "sec": 0.4,
-   "ts": 1797529623,
    "cursor": null
   },
   {
@@ -1445,33 +689,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 1.5,
-   "ts": 1797531983,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 3.7,
-   "ts": 1797531985,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 52,
-   "via": "prozorro: стрічка 1 стор., від 17.12 18:11Z, у регіоні 58, без деталей 0, повний прохід",
-   "sec": 12.0,
-   "ts": 1797531993,
-   "cursor": 1797531981
-  },
-  {
    "source": "Stern Lifestyle (DE)",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
@@ -1556,6 +773,789 @@
    "sec": 2.6,
    "ts": 1797531984,
    "cursor": null
+  },
+  {
+   "source": "Вінницька обласна рада",
+   "ok": true,
+   "count": 10,
+   "via": "rss",
+   "sec": 0.9,
+   "ts": 1797532624,
+   "cursor": null
+  },
+  {
+   "source": "vin.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
+   "sec": 10.5,
+   "ts": 1797532634,
+   "cursor": null
+  },
+  {
+   "source": "vinrda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
+   "sec": 6.4,
+   "ts": 1797532630,
+   "cursor": null
+  },
+  {
+   "source": "vmr.gov.ua · через Google",
+   "ok": true,
+   "count": 62,
+   "via": "rss",
+   "sec": 0.7,
+   "ts": 1797532624,
+   "cursor": null
+  },
+  {
+   "source": "vn.npu.gov.ua · через Google",
+   "ok": true,
+   "count": 5,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797532623,
+   "cursor": null
+  },
+  {
+   "source": "vn.cdc.gov.ua",
+   "ok": true,
+   "count": 21,
+   "via": "html-auto",
+   "sec": 13.4,
+   "ts": 1797532637,
+   "cursor": null
+  },
+  {
+   "source": "vin.gp.gov.ua · через Google",
+   "ok": true,
+   "count": 26,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797532623,
+   "cursor": null
+  },
+  {
+   "source": "cerkva.vn.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
+   "sec": 4.0,
+   "ts": 1797532627,
+   "cursor": null
+  },
+  {
+   "source": "tulchin-rda.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 4.9,
+   "ts": 1797532628,
+   "cursor": null
+  },
+  {
+   "source": "hram.ros.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://hram.ros.ua/feed/",
+   "sec": 1.1,
+   "ts": 1797532624,
+   "cursor": null
+  },
+  {
+   "source": "ivaniv-gromada.gov.ua",
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 5.2,
+   "ts": 1797532628,
+   "cursor": null
+  },
+  {
+   "source": "vn.ukrstat.gov.ua",
+   "ok": true,
+   "count": 1,
+   "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
+   "sec": 2.9,
+   "ts": 1797532626,
+   "cursor": null
+  },
+  {
+   "source": "vntu.edu.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: http://vntu.edu.ua/rss.xml",
+   "sec": 1.6,
+   "ts": 1797532625,
+   "cursor": null
+  },
+  {
+   "source": "niva-v.com.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://www.niva-v.com.ua/feed",
+   "sec": 8.6,
+   "ts": 1797532632,
+   "cursor": null
+  },
+  {
+   "source": "vinwood.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://vinwood.gov.ua/rss.xml",
+   "sec": 3.8,
+   "ts": 1797532628,
+   "cursor": null
+  },
+  {
+   "source": "vintest.org.ua",
+   "ok": true,
+   "count": 5,
+   "via": "rss: https://vintest.org.ua/feed/",
+   "sec": 4.7,
+   "ts": 1797532629,
+   "cursor": null
+  },
+  {
+   "source": "news.donnu.edu.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://news.donnu.edu.ua/feed/",
+   "sec": 2.2,
+   "ts": 1797532627,
+   "cursor": null
+  },
+  {
+   "source": "vtei.com.ua",
+   "ok": true,
+   "count": 6,
+   "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
+   "sec": 4.5,
+   "ts": 1797532630,
+   "cursor": null
+  },
+  {
+   "source": "vki.vin.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://vki.vin.ua/feed/",
+   "sec": 8.0,
+   "ts": 1797532634,
+   "cursor": null
+  },
+  {
+   "source": "bplbrailov.com.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://bplbrailov.com.ua/feed/",
+   "sec": 2.9,
+   "ts": 1797532629,
+   "cursor": null
+  },
+  {
+   "source": "vintravel.vn.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://vintravel.vn.ua/feed/",
+   "sec": 12.3,
+   "ts": 1797532640,
+   "cursor": null
+  },
+  {
+   "source": "chessvin.org.ua",
+   "ok": true,
+   "count": 18,
+   "via": "rss: https://chessvin.org.ua/feed.xml",
+   "sec": 0.6,
+   "ts": 1797532628,
+   "cursor": null
+  },
+  {
+   "source": "vsei.vn.ua",
+   "ok": true,
+   "count": 16,
+   "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
+   "sec": 3.0,
+   "ts": 1797532631,
+   "cursor": null
+  },
+  {
+   "source": "agronomichna-gromada.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 4.0,
+   "ts": 1797532632,
+   "cursor": null
+  },
+  {
+   "source": "babchynecka-gromada.gov.ua",
+   "ok": true,
+   "count": 1,
+   "via": "html-auto",
+   "sec": 3.2,
+   "ts": 1797532632,
+   "cursor": null
+  },
+  {
+   "source": "bar-city.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 7.5,
+   "ts": 1797532636,
+   "cursor": null
+  },
+  {
+   "source": "radabershad.gov.ua",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 5.4,
+   "ts": 1797532635,
+   "cursor": null
+  },
+  {
+   "source": "bratslav-rada.gov.ua",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
+   "sec": 1.1,
+   "ts": 1797532631,
+   "cursor": null
+  },
+  {
+   "source": "vapnyarska-gromada.gov.ua",
+   "ok": true,
+   "count": 12,
+   "via": "html-auto",
+   "sec": 10.7,
+   "ts": 1797532640,
+   "cursor": null
+  },
+  {
+   "source": "vendichanska-gromada.gov.ua",
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 22.6,
+   "ts": 1797532653,
+   "cursor": null
+  },
+  {
+   "source": "votg.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: http://votg.gov.ua/feed",
+   "sec": 3.4,
+   "ts": 1797532634,
+   "cursor": null
+  },
+  {
+   "source": "haisyn-municipality.gov.ua",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
+   "sec": 1.1,
+   "ts": 1797532633,
+   "cursor": null
+  },
+  {
+   "source": "gluhovecka-gromada.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 31.2,
+   "ts": 1797532663,
+   "cursor": null
+  },
+  {
+   "source": "gnivan-miskrada.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 32.5,
+   "ts": 1797532665,
+   "cursor": null
+  },
+  {
+   "source": "gosilrada.gov.ua",
+   "ok": true,
+   "count": 24,
+   "via": "html-auto",
+   "sec": 37.2,
+   "ts": 1797532670,
+   "cursor": null
+  },
+  {
+   "source": "dashiv-rada.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 36.6,
+   "ts": 1797532670,
+   "cursor": null
+  },
+  {
+   "source": "dzhulynska-gromada.gov.ua",
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 39.4,
+   "ts": 1797532674,
+   "cursor": null
+  },
+  {
+   "source": "dzhurynska-gromada.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 33.4,
+   "ts": 1797532668,
+   "cursor": null
+  },
+  {
+   "source": "viitivtsi-gromada.gov.ua",
+   "ok": true,
+   "count": 13,
+   "via": "html-auto",
+   "sec": 39.6,
+   "ts": 1797532674,
+   "cursor": null
+  },
+  {
+   "source": "zhmerinka-adm.gov.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 6.5,
+   "ts": 1797532643,
+   "cursor": null
+  },
+  {
+   "source": "illintsi-mrada.gov.ua",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
+   "sec": 1.7,
+   "ts": 1797532638,
+   "cursor": null
+  },
+  {
+   "source": "kalynivska-objednana-gromada.gov.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 38.6,
+   "ts": 1797532677,
+   "cursor": null
+  },
+  {
+   "source": "komr.gov.ua",
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 3.9,
+   "ts": 1797532643,
+   "cursor": null
+  },
+  {
+   "source": "kopaygorod-gromada.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 38.8,
+   "ts": 1797532679,
+   "cursor": null
+  },
+  {
+   "source": "krasnopilka-gromada.gov.ua",
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 39.3,
+   "ts": 1797532682,
+   "cursor": null
+  },
+  {
+   "source": "krzgromada.gov.ua",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 39.9,
+   "ts": 1797532683,
+   "cursor": null
+  },
+  {
+   "source": "kunkivska-gromada.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 38.3,
+   "ts": 1797532692,
+   "cursor": null
+  },
+  {
+   "source": "ladrada.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 19.5,
+   "ts": 1797532683,
+   "cursor": null
+  },
+  {
+   "source": "lyp.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 39.4,
+   "ts": 1797532704,
+   "cursor": null
+  },
+  {
+   "source": "lityn-selrada.gov.ua",
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 39.6,
+   "ts": 1797532707,
+   "cursor": null
+  },
+  {
+   "source": "lmotg.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://lmotg.gov.ua/feed/",
+   "sec": 4.3,
+   "ts": 1797532674,
+   "cursor": null
+  },
+  {
+   "source": "mahnivska-gromada.gov.ua",
+   "ok": true,
+   "count": 14,
+   "via": "html-auto",
+   "sec": 40.1,
+   "ts": 1797532710,
+   "cursor": null
+  },
+  {
+   "source": "mpmr.gov.ua",
+   "ok": true,
+   "count": 5,
+   "via": "html-auto",
+   "sec": 40.2,
+   "ts": 1797532714,
+   "cursor": null
+  },
+  {
+   "source": "murafska-gromada.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 40.0,
+   "ts": 1797532714,
+   "cursor": null
+  },
+  {
+   "source": "murkur-gromada.gov.ua",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 41.0,
+   "ts": 1797532715,
+   "cursor": null
+  },
+  {
+   "source": "nemyriv-mrada.gov.ua",
+   "ok": true,
+   "count": 19,
+   "via": "html-auto",
+   "sec": 39.4,
+   "ts": 1797532716,
+   "cursor": null
+  },
+  {
+   "source": "obodivska-gromada.gov.ua",
+   "ok": true,
+   "count": 16,
+   "via": "html-auto",
+   "sec": 42.0,
+   "ts": 1797532721,
+   "cursor": null
+  },
+  {
+   "source": "olgopilska-gromada.gov.ua",
+   "ok": true,
+   "count": 11,
+   "via": "html-auto",
+   "sec": 40.7,
+   "ts": 1797532723,
+   "cursor": null
+  },
+  {
+   "source": "orativska-gromada.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 41.6,
+   "ts": 1797532724,
+   "cursor": null
+  },
+  {
+   "source": "ps.gromada.org.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 40.0,
+   "ts": 1797532723,
+   "cursor": null
+  },
+  {
+   "source": "pog-mrada.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
+   "sec": 2.0,
+   "ts": 1797532693,
+   "cursor": null
+  },
+  {
+   "source": "raygorod-otg.gov.ua",
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 40.3,
+   "ts": 1797532734,
+   "cursor": null
+  },
+  {
+   "source": "samhorodotska.ukr.org.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.4,
+   "ts": 1797532709,
+   "cursor": null
+  },
+  {
+   "source": "svrn.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 39.4,
+   "ts": 1797532747,
+   "cursor": null
+  },
+  {
+   "source": "sobolivska-gromada.gov.ua",
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 40.5,
+   "ts": 1797532749,
+   "cursor": null
+  },
+  {
+   "source": "strada.vn.ua",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://strada.vn.ua/rss",
+   "sec": 7.6,
+   "ts": 1797532718,
+   "cursor": null
+  },
+  {
+   "source": "stryzhavska-rada.gov.ua",
+   "ok": true,
+   "count": 4,
+   "via": "html-auto",
+   "sec": 39.1,
+   "ts": 1797532753,
+   "cursor": null
+  },
+  {
+   "source": "studenyanska-gromada.gov.ua",
+   "ok": true,
+   "count": 8,
+   "via": "html-auto",
+   "sec": 39.6,
+   "ts": 1797532754,
+   "cursor": null
+  },
+  {
+   "source": "sutysky-rada.gov.ua",
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 39.3,
+   "ts": 1797532755,
+   "cursor": null
+  },
+  {
+   "source": "teplyk-vin.gov.ua",
+   "ok": true,
+   "count": 13,
+   "via": "html-auto",
+   "sec": 39.1,
+   "ts": 1797532755,
+   "cursor": null
+  },
+  {
+   "source": "tyvriv-miskrada.gov.ua",
+   "ok": true,
+   "count": 3,
+   "via": "html-auto",
+   "sec": 38.7,
+   "ts": 1797532757,
+   "cursor": null
+  },
+  {
+   "source": "tomashpilska-gromada.gov.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 36.8,
+   "ts": 1797532758,
+   "cursor": null
+  },
+  {
+   "source": "trostyanec-gromada.gov.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 38.6,
+   "ts": 1797532761,
+   "cursor": null
+  },
+  {
+   "source": "tulchynska.gromada.org.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 38.5,
+   "ts": 1797532762,
+   "cursor": null
+  },
+  {
+   "source": "turbivska.gromada.org.ua",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 37.8,
+   "ts": 1797532762,
+   "cursor": null
+  },
+  {
+   "source": "rada.ekhmilnyk.gov.ua · через Google",
+   "ok": true,
+   "count": 2,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797532734,
+   "cursor": null
+  },
+  {
+   "source": "yakushynecka-gromada.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 4.5,
+   "ts": 1797532739,
+   "cursor": null
+  },
+  {
+   "source": "rda-m-p.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 6.5,
+   "ts": 1797532745,
+   "cursor": null
+  },
+  {
+   "source": "zhmerynka-rda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
+   "sec": 2.3,
+   "ts": 1797532747,
+   "cursor": null
+  },
+  {
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://zhmr.gov.ua/rss.xml",
+   "sec": 1.6,
+   "ts": 1797532748,
+   "cursor": null
+  },
+  {
+   "source": "library.vn.ua (обласна бібліотека)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.6,
+   "ts": 1797532751,
+   "cursor": null
+  },
+  {
+   "source": "filarm.vn.ua (філармонія)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.0,
+   "ts": 1797532751,
+   "cursor": null
+  },
+  {
+   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 37,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797532749,
+   "cursor": null
+  },
+  {
+   "source": "voe.com.ua (Вінницяобленерго) · через Google",
+   "ok": true,
+   "count": 20,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797532750,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 3.1,
+   "ts": 1797532753,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 2.3,
+   "ts": 1797532753,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 54,
+   "via": "prozorro: стрічка 1 стор., від 17.12 18:16Z, у регіоні 61, без деталей 0, повний прохід",
+   "sec": 10.3,
+   "ts": 1797532762,
+   "cursor": 1797532751
   }
  ],
  "items": [
@@ -7481,16 +7481,124 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-29T12:00:00+00:00",
-   "summary": "",
-   "group": "oblast",
+   "id": "704ca09faa2d6bdb",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "розкладачки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024215-a",
+   "published": "2026-12-17T18:39:00.832501+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Лука-Мелешківський заклад дошкільної освіти \"ВЕСЕЛКА\" Лука-Мелешківської сільської ради Вінницького району Вінницької області\". Очікувана вартість: 79,500 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "9f435d39fcd5b588",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Відро",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024202-a",
+   "published": "2026-12-17T18:36:39.955580+00:00",
+   "summary": "КРИЖОПІЛЬСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА - САДОК) № 1 СЕЛИЩА КРИЖОПІЛЬ. Очікувана вартість: 105 UAH. Статус: complete.",
+   "group": "procure",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "66273c9aac7940d4",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Замки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024180-a",
+   "published": "2026-12-17T18:34:29.953455+00:00",
+   "summary": "КРИЖОПІЛЬСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА - САДОК) № 1 СЕЛИЩА КРИЖОПІЛЬ. Очікувана вартість: 300 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "d81ae7618e13702d",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з перевезення учнів",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024153-a",
+   "published": "2026-12-17T18:32:23+00:00",
+   "summary": "Селищенська гімназія Гніванської міської ради. Очікувана вартість: 850,850 UAH. Подача пропозицій до 2027-01-02 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "8c3ba4b6d7960e74",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Портал РАДНИК у сфері публічних закупівель (код доступу )",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024161-a",
+   "published": "2026-12-17T18:31:38.746871+00:00",
+   "summary": "ГІМНАЗІЯ С.МАЛИНІВКА ЛІТИНСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 15,840 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "34669deb09e4cec1",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Технічна документація із землеустрою, щодо інвентаризації земель- полезахисні смуги (колишня Бабчинецька сільська рада) на території Бабчинецької об'єднаної територіальної громади Могилів-Подільського району Вінницької області ДК 021:2015 71350000-6 Науково-технічні послуги в галузі інженерії",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024157-a",
+   "published": "2026-12-17T18:31:10.836106+00:00",
+   "summary": "Бабчинецька сільська рада. Очікувана вартість: 135,400 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
+   "id": "0506ed7b77e853f6",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Надання медичних послуг (Послуги МРТ)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024092-a",
+   "published": "2026-12-17T18:30:03.621743+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 35,300 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:26:21.636983+00:00"
+  },
+  {
+   "id": "7be35f2a3a21f98d",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Папір офісний",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024081-a",
+   "published": "2026-12-17T18:29:13.702273+00:00",
+   "summary": "Томашпільський відділ Державної казначейської служби України Вінницької області. Очікувана вартість: 646 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:21:03.540051+00:00"
+  },
+  {
+   "id": "cede2ad4dbb71cd4",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "лінолеум",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024127-a",
+   "published": "2026-12-17T18:26:44.646926+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"Лука-Мелешківський заклад дошкільної освіти \"ВЕСЕЛКА\" Лука-Мелешківської сільської ради Вінницького району Вінницької області\". Очікувана вартість: 44,360 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "d490dc80f8de6d02",
@@ -7507,38 +7615,12 @@
    "first_seen": "2026-12-17T18:26:21.636983+00:00"
   },
   {
-   "id": "0506ed7b77e853f6",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Надання медичних послуг (Послуги МРТ)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024092-a",
-   "published": "2026-12-17T18:21:44.526156+00:00",
-   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 35,300 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T18:26:21.636983+00:00"
-  },
-  {
    "id": "4dceace71e1ea8d4",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Кухонне приладдя",
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024078-a",
    "published": "2026-12-17T18:20:50.636292+00:00",
    "summary": "ТУЛЬЧИНСЬКИЙ ЛІЦЕЙ №1 ТУЛЬЧИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 9,405 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T18:21:03.540051+00:00"
-  },
-  {
-   "id": "7be35f2a3a21f98d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Папір офісний",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024081-a",
-   "published": "2026-12-17T18:20:29.559229+00:00",
-   "summary": "Томашпільський відділ Державної казначейської служби України Вінницької області. Очікувана вартість: 646 UAH. Статус: active.",
    "group": "procure",
    "mentions": [
     "вінницької"
@@ -7574,6 +7656,22 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T18:21:03.540051+00:00"
+  },
+  {
+   "id": "b804d9d205455d2c",
+   "source": "Interia Porady (PL)",
+   "title": "Jak wyczyścić tapicerowane siedziska? Na każdą plamę inny sposób",
+   "link": "https://kobieta.interia.pl/porady/news-jak-wyczyscic-tapicerowane-krzesla-sposoby-na-plamy-po-kawie,nId,23588985",
+   "published": "2026-12-17T18:14:04+00:00",
+   "summary": "Tapicerowane krzesła szybko się brudzą, szczególnie jeśli stoją przy stole w jadalni lub kuchni. Plamy po kawie, herbacie, tłuszczu czy jedzeniu można jednak usunąć bez prania całego mebla. Wystarczy dobrać sposób czyszczenia do rodzaju zabrudzenia i materiału obicia.",
+   "group": "lifestyle",
+   "tags": [
+    "Побут і економія"
+   ],
+   "title_uk": "Як чистити м'які сидіння стільців: від кожної плями свій засіб",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "8aec45a77ef40790",
@@ -7986,6 +8084,22 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "bc752804b3848eb1",
+   "source": "Interia Porady (PL)",
+   "title": "Prosta przekąska na świątecznym stole. Mocny konkurent smażonego karpia",
+   "link": "https://kobieta.interia.pl/porady/news-prosta-przekaska-na-swiatecznym-stole-mocny-konkurent-smazon,nId,23589631",
+   "published": "2026-12-17T17:22:03+00:00",
+   "summary": "Ryba to obowiązkowy punkt programu podczas wieczerzy wigilijnej. Wiadomo, że karp gra tutaj pierwsze skrzypce, ale nie każdy za nim przepada. Alternatywa? Śledzie, które mogą być podawane na setki, jeśli nie tysiące sposobów. Wystarczy kupić gotowe płaty i zacząć działać. Jeśli nie wiecie, jak przygotować świąteczną przekąskę - podajemy inspirację. Przykład? Śledzie z żurawiną i cebulą. Jak je zrobić?",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Проста святкова закуска з риби — альтернатива смаженому коропу",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "97441a6a69bedfc1",
@@ -11911,6 +12025,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "a7ef36ee92e4668f",
+   "source": "Interia Porady (PL)",
+   "title": "Kilka stopni na plusie i czas zajrzeć do ogrodu. To może uratować rośliny",
+   "link": "https://kobieta.interia.pl/porady/news-co-zrobic-w-ogrodzie-podczas-odwilzy-zanim-wroca-mrozy-spraw,nId,23589461",
+   "published": "2026-12-17T14:39:01+00:00",
+   "summary": "Grudniowa odwilż to dobra okazja, by zajrzeć do ogrodu i sprawdzić, w jakiej kondycji są rośliny po pierwszych mrozach. Choć większość z nich znajduje się już w stanie zimowego spoczynku, nie oznacza to, że można o nich całkowicie zapomnieć. Kilka prostych czynności może uchronić je przed uszkodzeniami, gdy temperatura ponownie spadnie poniżej zera.",
+   "group": "lifestyle",
+   "tags": [
+    "Сад і рослини"
+   ],
+   "title_uk": "Відлига взимку: що перевірити в саду, щоб урятувати рослини",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "bf3da7047a223d49",
@@ -15855,6 +15985,30 @@
     "вінницької"
    ],
    "in_title": true,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T12:53:40.751417+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "cefeb61f1c1073e3",
+   "source": "orativska-gromada.gov.ua",
+   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
+   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
+   "published": "2026-12-17T12:53:40.751417+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
@@ -21679,108 +21833,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "41903f3528db6df1",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Баласти для розрядних ламп чи трубок",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009963-a",
-   "published": "2026-12-17T10:35:54.146606+00:00",
-   "summary": "КОМУНАЛЬНА УСТАНОВА \"ЦЕНТР НАДАННЯ СОЦІАЛЬНИХ ПОСЛУГ КРИЖОПІЛЬСЬКОЇ СЕЛИЩНОЇ РАДИ\". Очікувана вартість: 185,522 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "c4e75a0dc3cc4e15",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Канцелярське приладдя (Офісне устаткування та приладдя різне)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009970-a",
-   "published": "2026-12-17T10:35:40.436777+00:00",
-   "summary": "Департамент культури Вінницької міської ради. Очікувана вартість: 8,072 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T10:35:32+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "a28ee562a684e2f7",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Олія соняшникова рафінована (920гр)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009961-a",
-   "published": "2026-12-17T10:35:30.766803+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЮЗВИНСЬКИЙ ЛІЦЕЙ ЯКУШИНЕЦЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 2,910 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "2f6e5d5b92c04308",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "тумба офісна",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009746-a",
-   "published": "2026-12-17T10:35:28.992099+00:00",
-   "summary": "Відділ культури, туризму та релігії Ямпільської міської ради. Очікувана вартість: 4,000 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "3ec91c773e586713",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "ДК 021:2015 44810000-1 Фарби(Емаль біла, фарба латексна)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009307-a",
-   "published": "2026-12-17T10:35:16.124024+00:00",
-   "summary": "ДЕРЖАВНА УСТАНОВА \"ВІННИЦЬКИЙ ОБЛАСНИЙ ЦЕНТР КОНТРОЛЮ ТА ПРОФІЛАКТИКИ ХВОРОБ МІНІСТЕРСТВА ОХОРОНИ ЗДОРОВ'Я УКРАЇНИ\". Очікувана вартість: 51,415 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "7778bff10585a41e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Замки, ключі та петлі",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009897-a",
-   "published": "2026-12-17T10:33:23.872573+00:00",
-   "summary": "ДЕРЖАВНА РЕАБІЛІТАЦІЙНА УСТАНОВА \"ЦЕНТР КОМПЛЕКСНОЇ РЕАБІЛІТАЦІЇ ДЛЯ ДІТЕЙ З ІНВАЛІДНІСТЮ \"ПРОМІНЬ\". Очікувана вартість: 520 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "b075e67316906ef2",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Медичні матеріали",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009741-a",
-   "published": "2026-12-17T10:33:11.767715+00:00",
-   "summary": "ПОПОВЕЦЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ КОПАЙГОРОДСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 493 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "f16347ec451366ac",
    "source": "mev.gov.ua (Міненерго) · через Google",
    "title": "Від реанімації до діагностики: як СЕС допомагає лікарні під час відключень - Міністерство енергетики України",
@@ -24178,18 +24230,6 @@
    "link": "https://t.me/SCzatoryVinnytsia/28947",
    "published": "2026-12-17T06:38:59+00:00",
    "summary": "🟦 ЗАТОРИ: 17/12/26 08:38 год - тягучка на підйомі від київського моста у напрямку вулиці Театральної.",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "cefeb61f1c1073e3",
-   "source": "orativska-gromada.gov.ua",
-   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
-   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
-   "published": "2026-12-17T06:37:58+00:00",
-   "summary": "",
    "group": "oblast",
    "mentions": [],
    "in_title": false,
@@ -28380,6 +28420,22 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "e6bfeeb49921bef5",
+   "source": "Interia Porady (PL)",
+   "title": "Takiej jarzynowej jeszcze nie jadłeś. Każdy kęs będzie chrupać",
+   "link": "https://kobieta.interia.pl/porady/news-takiej-jarzynowej-jeszcze-nie-jadles-kazdy-kes-bedzie-chrupa,nId,23589005",
+   "published": "2026-12-16T14:14:55+00:00",
+   "summary": "Sałatka jarzynowa to temat rzeka. Niby składniki ma takie same, ale w każdym domu smakuje inaczej. Wiadomo też, że ta spod ręki mamy wychodzi najlepiej i nic jej nie równa. Jeśli nasza poczciwa sałatka jarzynowa nie jest na zadowalającym poziomie, a lubimy eksperymentować w kuchni, to nic nie stoi na przeszkodzie, aby ją zmodyfikować. Kto zabroni nam dodać gruszkę, orzechy oraz chrzan? Nikt tego nie sprawdzi, a w domu może otrzymać oklaski.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Незвичайний овочевий салат типу олів'є: хрусткий на кожен укус",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "b69e3437a2f5e454",
    "source": "tax.gov.ua (ДПС) · через Google",
    "title": "Податківці провели тренінг для платників податків Городнянської ТГ - ch.tax.gov.ua",
@@ -29382,6 +29438,21 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "178886b7a89a120c",
+   "source": "vmr.gov.ua · через Google",
+   "title": "Безпека підлітків в інтернеті. Як заклади професійної освіти Вінниці протидіють цифровим загрозам - Вінницька міська рада",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0VTLVRoemFWU0FxcVpGSXdoTHhvR3FJMUUxaU56dVRJN2tXNGdyM1lwYktxRTNpT3o3YnNpTmtQTzFJN0RtU0tnQ2FqMFBnSTd3aVM0WWJBRkFsd2pJUUtLcUJXWmlpMG9tRTFFeU5xRWFjNGF4V3NNd1ppQmpDSUZ1bDRuaVU3dWluNnVpc2RQcE5CblZmN3RWakZ3MGdNaHY0Q1Bod1JFSWpxMEZxZzRIeEYzMTREOWc?oc=5",
+   "published": "2026-12-16T13:27:00+00:00",
+   "summary": "Безпека підлітків в інтернеті. Як заклади професійної освіти Вінниці протидіють цифровим загрозам Вінницька міська рада",
+   "group": "city",
+   "mentions": [
+    "вінницька",
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "507c7f740ccfcd8f",
@@ -33119,6 +33190,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "19104a0ed7eb235a",
+   "source": "kunkivska-gromada.gov.ua",
+   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
+   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
+   "published": "2026-12-16T08:59:13.531446+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "94e35a3c435c145d",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Як прокуратура через суд повертає державне майно, землі та бюджетні кошти. ВІДЕО - Офіс Генерального прокурора",
@@ -34274,18 +34357,6 @@
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
   },
   {
-   "id": "19104a0ed7eb235a",
-   "source": "kunkivska-gromada.gov.ua",
-   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
-   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
-   "published": "2026-12-16T07:06:30+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "814365d6aa956d8c",
    "source": "tax.gov.ua (ДПС) · через Google",
    "title": "Загальний фонд держбюджету від платників Дніпропетровщини за спецвикористання води поповнився рентною платою на понад 104,1 млн гривень - dp.tax.gov.ua",
@@ -34747,6 +34818,22 @@
    "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
+   "id": "9fd92906a4fee1d9",
+   "source": "Interia Porady (PL)",
+   "title": "Wydałem kilka złotych i sypnąłem na blachę. Sprawdzam, czy usunie brud",
+   "link": "https://kobieta.interia.pl/porady/news-sprawdzam-wydalem-prawie-siedem-zlotych-i-sypnalem-na-blache,nId,23587904",
+   "published": "2026-12-16T05:40:00+00:00",
+   "summary": "Zabierasz się za przedświąteczne porządki, a nie masz pomysłu, jak wyczyścić blachę w piekarniku? Stara, spieczona, pełna plam i zarysowań: to widok w milionach polskich domów. Czy da się ją doczyścić? Wystarczy przeczytać pierwszą lepszą poradę w Internecie: weź albo sodę oczyszczoną, albo ocet. Brzmi sensownie? Jeśli jesteś niedowiarkiem i nie masz pewności, czy te dwa sposoby działają, nie musisz się zastanawiać dłużej - sprawdzę to za ciebie.",
+   "group": "lifestyle",
+   "tags": [
+    "Побут і економія"
+   ],
+   "title_uk": "Дешевий засіб на деко: чи прибере він наліт і жир",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "4a369546fbcb7a7e",
    "source": "Google Новини: Вінниця",
    "title": "Невеликий сніг та дощ: якою буде погода на Вінниччині 16 грудня - Суспільне | Новини",
@@ -34759,6 +34846,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "a20a043aa267f726",
+   "source": "Interia Porady (PL)",
+   "title": "Ryba po grecku, ale z pieczonymi warzywami. Ta wersja podbije święta",
+   "link": "https://kobieta.interia.pl/kuchnia/news-ryba-po-grecku-ale-z-pieczonymi-warzywami-ta-wersja-podbije,nId,23588531",
+   "published": "2026-12-16T05:01:05+00:00",
+   "summary": "Rybę po grecku znamy z wersji z duszonymi jarzynami korzennymi. W święta możesz jednak zaskoczyć gości wersją bardziej południową. Pieczone warzywa w połączeniu z oliwą i filetem dadzą efekt kuchni śródziemnomorskiej, która zachwyci gości przy wigilijnym stole.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Риба по-грецьки з печеними овочами",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "1fabb84e27742769",
@@ -34865,7 +34968,7 @@
   },
   {
    "id": "18198b18c9f88dec",
-   "source": "new.vmr.gov.ua · через Google",
+   "source": "vmr.gov.ua · через Google",
    "title": "Оплата лише за матеріали. До 15 грудня внутрішньо переміщені особи у Вінниці можуть скористатися послугами фарбування та кератинового відновлення волосся - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcDB2WXZGQzQ2VTltQVVzM0Z4Ym5hQ0R6QU1mSUJ5Q25vVWk0NW5XdVdVSE9jVktsdmdrRTB3aTRnUVcwWUEtTk50bThIZVJTb0hObGxzbFBxWld3cTNIc0trYWt2UndJQmUyUVN3emY3aFFIMjVISTNaMHcxWk4xajQwYVdMQVhXZ05oOVNtckRSQ2hFbXRralI0SG1YSExqRkxpblBLWmpYTl9aRy0tYmxDTHdvQXVRRzZjZ0xnQk1FM1FabTd6Ti1FTms4WW1KVlBvcGNRUjZ5YVM2SFR5eTM5UVh5MGlydXhTb2J3bmI3ZHlZanAza3JocnlCS2xHN1Qzd29vZXdDUDhaUXV6UkwzZw?oc=5",
    "published": "2026-12-15T23:00:43+00:00",
@@ -34986,6 +35089,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-15T20:18:21.788092+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -35656,6 +35771,22 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "85cd699922a1d623",
+   "source": "Interia Porady (PL)",
+   "title": "Delikatne filety w towarzystwie warzyw. Na święta lepsza niż ryba po grecku",
+   "link": "https://kobieta.interia.pl/kuchnia/news-delikatne-filety-w-towarzystwie-warzyw-na-swieta-lepsza-niz,nId,23588571",
+   "published": "2026-12-15T14:59:42+00:00",
+   "summary": "Na bożonarodzeniowym stole ryba jest na równi z uszkami z barszczem oraz pierogami. Można ją podawać na wiele sposobów, ale najczęściej z braku czasu jest tylko smażona. Jeśli nie przepadamy za klasycznym karpiem, to mamy inną propozycję. Ryba po japońsku może być strzałem w dziesiątkę, bo jest delikatna i robi się ją w łatwy sposób, choć warto zrobić ją przynajmniej dzień wcześniej.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Ніжне філе з овочами — святкова альтернатива рибі по-грецьки",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "3fa6a8fab73525de",
    "source": "murkur-gromada.gov.ua",
    "title": "Стартував Всеукраїнський конкурс творчих робіт \"Я - журналіст\"",
@@ -35708,6 +35839,21 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:29:13.909690+00:00"
+  },
+  {
+   "id": "7d55622d2c1511b6",
+   "source": "vmr.gov.ua · через Google",
+   "title": "Вінниця зручна для всіх. У місті продовжує роботу служба супроводу людей з порушеннями зору - Вінницька міська рада",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONjdZcFdlaEU3NkNsbk5jdExtbERsMUZ3YW9HVG9fTVU0eUpEOVJadkpraEJ1aDVGV0p3TkxQUloxeU5nYi1QQ1hhY3lISDRKdm1PQUJraVFtd0w3Y1Fmb3ZyRC1jT1lwd0dHMUhIbGhKbW9mR0VkRHIxMU5XMk1zaHpjczBZdGkyU0dYMkhaZ0poZVk2NHVPZEQ5dUFMSjBsQzd6dUlnSzg3WGRXbThhNEdHSnQyR28xUnh0ZA?oc=5",
+   "published": "2026-12-15T14:39:00+00:00",
+   "summary": "Вінниця зручна для всіх. У місті продовжує роботу служба супроводу людей з порушеннями зору Вінницька міська рада",
+   "group": "city",
+   "mentions": [
+    "вінницька",
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "dfadfc36b9a69fc8",
@@ -36010,6 +36156,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "c2634e2013e67f8e",
+   "source": "Interia Porady (PL)",
+   "title": "Na Wigilię podaj pasztet grzybowy z orzechami. Zniknie szybciej niż ryba",
+   "link": "https://kobieta.interia.pl/kuchnia/news-pasztet-z-grzybow-wedlug-ewy-wachowicz-na-wigilii-znika-szyb,nId,23588359",
+   "published": "2026-12-15T12:56:04+00:00",
+   "summary": "W tym roku na wigilijnym stole postaw obok barszczu, pierogów i ryby ten grzybowy pasztet. Nie zawiera mięsa, ale za to sporą ilość aromatycznych grzybów i orzechów laskowych, które urozmaicają jego konsystencję. Przygotuj go według przepisu Ewy Wachowicz. Udaje się zawsze, a mus z buraków doskonale dopełnia to danie.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Грибний паштет із горіхами на святковий стіл",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "0c258b3b1bd80470",
@@ -36806,7 +36968,7 @@
   },
   {
    "id": "b910979f4f313c61",
-   "source": "new.vmr.gov.ua · через Google",
+   "source": "vmr.gov.ua · через Google",
    "title": "Військові 79-ї десантно-штурмової бригади та 131-го розвідбату отримали чергову допомогу від команди Міжрегіонального координаційного гуманітарного штабу - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQUFXNUVoUnhEWHZPUWVQNFFKaDRNTkh2X1JVZm5RbUJ1OVZkemx4QU9hVXVpQzVPZ29CTVJ3YnhkTVN2TVdNNzNZT241dmhTRU44OGN5RFBoUWUyR3dfRlZ3RUlJSVlfZjF1NnkzcFFrc1dOYW1KS19SSmVmbEMxY2ZoSGVIcTZhanFWajk0dVBNQXJ1dk5zQTFmcUhnTVVmUkVNMm5TTU1WRmp3Q2hMYXNmRkVTLXg1UFR0VVdaM0N1bTNZYzRYelJYWGdMSmhkWnFmQTBLU2QxMGlEX1NncFNCQnRWbGtIYjVpV2J4MWRrUkhYemd3NWRvSzZBaV9MSTJScXg1WjQtRUU?oc=5",
    "published": "2026-12-15T10:01:00+00:00",
@@ -36846,6 +37008,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "29880887965a6c65",
+   "source": "Interia Porady (PL)",
+   "title": "Domowe sposoby na czysty dywan. Tak odświeżysz go przed świętami",
+   "link": "https://kobieta.interia.pl/porady/news-jak-wyczyscic-dywan-przed-swietami-domowe-sposoby-moga-pomoc,nId,23587944",
+   "published": "2026-12-15T09:52:06+00:00",
+   "summary": "W okresie przedświątecznym w wielu polskich domach trwają generalne porządki. Zalicza się do nich między innymi czyszczenie dywanów. W niektórych przypadkach do ich odświeżenia wystarczy wykorzystanie domowych sposobów. Sprawdź, jakich!",
+   "group": "lifestyle",
+   "tags": [
+    "Побут і економія"
+   ],
+   "title_uk": "Домашні способи почистити килим перед святами",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
   },
   {
    "id": "0745c74fc1d2cecd",
@@ -37924,6 +38102,22 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "8fed5bf998e2ca27",
+   "source": "Interia Porady (PL)",
+   "title": "Makowy deser bez pieczenia. Rolada będzie zbędna",
+   "link": "https://kobieta.interia.pl/kuchnia/news-makowiec-w-pucharkach-bedzie-hitem-na-swiatecznym-stole-bez,nId,23587984",
+   "published": "2026-12-15T05:51:01+00:00",
+   "summary": "Chcesz przygotować na tegoroczne Boże Narodzenie deser z makiem, w możliwie jak najprostszej wersji? Makowiec w szklankach bez pieczenia będzie idealną opcją. Taką przekąskę zrobisz szybko, sprawnie i będziesz mieć pewność, że wszystko zostanie zjedzone. Bez wysychania i konieczności mrożenia. Jak zrobić taki świąteczny rarytas?",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Макова ролада без випікання",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "42251401a7a6c9a7",
    "source": "Google Новини: Вінницький",
    "title": "Правоохоронці провели масштабну операцію: в Україні викрили шахрайські кол-центри - Ukr.net",
@@ -38737,6 +38931,21 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "1ed158cb78e7b8ca",
+   "source": "vin.gp.gov.ua · через Google",
+   "title": "На Вінниччині чоловіка підозрюють в експлуатації двох братів з ментальними порушеннями для створення жорстокого відеоконтенту - Вінницька обласна прокуратура",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYktLbmFKUnUwRjk2dGVKRDR3VG11d25BaDBsQ3FOVVozYVdMNzZTVjR2cnliQVZjUWp3d1FVenFVVDdJM1Z0VkZjODRwMnAzUHhzNHVTNnRkbUtSV3R1SVlxeV9iZ2t1VFhHWTk1RnFhSkVmNHZoYm1jSEEycGdiRw?oc=5",
+   "published": "2026-12-14T13:15:21+00:00",
+   "summary": "На Вінниччині чоловіка підозрюють в експлуатації двох братів з ментальними порушеннями для створення жорстокого відеоконтенту Вінницька обласна прокуратура",
+   "group": "city",
+   "mentions": [
+    "вінницька",
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "af1e759f238c71a0",
    "source": "votg.gov.ua",
    "title": "Відбулося засідання виконавчого комітету Вороновицької селищної ради",
@@ -38818,7 +39027,7 @@
   },
   {
    "id": "f3064a6295f78715",
-   "source": "new.vmr.gov.ua · через Google",
+   "source": "vmr.gov.ua · через Google",
    "title": "У Вінницькій міській раді відзначили спортсменів, тренерів та представників боксерської спільноти - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFY3NVJ4RzEwZHhPWHVfcnBsZ3NjSnNsVXk5dzQzQjVpWkJoR0lEa0lpVExweGNJdTJ0V0I5UGpSM2llM2QzS3FIRDhFQzVWeHlFYkNMU2UwOFl3Z3p1VGVsT1k0VWxHUEFwVW1fcF9xaEJBeVJxZXo4RTktM3YxTmtoRENWWkNpTy1TaVc2NHE4TVpHUTRLd0Fhcl9lZDFfZDZzNFd1ZnZNZ2NTYU9ValBqeWE0dFNQ?oc=5",
    "published": "2026-12-14T13:00:00+00:00",
@@ -40907,6 +41116,22 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "2ebcb85d3553c7bf",
+   "source": "Öko-Test (DE)",
+   "title": "Kann man abgelaufenen Tee noch trinken?",
+   "link": "https://www.oekotest.de/essen-trinken/kann-man-abgelaufenen-tee-noch-trinken_602494_1.html",
+   "published": "2026-12-12T07:45:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Чи можна пити чай із закінченим терміном придатності",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+  },
+  {
    "id": "e01f487a187a3553",
    "source": "bratslav-rada.gov.ua",
    "title": "Слова вдячності тим, хто допомагає",
@@ -41595,7 +41820,7 @@
   },
   {
    "id": "0264cfaf45edff40",
-   "source": "new.vmr.gov.ua · через Google",
+   "source": "vmr.gov.ua · через Google",
    "title": "У Вінниці роз’яснили, хто відповідає за утримання прибудинкових територій та внутрішньодворових проїздів - Вінницька міська рада",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWduUC1BSkk4VU9KbV80MGcyWFhnaWgzSEVQMjQ3YnFwa1FUNF9ZMk1nX3RPZklzMGtkOE9EQ1FyNWZVRVpIeWdra1BEQUNLZkhWMldaeFI4bWJCQm1zdDJINEJyYUZjSFJUVnJ3Zl9mSFU2M3h5RmRpWjMxeFJ5Q3JVTm9XVWhlZ1FaaUFUR1dqRjR4Ml9wbUpKNVFha291QlA0OEMzbjRlcnVVOXZXSjFuTFVFb2RRdFo0QlpHVlAxTGtrQ3N5RWNaVVVBUQ?oc=5",
    "published": "2026-12-11T10:23:00+00:00",
@@ -46835,31 +47060,7 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "29f5564fe85bd68e",
-   "source": "vintravel.vn.ua",
-   "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
-   "link": "https://site.vintravel.vn.ua/vseukrayinskyy-tyzhden-dobrochesnosti-2026-doluchaytesya-do-chelendzhu/",
-   "published": "2026-11-17T18:29:39+00:00",
-   "summary": "1–11 грудня 2026 року відбудеться Всеукраїнський тиждень доброчесності. Долучайтеся до челенджу «Доброчесність починається з мене!» та подавайте інформацію про заплановані заходи до 8 грудня.",
-   "group": "city",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "bc5bd12229d31b5a",
-   "source": "vintravel.vn.ua",
-   "title": "Всеукраїнський тиждень доброчесності — 2026: долучайтеся до челенджу!",
-   "link": "https://vintravel.vn.ua/vseukrayinskyy-tyzhden-dobrochesnosti-2026-doluchaytesya-do-chelendzhu/",
-   "published": "2026-11-17T18:29:39+00:00",
-   "summary": "1–11 грудня 2026 року відбудеться Всеукраїнський тиждень доброчесності. Долучайтеся до челенджу «Доброчесність починається з мене!» та подавайте інформацію про заплановані заходи до 8 грудня.",
-   "group": "city",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
   }
  ],
- "updated": "2026-12-17T18:26:21.636983+00:00"
+ "updated": "2026-12-17T18:37:03.614325+00:00"
 }
