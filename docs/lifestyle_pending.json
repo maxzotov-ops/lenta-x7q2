@@ -1,4 +1,865 @@
 {
-"generated": "2026-12-17T18:54:05.812890+00:00",
-"items": []
+"generated": "2026-12-17T22:22:36.600244+00:00",
+"items": [
+{
+"id": "b8e9ed81f8682790",
+"source": "Chip Praxistipps (DE)",
+"title": "mit Video Ratgeber 17.12.2026 Meta AI bei WhatsApp löschen: Blauen Kreis entfernen Viele Nutzer möchten Meta AI bei WhatsApp löschen und den blauen Kreis entfernen. Komplett abschalten lässt sich der KI-Assistent bislang ni...",
+"link": "https://praxistipps.chip.de/ratgeber/kuenstliche-intelligenz/meta-ai-bei-whatsapp-loeschen-blauen-kreis-entfernen_48e0d934-aa9c-4b73-98c4-813e44b222e1.html",
+"published": "2026-12-17T12:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "552553ed720b08d6",
+"source": "Chip Praxistipps (DE)",
+"title": "News 17.12.2026 Falsche KI-Bots: Millionen Anfragen suchen nach Passwörtern Angreifer geben sich als Crawler von ChatGPT, Claude und anderen KI-Diensten aus, um an Passwörter und Zugangsschlüssel zu kommen. Eine Ausw...",
+"link": "https://praxistipps.chip.de/news/cyber-security/falsche-ki-bots-millionen-anfragen-suchen-nach-passwoertern_bf9558c0-9fdd-43c2-a830-ac33954e9930.html",
+"published": "2026-12-17T12:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "cb23833211c328b9",
+"source": "Chip Praxistipps (DE)",
+"title": "Anzeige Anzeige 08.12.2026 Über 40 Chemie-Experimente: Geolino-Forscherset im Deal Über 40 Experimente, elf Chemikalien und eine eigene Laborausrüstung: Den Geolino-Chemiebaukasten von Franzis gibt es jetzt für nur 39,95 Eu...",
+"link": "https://praxistipps.chip.de/deals/chip-deals/geolino-chemie-2-0-experimentierkasten-50-prozent-unter-uvp_fcc84bb7-c5cb-4881-840e-8570df209a49.html",
+"published": "2026-12-08T12:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "50de20e4d816befd",
+"source": "t-online Leben (DE)",
+"title": "Mathe-Rätsel: Diese Aufgabe schaffen Fünftklässler – und Sie?",
+"link": "https://www.t-online.de/leben/aktuelles/id_100859096/mathe-raetsel-diese-aufgabe-schaffen-fuenftklaessler-und-sie-.html",
+"published": "2026-12-17T19:35:03+00:00",
+"summary": "t-online stellt Sie mit einem kniffligen Rätsel für Fünftklässler auf die Probe. Gehören Sie zu den \"Superhirnen\"? Dann testen Sie jetzt Ihr Können.",
+"tags": []
+},
+{
+"id": "06b34a604f5c624c",
+"source": "t-online Leben (DE)",
+"title": "Rückruf bei Decathlon: Zwei Fitnessgeräte müssen zurück",
+"link": "https://www.t-online.de/leben/aktuelles/id_101582150/rueckruf-bei-decathlon-zwei-fitnessgeraete-muessen-zurueck.html",
+"published": "2026-12-17T11:07:49+00:00",
+"summary": "Über den Decathlon Marketplace verkaufte Trainingsbänke können zu Verletzungen führen. Sie werden zurückgerufen.",
+"tags": []
+},
+{
+"id": "4b13d703fb25b5f3",
+"source": "t-online Leben (DE)",
+"title": "Mathe-Rätsel: Diese Aufgabe bringt viele User zum Verzweifeln",
+"link": "https://www.t-online.de/leben/aktuelles/id_90684074/mathe-raetsel-diese-aufgabe-bringt-viele-user-zum-verzweifeln.html",
+"published": "2026-12-17T07:03:51+00:00",
+"summary": "t-online fordert Sie regelmäßig mit kniffligen Rätseln im Video heraus. Halten Sie sich für ein \"Superhirn\"? Zerbrechen Sie sich den Kopf über unsere Aufgaben.",
+"tags": []
+},
+{
+"id": "4551958ef02c3745",
+"source": "t-online Leben (DE)",
+"title": "Discounter: Norma drückt Butterpreis auf 85 Cent – folgen Aldi und Lidl?",
+"link": "https://www.t-online.de/leben/aktuelles/id_101580770/discounter-norma-drueckt-butterpreis-auf-85-cent-folgen-aldi-und-lidl-.html",
+"published": "2026-12-16T15:55:44+00:00",
+"summary": "Vor gut sechs Wochen hatten Deutschlands Discounter die Butterpreise gesenkt. Jetzt geht es weiter nach unten.",
+"tags": []
+},
+{
+"id": "1171cb877efb50c6",
+"source": "t-online Leben (DE)",
+"title": "Online-Retouren: Gericht rügt C&A wegen irreführender Rückgabe-Regeln",
+"link": "https://www.t-online.de/leben/aktuelles/id_101578240/online-retouren-gericht-ruegt-c-a-wegen-irrefuehrender-rueckgabe-regeln.html",
+"published": "2026-12-15T14:55:51+00:00",
+"summary": "C&A hat Kunden im Onlineshop unzureichend über ihre Rechte bei Rücksendungen informiert. Der Verbraucherzentrale Bundesverband hatte geklagt.",
+"tags": []
+},
+{
+"id": "b13f5df9e4b42611",
+"source": "t-online Leben (DE)",
+"title": "Adventszeit oder Heiligabend: Wann man sich \"Frohe Weihnachten\" wünscht",
+"link": "https://www.t-online.de/leben/aktuelles/id_100102114/adventszeit-oder-heiligabend-wann-man-sich-frohe-weihnachten-wuenscht.html",
+"published": "2026-12-15T09:58:57+00:00",
+"summary": "Wann darf ich ein frohes Weihnachtsfest wünschen? Heiligabend, an den Feiertagen oder schon in der Adventszeit? Die Antwort: Kommt drauf an.",
+"tags": []
+},
+{
+"id": "16543ad69b2346f9",
+"source": "t-online Leben (DE)",
+"title": "Eierlikör hat kein Mindesthaltbarkeitsdatum: Warum eigentlich?",
+"link": "https://www.t-online.de/leben/essen-und-trinken/trinken/id_100539200/eierlikoer-hat-kein-mindesthaltbarkeitsdatum-warum-eigentlich-.html",
+"published": "2026-12-16T17:27:06+00:00",
+"summary": "Warum haben Eierlikör und Sahnelikör kein Mindesthaltbarkeitsdatum? Trotz verderblicher Zutaten wie Ei und Sahne gelten diese Spirituosen als ewig haltbar.",
+"tags": [
+"Кулінарія",
+"Здоров'я"
+]
+},
+{
+"id": "10b9cd93b751be56",
+"source": "t-online Leben (DE)",
+"title": "Weihnachtsmärkte in Deutschland: Die beliebtesten Märkte zu Weihnachten",
+"link": "https://www.t-online.de/leben/reisen/deutschland/id_82785768/weihnachtsmaerkte-in-deutschland-die-beliebtesten-maerkte-zu-weihnachten.html",
+"published": "2026-12-17T17:57:49+00:00",
+"summary": "Lebkuchen, Glühwein und Lichterglanz: Die Weihnachtsmärkte sind eröffnet. Wir zeigen Ihnen die beliebtesten deutschen Weihnachtsmärkte.",
+"tags": []
+},
+{
+"id": "21643e59461d2cd0",
+"source": "t-online Leben (DE)",
+"title": "Štrukli: Warum Zagrebs Kultgericht wie Strudel und Lasagne schmeckt",
+"link": "https://www.t-online.de/leben/reisen/europa/kroatien/id_101325118/strukli-warum-zagrebs-kultgericht-wie-strudel-und-lasagne-schmeckt.html",
+"published": "2026-12-17T06:36:15+00:00",
+"summary": "Auf den ersten Blick wirkt Štrukli wie ein Strudel, auf den zweiten eher wie eine Lasagne. Tatsächlich verbirgt sich dahinter eine der traditionsreichsten Spezialitäten Kroatiens.",
+"tags": []
+},
+{
+"id": "9cf728b4af48b9dc",
+"source": "t-online Leben (DE)",
+"title": "Wandern mit Kindern: So gelingt Ihnen das Familienabenteuer",
+"link": "https://www.t-online.de/leben/reisen/aktivurlaub/id_100599572/wandern-mit-kindern-so-gelingt-ihnen-das-familienabenteuer-.html",
+"published": "2026-12-17T06:35:35+00:00",
+"summary": "Eine Wanderung mit Kindern kann mit der richtigen Planung ein bereicherndes Erlebnis werden. Wichtig ist es, die passende Strecke auszuwählen und Pausen einzulegen. Was sonst noch Spaß bringt.",
+"tags": []
+},
+{
+"id": "ab5c5f5df3cbc61a",
+"source": "t-online Leben (DE)",
+"title": "Tierschutzbund warnt: Was Hamster und Co. im Käfig gefährdet",
+"link": "https://www.t-online.de/leben/familie/haustiere-tiere/id_100956718/tierschutzbund-warnt-was-hamster-und-co-im-kaefig-gefaehrdet.html",
+"published": "2026-12-17T17:58:31+00:00",
+"summary": "Haustiere sollen gesund bleiben und sich trotz Gefangenschaft nicht langweilen. Kein einfaches Unterfangen bei sogenannten Fluchttieren. Spielzeuge können hier Abhilfe schaffen, doch einige sind gefährlich.",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "2b5574f9d764eabb",
+"source": "t-online Leben (DE)",
+"title": "Gewinnspiele: So steigt Ihr Los-Glück im Advent – Tipps vom „König“",
+"link": "https://www.t-online.de/leben/familie/id_101566560/gewinnspiele-so-steigt-ihr-los-glueck-im-advent-tipps-vom-koenig-.html",
+"published": "2026-12-13T11:28:39+00:00",
+"summary": "Ein Bayer hat das Glück zum System gemacht. Jetzt verrät der Gewinnspiel-Enthusiast, wo in der Adventszeit die besten Chancen schlummern – und warum er am Glücksrad sogar selbst mitdreht.",
+"tags": []
+},
+{
+"id": "5e84f8669ad0ecf2",
+"source": "t-online Leben (DE)",
+"title": "El Gordo spielen: So nimmt man an Spaniens Mega-Lotterie teil",
+"link": "https://www.t-online.de/leben/alltagswissen/id_100552364/el-gordo-spielen-so-nimmt-man-an-spaniens-mega-lotterie-teil.html",
+"published": "2026-12-17T13:00:43+00:00",
+"summary": "El Gordo ist eine Lotterie, die fest zur spanischen Weihnachtszeit gehört und Gewinne in Milliardenhöhe bietet. Kann man auch teilnehmen, wenn man nicht in Spanien lebt?",
+"tags": []
+},
+{
+"id": "841a7176cc9ed28b",
+"source": "t-online Leben (DE)",
+"title": "Joggen: Mit diesen Tricks vermeiden Sie Laufverletzungen",
+"link": "https://www.t-online.de/leben/alltagswissen/id_100236802/joggen-mit-diesen-tricks-vermeiden-sie-laufverletzungen.html",
+"published": "2026-12-12T05:42:00+00:00",
+"summary": "Falsches Schuhwerk, fehlende Erholung, eintönige Strecken: Laufverletzungen haben meist vermeidbare Ursachen.",
+"tags": []
+},
+{
+"id": "58524b252d2d5c04",
+"source": "t-online Leben (DE)",
+"title": "Haribo: Darum sind Gummibärchen manchmal matt statt glänzend",
+"link": "https://www.t-online.de/leben/alltagswissen/id_100314168/haribo-darum-sind-gummibaerchen-manchmal-matt-statt-glaenzend-.html",
+"published": "2026-12-11T06:26:00+00:00",
+"summary": "Gummibärchen mit verändertem Aussehen und Konsistenz sind vielen Naschkatzen schon begegnet. Doch woran liegt das? t-online hat Haribo nachgefragt.",
+"tags": []
+},
+{
+"id": "3218e3efb3199adb",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Oto wczesne objawy demencji, na które warto zwrócić uwagę po 40. i 50. urodzinach",
+"link": "https://kobieta.onet.pl/wiadomosci/wczesne-objawy-demencji-na-ktore-warto-zwrocic-uwage-po-40-i-50-urodzinach/9sf0hep",
+"published": "2026-12-17T16:34:58+00:00",
+"summary": "Pierwsze oznaki demencji wcale nie muszą wiązać się z utratą pamięci. Zmiany osobowości, nagłe skłonności do nałogów czy nieuzasadniony lęk mogą pojawić się wiele lat wcześniej. Dr Emer MacSweeney, brytyjska specjalistka neuroradiologii wyjaśnia, na jakie sygnały zwracać uwagę po czterdziestce, pięćdziesiątce i w kolejnych dekadach życia.",
+"tags": []
+},
+{
+"id": "57cd061799d87bf5",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Zdjęcie z krakowskiego tramwaju podbija sieć. \"Aż się wzruszyłam\"",
+"link": "https://kobieta.onet.pl/wiadomosci/mama-czytala-corkom-w-tramwaju-zdjecie-z-krakowa-podbija-siec/b4w28t3",
+"published": "2026-12-17T15:45:15+00:00",
+"summary": "Dużą popularność w mediach społecznościowych zdobyło zdjęcie opublikowane przez księgarnię \"Książkoteka\". Widać na nim mamę czytającą córkom książkę w tramwaju. Ta z pozoru zwyczajna scena z krakowskiej komunikacji miejskiej poruszyła internautów, którzy nie szczędzą kobiecie ciepłych słów.",
+"tags": []
+},
+{
+"id": "82b13c6a46760c4e",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Jak cofnęłam czas w wieku 59 lat. I to bez botoksu",
+"link": "https://kobieta.onet.pl/uroda/jak-cofnelam-czas-w-wieku-59-lat-i-to-bez-botoksu/x5c3wty",
+"published": "2026-12-17T13:03:10+00:00",
+"summary": "— Kiedy spojrzałam na to zdjęcie paszportowe kobiety niemal sześćdziesięcioletniej, poczułam się przygnębiona — przyznaje Kath Brown. Postanowiła zainwestować w siebie i poszłam po fachową pomoc do lekarza medycyny estetycznej.",
+"tags": []
+},
+{
+"id": "228443e8c873888a",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Salomon przecenił wodoodporne buty o 400 zł! Mają membranę GORE-TEX i antypoślizgową podeszwę",
+"link": "https://kobieta.onet.pl/moda/salomon-przecenil-wodoodporne-buty-o-400-zl-maja-membrane-gore-tex-i-antyposlizgowa/mh47fl7",
+"published": "2026-12-17T12:34:17+00:00",
+"summary": "Salomon to marka, która od lat cieszy się uznaniem miłośników aktywności na świeżym powietrzu. Ta francuska firma słynie m.in. z wysokiej jakości obuwia trekkingowego i biegowego. Jej produkty łączą techniczne rozwiązania z designem, który coraz częściej sprawdza się także poza górskimi szlakami. Teraz na wyprzedaży można znaleźć model, który szczególnie zainteresuje kobiety szukające wygodnych butów na chłodniejsze i deszczowe dni.",
+"tags": []
+},
+{
+"id": "e5cab7cfacd5172e",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Kochamy się, ale śpimy osobno\". Coraz więcej par praktykuje \"nocne rozwody\"",
+"link": "https://kobieta.onet.pl/wiadomosci/nocny-rozwod-staje-sie-trendem-wcale-nie-jestesmy-bialym-malzenstwem/s0b2fke",
+"published": "2026-12-17T11:19:00+00:00",
+"summary": "— Nasi znajomi łapią się za głowy, kiedy słyszą, że mamy osobne sypialnie. Trudno ich przekonać do tego, że wcale nie jesteśmy \"białym małżeństwem\", a wręcz przeciwnie. Kochamy się, ale nauczyliśmy się, że bliskość nie zawsze wygląda tak, jak pokazują ją w filmach — mówi Onetowi Maja, która od lat praktykuje z mężem \"nocny rozwód\". Przypominamy tekst opublikowany pierwotnie w maju br.",
+"tags": []
+},
+{
+"id": "6f92966118e4609d",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Kiedy matura w 2027 r.? Najważniejsze daty egzaminów",
+"link": "https://kobieta.onet.pl/rodzina/edukacja/kalendarz-maturzysty-2027-najwazniejsze-daty/zybtfrj",
+"published": "2026-12-17T10:41:57+00:00",
+"summary": "Termin główny zaplanowano na 4–31 maja. Centralna Komisja Egzaminacyjna opublikowała szczegółowy harmonogram egzaminów.",
+"tags": []
+},
+{
+"id": "9dffb29a4a18da86",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Szwajcarzy zachwyceni Polską. \"Patrzą do przodu, a nie wstecz\"",
+"link": "https://kobieta.onet.pl/wiadomosci/szwajcarzy-zachwyceni-polska-patrza-do-przodu-a-nie-wstecz/95hp615",
+"published": "2026-12-17T10:21:50+00:00",
+"summary": "\"Wiele rzeczy przypomina tu Manhattan\" — pisze o Warszawie prestiżowy szwajcarski dziennik \"Neue Zürcher Zeitung\" (NZZ). W obszernym reportażu zachwyca się nie tylko naszym tempem zmian, ale i nastawieniem Polaków, którego na Zachodzie ma coraz częściej brakować.",
+"tags": []
+},
+{
+"id": "abc87967268cb320",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Kardiolog ostrzega przed popularnym świątecznym jedzeniem",
+"link": "https://kobieta.onet.pl/senior/kardiolog-ostrzega-przed-popularnym-swiatecznym-jedzeniem/493bzvy",
+"published": "2026-12-17T09:49:54+00:00",
+"summary": "Wigilia tradycyjnie jest postna, ale już drugiego dnia świąt na stole pojawia się różnego rodzaju mięso. Lekarz mówi wprost: \"Moje córki nie mają prawa tego jeść\".",
+"tags": []
+},
+{
+"id": "4453ad29e291b799",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Jak Polacy obchodzą Wigilię? Tradycje z różnych regionów kraju",
+"link": "https://kobieta.onet.pl/wiadomosci/jak-polacy-obchodza-wigilie-tradycje-z-roznych-regionow-kraju/qwee0pc",
+"published": "2026-12-17T08:45:00+00:00",
+"summary": "Wigilia w Polsce to nie tylko wspólna kolacja i prezenty, ale także bogactwo regionalnych tradycji, które różnią się w zależności od części kraju.",
+"tags": []
+},
+{
+"id": "56c1bf862c94246a",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Nie żyje studentka Uniwersytetu Wrocławskiego. Poruszające pożegnanie 24-letniej Izabeli",
+"link": "https://kobieta.onet.pl/wiadomosci/uniwersytet-wroclawski-zegna-24-letnia-izabele-wzruszajacy-wpis-uczelni/g3jp0sm",
+"published": "2026-12-17T07:24:14+00:00",
+"summary": "Uniwersytet Wrocławski pogrążony w żałobie. 24-letnia Izabela, studentka Wydziału Filologicznego, zmarła 15 grudnia. Wzruszający wpis uczelni i czarno-białe zdjęcie, które pojawiły się w mediach społecznościowych, poruszyły całą społeczność akademicką.",
+"tags": []
+},
+{
+"id": "79330afcab95c36d",
+"source": "Lifehacker (US)",
+"title": "18 Practical Gifts for the Dad Who Wants Nothing",
+"link": "https://lifehacker.com/home/practical-gifts-for-the-dad-who-wants-nothing?utm_medium=RSS",
+"published": "2026-12-17T22:00:00+00:00",
+"summary": "He already has enough socks and ties—there are lots more useful gifts out there.",
+"tags": []
+},
+{
+"id": "aa0c1147fc4a5d1e",
+"source": "Lifehacker (US)",
+"title": "Amazon Just Announced Two Last-Minute Christmas Sales",
+"link": "https://lifehacker.com/tech/amazon-last-minute-christmas-sales-super-saturday-sunday-2026?utm_medium=RSS",
+"published": "2026-12-17T20:53:19+00:00",
+"summary": "Here's everything we know about \"Super Saturday\" and \"Super Sunday.\"",
+"tags": []
+},
+{
+"id": "a60dc379402334bb",
+"source": "Lifehacker (US)",
+"title": "This Browser Extension Blocks Google's AI Overviews for Good",
+"link": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews?utm_medium=RSS",
+"published": "2026-12-17T20:30:00+00:00",
+"summary": "Say goodbye to AI summaries in your search results.",
+"tags": []
+},
+{
+"id": "7665e6050fee0d36",
+"source": "Lifehacker (US)",
+"title": "These Kindles Are up to 41% Off and Arrive Before Christmas",
+"link": "https://lifehacker.com/tech/amazon-kindle-sales-december-2026?utm_medium=RSS",
+"published": "2026-12-17T19:30:00+00:00",
+"summary": "Get the Colorsoft or the basic Kindle just in time for you to place it under the tree.",
+"tags": []
+},
+{
+"id": "17b487b25c477293",
+"source": "Lifehacker (US)",
+"title": "You Can Get Two Years of Proton VPN Plus for 70% Off Right Now",
+"link": "https://lifehacker.com/ad/tech/proton-vpn-plus-70-percent-off-deal-december-2026?utm_medium=RSS",
+"published": "2026-12-17T17:30:00+00:00",
+"summary": "Give yourself the gift of improved online privacy.",
+"tags": []
+},
+{
+"id": "3ad46e364fdd0afb",
+"source": "Lifehacker (US)",
+"title": "I Finally Got My Own Shakti Mat, and It Hurts so Good",
+"link": "https://lifehacker.com/health/upgrade-of-the-week-i-finally-got-my-own-shakti-mat?utm_medium=RSS",
+"published": "2026-12-17T17:00:00+00:00",
+"summary": "It's quickly become one of my favorite ways to recover and relax.",
+"tags": []
+},
+{
+"id": "60405dfdc1c54bc2",
+"source": "Lifehacker (US)",
+"title": "10 Shows Like 'Maxton Hall' You Should Watch Next",
+"link": "https://lifehacker.com/entertainment/best-shows-like-maxton-hall?utm_medium=RSS",
+"published": "2026-12-17T16:00:00+00:00",
+"summary": "More shows about school, sex, and drama.",
+"tags": []
+},
+{
+"id": "79bc48bc618e8764",
+"source": "Lifehacker (US)",
+"title": "This Viral Dyson Airwrap Is $200 Off Right Now",
+"link": "https://lifehacker.com/tech/dyson-airwrap-id-sale-december-2026?utm_medium=RSS",
+"published": "2026-12-17T14:00:00+00:00",
+"summary": "The Dyson Airwrap i.d. is down to $449.99 at Amazon, a $200 discount and the lowest price we've seen for it so far.",
+"tags": []
+},
+{
+"id": "3d67ec53bfa706e0",
+"source": "Lifehacker (US)",
+"title": "Your Guide to Finding Every Single Animal in GTA 6",
+"link": "https://lifehacker.com/entertainment/guide-to-finding-every-animal-in-gta-6?utm_medium=RSS",
+"published": "2026-12-17T14:00:00+00:00",
+"summary": "With 170+ species of birds, cats, dogs, reptiles, and fish in the game, you'll need all the help you can get.",
+"tags": []
+},
+{
+"id": "a786d60c9b724c87",
+"source": "Lifehacker (US)",
+"title": "You Can Get Google’s New Pixel Watch 5 for $100 Off Right Now",
+"link": "https://lifehacker.com/tech/google-pixel-watch-5-sale-december-2026?utm_medium=RSS",
+"published": "2026-12-17T13:30:00+00:00",
+"summary": "Amazon has dropped the Google Pixel Watch 5 (45mm, LTE) to $429.99.",
+"tags": []
+},
+{
+"id": "daf2e665660108d0",
+"source": "Lifehacker (US)",
+"title": "These Hisense QLED TVs Are up to 50% Off at Best Buy Right Now",
+"link": "https://lifehacker.com/ad/tech/hisense-tvs-best-buy-deal-december-2026?utm_medium=RSS",
+"published": "2026-12-16T22:40:21+00:00",
+"summary": "This is a great opportunity to gift these 2026 QLED TVs (for someone else or yourself).",
+"tags": []
+},
+{
+"id": "4dc350b9ec8b7da4",
+"source": "Lifehacker (US)",
+"title": "You Can Finally Use a Dark Theme for Basically Any Website in Safari",
+"link": "https://lifehacker.com/tech/you-can-now-use-a-dark-theme-for-most-websites-in-safari?utm_medium=RSS",
+"published": "2026-12-16T21:07:07+00:00",
+"summary": "Apple finally added a forced dark mode to Safari with iOS 27.3.",
+"tags": []
+},
+{
+"id": "b904d7fc17eddea1",
+"source": "Lifehacker (US)",
+"title": "10 Video Games Like ‘Castlevania: Belmont’s Curse’ You Should Play Next",
+"link": "https://lifehacker.com/entertainment/best-video-games-for-fans-of-castlevania-belmonts-curse?utm_medium=RSS",
+"published": "2026-12-16T19:00:30+00:00",
+"summary": "If you’re looking for a metroidvania that’s as fun and challenging as the latest Castlevania game, these ten games are where it’s at.",
+"tags": []
+},
+{
+"id": "e4c19e062056fdab",
+"source": "Lifehacker (US)",
+"title": "10 Shows Like 'Cupertino' You Should Watch Next",
+"link": "https://lifehacker.com/entertainment/best-shows-like-cupertino?utm_medium=RSS",
+"published": "2026-12-16T19:00:00+00:00",
+"summary": "These shows make the legal procedural interesting again.",
+"tags": []
+},
+{
+"id": "549cc33642849121",
+"source": "Lifehacker (US)",
+"title": "Apple Dropped These Two Controversial Features From Its Latest Update",
+"link": "https://lifehacker.com/tech/apple-is-delaying-siri-recap-and-live-rewind?utm_medium=RSS",
+"published": "2026-12-16T18:45:00+00:00",
+"summary": "iOS 27.3 is out, but Live Rewind and Siri Recap are not.",
+"tags": []
+},
+{
+"id": "9e61da4b96784202",
+"source": "Lifehacker (US)",
+"title": "These E-Readers Make the Best Gifts",
+"link": "https://lifehacker.com/tech/best-e-readers-to-gift?utm_medium=RSS",
+"published": "2026-12-16T18:30:21+00:00",
+"summary": "Kindles are great, but there are many more e-readers out there.",
+"tags": []
+},
+{
+"id": "da58f7c9bf43e1d3",
+"source": "Lifehacker (US)",
+"title": "The Best Smart Rings to Give as Gifts",
+"link": "https://lifehacker.com/health/best-smart-ring-gifts?utm_medium=RSS",
+"published": "2026-12-16T18:00:51+00:00",
+"summary": "Maybe an Oura isn't your only option.",
+"tags": []
+},
+{
+"id": "340d883a964fd60a",
+"source": "Lifehacker (US)",
+"title": "How to Delete Your Amazon Browsing History When Shopping for Gifts",
+"link": "https://lifehacker.com/tech/delete-your-amazon-search-history-when-shopping-for-gifts?utm_medium=RSS",
+"published": "2026-12-16T17:30:00+00:00",
+"summary": "Pause or delete your browsing history so you don't spoil the surprise.",
+"tags": []
+},
+{
+"id": "83f0984c241e6195",
+"source": "Lifehacker (US)",
+"title": "10 Backup Hacks Every Mac User Should Know",
+"link": "https://lifehacker.com/tech/10-backup-hacks-every-mac-user-should-know?utm_medium=RSS",
+"published": "2026-12-16T17:00:00+00:00",
+"summary": "Make sure you're saving the data that are important to you.",
+"tags": []
+},
+{
+"id": "aba9b149235570e7",
+"source": "Lifehacker (US)",
+"title": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
+"link": "https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey?utm_medium=RSS",
+"published": "2026-12-16T16:30:00+00:00",
+"summary": "Anthropic's proactive AI assistant finds things to do without being asked, but all that enthusiasm comes at a cost.",
+"tags": []
+},
+{
+"id": "6f0f3257a2be9741",
+"source": "Lifehacker (US)",
+"title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+"link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+"published": "2026-12-16T16:23:56+00:00",
+"summary": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+"tags": []
+},
+{
+"id": "606a3a93c395d3f8",
+"source": "Lifehacker (US)",
+"title": "When a Bar Scans Your Driver's License, It Might End Up in a Data Breach",
+"link": "https://lifehacker.com/tech/when-a-bar-scans-your-drivers-license-it-might-end-up-in-a-data-breach?utm_medium=RSS",
+"published": "2026-12-16T16:00:00+00:00",
+"summary": "A single breach at one ID-scanning vendor exposed millions of license scans.",
+"tags": []
+},
+{
+"id": "7f53f1e52e88921a",
+"source": "Lifehacker (US)",
+"title": "These DeWalt Tools Are at Their Lowest Prices of the Year Right Now",
+"link": "https://lifehacker.com/home/dewalt-tools-at-their-lowest-price-of-the-year?utm_medium=RSS",
+"published": "2026-12-16T15:30:00+00:00",
+"summary": "It's a great time to save on gifts or build your own DIY tool library.",
+"tags": []
+},
+{
+"id": "7eb1931cd8b31f1a",
+"source": "Lifehacker (US)",
+"title": "You Can Get Proton VPN Plus for 70% Off With This Year-End Deal",
+"link": "https://lifehacker.com/ad/tech/proton-vpn-plus-deal-december-2026?utm_medium=RSS",
+"published": "2026-12-16T14:30:50+00:00",
+"summary": "This limited-time offer brings Proton VPN Plus down to just $2.99 per month for the first two years.",
+"tags": []
+},
+{
+"id": "f728eb31cea75022",
+"source": "Lifehacker (US)",
+"title": "Bose’s Top-of-the-Line Smart Ultra Soundbar Is 42% Off Right Now",
+"link": "https://lifehacker.com/tech/bose-atmos-smart-ultra-soundbar-deal-december-2026?utm_medium=RSS",
+"published": "2026-12-16T14:00:52+00:00",
+"summary": "Orders placed today should still arrive before Christmas.",
+"tags": []
+},
+{
+"id": "e93412d6a483eb02",
+"source": "Lifehacker (US)",
+"title": "Seven Tips to Find Every Collectible in GTA 6 and 100% the Game",
+"link": "https://lifehacker.com/entertainment/best-tips-to-find-every-collectible-in-gta6?utm_medium=RSS",
+"published": "2026-12-15T22:00:00+00:00",
+"summary": "It could take years to find everything, but maybe a little less with these tips.",
+"tags": []
+},
+{
+"id": "c3635182c9f7c8bc",
+"source": "Lifehacker (US)",
+"title": "This 'Nothing' Fitness Watch Is Just $55, and Will Arrive Before Christmas",
+"link": "https://lifehacker.com/tech/nothing-cmf-pro-3-deal-december-2026?utm_medium=RSS",
+"published": "2026-12-15T22:00:00+00:00",
+"summary": "It has 130 sports modes and built-in AI that can record and auto-transcribe your conversations.",
+"tags": []
+},
+{
+"id": "09e793ac210731e2",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Neues Banksy-Bild in Newport: Aufnahmen zeigen das bestätigte Rätsel-Werk",
+"link": "https://www.fr.de/ratgeber/banksy-bestaetigt-neues-wandbild-in-newport-in-wales-zr-94644679.html",
+"published": "2026-12-17T17:20:55+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "5ad50177453d7a07",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "In London: Video zeigt, wie Harry-Potter-Weltpremiere von Protesten überschattet wird",
+"link": "https://www.fr.de/ratgeber/harry-potter-premiere-in-london-regen-und-proteste-bei-serienstart-zr-94644674.html",
+"published": "2026-12-17T17:18:27+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "2cedc3eeea585962",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Warum Latziehen so effektiv für einen starken Rücken ist – und wie es richtig geht",
+"link": "https://www.fr.de/ratgeber/fitness/latziehen-zur-brust-richtige-ausfuehrung-muskeln-varianten-zr-94640113.html",
+"published": "2026-12-17T16:51:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "b590c0e0ae010fdf",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Luftig-lockeres Spekulatius-Tiramisu in 15 Minuten: Das einfache Rezept für eine himmlische Creme",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/luftig-lockeres-spekulatius-tiramisu-in-15-minuten-das-einfache-rezept-fuer-eine-himmlische-creme-zr-94553954.html",
+"published": "2026-12-17T15:55:12+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "78991722d9879098",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Ausflug im Winter: Romantische Fachwerkdörfer mit Charme in NRW",
+"link": "https://www.fr.de/ratgeber/fachwerk-charme-in-nrw-romantische-advents-spaziergaenge-zr-94643926.html",
+"published": "2026-12-17T15:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "9df0b475afab0984",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Einparken auf Zuruf – Neue KI für das Auto",
+"link": "https://www.fr.de/ratgeber/auto/einparken-auf-zuruf-neue-ki-fuer-das-auto-zr-94644209.html",
+"published": "2026-12-17T14:28:36+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "49a198b325b33a76",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Laden ohne zusätzliche App – Hyundai integriert Tesla-Supercharger",
+"link": "https://www.fr.de/ratgeber/auto/laden-ohne-zusaetzliche-app-hyundai-integriert-tesla-supercharger-zr-94644208.html",
+"published": "2026-12-17T14:27:12+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "40416c6de242b6f6",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Fast 300 Millionen Fahrzeuge – Grafik: Kfz-Bestand in der EU",
+"link": "https://www.fr.de/ratgeber/auto/fast-300-millionen-fahrzeuge-grafik-kfz-bestand-in-der-eu-zr-94644207.html",
+"published": "2026-12-17T14:12:32+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "0f2925d7753ec92b",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Viel Gebimmel, kein Bammel – Test: Leapmotor B03X",
+"link": "https://www.fr.de/ratgeber/auto/viel-gebimmel-kein-bammel-test-leapmotor-b03x-zr-94644206.html",
+"published": "2026-12-17T14:05:03+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "809edf912d2a6da6",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Kohl mit Kümmel: Gebratener Kohl schmeckt mit diesem Gewürz deutlich intensiver",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/kohl-mit-kuemmel-gebratener-kohl-schmeckt-mit-diesem-gewuerz-deutlich-intensiver-zr-94644047.html",
+"published": "2026-12-17T14:03:45+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "fb3c6a4204c14b37",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Nintendo Today! – Großes Update wurde heute veröffentlicht",
+"link": "https://www.fr.de/ratgeber/games/nintendo-today-grosses-update-wurde-heute-veroeffentlicht-zr-94643328.html",
+"published": "2026-12-17T13:28:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "bea65fb665742813",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Teure Bücher, arme Autoren: „Preiserhöhungen versacken im System“ – Wer verdient an 25 Euro pro Buch?",
+"link": "https://www.fr.de/ratgeber/buchtipps/warum-buecher-so-teuer-sind-wer-am-hardcover-verdient-zr-94643759.html",
+"published": "2026-12-17T13:03:22+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "e73c8a36901492f8",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Dieses gigantische Eisfestival sieht fast zu magisch aus, um wahr zu sein",
+"link": "https://www.fr.de/ratgeber/reise/dieses-gigantische-eisfestival-in-china-sieht-fast-zu-magisch-aus-um-wahr-zu-sein-zr-94643882.html",
+"published": "2026-12-17T13:01:06+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "97339658585864bb",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Vom Hybrid-Pionier zum E-Angreifer: Toyotas Modelloffensive bis 2030",
+"link": "https://www.fr.de/ratgeber/auto/vom-hybrid-pionier-zum-angreifer-toyotas-modelloffensive-bis-2030-zr-94643818.html",
+"published": "2026-12-17T12:31:52+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "00aaf37db4b1e36f",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "So wichtig ist Nachhaltigkeit im Einkauf von BMW",
+"link": "https://www.fr.de/ratgeber/auto/so-wichtig-ist-nachhaltigkeit-im-einkauf-von-bmw-zr-94643817.html",
+"published": "2026-12-17T12:31:39.153264+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "4255c86db2ad7446",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Pokémon-Sammelkartenspiel-Pocket: Die neueste Erweiterung ist ab sofort erhältlich",
+"link": "https://www.fr.de/ratgeber/games/pokemon-sammelkartenspiel-pocket-die-neueste-erweiterung-ist-ab-sofort-erhaeltlich-zr-94643327.html",
+"published": "2026-12-17T12:28:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "bf1503bb7756bb5b",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Spaniens Popstars auf einer Bühne: Billboard-Awards in Madrid verliehen",
+"link": "https://www.fr.de/ratgeber/spaniens-popstars-auf-einer-buehne-billboard-awards-in-madrid-verliehen-zr-94643496.html",
+"published": "2026-12-17T12:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "4b32de862fc274a1",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Hello! Pikmin – Folge 4 dreht sich um einen Spielzeugzug",
+"link": "https://www.fr.de/ratgeber/games/hello-pikmin-folge-dreht-sich-um-einen-spielzeugzug-zr-94643326.html",
+"published": "2026-12-17T11:28:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "9f4f2105284342fc",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Rasse oder Erziehung? Große Studie enthüllt, was den Charakter Ihres Hundes wirklich prägt",
+"link": "https://www.fr.de/ratgeber/tiere/sturer-terrier-braver-retriever-warum-rassemerkmale-im-alltag-viele-halter-taeuschen-zr-94643368.html",
+"published": "2026-12-17T11:05:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "8fa3215317c99ed4",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Nintendo Switch-Jahresrückblick 2026 kommt im Januar",
+"link": "https://www.fr.de/ratgeber/games/nintendo-switch-jahresrueckblick-2026-kommt-im-januar-zr-94643324.html",
+"published": "2026-12-17T10:27:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "dcc23446accb25cd",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Immer mehr, immer älter – Pkw-Bestand in Europa",
+"link": "https://www.fr.de/ratgeber/auto/immer-mehr-immer-aelter-pkw-bestand-in-europa-zr-94643495.html",
+"published": "2026-12-17T10:15:12+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "094d5fe23905e491",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Immer langsamer ans Ziel – Wirtschaftsverkehr in Großstädten",
+"link": "https://www.fr.de/ratgeber/auto/immer-langsamer-ans-ziel-wirtschaftsverkehr-in-grossstaedten-zr-94643494.html",
+"published": "2026-12-17T10:11:42+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "6809b0f030faf6c5",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Cremiges Eierlikör-Dessert mit Apfel und Spekulatius im Glas",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/festliches-schichtdessert-mit-apfel-spekulatius-und-eierlikoer-zr-94639606.html",
+"published": "2026-12-17T10:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "eb9c88780b8a4bc4",
+"source": "Öko-Test (DE)",
+"title": "Darf ich meinem Paketboten zu Weihnachten etwas schenken?",
+"link": "https://www.oekotest.de/geld-versicherungen/darf-ich-meinem-paketboten-zu-weihnachten-etwas-schenken_602549_1.html",
+"published": "2026-12-17T11:49:49+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "3fdf51880138b918",
+"source": "Öko-Test (DE)",
+"title": "Nasenhaare entfernen: Ist das wirklich eine gute Idee?",
+"link": "https://www.oekotest.de/kosmetik-wellness/nasenhaare-entfernen-ist-das-wirklich-eine-gute-idee_602457_1.html",
+"published": "2026-12-17T07:12:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "8063d31426475e44",
+"source": "Interia Porady (PL)",
+"title": "Te przedmioty postarzają wnętrze. Niektóre mogą być jednak sporo warte",
+"link": "https://kobieta.interia.pl/porady/news-dom-ktory-zdradza-nasz-wiek-ktore-przedmioty-warto-zachowac,nId,23581868",
+"published": "2026-12-17T16:23:03+00:00",
+"summary": "Ciężkie zasłony, kolekcje bibelotów, wysłużone narzuty czy meble pamiętające czasy PRL-u - wyposażenie mieszkania często zdradza, do którego pokolenia należą jego właściciele. Nie oznacza to jednak, że wszystkich starych przedmiotów trzeba się pozbyć. Niektóre warto odnowić, inne mogą mieć wartość kolekcjonerską.",
+"tags": []
+},
+{
+"id": "ed0b03a8db131816",
+"source": "Interia Porady (PL)",
+"title": "Lucerna wygląda jak z bajki. Nie bez powodu jest nazywana miastem świateł",
+"link": "https://kobieta.interia.pl/podroze/news-podroze-osobiste-lucerna-wyglada-jak-z-bajki-nie-bez-powodu,nId,23588239",
+"published": "2026-12-17T07:20:00+00:00",
+"summary": "Lucerna to jedno z najpiękniejszych miast Szwajcarii, w którym alpejskie szczyty stoją na straży średniowiecznej zabudowy. W ciągu jednego dnia można usłyszeć tu wiele intrygujących historii i na własne oczy zobaczyć, że mieszkańcy idącego z duchem czasu ośrodka nie zapominają o dawnych tradycjach. Znajdzie się chwila, by zajrzeć do światowej klasy muzeum, skosztować lokalnych przysmaków i zwyczajnie poczuć autentyczny rytm miasta.",
+"tags": []
+},
+{
+"id": "fd70844365897403",
+"source": "Interia Porady (PL)",
+"title": "Wigilijna potrwa pilnie wycofana ze sprzedaży w Polsce",
+"link": "https://kobieta.interia.pl/newsy/news-kaufland-wycofuje-ze-sprzedazy-sledzie-wykryto-w-nich-niebez,nId,23589322",
+"published": "2026-12-17T05:47:56+00:00",
+"summary": "Przedstawiciele sieci sklepów Kaufland poinformowali o wycofaniu ze sprzedaży w Polsce filetów śledziowych a la Matjas w oleju. W produkcie wykryto bakterie z gatunku Listeria monocytogenes.",
+"tags": []
+},
+{
+"id": "58c8cd15e42bd67d",
+"source": "Interia Porady (PL)",
+"title": "25 grudnia wypada w piątek. Czy katolicy muszą zachować post?",
+"link": "https://kobieta.interia.pl/zycie-i-styl/news-25-grudnia-wypada-w-piatek-czy-katolicy-musza-zachowac-post,nId,23588301",
+"published": "2026-12-16T18:32:00+00:00",
+"summary": "We wszystkie piątki w roku katolików obowiązuje wstrzemięźliwość od pokarmów mięsnych. Okazuje się jednak, że istnieją pewne wyjątki od nakazu postu. Zobacz, czy obejmą one tegoroczne Boże Narodzenie, które przypada w piątek 25 grudnia!",
+"tags": []
+},
+{
+"id": "33e5af6efd590ca4",
+"source": "Interia Porady (PL)",
+"title": "Nie chcą jeździć na ferie zimowe z Warszawą? Ministra: Teraz nie ma awantur",
+"link": "https://kobieta.interia.pl/newsy/news-nikt-nie-chce-jezdzic-na-ferie-z-warszawa-teraz-nie-ma-awant,nId,23588975",
+"published": "2026-12-16T12:39:01+00:00",
+"summary": "W styczniu br. ferie zimowe po raz pierwszy odbyły się w trzech terminach, a nie w czterech, jak w latach poprzednich. Taki system zostanie zachowany również w przypadku przyszłorocznej przerwy zimowej. \"Teraz nie ma awantur, nie ma problemów. Wszyscy rozumieją, jak działa system\" - tłumaczy ministra edukacji Barbara Nowacka.",
+"tags": []
+},
+{
+"id": "13b28def22adc238",
+"source": "Interia Porady (PL)",
+"title": "Skarpeta z ryżem w aucie. Czy pomoże ograniczyć parowanie szyb?",
+"link": "https://kobieta.interia.pl/porady/news-skarpeta-z-ryzem-w-aucie-czy-pomoze-ograniczyc-parowanie-szy,nId,23576734",
+"published": "2026-12-16T10:45:16+00:00",
+"summary": "W czasie jesieni i zimy bardzo często mierzymy się z problemem zaparowanych szyb w samochodzie. Skarpeta wypełniona ryżem to domowej roboty pochłaniacz wilgoci, który nierzadko może ograniczyć wspomniane zjawisko. Sprawdź, co jeszcze pomaga pozbyć się wilgoci z auta!",
+"tags": []
+},
+{
+"id": "c5cec82ed6e36721",
+"source": "Interia Porady (PL)",
+"title": "Od stycznia w Polsce pojawi się 12 nowych miast. Będą też korekty granic",
+"link": "https://kobieta.interia.pl/newsy/news-polska-zyska-nowe-miasta-zmiany-juz-od-poczatku-stycznia-202,nId,23588853",
+"published": "2026-12-16T10:04:04+00:00",
+"summary": "Od 1 stycznia 2027 r. Polska zyska 12 nowych miast. Stanie się tak dzięki rozporządzeniu pozwalającemu na nadanie niektórym miejscowościom statusu miasta. Ponadto zmienią się granice niektórych gmin.",
+"tags": []
+},
+{
+"id": "2abd822b00b1d298",
+"source": "Interia Porady (PL)",
+"title": "Zakończono testy najnowocześniejszej altany śmietnikowej w Polsce",
+"link": "https://kobieta.interia.pl/newsy/news-w-kielcach-w-prowadzono-nowoczesny-system-juz-wiadomo-w-ktor,nId,23588354",
+"published": "2026-12-16T09:07:53+00:00",
+"summary": "Wprowadzenie nowoczesnego systemu segregacji odpadów komunalnych w jednej z altan śmietnikowych w Kielcach okazało się strzałem w dziesiątkę. Po kilku miesiącach testów takiego rozwiązania okazało się, że poziom segregacji odpadów wzrósł z 16 do ponad 48 procent, a całkowita masa wyrzucanych śmieci spadła o niemal połowę.",
+"tags": []
+},
+{
+"id": "801711e6c74faa1e",
+"source": "Interia Porady (PL)",
+"title": "Świąteczne paznokcie w stylu coquette: modny trend na grudzień 2026",
+"link": "https://kobieta.interia.pl/uroda/news-christmas-coquette-nails-swiateczne-paznokcie-w-kokieteryjny,nId,23588403",
+"published": "2026-12-16T04:12:04+00:00",
+"summary": "Zastanawiasz się nad stylizacją paznokci na święta? Jednym z trendów, które można zauważyć w mediach społecznościowych, są \"Christmas coquette nails\". Sprawdź, czy takie paznokcie są dla ciebie.",
+"tags": []
+},
+{
+"id": "028ed725629b87a8",
+"source": "Interia Porady (PL)",
+"title": "Co oznacza sen o willi na wsi? Sennik podpowiada znaczenie tego symbolu",
+"link": "https://kobieta.interia.pl/horoskopy/astrologia/news-widzisz-we-snie-wille-na-wsi-poznaj-ukryte-znaczenie-twoich,nId,23588091",
+"published": "2026-12-15T19:55:02+00:00",
+"summary": "Willa na wsi uchodzi za symbol spokoju, wypoczynku i ucieczki od zgiełku miasta. W snach niesie ze sobą marzenia o sielskim życiu. Co oznacza sen o willi na wsi? Czy jest to stara, zaniedbana budowla, czy nowoczesny budynek? Sprawdź, co mówi sennik i odkryj znaczenie swojego snu!",
+"tags": []
+},
+{
+"id": "008faf689010f2c1",
+"source": "Interia Porady (PL)",
+"title": "Szlachetne imię dla dziewczynki, które oznacza „złoto”",
+"link": "https://kobieta.interia.pl/horoskopy/astrologia/news-nosi-je-tylko-kilkaset-kobiet-w-polsce-sprawdz-dlaczego-wart,nId,23586728",
+"published": "2026-12-15T15:55:58+00:00",
+"summary": "Oriana to piękne i szlachetne imię, które oznacza \"złoto\". Dziewczynka, która będzie je nosiła, rozświetli otoczenie uśmiechem i przyjaznym usposobieniem. Jakie będzie miała cechy charakteru? W jakim zawodzie zrobi karierę? Poznaj najważniejsze informacje na temat imienia Oriana!",
+"tags": []
+},
+{
+"id": "81137045e6b9bd8c",
+"source": "Interia Porady (PL)",
+"title": "Twój krok zdradza więcej, niż myślisz. Co tempo chodzenia mówi o charakterze, mózgu i wieku biologicznym",
+"link": "https://kobieta.interia.pl/psychologia/news-twoj-krok-zdradza-wiecej-niz-myslisz-co-tempo-chodzenia-mowi,nId,23585600",
+"published": "2026-12-15T14:30:03+00:00",
+"summary": "Na chodniku zawsze ktoś cię wyprzedza, a może to ty mijasz wszystkich, choć wcale się nie spieszysz? Tempo, w jakim chodzimy, wydaje się zwykłym nawykiem albo efektem wielkomiejskiego pędu. Naukowcy traktują je jednak poważnie. Lekarze nazywają szybkość chodu \"szóstym parametrem życiowym\", a psychologowie szukają w niej śladów naszego charakteru.",
+"tags": []
+},
+{
+"id": "2cc78cb44f586b2b",
+"source": "Interia Porady (PL)",
+"title": "Jedyny taki sklep w Krakowie. “Klienci często przychodzą i pytają o babcię”",
+"link": "https://kobieta.interia.pl/podroze/news-sklep-babci-marii-od-kapeluszy-to-kawalek-dawnego-krakowa-wn,nId,23587183",
+"published": "2026-12-15T10:55:03+00:00",
+"summary": "Niektóre miejsca mają w sobie coś, czego nie da się znaleźć nigdzie indziej - klimat, historię i ludzi, którzy tworzą ich niepowtarzalny charakter. Takim krakowskim adresem jest \"Babcia Maria od kapeluszy\". O tym, jak narodziła się pasja pani Marysi, ile determinacji i pracy wymagało rozwijanie jej kapeluszniczego świata, opowiada jej wnuczka, Joanna Lis. To opowieść o rodzinnej tradycji, sile i wspomnieniach, które przetrwały lata. Nie zabraknie też ciekawostek i praktycznych wskazówek dla wszy",
+"tags": []
+},
+{
+"id": "cd95e4635bc2e43e",
+"source": "Interia Porady (PL)",
+"title": "Z Warszawy w Tatry za jedyne 70 zł. W Wigilię rusza nowe połączenie",
+"link": "https://kobieta.interia.pl/podroze/news-z-warszawy-w-tatry-za-jedyne-70-zl-w-wigilie-rusza-nowe-pola,nId,23588064",
+"published": "2026-12-15T07:49:05+00:00",
+"summary": "Jeśli szukaliście dodatkowego pretekstu, by tej zimy wybrać się w Tatry, właśnie dostarczyły go Koleje Mazowieckie. W grudniu przewoźnik uruchamia bezpośrednie połączenie z Warszawy do Zakopanego, a za podróż zapłacimy zaledwie 70 zł. Pociąg o wdzięcznej nazwie \"Śnieżny\" rozpocznie regularne kursy w Wigilię, jednak pierwsi pasażerowie wyruszą pod Tatry już 17 grudnia i to za symboliczną kwotę 10 zł.",
+"tags": []
+},
+{
+"id": "a3f9d98eed6c4867",
+"source": "Interia Porady (PL)",
+"title": "Twoja skóra straciła blask? Wypróbuj tę prostą maseczkę",
+"link": "https://kobieta.interia.pl/uroda/news-maseczka-na-szara-i-zmeczona-cere-jak-zadbac-o-swiezy-wyglad,nId,23581866",
+"published": "2026-12-15T04:16:00+00:00",
+"summary": "Szara, matowa i pozbawiona blasku cera sprawia, że twarz wygląda na starszą i bardziej zmęczoną. Odpowiednio dobrana maseczka może poprawić jej wygląd, nawilżyć naskórek i dodać mu świeżości. Jakie składniki warto wykorzystać i o czym pamiętać podczas codziennej pielęgnacji?",
+"tags": []
+}
+]
 }
