@@ -840,16 +840,25 @@ def lifestyle_manual(cfg, fresh, old, now):
         pending, rejected, verdicts = {}, set(), {}
     maxage = (cfg.get("max_age_days_group") or {}).get("lifestyle", cfg.get("max_age_days", 30))
     cutoff = (now - dt.timedelta(days=maxage)).isoformat()
-    # нові кандидати → в чергу на оцінку (у вкладку вони не потрапляють, доки немає вердикту)
-    keep = []
+    # вердикт-схвалення повертає й раніше відхилене: прибираємо з відхилених
+    rejected -= {i for i, v in verdicts.items() if isinstance(v, dict)}
+    # нові кандидати: схвалені — одразу в стрічку, відхилені — геть, решта — в чергу на оцінку
+    keep, added = [], 0
     for it in fresh:
         if it.get("group") != "lifestyle" or it["id"] in old:
             keep.append(it)
             continue
-        if it.get("published") and it["published"] >= cutoff and it["id"] not in rejected and it["id"] not in verdicts:
+        v = verdicts.get(it["id"])
+        if isinstance(v, dict):
+            it["tags"] = [v["topic"]] if v.get("topic") else it.get("tags", [])
+            if v.get("uk"):
+                it["title_uk"] = v["uk"]
+            keep.append(it)
+            pending.pop(it["id"], None)
+            added += 1
+        elif it.get("published") and it["published"] >= cutoff and it["id"] not in rejected and v is None:
             pending.setdefault(it["id"], {k: it.get(k) for k in ("id", "source", "title", "link", "published", "summary", "tags")})
     fresh[:] = keep
-    added = 0
     for i, v in verdicts.items():
         if v == 0 or v is False:
             rejected.add(i)
@@ -989,7 +998,7 @@ def main():
     ex.shutdown(wait=False, cancel_futures=True)
 
     use_llm = bool(os.environ.get("ANTHROPIC_API_KEY"))
-    lifestyle_filter(cfg, fresh, need_topic=not use_llm)
+    lifestyle_filter(cfg, fresh, need_topic=False)
     resolve_dates(cfg, fresh, old, now)
     if use_llm:
         lifestyle_llm(cfg, fresh, old, now)
