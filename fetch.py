@@ -828,28 +828,36 @@ def lifestyle_llm(cfg, fresh, old, now):
 
 def lifestyle_manual(cfg, fresh, old, now):
     """Відбір «Лайфстайлу» без API-ключа. Збирач складає кандидатів у docs/lifestyle_pending.json; раз на день Claude
-    оцінює їх за критеріями й завантажує lifestyle_verdicts.json ({id: 0 | {"topic","uk"}}). Тут застосовуємо вердикти:
-    схвалене стає новиною вкладки, відхилене запам'ятовується (docs/lifestyle_rejected.json)."""
+    оцінює їх і завантажує lifestyle_verdicts.json. Вердикт: схвалення = {"topic","uk"}; відхилення = 0 або
+    {"reject": "<український переклад заголовка>", "why": "причина", "src": "джерело"}. Відхилене записується в
+    docs/lifestyle_rejected_log.json (його видно у вкладці), а схвалення повертає й раніше відхилене."""
     if not cfg.get("lifestyle_filter"):
         return
     pend_p, rej_p, ver_p = DOCS / "lifestyle_pending.json", DOCS / "lifestyle_rejected.json", ROOT / "lifestyle_verdicts.json"
+    log_p = DOCS / "lifestyle_rejected_log.json"
     rd = lambda p, d: json.loads(p.read_text(encoding="utf-8")) if p.exists() else d
     try:
         pending, rejected, verdicts = {e["id"]: e for e in rd(pend_p, {}).get("items", [])}, set(rd(rej_p, [])), rd(ver_p, {})
+        rlog = rd(log_p, [])
     except ValueError:
-        pending, rejected, verdicts = {}, set(), {}
+        pending, rejected, verdicts, rlog = {}, set(), {}, []
+    ok = lambda v: isinstance(v, dict) and "reject" not in v
+    no = lambda v: v == 0 or v is False or (isinstance(v, dict) and "reject" in v)
     maxage = (cfg.get("max_age_days_group") or {}).get("lifestyle", cfg.get("max_age_days", 30))
     cutoff = (now - dt.timedelta(days=maxage)).isoformat()
-    # вердикт-схвалення повертає й раніше відхилене: прибираємо з відхилених
-    rejected -= {i for i, v in verdicts.items() if isinstance(v, dict)}
-    # нові кандидати: схвалені — одразу в стрічку, відхилені — геть, решта — в чергу на оцінку
+    info = dict(pending)
+    for it in fresh:
+        if it.get("group") == "lifestyle":
+            info.setdefault(it["id"], {k: it.get(k) for k in ("id", "source", "title", "link", "published")})
+    rejected -= {i for i, v in verdicts.items() if ok(v)}
+    rlog = [r for r in rlog if not ok(verdicts.get(r["id"]))]
     keep, added = [], 0
     for it in fresh:
         if it.get("group") != "lifestyle" or it["id"] in old:
             keep.append(it)
             continue
         v = verdicts.get(it["id"])
-        if isinstance(v, dict):
+        if ok(v):
             it["tags"] = [v["topic"]] if v.get("topic") else it.get("tags", [])
             if v.get("uk"):
                 it["title_uk"] = v["uk"]
@@ -859,11 +867,16 @@ def lifestyle_manual(cfg, fresh, old, now):
         elif it.get("published") and it["published"] >= cutoff and it["id"] not in rejected and v is None:
             pending.setdefault(it["id"], {k: it.get(k) for k in ("id", "source", "title", "link", "published", "summary", "tags")})
     fresh[:] = keep
+    logged = {r["id"] for r in rlog}
     for i, v in verdicts.items():
-        if v == 0 or v is False:
+        if no(v):
             rejected.add(i)
+            e = info.get(i) or {}
             pending.pop(i, None)
-        elif isinstance(v, dict) and i in pending and i not in old:
+            if isinstance(v, dict) and i not in logged:
+                rlog.append({"id": i, "source": e.get("source") or v.get("src", ""), "title": e.get("title", ""), "uk": v["reject"],
+                             "why": v.get("why", ""), "link": e.get("link", ""), "date": now.date().isoformat()})
+        elif ok(v) and i in pending and i not in old:
             e = pending.pop(i)
             fresh.append({"id": i, "source": e["source"], "title": e["title"], "link": e["link"], "published": e["published"],
                           "summary": e["summary"], "_full": e["summary"], "group": "lifestyle",
@@ -876,6 +889,7 @@ def lifestyle_manual(cfg, fresh, old, now):
     DOCS.mkdir(exist_ok=True)
     pend_p.write_text(json.dumps({"generated": now.isoformat(), "items": list(pending.values())}, ensure_ascii=False, indent=0), encoding="utf-8")
     rej_p.write_text(json.dumps(sorted(rejected)[-6000:]), encoding="utf-8")
+    log_p.write_text(json.dumps(rlog[-300:], ensure_ascii=False), encoding="utf-8")
     print(f"[лайфстайл] у черзі на оцінку {len(pending)}, схвалено зараз {added}, відхилених у пам'яті {len(rejected)}", file=sys.stderr)
 
 
@@ -1039,6 +1053,9 @@ def main():
     prev_items = json.loads(store_path.read_text(encoding="utf-8")).get("items") if store_path.exists() else None
     groups = cfg.get("groups") or [{"id": "oblast", "title": "Область"}]
     data = {"keywords": cfg["keywords"], "groups": groups, "status": status, "items": items}
+    lp = DOCS / "lifestyle_rejected_log.json"
+    if lp.exists():
+        data["lifestyle_rejected"] = json.loads(lp.read_text(encoding="utf-8"))[::-1][:150]
     if prev_items == items and store_path.exists():
         data["updated"] = json.loads(store_path.read_text(encoding="utf-8")).get("updated")
     else:
