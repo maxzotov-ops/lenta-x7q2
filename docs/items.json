@@ -718,259 +718,21 @@
    "cursor": null
   },
   {
-   "source": "rada.ekhmilnyk.gov.ua · через Google",
-   "ok": true,
-   "count": 2,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797532734,
-   "cursor": null
-  },
-  {
-   "source": "yakushynecka-gromada.gov.ua",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 4.5,
-   "ts": 1797532739,
-   "cursor": null
-  },
-  {
-   "source": "rda-m-p.gov.ua",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 6.5,
-   "ts": 1797532745,
-   "cursor": null
-  },
-  {
-   "source": "zhmerynka-rda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
-   "sec": 2.3,
-   "ts": 1797532747,
-   "cursor": null
-  },
-  {
-   "source": "zhmr.gov.ua (Жмеринська міськрада)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://zhmr.gov.ua/rss.xml",
-   "sec": 1.6,
-   "ts": 1797532748,
-   "cursor": null
-  },
-  {
-   "source": "library.vn.ua (обласна бібліотека)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.6,
-   "ts": 1797532751,
-   "cursor": null
-  },
-  {
-   "source": "filarm.vn.ua (філармонія)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.0,
-   "ts": 1797532751,
-   "cursor": null
-  },
-  {
-   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
-   "ok": true,
-   "count": 37,
-   "via": "rss",
-   "sec": 0.3,
-   "ts": 1797532749,
-   "cursor": null
-  },
-  {
-   "source": "voe.com.ua (Вінницяобленерго) · через Google",
-   "ok": true,
-   "count": 20,
-   "via": "rss",
-   "sec": 0.2,
-   "ts": 1797532750,
-   "cursor": null
-  },
-  {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.2,
-   "ts": 1797512193,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.7,
-   "ts": 1797512194,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797512193,
-   "cursor": null
-  },
-  {
-   "source": "Chip Praxistipps (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 3.1,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
-   "source": "t-online Leben (DE)",
-   "ok": true,
-   "count": 29,
-   "via": "rss: https://www.t-online.de/leben/feed.rss",
-   "sec": 0.7,
-   "ts": 1797529648,
-   "cursor": null
-  },
-  {
-   "source": "Mein schöner Garten (DE)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 6.3,
-   "ts": 1797529655,
-   "cursor": null
-  },
-  {
-   "source": "Onet Kobieta Dom (PL)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://kobieta.onet.pl/.feed",
-   "sec": 0.7,
-   "ts": 1797529649,
-   "cursor": null
-  },
-  {
-   "source": "Interia Zielony (PL)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
-   "sec": 0.9,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
-   "source": "Lifehacker (US)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://lifehacker.com/feed/rss",
-   "sec": 1.7,
-   "ts": 1797529651,
-   "cursor": null
-  },
-  {
-   "source": "Stern Lifestyle (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "GEO Wissen (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
-   "sec": 0.3,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Frankfurter Rundschau Ratgeber (DE)",
-   "ok": true,
-   "count": 25,
-   "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1797531985,
-   "cursor": null
-  },
-  {
-   "source": "Öko-Test (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 9.3,
-   "ts": 1797531990,
-   "cursor": null
-  },
-  {
-   "source": "Interia Porady (PL)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://kobieta.interia.pl/feed",
-   "sec": 3.1,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
-   "source": "Beszamel (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 2.7,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
-   "source": "Poradnik Zdrowie (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.0,
-   "ts": 1797531985,
-   "cursor": null
-  },
-  {
-   "source": "Better Homes and Gardens (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Serious Eats (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
-   "sec": 0.2,
-   "ts": 1797531981,
-   "cursor": null
-  },
-  {
-   "source": "Consumer Reports (US)",
-   "ok": true,
-   "count": 2,
-   "via": "html-auto",
-   "sec": 2.6,
-   "ts": 1797531984,
-   "cursor": null
-  },
-  {
    "source": "ulaniv-rada.gov.ua",
    "ok": true,
    "count": 9,
    "via": "html-auto",
    "sec": 22.6,
    "ts": 1797533089,
+   "cursor": null
+  },
+  {
+   "source": "rada.ekhmilnyk.gov.ua · через Google",
+   "ok": true,
+   "count": 2,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797532734,
    "cursor": null
   },
   {
@@ -1010,6 +772,15 @@
    "cursor": null
   },
   {
+   "source": "yakushynecka-gromada.gov.ua",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 4.5,
+   "ts": 1797532739,
+   "cursor": null
+  },
+  {
    "source": "yampil-miskrada.gov.ua",
    "ok": true,
    "count": 8,
@@ -1046,12 +817,75 @@
    "cursor": null
   },
   {
+   "source": "rda-m-p.gov.ua",
+   "ok": true,
+   "count": 7,
+   "via": "html-auto",
+   "sec": 6.5,
+   "ts": 1797532745,
+   "cursor": null
+  },
+  {
+   "source": "zhmerynka-rda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
+   "sec": 2.3,
+   "ts": 1797532747,
+   "cursor": null
+  },
+  {
+   "source": "zhmr.gov.ua (Жмеринська міськрада)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://zhmr.gov.ua/rss.xml",
+   "sec": 1.6,
+   "ts": 1797532748,
+   "cursor": null
+  },
+  {
    "source": "new.vmr.gov.ua · через Google",
    "ok": true,
    "count": 7,
    "via": "rss",
    "sec": 0.2,
    "ts": 1797533067,
+   "cursor": null
+  },
+  {
+   "source": "library.vn.ua (обласна бібліотека)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.6,
+   "ts": 1797532751,
+   "cursor": null
+  },
+  {
+   "source": "filarm.vn.ua (філармонія)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.0,
+   "ts": 1797532751,
+   "cursor": null
+  },
+  {
+   "source": "vn.dsns.gov.ua (ДСНС) · через Google",
+   "ok": true,
+   "count": 37,
+   "via": "rss",
+   "sec": 0.3,
+   "ts": 1797532749,
+   "cursor": null
+  },
+  {
+   "source": "voe.com.ua (Вінницяобленерго) · через Google",
+   "ok": true,
+   "count": 20,
+   "via": "rss",
+   "sec": 0.2,
+   "ts": 1797532750,
    "cursor": null
   },
   {
@@ -1512,33 +1346,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797533094,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797533094,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 55,
-   "via": "prozorro: стрічка 1 стор., від 17.12 18:29Z, у регіоні 61, без деталей 0, повний прохід",
-   "sec": 10.2,
-   "ts": 1797533104,
-   "cursor": 1797533094
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 16,
@@ -1555,6 +1362,199 @@
    "sec": 11.8,
    "ts": 1797533106,
    "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.2,
+   "ts": 1797512193,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.7,
+   "ts": 1797512194,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797512193,
+   "cursor": null
+  },
+  {
+   "source": "Chip Praxistipps (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 3.1,
+   "ts": 1797529650,
+   "cursor": null
+  },
+  {
+   "source": "t-online Leben (DE)",
+   "ok": true,
+   "count": 29,
+   "via": "rss: https://www.t-online.de/leben/feed.rss",
+   "sec": 0.7,
+   "ts": 1797529648,
+   "cursor": null
+  },
+  {
+   "source": "Mein schöner Garten (DE)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 6.3,
+   "ts": 1797529655,
+   "cursor": null
+  },
+  {
+   "source": "Onet Kobieta Dom (PL)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://kobieta.onet.pl/.feed",
+   "sec": 0.7,
+   "ts": 1797529649,
+   "cursor": null
+  },
+  {
+   "source": "Interia Zielony (PL)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
+   "sec": 0.9,
+   "ts": 1797529650,
+   "cursor": null
+  },
+  {
+   "source": "Lifehacker (US)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://lifehacker.com/feed/rss",
+   "sec": 1.7,
+   "ts": 1797529651,
+   "cursor": null
+  },
+  {
+   "source": "Stern Lifestyle (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "GEO Wissen (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
+   "sec": 0.3,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "ok": true,
+   "count": 25,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Öko-Test (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 9.3,
+   "ts": 1797531990,
+   "cursor": null
+  },
+  {
+   "source": "Interia Porady (PL)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://kobieta.interia.pl/feed",
+   "sec": 3.1,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Beszamel (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 2.7,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Poradnik Zdrowie (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.0,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Better Homes and Gardens (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Serious Eats (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Consumer Reports (US)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 2.6,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 4.2,
+   "ts": 1797533314,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.9,
+   "ts": 1797533310,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 57,
+   "via": "prozorro: стрічка 1 стор., від 17.12 18:34Z, у регіоні 62, без деталей 0, повний прохід",
+   "sec": 9.3,
+   "ts": 1797533319,
+   "cursor": 1797533309
   }
  ],
  "items": [
@@ -7490,6 +7490,47 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "26b6b2482b99956e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Овочі і фрукти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024276-a",
+   "published": "2026-12-17T18:48:24.415658+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"НОВОФАСТІВСЬКИЙ ЛІЦЕЙ ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 4,260 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:48:29.721463+00:00"
+  },
+  {
+   "id": "74cd45ea82df0d3e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Фарба біла",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024264-a",
+   "published": "2026-12-17T18:46:27.634920+00:00",
+   "summary": "КРИЖОПІЛЬСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА - САДОК) № 1 СЕЛИЩА КРИЖОПІЛЬ. Очікувана вартість: 200 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:48:29.721463+00:00"
+  },
+  {
+   "id": "46c2288f1d64d1a7",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Будівельні матеріали",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024259-a",
+   "published": "2026-12-17T18:44:58.447011+00:00",
+   "summary": "Вінницька міська благодійна організація \"Благодійний заклад-центр естетичного виховання дітей\". Очікувана вартість: 22,500 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:48:29.721463+00:00"
   },
   {
    "id": "dfba8c9351824748",
@@ -22185,46 +22226,6 @@
    "first_seen": "2026-12-16T21:00:10.958675+00:00"
   },
   {
-   "id": "be414f3eab5724d0",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Картопля",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-010065-a",
-   "published": "2026-12-17T10:38:10.170683+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЮЗВИНСЬКИЙ ЛІЦЕЙ ЯКУШИНЕЦЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 5,000 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "bf1b4df424a82da1",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "ДК 021:2015:85110000-3 Послуги лікувальних закладів та супутні послуги",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-010046-a",
-   "published": "2026-12-17T10:37:55.241992+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ПИКОВЕЦЬКА ГІМНАЗІЯ КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 17,765 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "123d31a33e5b8c4d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "М'ясо",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-008801-a",
-   "published": "2026-12-17T10:37:54.806860+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД СОБОЛІВСЬКОЇ СІЛЬСЬКОЇ РАДИ \"СОБОЛІВСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА-САДОК) \"СОНЕЧКО\". Очікувана вартість: 13,050 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "f78607664381dfb9",
    "source": "orativska-gromada.gov.ua",
    "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
@@ -33724,18 +33725,6 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "94e35a3c435c145d",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Як прокуратура через суд повертає державне майно, землі та бюджетні кошти. ВІДЕО - Офіс Генерального прокурора",
@@ -34988,6 +34977,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "b4f835f518dd9a88",
@@ -47506,5 +47507,169 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-17T18:44:27.011603+00:00"
+ "lifestyle_rejected": [
+  {
+   "id": "53547c79590a7276",
+   "source": "Interia",
+   "title": "",
+   "uk": "Колядки лише за запрошенням: проблема пропущених мешканців",
+   "why": "не за темою",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "098445ac1c87e856",
+   "source": "Interia",
+   "title": "",
+   "uk": "Заповіти по-новому: волю можна буде записати на телефон",
+   "why": "польський закон",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "a4c39d0b98c6670c",
+   "source": "Interia",
+   "title": "",
+   "uk": "Зміни у вдовиній пенсії: комунікат ZUS",
+   "why": "польський закон",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "625e155fca445440",
+   "source": "Interia",
+   "title": "",
+   "uk": "Польська їжа дивує світ: несподівана відзнака",
+   "why": "новина, не інструкція",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "0450e4e24832fb09",
+   "source": "Öko-Test",
+   "title": "",
+   "uk": "Алулоза — майбутній замінник цукру у випічці",
+   "why": "продукт, ймовірно, відсутній в Україні",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "875891a1558028c7",
+   "source": "Öko-Test",
+   "title": "",
+   "uk": "Як жила різдвяна гуска: що означає «форма утримання»",
+   "why": "немає інструкції",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "c53d7f7205062c70",
+   "source": "Frankfurter Rundschau",
+   "title": "",
+   "uk": "Обов'язкова індикація стану батареї електромобілів у ЄС",
+   "why": "європейські правила",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "3ecd3708051c2e6f",
+   "source": "Frankfurter Rundschau",
+   "title": "",
+   "uk": "Собака в снігу «не розуміє шкарпеток»",
+   "why": "розвага",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "2140843275dd3b95",
+   "source": "Lifehacker",
+   "title": "",
+   "uk": "Чотири нові функції iOS 27.4",
+   "why": "не за темою",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "af2b22f410d71749",
+   "source": "Lifehacker",
+   "title": "",
+   "uk": "Навушники Sony зі знижкою 41 %",
+   "why": "реклама, знижки",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "b4eaa4ae02705609",
+   "source": "Lifehacker",
+   "title": "",
+   "uk": "Найкращі знижки на навушники",
+   "why": "реклама, знижки",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "a8ffcb38c48e5788",
+   "source": "Lifehacker",
+   "title": "",
+   "uk": "Як я зробив віджети для iPhone за допомогою Claude",
+   "why": "не за темою",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "dade735b1506d3e7",
+   "source": "Onet",
+   "title": "",
+   "uk": "Молодь зіпсувала різдвяну льодову скульптуру",
+   "why": "новина, не за темою",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "101c98fb70c4bb95",
+   "source": "Onet",
+   "title": "",
+   "uk": "Набір ножів «на довгі роки»",
+   "why": "реклама товару",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "6b1d5a3f00549b19",
+   "source": "Onet",
+   "title": "",
+   "uk": "Робот для миття вікон «як глонояд»",
+   "why": "реклама товару",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "55d31937527065e1",
+   "source": "t-online",
+   "title": "",
+   "uk": "Відклик продуктів із сальмонелою в Lidl, Edeka, Netto",
+   "why": "місцеві мережі",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "bcc1d66cb39a1e30",
+   "source": "t-online",
+   "title": "",
+   "uk": "Мережа супермаркетів запатентувала нове лого",
+   "why": "не за темою",
+   "link": "",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "1dba63f0646c45cb",
+   "source": "Chip",
+   "title": "",
+   "uk": "Правила сортування сміття в Німеччині",
+   "why": "німецькі правила, в Україні не діють",
+   "link": "",
+   "date": "2026-12-17"
+  }
+ ],
+ "updated": "2026-12-17T18:48:29.721463+00:00"
 }
