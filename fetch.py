@@ -861,6 +861,8 @@ def lifestyle_manual(cfg, fresh, old, now):
             it["tags"] = [v["topic"]] if v.get("topic") else it.get("tags", [])
             if v.get("uk"):
                 it["title_uk"] = v["uk"]
+            if v.get("desc"):
+                it["desc"] = v["desc"]
             keep.append(it)
             pending.pop(it["id"], None)
             added += 1
@@ -881,8 +883,16 @@ def lifestyle_manual(cfg, fresh, old, now):
             fresh.append({"id": i, "source": e["source"], "title": e["title"], "link": e["link"], "published": e["published"],
                           "summary": e["summary"], "_full": e["summary"], "group": "lifestyle",
                           "tags": [v["topic"]] if v.get("topic") else (e.get("tags") or []),
-                          **({"title_uk": v["uk"]} if v.get("uk") else {})})
+                          **({"title_uk": v["uk"]} if v.get("uk") else {}), **({"desc": v["desc"]} if v.get("desc") else {})})
             added += 1
+    for i, v in verdicts.items():             # уточнення українського заголовка/опису вже відібраних
+        if ok(v) and i in old:
+            if v.get("uk"):
+                old[i]["title_uk"] = v["uk"]
+            if v.get("desc"):
+                old[i]["desc"] = v["desc"]
+            if v.get("topic"):
+                old[i]["tags"] = [v["topic"]]
     pending = {i: e for i, e in pending.items() if e["published"] >= cutoff and i not in rejected and i not in verdicts}
     if len(pending) > 300:
         pending = dict(sorted(pending.items(), key=lambda x: x[1]["published"], reverse=True)[:300])

@@ -135,9 +135,9 @@ function render() {
   const head = (cg.note || (cg.links||[]).length) ? `<div class="sub" style="margin:8px 0 14px;padding:10px 12px;border:1px solid #ddd;border-radius:8px">${cg.note ? '<p style="margin:0 0 6px">' + esc(cg.note) + '</p>' : ''}${(cg.links||[]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="margin-right:14px">${esc(l.title)}</a>`).join('')}</div>` : '';
   $('list').innerHTML = head + rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
-      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>${i.title_uk ? `<div class="sub">${esc(i.title_uk)}</div>` : ''}
+      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${i.title_uk ? esc(i.title_uk) : hl(i.title)}</a></h2>${i.title_uk ? `<div class="sub"><i>${esc(i.title)}</i></div>` : ''}
       <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
-      ${i.summary ? `<p>${hl(i.summary)}</p>` : ''}
+      ${i.desc ? `<p>${esc(i.desc)}</p>` : (i.summary && !i.title_uk ? `<p>${hl(i.summary)}</p>` : '')}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   if (curGroup === 'lifestyle' && (DATA.lifestyle_rejected || []).length) {
     $('list').innerHTML += `<details style="margin:18px 0"><summary class="sub" style="cursor:pointer">Відхилено: ${DATA.lifestyle_rejected.length} (останні) — натисніть, щоб переглянути</summary>` +
