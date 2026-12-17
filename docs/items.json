@@ -1410,14 +1410,6 @@
    "cursor": null
   },
   {
-   "source": "Focus Praxistipps (DE)",
-   "ok": false,
-   "error": "410 Client Error: Gone for url: https://praxistipps.focus.de/",
-   "sec": 0.7,
-   "ts": 1797529648,
-   "cursor": null
-  },
-  {
    "source": "Mein schöner Garten (DE)",
    "ok": true,
    "count": 0,
@@ -1444,14 +1436,6 @@
    "cursor": null
   },
   {
-   "source": "The Spruce (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.thespruce.com/",
-   "sec": 0.3,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
    "source": "Lifehacker (US)",
    "ok": true,
    "count": 30,
@@ -1461,20 +1445,12 @@
    "cursor": null
   },
   {
-   "source": "Real Simple (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.realsimple.com/",
-   "sec": 0.3,
-   "ts": 1797529650,
-   "cursor": null
-  },
-  {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 4.0,
-   "ts": 1797531667,
+   "sec": 1.5,
+   "ts": 1797531983,
    "cursor": null
   },
   {
@@ -1482,18 +1458,104 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.8,
-   "ts": 1797531665,
+   "sec": 3.7,
+   "ts": 1797531985,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 53,
-   "via": "prozorro: стрічка 1 стор., від 17.12 17:37Z, у регіоні 60, без деталей 0, повний прохід",
-   "sec": 11.6,
-   "ts": 1797531675,
-   "cursor": 1797531663
+   "count": 52,
+   "via": "prozorro: стрічка 1 стор., від 17.12 18:11Z, у регіоні 58, без деталей 0, повний прохід",
+   "sec": 12.0,
+   "ts": 1797531993,
+   "cursor": 1797531981
+  },
+  {
+   "source": "Stern Lifestyle (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "GEO Wissen (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
+   "sec": 0.3,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "ok": true,
+   "count": 25,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Öko-Test (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 9.3,
+   "ts": 1797531990,
+   "cursor": null
+  },
+  {
+   "source": "Interia Porady (PL)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://kobieta.interia.pl/feed",
+   "sec": 3.1,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Beszamel (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 2.7,
+   "ts": 1797531984,
+   "cursor": null
+  },
+  {
+   "source": "Poradnik Zdrowie (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.0,
+   "ts": 1797531985,
+   "cursor": null
+  },
+  {
+   "source": "Better Homes and Gardens (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Serious Eats (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
+   "sec": 0.2,
+   "ts": 1797531981,
+   "cursor": null
+  },
+  {
+   "source": "Consumer Reports (US)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 2.6,
+   "ts": 1797531984,
+   "cursor": null
   }
  ],
  "items": [
@@ -7429,6 +7491,32 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "d490dc80f8de6d02",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Апарати для дистилювання, фільтрування чи ректифікації",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024086-a",
+   "published": "2026-12-17T18:21:49.279129+00:00",
+   "summary": "ТУЛЬЧИНСЬКИЙ ЛІЦЕЙ №1 ТУЛЬЧИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 6,300 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:26:21.636983+00:00"
+  },
+  {
+   "id": "0506ed7b77e853f6",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Надання медичних послуг (Послуги МРТ)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-024092-a",
+   "published": "2026-12-17T18:21:44.526156+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 35,300 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T18:26:21.636983+00:00"
   },
   {
    "id": "4dceace71e1ea8d4",
@@ -21687,32 +21775,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009741-a",
    "published": "2026-12-17T10:33:11.767715+00:00",
    "summary": "ПОПОВЕЦЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ КОПАЙГОРОДСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 493 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "9ac6ea5b74c973b7",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Централізоване водопостачання",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-02-003946-a",
-   "published": "2026-12-17T10:33:11.410926+00:00",
-   "summary": "Комунальне некомерційне підприємство \"Подільський регіональний центр онкології Вінницької обласної Ради\". Очікувана вартість: 819,504 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "e95f8bab19592d0c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Папір офісний А4",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009318-a",
-   "published": "2026-12-17T10:33:04.225413+00:00",
-   "summary": "Центрально-Західне міжрегіональне управління лісового та мисливського господарства. Очікувана вартість: 2,300 UAH. Статус: complete.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
@@ -46799,5 +46861,5 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   }
  ],
- "updated": "2026-12-17T18:21:03.540051+00:00"
+ "updated": "2026-12-17T18:26:21.636983+00:00"
 }
