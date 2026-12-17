@@ -723,6 +723,153 @@ def page_date(url):
     return None
 
 
+def lifestyle_filter(cfg, fresh, need_topic=True):
+    """Вкладка «Лайфстайл»: лишаємо матеріали з потрібних тем, відсікаємо політику/плітки/закони інших країн."""
+    lf = cfg.get("lifestyle_filter")
+    if not lf:
+        return
+    from urllib.parse import unquote
+    topics = {k: [w.lower() for w in v] for k, v in (lf.get("topics") or {}).items()}
+    skip = [re.compile(r"(?<![^\W\d_])" + re.escape(w.lower())) for w in lf.get("skip", [])]
+    keep, no_topic, skipped = [], 0, 0
+    for it in fresh:
+        if it.get("group") != "lifestyle":
+            keep.append(it)
+            continue
+        head = (it["title"] + " " + it["summary"]).lower()
+        if any(r.search(head) for r in skip):
+            skipped += 1
+            continue
+        hay = head + " " + unquote(it["link"]).lower()
+        tags = [t for t, ws in topics.items() if any(w in hay for w in ws)]
+        if not tags and need_topic:
+            no_topic += 1
+            continue
+        it["tags"] = tags
+        keep.append(it)
+    fresh[:] = keep
+    print(f"[лайфстайл] відсічено за фільтром {skipped}, поза темами {no_topic}", file=sys.stderr)
+
+
+LS_PROMPT = """Ти — редактор-відбірник для українського регіонального медіа. З іноземних сайтів-донорів (німецьких, польських, американських) відбираєш матеріали, які редактор зможе переробити для українського читача.
+
+БРАТИ (тема → мітка):
+1. Побут і економія: прибирання, прання, видалення плям/плісняви/накипу, догляд за побутовою технікою, економія світла та тепла.
+2. Сад і рослини: сезонна обрізка, підживлення (попіл, лушпиння, прості засоби), догляд за кімнатними рослинами, зберігання врожаю.
+3. Кулінарія: зберігання продуктів, виправлення помилок у приготуванні, прості пропорції, кулінарні лайфхаки.
+4. Здоров'я: доказове, базове — сон, тиск, вода, користь доступних продуктів, самопочуття при зміні погоди.
+5. Техніка і смартфони: економія заряду батареї, очищення пам'яті, корисні налаштування Android/Windows/Telegram.
+6. Сезонна безпека: авто взимку/влітку, ожеледиця, обігрівачі/генератори, захист від спеки чи морозу.
+
+ІГНОРУВАТИ: політику, шоу-бізнес, гороскопи, плітки, кримінал; локальні закони/штрафи/ціни іншої країни, що не працюють в Україні; товари, бренди чи інгредієнти, яких немає у звичайних українських магазинах; очевидну воду без конкретної інструкції, цифр, температур чи пропорцій; рекламні добірки товарів.
+
+Для кожного матеріалу з пронумерованого списку вирішуй лише за заголовком, анонсом і адресою. Якщо сумніваєшся — не бери.
+Відповідь — ЛИШЕ JSON-масив без пояснень: [{"i": <номер>, "take": true|false, "topic": "<мітка теми 1-6 або порожньо>", "uk": "<заголовок українською, до 90 символів, лише якщо take=true>"}]"""
+
+
+def lifestyle_llm(cfg, fresh, old, now):
+    """Відбір «Лайфстайлу» за змістом через Claude. Рішення кешуються (docs/lifestyle_judged.json), щоб не платити двічі.
+    Без ANTHROPIC_API_KEY лишається лише грубий фільтр за ключовими словами."""
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    if not key or not cfg.get("lifestyle_filter"):
+        return False
+    path = DOCS / "lifestyle_judged.json"
+    judged = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    maxage = (cfg.get("max_age_days_group") or {}).get("lifestyle", cfg.get("max_age_days", 30))
+    cutoff = (now - dt.timedelta(days=maxage)).isoformat()
+    cand = [it for it in fresh if it.get("group") == "lifestyle" and it["id"] not in old
+            and it["id"] not in judged and it.get("published") and it["published"] >= cutoff]
+    cand = cand[:cfg.get("lifestyle_llm_per_run", 120)]
+    model = cfg.get("lifestyle_model", "claude-haiku-5-5")
+    verdict = {}
+    for k in range(0, len(cand), 25):
+        batch = cand[k:k + 25]
+        lines = "\n".join(f'{n}. [{it["source"]}] {it["title"]} — {it["summary"][:250]} ({it["link"][:140]})' for n, it in enumerate(batch))
+        try:
+            r = requests.post("https://api.anthropic.com/v1/messages", timeout=90,
+                              headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                              json={"model": model, "max_tokens": 4000, "system": LS_PROMPT,
+                                    "messages": [{"role": "user", "content": lines}]})
+            r.raise_for_status()
+            text = "".join(b.get("text", "") for b in r.json().get("content", []))
+            arr = json.loads(text[text.index("["): text.rindex("]") + 1])
+        except Exception as ex:
+            print(f"[лайфстайл-llm] збій пакета {k // 25}: {str(ex)[:120]}", file=sys.stderr)
+            continue                                   # не кешуємо — спробуємо наступного запуску
+        for v in arr:
+            try:
+                verdict[batch[int(v["i"])]["id"]] = v
+            except (KeyError, ValueError, IndexError, TypeError):
+                pass
+    for it in cand:
+        v = verdict.get(it["id"])
+        if v is not None:
+            judged[it["id"]] = ({"topic": str(v.get("topic", ""))[:40], "uk": str(v.get("uk", ""))[:120]} if v.get("take") is True else 0)
+    keep = []
+    for it in fresh:
+        if it.get("group") != "lifestyle":
+            keep.append(it)
+            continue
+        j = judged.get(it["id"])
+        if it["id"] in old:
+            keep.append(it)                            # вже відібране раніше
+        elif isinstance(j, dict):
+            it["tags"] = [j["topic"]] if j.get("topic") else it.get("tags", [])
+            if j.get("uk"):
+                it["title_uk"] = j["uk"]
+            keep.append(it)
+    fresh[:] = keep
+    if len(judged) > 6000:                             # кеш не росте безмежно: лишаємо найновіші рішення
+        judged = dict(list(judged.items())[-4000:])
+    path.write_text(json.dumps(judged, ensure_ascii=False), encoding="utf-8")
+    print(f"[лайфстайл-llm] оцінено {len(verdict)}, взято {sum(1 for i in verdict if isinstance(judged.get(i), dict))}", file=sys.stderr)
+    return True
+
+
+def lifestyle_manual(cfg, fresh, old, now):
+    """Відбір «Лайфстайлу» без API-ключа. Збирач складає кандидатів у docs/lifestyle_pending.json; раз на день Claude
+    оцінює їх за критеріями й завантажує lifestyle_verdicts.json ({id: 0 | {"topic","uk"}}). Тут застосовуємо вердикти:
+    схвалене стає новиною вкладки, відхилене запам'ятовується (docs/lifestyle_rejected.json)."""
+    if not cfg.get("lifestyle_filter"):
+        return
+    pend_p, rej_p, ver_p = DOCS / "lifestyle_pending.json", DOCS / "lifestyle_rejected.json", ROOT / "lifestyle_verdicts.json"
+    rd = lambda p, d: json.loads(p.read_text(encoding="utf-8")) if p.exists() else d
+    try:
+        pending, rejected, verdicts = {e["id"]: e for e in rd(pend_p, {}).get("items", [])}, set(rd(rej_p, [])), rd(ver_p, {})
+    except ValueError:
+        pending, rejected, verdicts = {}, set(), {}
+    maxage = (cfg.get("max_age_days_group") or {}).get("lifestyle", cfg.get("max_age_days", 30))
+    cutoff = (now - dt.timedelta(days=maxage)).isoformat()
+    # нові кандидати → в чергу на оцінку (у вкладку вони не потрапляють, доки немає вердикту)
+    keep = []
+    for it in fresh:
+        if it.get("group") != "lifestyle" or it["id"] in old:
+            keep.append(it)
+            continue
+        if it.get("published") and it["published"] >= cutoff and it["id"] not in rejected and it["id"] not in verdicts:
+            pending.setdefault(it["id"], {k: it.get(k) for k in ("id", "source", "title", "link", "published", "summary", "tags")})
+    fresh[:] = keep
+    added = 0
+    for i, v in verdicts.items():
+        if v == 0 or v is False:
+            rejected.add(i)
+            pending.pop(i, None)
+        elif isinstance(v, dict) and i in pending and i not in old:
+            e = pending.pop(i)
+            fresh.append({"id": i, "source": e["source"], "title": e["title"], "link": e["link"], "published": e["published"],
+                          "summary": e["summary"], "_full": e["summary"], "group": "lifestyle",
+                          "tags": [v["topic"]] if v.get("topic") else (e.get("tags") or []),
+                          **({"title_uk": v["uk"]} if v.get("uk") else {})})
+            added += 1
+    pending = {i: e for i, e in pending.items() if e["published"] >= cutoff and i not in rejected and i not in verdicts}
+    if len(pending) > 300:
+        pending = dict(sorted(pending.items(), key=lambda x: x[1]["published"], reverse=True)[:300])
+    DOCS.mkdir(exist_ok=True)
+    pend_p.write_text(json.dumps({"generated": now.isoformat(), "items": list(pending.values())}, ensure_ascii=False, indent=0), encoding="utf-8")
+    rej_p.write_text(json.dumps(sorted(rejected)[-6000:]), encoding="utf-8")
+    print(f"[лайфстайл] у черзі на оцінку {len(pending)}, схвалено зараз {added}, відхилених у пам'яті {len(rejected)}", file=sys.stderr)
+
+
 def resolve_dates(cfg, fresh, old, now):
     """Новини без власної дати не вважаємо «щойно з'явилися»: беремо дату зі статті; немає дати — не показуємо."""
     stype = {s["name"]: s.get("type", "auto") for s in cfg["sources"]}
@@ -841,7 +988,13 @@ def main():
             print(f"[!] {futs[f]['name']}: hung", file=sys.stderr)
     ex.shutdown(wait=False, cancel_futures=True)
 
+    use_llm = bool(os.environ.get("ANTHROPIC_API_KEY"))
+    lifestyle_filter(cfg, fresh, need_topic=not use_llm)
     resolve_dates(cfg, fresh, old, now)
+    if use_llm:
+        lifestyle_llm(cfg, fresh, old, now)
+    else:
+        lifestyle_manual(cfg, fresh, old, now)
     for it in fresh:
         full = it.pop("_full")
         found = sorted({m.group(0) for m in rx.finditer(norm(it["title"] + " " + it["summary"] + " " + full))})
@@ -858,7 +1011,9 @@ def main():
         i.setdefault("group", "oblast")
     if cfg.get("max_age_days"):
         cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).isoformat()
-        items = [i for i in items if i["published"] >= cutoff]
+        gages = cfg.get("max_age_days_group") or {}
+        items = [i for i in items if i["published"] >= cutoff and
+                 (i.get("group") not in gages or i["published"] >= (now - dt.timedelta(days=gages[i["group"]])).isoformat())]
     items.sort(key=lambda i: i["published"], reverse=True)
     # ліміт — на кожну вкладку окремо, щоб потік закупівель не витісняв новини
     caps = cfg.get("max_items_per_group") or {}
@@ -882,7 +1037,7 @@ def main():
 
     DOCS.mkdir(exist_ok=True)
     store_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_feed(items, data["updated"])
+    write_feed([i for i in items if i["group"] not in ("history", "lifestyle")], data["updated"])
     for g in groups:
         write_feed([i for i in items if i["group"] == g["id"]], data["updated"], f"feed-{g['id']}.xml", g["title"])
     write_page(data)

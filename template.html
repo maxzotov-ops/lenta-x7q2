@@ -75,16 +75,17 @@ const dkey = iso => { const d = new Date(iso), p = n => String(n).padStart(2,'0'
 const todayKey = dkey(new Date().toISOString());
 let curDay = todayKey, allMode = false;
 const addDays = (k, n) => { const [y,m,d] = k.split('-').map(Number); return dkey(new Date(y, m-1, d+n, 12).toISOString()); };
-const dayCounts = {};
+const dayCounts = {}, dayG = {};
+const isSep = i => i.group === 'history' || i.group === 'lifestyle';   // окремі вкладки не потрапляють в «Усе»
 const isHist = i => i.group === 'history';           // «Історія» прив'язана до дня й місяця, не до року
 const mdOf = k => k.slice(5);
 const histMd = {};
-DATA.items.forEach(i => { if (isHist(i)) { const m = mdOf(dkey(i.published)); histMd[m] = (histMd[m]||0) + 1; } else { const k = dkey(i.published); dayCounts[k] = (dayCounts[k]||0) + 1; } });
+DATA.items.forEach(i => { if (isHist(i)) { const m = mdOf(dkey(i.published)); histMd[m] = (histMd[m]||0) + 1; } else { const k = dkey(i.published); const g = i.group; (dayG[g] = dayG[g]||{})[k] = (dayG[g][k]||0) + 1; if (!isSep(i)) dayCounts[k] = (dayCounts[k]||0) + 1; } });
 const HY = '2027';                                  // «Історія» — календар 2027 року, дат 2026 року в ній не буває
 const toHY = k => HY + k.slice(4);
 const clampHY = k => k < HY + '-01-01' ? HY + '-01-01' : k > HY + '-12-31' ? HY + '-12-31' : k;
 let newsDay = todayKey;
-const cntDay = k => curGroup === 'history' ? (histMd[mdOf(k)]||0) : (dayCounts[k]||0);
+const cntDay = k => curGroup === 'history' ? (histMd[mdOf(k)]||0) : curGroup === '*' ? (dayCounts[k]||0) : ((dayG[curGroup]||{})[k]||0);
 const n0 = k => k === todayKey ? 'Сьогодні' : dayLabel(k);
 const dayLabel = k => { const [y,m,d] = k.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString('uk-UA',{weekday:'short',day:'numeric',month:'short'}); };
 
@@ -112,15 +113,15 @@ function render() {
   const byDay = !allMode && !q;
   const inScope = i => !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
   const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
-  const total = Object.entries(gc).filter(([g]) => g !== 'history').reduce((a,[,b]) => a+b, 0);
+  const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
     `<button data-g="${g.id}" class="${g.id === curGroup ? 'on' : ''}">${esc(g.title)} · ${g.id === '*' ? total : (gc[g.id]||0)}</button>`).join('') +
     (curGroup !== '*' ? `<a href="feed-${curGroup}.xml">RSS цієї вкладки</a>` : `<a href="feed.xml">RSS</a>`);
   const rows = DATA.items.filter(i =>
-    (curGroup === '*' ? !isHist(i) : i.group === curGroup) &&
+    (curGroup === '*' ? !isSep(i) : i.group === curGroup) &&
     inScope(i) &&
     (!src || i.source === src) && (!only || i.mentions.length) &&
-    (!q || (i.title + ' ' + i.summary).toLowerCase().includes(q)));
+    (!q || (i.title + ' ' + (i.title_uk||'') + ' ' + i.summary).toLowerCase().includes(q)));
   $('day').value = curDay; $('day').disabled = !byDay;
   $('all').classList.toggle('on', allMode);
   const H = curGroup === 'history';
@@ -134,8 +135,8 @@ function render() {
   const head = (cg.note || (cg.links||[]).length) ? `<div class="sub" style="margin:8px 0 14px;padding:10px 12px;border:1px solid #ddd;border-radius:8px">${cg.note ? '<p style="margin:0 0 6px">' + esc(cg.note) + '</p>' : ''}${(cg.links||[]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="margin-right:14px">${esc(l.title)}</a>`).join('')}</div>` : '';
   $('list').innerHTML = head + rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
-      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>
-      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
+      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title)}</a></h2>${i.title_uk ? `<div class="sub">${esc(i.title_uk)}</div>` : ''}
+      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
       ${i.summary ? `<p>${hl(i.summary)}</p>` : ''}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;

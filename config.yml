@@ -11,6 +11,8 @@ keywords:
 max_items: 1500
 # Не показувати новини старші за N днів (0 = без обмеження)
 max_age_days: 30
+# Для окремих вкладок свій строк свіжості (днів)
+max_age_days_group: {lifestyle: 14}
 
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
@@ -22,12 +24,26 @@ groups:
   - {id: procure, title: "Закупівлі"}
   - {id: auctions, title: "Аукціони"}
   - {id: history, title: "Історія"}
+  - {id: lifestyle, title: "Лайфстайл"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
+max_items_per_group: {default: 400, lifestyle: 600, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
+
+# «Лайфстайл»: беремо лише матеріали, що підпадають під теми 1–6; відсікаємо політику, зірок, гороскопи, кримінал,
+# закони/штрафи/податки інших країн. Збіг шукається в заголовку, анонсі й адресі статті (німецькою, польською, англійською).
+# Це евристика за ключовими словами: сенс («вода», бренди, яких немає в Україні) вона не оцінює — це лишається на редакторові.
+lifestyle_filter:
+  topics:
+    "Побут і економія": [putz, reinig, wasch, wäsche, fleck, schimmel, kalk, haushalt, spülmaschine, geschirrspül, energie sparen, strom spar, stromspar, heizkost, heizung, sprząt, czyszcz, czysci, pranie, plam, pleśń, plesn, kamień, kamien, pralk, zmywark, oszczędz, oszczedz, ogrzew, clean, laundry, stain, mold, mildew, limescale, descale, dishwasher, washing machine, declutter, save energy, energy bill, heating bill]
+    "Сад і рослини": [garten, beet, rückschnitt, baumschnitt, dünge, pflanze, rasen, ernte, kompost, aussaat, schädling, ogród, ogrod, przycin, nawóz, nawoz, roślin, rosli, warzyw, zbiór, kompost, siew, szkodnik, storczyk, garden, prune, pruning, fertiliz, houseplant, plants, lawn, harvest, compost, seeds, pest, vegetable]
+    "Кулінарія": [aufbewahr, haltbar, lagern, einfrier, kochen, backen, küchentrick, lebensmittel, versalzen, przechow, gotow, piecz, kuchn, solone, zamraż, zamraz, storing, storage, fridge, freezer, cooking, baking, kitchen hack, leftover, meal prep, substitute]
+    "Здоров'я": [schlaf, blutdruck, trinken, wetterfühlig, vitamin, immun, gesund, wysypia, bezsenn, ciśnieni, cisnieni, nawodni, zdrow, pogod, sleep, blood pressure, hydrat, healthy, immune]
+    "Техніка і смартфони": [akku, handy, smartphone, android, windows, telegram, speicher, datenvolumen, bateri, smartfon, telefon, pamięć, pamiec, ustawieni, battery, phone, settings, iphone]
+    "Сезонна безпека": [winterreifen, glatteis, frost, heizlüfter, heizstrahler, generator, hitze, kältewelle, schnee, kohlenmonoxid, opony zimow, gołoled, gololed, mróz, mroz, ogrzewacz, agregat, upał, upal, czad, winter driving, black ice, cold snap, space heater, heat wave, carbon monoxide, snow]
+  skip: [politik, wahl, bundestag, trump, putin, krieg, promi, royals, horoskop, sternzeichen, mord, festnahme, polityk, wybor, sejm, rząd, gwiazd, zodiak, zabójstw, policj, areszt, celebryt, politic, election, biden, celebrity, royal, horoscope, zodiac, murder, arrest, lawsuit, kardashian, gesetz, bußgeld, steuer, rente, mindestlohn, mandat, podatek, ustaw, irs, tax refund]
 
 # type за замовчуванням = auto: скрипт сам шукає RSS на сайті (тег <link rel=alternate> і типові адреси),
 # а якщо стрічки немає — розбирає список новин зі сторінки. Яким способом спрацювало — видно у items.json (status.via).
@@ -514,3 +530,48 @@ sources:
   group: history
   min_gap_minutes: 720
   url: https://zakon.rada.gov.ua/laws/main/days2027/name
+- name: Chip Praxistipps (DE)
+  url: https://praxistipps.chip.de/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: t-online Leben (DE)
+  url: https://www.t-online.de/leben/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Focus Praxistipps (DE)
+  url: https://praxistipps.focus.de/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Mein schöner Garten (DE)
+  url: https://www.mein-schoener-garten.de/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Onet Kobieta Dom (PL)
+  url: https://kobieta.onet.pl/dom
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Interia Zielony (PL)
+  url: https://zielony.interia.pl/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: The Spruce (US)
+  url: https://www.thespruce.com/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Lifehacker (US)
+  url: https://lifehacker.com/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
+- name: Real Simple (US)
+  url: https://www.realsimple.com/
+  group: lifestyle
+  limit: 30
+  min_gap_minutes: 120
