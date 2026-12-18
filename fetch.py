@@ -1063,9 +1063,6 @@ def main():
     prev_items = json.loads(store_path.read_text(encoding="utf-8")).get("items") if store_path.exists() else None
     groups = cfg.get("groups") or [{"id": "oblast", "title": "Область"}]
     data = {"keywords": cfg["keywords"], "groups": groups, "status": status, "items": items}
-    lp = DOCS / "lifestyle_rejected_log.json"
-    if lp.exists():
-        data["lifestyle_rejected"] = json.loads(lp.read_text(encoding="utf-8"))[::-1][:150]
     if prev_items == items and store_path.exists():
         data["updated"] = json.loads(store_path.read_text(encoding="utf-8")).get("updated")
     else:
