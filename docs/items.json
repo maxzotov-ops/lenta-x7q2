@@ -1346,33 +1346,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 5,
-   "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797575538,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797575539,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 72,
-   "via": "prozorro: стрічка 2 стор., від 17.12 22:15Z, у регіоні 94, без деталей 0, повний прохід",
-   "sec": 23.5,
-   "ts": 1797575561,
-   "cursor": 1797575538
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 19,
@@ -1555,6 +1528,33 @@
    "sec": 2.6,
    "ts": 1797575547,
    "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 5,
+   "via": "telegram",
+   "sec": 1.0,
+   "ts": 1797576847,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797576847,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 35,
+   "via": "prozorro: стрічка 1 стор., від 18.12 06:22Z, у регіоні 43, без деталей 0, повний прохід",
+   "sec": 9.9,
+   "ts": 1797576856,
+   "cursor": 1797576846
   }
  ],
  "items": [
@@ -7480,6 +7480,337 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
+   "id": "5bf8d4a30335e4b6",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "021:2015 7190000-7 Лабораторні послуги",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000838-a",
+   "published": "2026-12-18T06:53:51.275842+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"СЕСТРИНІВСЬКА ГІМНАЗІЯ ІМ. М. ГРУШЕВСЬКОГО КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 2,672 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "a6e17cbacb6f57cc",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Бензин А-95 (Євро 5), талон",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000828-a",
+   "published": "2026-12-18T06:53:46.246334+00:00",
+   "summary": "ЛІТИНСЬКИЙ ОПОРНИЙ ЗАКЛАД ЗАГАЛЬНОЇ СЕРЕДНЬОЇ ОСВІТИ І-ІІІ СТУПЕНІВ №1 ЛІТИНСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 19,500 UAH. Подача пропозицій до 2026-12-23 08:45. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "8b6ea35c0817135c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Оброблені фрукти та овочі (консервація, сухофрукти)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000859-a",
+   "published": "2026-12-18T06:53:28.651510+00:00",
+   "summary": "Ліцей №3 м. Хмільника Вінницької області. Очікувана вартість: 42,918 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "2b02e5a0762a819e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Сонячна панель 635 W Bificial N-Type",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000787-a",
+   "published": "2026-12-18T06:51:59.447313+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ЗАБАВА\" ГЛУХОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 54,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "4cbcd2a509bb9b82",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електрична енергія",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000760-a",
+   "published": "2026-12-18T06:51:37.797834+00:00",
+   "summary": "ВІДДІЛ МІСТОБУДУВАННЯ, ЖИТЛОВО-КОМУНАЛЬНОГО ГОСПОДАРСТВА ТА БЛАГОУСТРОЮ ТИВРІВСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 360,323 UAH. Подача пропозицій до 2026-12-23 09:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "03bbc9a98978e759",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Плінтус 2,5 м, цемент М500 25 кг",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000807-a",
+   "published": "2026-12-18T06:51:11.666625+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПАРКОВИЙ КУЛЬТУРНО-СПОРТИВНИЙ КОМПЛЕКС\" ЖМЕРИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ . Очікувана вартість: 6,125 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "5daea17f7533827a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Набір пневмоінструментів для компресора 5 ел,(5 м PU шланг з конекторами) Helper HP-1226",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000813-a",
+   "published": "2026-12-18T06:50:47.236471+00:00",
+   "summary": "КП Комунальне підприємство \"Чернівецький комунсервіс\". Очікувана вартість: 691 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "e607364586263148",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Овочі, фрукти та горіхи",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000689-a",
+   "published": "2026-12-18T06:50:29.505186+00:00",
+   "summary": "Бохоницький ліцей Агрономічної сільської ради Вінницького району Вінницької області. Очікувана вартість: 12,952 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "5d6f8ad3679a0f56",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Замки, ключі та петлі",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000795-a",
+   "published": "2026-12-18T06:49:58.176478+00:00",
+   "summary": "Головне управління Пенсійного фонду України у Вінницькій області. Очікувана вартість: 40,280 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "b998c8689dc5256f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Замок врізний",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000764-a",
+   "published": "2026-12-18T06:48:50.646605+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"НОВОФАСТІВСЬКИЙ ЛІЦЕЙ ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 115 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "e7e44a23031dff36",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Цукор і супутня продукція",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000582-a",
+   "published": "2026-12-18T06:48:22.238644+00:00",
+   "summary": "Бохоницький ліцей Агрономічної сільської ради Вінницького району Вінницької області. Очікувана вартість: 780 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "57fc0f66bbf720cf",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з централізованого водопостачання та водовідведення",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000722-a",
+   "published": "2026-12-18T06:46:51.158586+00:00",
+   "summary": "Комунальний заклад Жмеринської міської ради «Турбота». Очікувана вартість: 2,430 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "84aed54c94121417",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Комплект стендів для кабінету біології",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000728-a",
+   "published": "2026-12-18T06:46:37.311524+00:00",
+   "summary": "Вовчоцька гімназія Брацлавської селищної ради. Очікувана вартість: 17,995 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "9cfa4acde3794cc5",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Вивезення відходів",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000668-a",
+   "published": "2026-12-18T06:45:06.971585+00:00",
+   "summary": "ГЛУХОВЕЦЬКИЙ ЛІЦЕЙ ГЛУХОВЕЦЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 2,227 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "e188e557b1357f71",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Відсів 20 кг",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000684-a",
+   "published": "2026-12-18T06:44:34.408108+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПАРКОВИЙ КУЛЬТУРНО-СПОРТИВНИЙ КОМПЛЕКС\" ЖМЕРИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ . Очікувана вартість: 4,375 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "077f6ab4fb4aa04c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Провід 10 мм2",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000667-a",
+   "published": "2026-12-18T06:43:05.424207+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ТУРБІВСЬКИЙ ЛІЦЕЙ №1 ТУРБІВСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 2,600 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "9e590685d29a66c4",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Заправка картриджа",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000530-a",
+   "published": "2026-12-18T06:43:02.154813+00:00",
+   "summary": "ВКВЗВМЖКГБ. Очікувана вартість: 400 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "945276b6b1925879",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "медичні матеріали",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000663-a",
+   "published": "2026-12-18T06:43:00.038508+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"НОВОФАСТІВСЬКИЙ ЛІЦЕЙ ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 998 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "af3c0aef4385053f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Колун кований",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000618-a",
+   "published": "2026-12-18T06:41:08.835991+00:00",
+   "summary": "Управління освіти, молоді та спорту Калинівської міської ради. Очікувана вартість: 1,760 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "f0c4fd5e05ff2566",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Ключ балонний 22 х 38 L=395мм Д/К Г-53,ЗИЛ",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000560-a",
+   "published": "2026-12-18T06:40:18.873984+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО БЕРШАДСЬКОЇ МІСЬКОЇ РАДИ \"БЕРШАДЬВОДОКАНАЛ\". Очікувана вартість: 680 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "608400b308de27cc",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Делегування доменного імені uskv.vn.ua на 1 рік Послуги хостингу, акаунт vlasnis на 12 міс.",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000595-a",
+   "published": "2026-12-18T06:39:59.438745+00:00",
+   "summary": "УПРАВЛІННЯ СПІЛЬНОЇ КОМУНАЛЬНОЇ ВЛАСНОСТІ ТЕРИТОРІАЛЬНИХ ГРОМАД ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 7,125 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "26367935eee422ac",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Клей монтажний акриловий 10 кг",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000573-a",
+   "published": "2026-12-18T06:37:29.675793+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПАРКОВИЙ КУЛЬТУРНО-СПОРТИВНИЙ КОМПЛЕКС\" ЖМЕРИНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ . Очікувана вартість: 1,100 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "dc0e1d6c8146366e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Світлодіодна панель 600*600",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000571-a",
+   "published": "2026-12-18T06:37:16.437878+00:00",
+   "summary": "Управління освіти, молоді та спорту Калинівської міської ради. Очікувана вартість: 4,110 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
+   "id": "94b2a2d782b472f8",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Світлодіодний світильник аварійного використання",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-000517-a",
+   "published": "2026-12-18T06:33:20.096472+00:00",
+   "summary": "Управління освіти, молоді та спорту Калинівської міської ради. Очікувана вартість: 3,260 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T06:54:06.470017+00:00"
+  },
+  {
    "id": "0ca84dd2b0b8d144",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Канцелярські товари",
@@ -8388,67 +8719,6 @@
    "published": "2026-12-17T22:22:36.600244+00:00",
    "summary": "Військова частина А2287. Очікувана вартість: 1,433,900 UAH. Подача пропозицій до 2026-12-25 00:00. Статус: active.enquiries.",
    "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
-  },
-  {
-   "id": "ba144a2f24d72323",
-   "source": "Öko-Test (DE)",
-   "title": "Pestizide in Bio-Produkten: Kann man dem Siegel noch trauen?",
-   "link": "https://www.oekotest.de/essen-trinken/pestizide-in-bio-produkten-kann-man-dem-siegel-noch-trauen_602440_1.html",
-   "published": "2026-12-17T22:22:36.600244+00:00",
-   "summary": "",
-   "group": "lifestyle",
-   "tags": [
-    "Сад і рослини",
-    "Здоров'я"
-   ],
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
-  },
-  {
-   "id": "b923524cc983d95b",
-   "source": "Öko-Test (DE)",
-   "title": "Quatschduschen statt Tränenbad: So macht Kindern Duschen und Haarewaschen Spaß",
-   "link": "https://www.oekotest.de/kinder-familie/quatschduschen-statt-traenenbad-so-macht-kindern-duschen-und-haarewaschen-spass_602251_1.html",
-   "published": "2026-12-17T22:22:36.600244+00:00",
-   "summary": "",
-   "group": "lifestyle",
-   "tags": [
-    "Побут і економія"
-   ],
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
-  },
-  {
-   "id": "9b09ef0e678c60f5",
-   "source": "Öko-Test (DE)",
-   "title": "O Tannenbaum! BUND findet Pestizide in fast allen konventionellen Weihnachtsbäumen",
-   "link": "https://www.oekotest.de/bauen-wohnen/o-tannenbaum-bund-findet-pestizide-in-fast-allen-konventionellen-weihnachtsbaeumen_602517_1.html",
-   "published": "2026-12-17T22:22:36.600244+00:00",
-   "summary": "",
-   "group": "lifestyle",
-   "tags": [
-    "Сад і рослини"
-   ],
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
-  },
-  {
-   "id": "c4f8a72846cf0f21",
-   "source": "Öko-Test (DE)",
-   "title": "„100 Prozent pflanzlich“: Heißt das, ein Produkt ist vegan?",
-   "link": "https://www.oekotest.de/essen-trinken/100-prozent-pflanzlich-heisst-das-ein-produkt-ist-vegan_602207_1.html",
-   "published": "2026-12-17T22:22:36.600244+00:00",
-   "summary": "",
-   "group": "lifestyle",
-   "tags": [
-    "Здоров'я"
-   ],
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T22:22:36.600244+00:00"
@@ -11210,12 +11480,13 @@
    "summary": "Tapicerowane krzesła szybko się brudzą, szczególnie jeśli stoją przy stole w jadalni lub kuchni. Plamy po kawie, herbacie, tłuszczu czy jedzeniu można jednak usunąć bez prania całego mebla. Wystarczy dobrać sposób czyszczenia do rodzaju zabrudzenia i materiału obicia.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Як вичистити оббивку стільців: на кожну пляму свій спосіб",
+   "desc": "Поради щодо виведення різних плям з тканинної оббивки."
   },
   {
    "id": "9ca806f6a5df0674",
@@ -11857,7 +12128,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Проста закуска на святковий стіл: риба замість смаженого коропа"
   },
   {
    "id": "97441a6a69bedfc1",
@@ -16138,12 +16410,13 @@
    "summary": "Grudniowa odwilż to dobra okazja, by zajrzeć do ogrodu i sprawdzić, w jakiej kondycji są rośliny po pierwszych mrozach. Choć większość z nich znajduje się już w stanie zimowego spoczynku, nie oznacza to, że można o nich całkowicie zapomnieć. Kilka prostych czynności może uchronić je przed uszkodzeniami, gdy temperatura ponownie spadnie poniżej zera.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
-    "Сезонна безпека"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Кілька градусів тепла: час зазирнути в сад — це може врятувати рослини",
+   "desc": "Що перевірити в саду під час грудневої відлиги."
   },
   {
    "id": "bf3da7047a223d49",
@@ -19838,7 +20111,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Сімейний рецепт, що об'єднує родину: чому страви стають легендою"
   },
   {
    "id": "dae0847eda627f3b",
@@ -20215,30 +20489,6 @@
     "вінницької"
    ],
    "in_title": true,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "cefeb61f1c1073e3",
-   "source": "orativska-gromada.gov.ua",
-   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
-   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
@@ -22031,48 +22281,6 @@
    "first_seen": "2026-12-17T22:22:36.600244+00:00"
   },
   {
-   "id": "cb615434468b88f9",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги з розподілу електричної енергії",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012453-a",
-   "published": "2026-12-17T12:06:33.628189+00:00",
-   "summary": "Липовецька міська рада Вінницького району Вінницької області. Очікувана вартість: 270,842 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "f7008f4ed4904e33",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Зошити",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009964-a",
-   "published": "2026-12-17T12:06:24.395949+00:00",
-   "summary": "Яришівський психоневрологічний будинок - інтернат. Очікувана вартість: 540 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "a49fd7fc238a2a68",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Здійснення авторського нагляду за об'єктом «Нове будівництво водозабірної свердловини по вул.Київська в с.Підлісне, Вінницького району, Вінницької області»",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012898-a",
-   "published": "2026-12-17T12:06:19.346953+00:00",
-   "summary": "Відділ житлово-комунального господарства та благоустрою Стрижавської селищної ради Вінницького району Вінницької області. Очікувана вартість: 4,272 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "75341471c43bcaf0",
    "source": "viitivtsi-gromada.gov.ua",
    "title": "Воїн повертається додому «На щиті» !",
@@ -22085,18 +22293,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "ac68e2b30dc90394",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Файли А4, папки",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-009523-a",
-   "published": "2026-12-17T12:05:54.520005+00:00",
-   "summary": "Яришівський психоневрологічний будинок - інтернат. Очікувана вартість: 352 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "dd6a7ccc95fb6750",
    "source": "murkur-gromada.gov.ua",
    "title": "Технології на службі турботи: патронатна вихователька Мурованокуриловецької селищної територіальної громади Наталія Артеменко отримала гаджет для потреб родини",
@@ -22104,92 +22300,6 @@
    "published": "2026-12-17T12:05:30+00:00",
    "summary": "",
    "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "446369ff189b3689",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуга з розподілу електричної енергії та компенсації перетікання реактивної електричної енергії за кодом ДК 021: 2015 код 65310000-9 — Розподіл електричної енергії",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-08-010091-a",
-   "published": "2026-12-17T12:05:20.543224+00:00",
-   "summary": "Комунальне некомерційне підприємство \"Бершадська окружна лікарня інтенсивного лікування Бершадської міської ради\". Очікувана вартість: 196,952 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "8622dc0d10906c51",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Папір для друку",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-008610-a",
-   "published": "2026-12-17T12:05:14.815038+00:00",
-   "summary": "Яришівський психоневрологічний будинок - інтернат. Очікувана вартість: 1,990 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "5c49d81acf662133",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Дизельне паливо (Євро 5) налив",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-013183-a",
-   "published": "2026-12-17T12:05:12.562931+00:00",
-   "summary": "Комунальне унітарне підприємство \"ЕкоВін\". Очікувана вартість: 1,250,000 UAH. Подача пропозицій до 2026-12-22 09:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "da9e17e42fa18b13",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Фармацевтична продукція",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-013080-a",
-   "published": "2026-12-17T12:03:59.778680+00:00",
-   "summary": "ПОПОВЕЦЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ КОПАЙГОРОДСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 462 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "e9129c1e2bd89676",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "світильник",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012730-a",
-   "published": "2026-12-17T12:02:20.482784+00:00",
-   "summary": "Ободівська сільська рада. Очікувана вартість: 550 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "416896c80640c169",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Електрична енергія",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-013603-a",
-   "published": "2026-12-17T12:02:13.918194+00:00",
-   "summary": "ГРАНІВСЬКИЙ ЛІЦЕЙ ІМ. О. МЕЛЬНИКА КРАСНОПІЛЬСЬКОЇ СІЛЬСЬКОЇ РАДИ ГАЙСИНСЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 239,372 UAH. Подача пропозицій до 2026-12-22 00:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "d94ab11b60374895",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Насосна станція",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-013046-a",
-   "published": "2026-12-17T12:01:53.834623+00:00",
-   "summary": "ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА-САДОК) \"ВЕСЕЛКА\" С.СОКОЛОВА. Очікувана вартість: 4,300 UAH. Статус: complete.",
-   "group": "procure",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -22220,56 +22330,6 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
-  },
-  {
-   "id": "6761bad8ff854ace",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Килим придверний",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-013004-a",
-   "published": "2026-12-17T12:01:03.256196+00:00",
-   "summary": "ІЛЛІНЕЦЬКА ДИТЯЧА МУЗИЧНА ШКОЛА ІЛЛІНЕЦЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 1,692 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "d655671d0a70514e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги з перевезення вантажів",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012984-a",
-   "published": "2026-12-17T12:00:58.665155+00:00",
-   "summary": "ДЕРЖАВНА УСТАНОВА \"КРИЖОПІЛЬСЬКИЙ ВИПРАВНИЙ ЦЕНТР (№113)\". Очікувана вартість: 20,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "e7ee6c7bb8a2ef24",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Позачергова технічна перевірка вузла обліку",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012976-a",
-   "published": "2026-12-17T12:00:40.859176+00:00",
-   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ГАЙСИНВОДОКАНАЛ\". Очікувана вартість: 2,202 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "3786886bb45d57f3",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Електрична енергія",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-014073-a",
-   "published": "2026-12-17T12:00:14.350968+00:00",
-   "summary": "КРАСНОПІЛЬСЬКИЙ ЛІЦЕЙ КРАСНОПІЛЬСЬКОЇ СІЛЬСЬКОЇ РАДИ ГАЙСИНСЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 442,667 UAH. Подача пропозицій до 2026-12-22 00:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
    "id": "df73f930ca0685eb",
@@ -23251,20 +23311,6 @@
    "first_seen": "2026-12-18T06:29:21.093824+00:00"
   },
   {
-   "id": "16a74171b58905d5",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Свідоцтва про реєстрацію та номерні знаки",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012946-a",
-   "published": "2026-12-17T11:59:44.240137+00:00",
-   "summary": "ВІННИЦЬКА РЕГІОНАЛЬНА ФІЛІЯ ДЕРЖАВНОЇ УСТАНОВИ \"УКРАЇНСЬКІ ГІДРОМЕЛІОРАТИВНІ СИСТЕМИ\". Очікувана вартість: 5,040 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "8eb766bdb34a6fde",
    "source": "dsns.gov.ua (ДСНС) · через Google",
    "title": "Попередження про небезпечні метеорологічні явища в Україні - ГУ ДСНС України у Житомирській області",
@@ -23275,20 +23321,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
-  },
-  {
-   "id": "01299c0d86fb9d61",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "ДК 021:2015: 30190000-7: Офісне устаткування та приладдя різне (Канцтовари)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012925-a",
-   "published": "2026-12-17T11:58:49.333786+00:00",
-   "summary": "ВІННИЦЬКИЙ МІСЬКИЙ ЦЕНТР СОЦІАЛЬНИХ СЛУЖБ. Очікувана вартість: 10,632 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
    "id": "8d40d08d10810e47",
@@ -23303,98 +23335,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
-  },
-  {
-   "id": "5eb817953d31e01e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Ножиці по металу",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012484-a",
-   "published": "2026-12-17T11:58:36.287214+00:00",
-   "summary": "ДП Заболотненське вище професійне училище №31 ім. Д.К. Заболотного. Очікувана вартість: 38,970 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "a1e80e6a7b114b5d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Комплектувальні вироби і деталі для ремонту невиробничого обладнання (вентилятор EL 280 E2 02) з монтажним комплектом для системи вентиляції та кондиціонування)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012560-a",
-   "published": "2026-12-17T11:58:35.974070+00:00",
-   "summary": "Сьомий апеляційний адміністративний суд. Очікувана вартість: 24,035 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "478d431c1e3cca27",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуга з водовідведення за адресами: м. Вінниця, вул. Василенка Костянтина, будинок 21 та Генерала Арабея, 25",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012861-a",
-   "published": "2026-12-17T11:58:35.273823+00:00",
-   "summary": "Головне управління ДПС у Вінницькій області. Очікувана вартість: 55,739 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [
-    "вінницькій",
-    "вінниця"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "dd53c5ad99f5873c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Дровокол",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-001629-a",
-   "published": "2026-12-17T11:58:22.754607+00:00",
-   "summary": "Опорний заклад Теплицької селищної ради \"Теплицька загальноосвітня школа І-ІІІ ступенів №1\". Очікувана вартість: 73,332 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "7fa538964f92fac8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Електрична енергія",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-014371-a",
-   "published": "2026-12-17T11:58:09.605715+00:00",
-   "summary": "МИХАЙЛІВСЬКИЙ ЛІЦЕЙ КРАСНОПІЛЬСЬКОЇ СІЛЬСЬКОЇ РАДИ ГАЙСИНСЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,927,133 UAH. Подача пропозицій до 2026-12-22 00:00. Статус: active.tendering.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "185f49990bb53a91",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Вікна з ПВХ",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012412-a",
-   "published": "2026-12-17T11:57:42.915639+00:00",
-   "summary": "Опорний заклад Теплицької селищної ради \"Теплицька загальноосвітня школа І-ІІІ ступенів №1\". Очікувана вартість: 63,800 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
-   "id": "a90f597f4e90206a",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Осцилографи, двоканальні електронні навантаження постійного струму",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-012381-a",
-   "published": "2026-12-17T11:57:20.475698+00:00",
-   "summary": "Вінницький національний технічний університет. Очікувана вартість: 190,000 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницький"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Кілька крапель на день: простий і дешевий спосіб підтримати імунітет узимку"
   },
   {
    "id": "62a809774869a6a8",
@@ -24203,6 +24145,18 @@
    "published": "2026-12-17T10:40:00+00:00",
    "summary": "Пошуків: 1000+. Пишуть: Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
    "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T10:35:32+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -26944,6 +26898,18 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
+   "id": "cefeb61f1c1073e3",
+   "source": "orativska-gromada.gov.ua",
+   "title": "В ДАР відкривається прийом заявок на компенсацію вартості зернових рукавів",
+   "link": "https://orativska-gromada.gov.ua/news/1797489598/",
+   "published": "2026-12-17T06:37:58+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
    "id": "21643e59461d2cd0",
    "source": "t-online Leben (DE)",
    "title": "Štrukli: Warum Zagrebs Kultgericht wie Strudel und Lasagne schmeckt",
@@ -27074,7 +27040,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Японський сніданок: чотири складники, що роблять його корисним"
   },
   {
    "id": "55f0acb593a4224d",
@@ -27362,7 +27329,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Альтернатива коропу на Святвечір: риба без присмаку мулу"
   },
   {
    "id": "dc638c426e2d014f",
@@ -28928,11 +28896,12 @@
    "summary": "Entdecken Sie Omas Kartoffelsalat: Wir zeigen Ihnen zwei klassische Rezepte – einmal mit Brühe und einmal mit Mayonnaise.",
    "group": "lifestyle",
    "tags": [
-    "Здоров'я"
+    "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:21:03.540051+00:00"
+   "first_seen": "2026-12-17T18:21:03.540051+00:00",
+   "title_uk": "Картопляний салат як у бабусі: два класичні рецепти"
   },
   {
    "id": "16543ad69b2346f9",
@@ -31411,7 +31380,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Овочевий салат (як олів'є) з хрусткою ноткою"
   },
   {
    "id": "b69e3437a2f5e454",
@@ -33108,6 +33078,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T13:04:36.039127+00:00"
+  },
+  {
+   "id": "b923524cc983d95b",
+   "source": "Öko-Test (DE)",
+   "title": "Quatschduschen statt Tränenbad: So macht Kindern Duschen und Haarewaschen Spaß",
+   "link": "https://www.oekotest.de/kinder-familie/quatschduschen-statt-traenenbad-so-macht-kindern-duschen-und-haarewaschen-spass_602251_1.html",
+   "published": "2026-12-16T12:25:49+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Як зробити купання й миття голови для дітей веселим"
   },
   {
    "id": "314c471abb88a0d5",
@@ -35994,30 +35980,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "19104a0ed7eb235a",
-   "source": "kunkivska-gromada.gov.ua",
-   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
-   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "915ddc998ac696a5",
    "source": "Google Новини: Вінниця",
    "title": "Новорічні локації у Вінниці, ярмарок і святкова афіша 2026–2027 - Вінниця.інфо",
@@ -36551,6 +36513,22 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "ba144a2f24d72323",
+   "source": "Öko-Test (DE)",
+   "title": "Pestizide in Bio-Produkten: Kann man dem Siegel noch trauen?",
+   "link": "https://www.oekotest.de/essen-trinken/pestizide-in-bio-produkten-kann-man-dem-siegel-noch-trauen_602440_1.html",
+   "published": "2026-12-16T07:15:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Пестициди в біопродуктах: чи можна довіряти екомаркуванню"
+  },
+  {
    "id": "cb5e45ee0b32cd3a",
    "source": "rda-hm.gov.ua",
    "title": "2027 рік проголошений Роком економічної безбар’єрності – Олена Зеленська за результатами засідання Національної ради безбар’єрності",
@@ -36561,6 +36539,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "19104a0ed7eb235a",
+   "source": "kunkivska-gromada.gov.ua",
+   "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
+   "link": "https://kunkivska-gromada.gov.ua/news/1797405383/",
+   "published": "2026-12-16T07:06:30+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "00d940625ed4100f",
@@ -36612,6 +36602,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "b4f835f518dd9a88",
@@ -36888,12 +36890,13 @@
    "summary": "Zabierasz się za przedświąteczne porządki, a nie masz pomysłu, jak wyczyścić blachę w piekarniku? Stara, spieczona, pełna plam i zarysowań: to widok w milionach polskich domów. Czy da się ją doczyścić? Wystarczy przeczytać pierwszą lepszą poradę w Internecie: weź albo sodę oczyszczoną, albo ocet. Brzmi sensownie? Jeśli jesteś niedowiarkiem i nie masz pewności, czy te dwa sposoby działają, nie musisz się zastanawiać dłużej - sprawdzę to za ciebie.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Кілька злотих і засипка на деко: чи прибере вона наліт",
+   "desc": "Перевірка дешевого домашнього засобу для чищення."
   },
   {
    "id": "4a369546fbcb7a7e",
@@ -36918,12 +36921,12 @@
    "summary": "Rybę po grecku znamy z wersji z duszonymi jarzynami korzennymi. W święta możesz jednak zaskoczyć gości wersją bardziej południową. Pieczone warzywa w połączeniu z oliwą i filetem dadzą efekt kuchni śródziemnomorskiej, która zachwyci gości przy wigilijnym stole.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
     "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Риба по-грецьки з печеними овочами"
   },
   {
    "id": "1fabb84e27742769",
@@ -37139,18 +37142,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -37829,12 +37820,12 @@
    "summary": "Na bożonarodzeniowym stole ryba jest na równi z uszkami z barszczem oraz pierogami. Można ją podawać na wiele sposobów, ale najczęściej z braku czasu jest tylko smażona. Jeśli nie przepadamy za klasycznym karpiem, to mamy inną propozycję. Ryba po japońsku może być strzałem w dziesiątkę, bo jest delikatna i robi się ją w łatwy sposób, choć warto zrobić ją przynajmniej dzień wcześniej.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
     "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Ніжне рибне філе з овочами — альтернатива рибі по-грецьки"
   },
   {
    "id": "3fa6a8fab73525de",
@@ -38251,7 +38242,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Грибний паштет із горіхами на Святвечір"
   },
   {
    "id": "0c258b3b1bd80470",
@@ -39098,11 +39090,12 @@
    "summary": "W okresie przedświątecznym w wielu polskich domach trwają generalne porządki. Zalicza się do nich między innymi czyszczenie dywanów. W niektórych przypadkach do ich odświeżenia wystarczy wykorzystanie domowych sposobów. Sprawdź, jakich!",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Домашні способи почистити килим перед святами"
   },
   {
    "id": "0745c74fc1d2cecd",
@@ -42703,11 +42696,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Здоров'я"
+    "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Чи можна пити чай із простроченим терміном придатності?"
   },
   {
    "id": "e01f487a187a3553",
@@ -43426,6 +43420,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "9b09ef0e678c60f5",
+   "source": "Öko-Test (DE)",
+   "title": "O Tannenbaum! BUND findet Pestizide in fast allen konventionellen Weihnachtsbäumen",
+   "link": "https://www.oekotest.de/bauen-wohnen/o-tannenbaum-bund-findet-pestizide-in-fast-allen-konventionellen-weihnachtsbaeumen_602517_1.html",
+   "published": "2026-12-11T10:19:30+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Пестициди майже в усіх ялинках, за даними BUND"
   },
   {
    "id": "b17aff9c4c5d34da",
@@ -45284,11 +45294,13 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:21:03.540051+00:00"
+   "first_seen": "2026-12-17T18:21:03.540051+00:00",
+   "title_uk": "Пліснява в квартирі: як розпізнати і прибрати",
+   "desc": "Відео-інструкція з виявлення та видалення плісняви."
   },
   {
    "id": "ae03c7ae961158e5",
@@ -46307,6 +46319,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-18T06:29:21.093824+00:00"
+  },
+  {
+   "id": "c4f8a72846cf0f21",
+   "source": "Öko-Test (DE)",
+   "title": "„100 Prozent pflanzlich“: Heißt das, ein Produkt ist vegan?",
+   "link": "https://www.oekotest.de/essen-trinken/100-prozent-pflanzlich-heisst-das-ein-produkt-ist-vegan_602207_1.html",
+   "published": "2026-12-06T07:51:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "«100 % рослинне» — чи означає це «веганське»"
   },
   {
    "id": "c6268a1c30b36502",
@@ -49453,5 +49481,5 @@
    "date": "2026-12-17"
   }
  ],
- "updated": "2026-12-18T06:29:21.093824+00:00"
+ "updated": "2026-12-18T06:54:06.470017+00:00"
 }
