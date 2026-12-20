@@ -55,78 +55,6 @@
  ],
  "status": [
   {
-   "source": "OpenAlex: згадки Вінниці в назві/анотації",
-   "ok": true,
-   "count": 57,
-   "via": "science/openalex: від 2026-11-10, знайдено 57",
-   "sec": 0.7,
-   "ts": 1797786256,
-   "cursor": null
-  },
-  {
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
-   "ok": true,
-   "count": 187,
-   "via": "science/openalex_aff: від 2026-11-10, знайдено 187",
-   "sec": 1.3,
-   "ts": 1797786257,
-   "cursor": null
-  },
-  {
-   "source": "Europe PMC: Вінниця",
-   "ok": true,
-   "count": 12,
-   "via": "science/europepmc: від 2026-11-10, знайдено 12",
-   "sec": 1.2,
-   "ts": 1797786257,
-   "cursor": null
-  },
-  {
-   "source": "Crossref: автори з Вінниці",
-   "ok": true,
-   "count": 57,
-   "via": "science/crossref: від 2026-11-10, знайдено 57",
-   "sec": 0.7,
-   "ts": 1797786257,
-   "cursor": null
-  },
-  {
-   "source": "Zenodo: Вінниця",
-   "ok": true,
-   "count": 0,
-   "via": "science/zenodo: від 2026-11-10, знайдено 0",
-   "sec": 1.6,
-   "ts": 1797786258,
-   "cursor": null
-  },
-  {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.7,
-   "ts": 1797768193,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.8,
-   "ts": 1797768194,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797768193,
-   "cursor": null
-  },
-  {
    "source": "Вінницька обласна рада",
    "ok": true,
    "count": 10,
@@ -1430,33 +1358,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797796404,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797796404,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 65,
-   "via": "prozorro: стрічка 1 стор., від 20.12 17:18Z, у регіоні 67, без деталей 0, повний прохід",
-   "sec": 9.9,
-   "ts": 1797796413,
-   "cursor": 1797796403
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 4,
@@ -1475,12 +1376,48 @@
    "cursor": null
   },
   {
-   "source": "Violity: лоти з вінницькою прив'язкою",
+   "source": "OpenAlex: згадки Вінниці в назві/анотації",
    "ok": true,
-   "count": 428,
-   "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.1,
-   "ts": 1797796404,
+   "count": 57,
+   "via": "science/openalex: від 2026-11-10, знайдено 57",
+   "sec": 0.7,
+   "ts": 1797786256,
+   "cursor": null
+  },
+  {
+   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "ok": true,
+   "count": 187,
+   "via": "science/openalex_aff: від 2026-11-10, знайдено 187",
+   "sec": 1.3,
+   "ts": 1797786257,
+   "cursor": null
+  },
+  {
+   "source": "Europe PMC: Вінниця",
+   "ok": true,
+   "count": 12,
+   "via": "science/europepmc: від 2026-11-10, знайдено 12",
+   "sec": 1.2,
+   "ts": 1797786257,
+   "cursor": null
+  },
+  {
+   "source": "Crossref: автори з Вінниці",
+   "ok": true,
+   "count": 57,
+   "via": "science/crossref: від 2026-11-10, знайдено 57",
+   "sec": 0.7,
+   "ts": 1797786257,
+   "cursor": null
+  },
+  {
+   "source": "Zenodo: Вінниця",
+   "ok": true,
+   "count": 0,
+   "via": "science/zenodo: від 2026-11-10, знайдено 0",
+   "sec": 1.6,
+   "ts": 1797786258,
    "cursor": null
   },
   {
@@ -1490,6 +1427,33 @@
    "via": "europeana: від 2026-10-21, всього 1, взято 1",
    "sec": 0.3,
    "ts": 1797796404,
+   "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.7,
+   "ts": 1797768193,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.8,
+   "ts": 1797768194,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797768193,
    "cursor": null
   },
   {
@@ -1629,6 +1593,42 @@
    "via": "html-auto",
    "sec": 2.4,
    "ts": 1797796412,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 1.0,
+   "ts": 1797796575,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.9,
+   "ts": 1797796575,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 67,
+   "via": "prozorro: стрічка 1 стор., від 20.12 19:43Z, у регіоні 69, без деталей 0, повний прохід",
+   "sec": 11.4,
+   "ts": 1797796586,
+   "cursor": 1797796574
+  },
+  {
+   "source": "Violity: лоти з вінницькою прив'язкою",
+   "ok": true,
+   "count": 428,
+   "via": "lots: у файлі 428, лотів 428",
+   "sec": 0.1,
+   "ts": 1797796575,
    "cursor": null
   }
  ],
@@ -7555,6 +7555,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
    "id": "19104a0ed7eb235a",
    "source": "kunkivska-gromada.gov.ua",
    "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
@@ -7579,6 +7591,35 @@
    "first_seen": "2026-12-20T19:50:33.628622+00:00"
   },
   {
+   "id": "c194339919752c81",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Сік «Добрий ранок» 1кг",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-002017-a",
+   "published": "2026-12-20T19:55:47.929065+00:00",
+   "summary": "Тростянецька гімназія Тростянецької селищної ради Вінницької області. Очікувана вартість: 6,832 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-20T19:56:14.912063+00:00"
+  },
+  {
+   "id": "8347c45561a2007e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Продукція для чищення в асортименті",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-002012-a",
+   "published": "2026-12-20T19:53:49.264606+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ТУРБІВСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ №1 \"ТУРБІВСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 4,300 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-20T19:56:14.912063+00:00"
+  },
+  {
    "id": "e3ca8f9530b80de0",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Олія соняшникова рафіновна",
@@ -7589,210 +7630,6 @@
    "mentions": [
     "вінницької"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "efd73a10aa51d769",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лют. 2026 18:23 Здійснено чергові кроки для нарощення кредитування та впровадження в Україні норм ЄС",
-   "link": "https://bank.gov.ua/ua/news/all/zdiysneno-chergovi-kroki-dlya-naroschennya-kredituvannya-ta-vprovadjennya-v-ukrayini-norm-yes",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "aca848ced36dbc6a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "18 серп. 2026 18:21 Безготівкові розрахунки платіжними картками домінують – результати першого півріччя 2026 року",
-   "link": "https://bank.gov.ua/ua/news/all/bezgotivkovi-rozrahunki-platijnimi-kartkami-dominuyut--rezultati-pershogo-pivrichchya-2026-roku",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "6f1f41e80f778a86",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лист. 2026 13:00 Міжнародні резерви збільшилися до 49,1 млрд дол. США за підсумками жовтня",
-   "link": "https://bank.gov.ua/ua/news/all/mijnarodni-rezervi-zbilshilisya-do-491-mlrd-dol-ssha-za-pidsumkami-jovtnya",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "e7aa09841638ba69",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронне звернення (аплікаційна форма)",
-   "link": "https://www.pfu.gov.ua/23131-elektronne-zvernennya-aplikatsijna-forma/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "b7fd1248666e51c2",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Зразок форми письмового звернення",
-   "link": "https://www.pfu.gov.ua/33914-zrazok-formy-pysmovogo-zvernennya/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "2c2fab09354add52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Перелік документів, якими керується Фонд у питаннях доступу до публічної інформації",
-   "link": "https://www.pfu.gov.ua/32316-perelik-dokumentiv-yakymy-keruyetsya-fond-u-pytannyah-dostupu-do-publichnoyi-informatsiyi/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "4f4f4544037b72a7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронний запит на публічну інформацію",
-   "link": "https://www.pfu.gov.ua/23418-elektronnyj-zapyt-na-publichnu-informatsiyu/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "8b35b842de211eb7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата допомоги на поховання",
-   "link": "https://www.pfu.gov.ua/1045-viplata-dopomogi-na-pohovannya/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "42ddb44a6a61b830",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата недоотриманих сум пенсій",
-   "link": "https://www.pfu.gov.ua/1043-viplata-nedootrimanih-sum-pensij/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "274fb3db1ecd1720",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Заробітна плата для обчислення пенсії",
-   "link": "https://www.pfu.gov.ua/33659-zarobitna-plata-dlya-obchyslennya-pensiyi-za-vikom/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "458b09f53f5fc828",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Надбавка за понаднормовий стаж",
-   "link": "https://www.pfu.gov.ua/35078-nadbavka-za-ponadnormovyj-stazh/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "1676012ff11f1a9a",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Мінімальний та максимальний розмір",
-   "link": "https://www.pfu.gov.ua/33665-minimalnyj-ta-maksymalnyj-rozmir/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "d0432be815debc49",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Розміри пенсії у зв’язку з втратою годувальника",
-   "link": "https://www.pfu.gov.ua/1413-rozmiri-pensiyi-po-vtrati-goduvalnik/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "ca470270c2450c52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Підвищення пенсій за віком у разі відстрочки часу її призначення",
-   "link": "https://www.pfu.gov.ua/2680-pidvishhennya-pensij-za-vikom-u-razi-vids/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "af32d9fbc86eda4d",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Умови призначення пенсії за вислугу років",
-   "link": "https://www.pfu.gov.ua/4337-umovy-pryznachennya-pensiyi/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "ab854dc5b7b7ce85",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Способи отримання інформації",
-   "link": "https://www.pfu.gov.ua/2799-sposobi-otrimannya-informatsiyi/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "39e2c7e7ea32b6bd",
-   "source": "nszu.gov.ua (НСЗУ)",
-   "title": "Національна служба здоров’я України",
-   "link": "https://nszu.gov.ua/",
-   "published": "2026-12-20T19:50:33.628622+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T19:50:33.628622+00:00"
   },
@@ -11116,10 +10953,13 @@
    "published": "2026-12-20T11:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Інше"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Скільки кіт може лишатися сам на Різдво"
   },
   {
    "id": "dcafe842255d766d",
@@ -11130,11 +10970,12 @@
    "summary": "Die Glasflasche der Sojasoße von Kikkoman fällt durch ihren speziellen Deckel auf. Dahinter steckt ein ausgeklügeltes System.",
    "group": "lifestyle",
    "tags": [
-    "Здоров'я"
+    "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Чому пляшка соєвого соусу Kikkoman має два отвори"
   },
   {
    "id": "3a853ceb86e17514",
@@ -11756,10 +11597,13 @@
    "published": "2026-12-20T09:16:14+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Побут"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Головний крок перед установкою ялинки, щоб вона довше стояла"
   },
   {
    "id": "2c1e01abd36eadf3",
@@ -11909,11 +11753,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Чому кактуси й сукуленти раптом гниють"
   },
   {
    "id": "7dbe8a0c91623f47",
@@ -12460,12 +12305,12 @@
    "summary": "Domowe zapasy pozwalają zaoszczędzić pieniądze, ograniczyć częstotliwość zakupów i zabezpieczyć się na wypadek choroby czy awarii. Niektóre produkty dostępne w dyskontach można przechowywać przez wiele lat. Trzeba jednak wiedzieć, które z nich wybrać i jak zadbać o ich trwałość.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Продукти з Biedronka та Lidl, що зберігаються роками"
   },
   {
    "id": "f3464af2d45214bb",
@@ -12592,10 +12437,13 @@
    "published": "2026-12-20T07:54:30+00:00",
    "summary": "Allergiker verlassen sich auf Warnhinweise wie \"Kann Spuren enthalten\". Die EU will diese Kennzeichnung nun vereinheitlichen – mit ungewissem Ausgang.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Безпека"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "ЄС хоче змінити формулювання «може містити сліди»"
   },
   {
    "id": "393afb6bd8b1914a",
@@ -13321,10 +13169,13 @@
    "published": "2026-12-20T06:15:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Запіканка з савойської капусти з беконом і фаршем"
   },
   {
    "id": "ca8dd9a38e3aa67b",
@@ -13449,11 +13300,12 @@
    "summary": "Niezależnie od pory roku storczyki wdzięczą się na parapetach. Bujnie rosną i obficie kwitną, ale zazwyczaj tylko na parapetach sąsiadów. Jeśli nasze egzemplarze są mizerne, a widok pąków kwiatowych jest raczej mglistym wspomnieniem, możemy sytuację naprostować. Wcale nie musimy kupować odżywek i nawozów, wystarczy wykonać jeden, delikatny i łatwy zabieg: wyczyścić liście storczyka.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Суміш для листя орхідеї: протріть — і рослина подякує"
   },
   {
    "id": "7a66145ab55152b5",
@@ -13464,12 +13316,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Кулінарія",
-    "Здоров'я"
+    "Інше"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "П'ять зимових продуктів у раціоні курей"
   },
   {
    "id": "7403eedf8856fbf3",
@@ -13479,10 +13331,13 @@
    "published": "2026-12-20T06:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Антипасті-ялинка: креативна різдвяна закуска"
   },
   {
    "id": "6d06f7dd23d839cc",
@@ -13529,11 +13384,12 @@
    "summary": "Nie tylko geny, ale i styl życia odgrywają istotną rolę w zachowaniu sprawności umysłowej. Pomocny jest nie tylko nawyk czytania, ale również... praktykowanie konkretnych ćwiczeń.",
    "group": "lifestyle",
    "tags": [
-    "Техніка і смартфони"
+    "Здоров'я"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Секрет доброї пам'яті в старшому віці"
   },
   {
    "id": "6f6f02dcc11128db",
@@ -13919,7 +13775,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Салат із порею замість олів'є: рецепт"
   },
   {
    "id": "ad582d2634756174",
@@ -13978,12 +13835,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Гортензії взимку: цвіль, що шкодить рослині"
   },
   {
    "id": "9c1726d75872331e",
@@ -16320,11 +16177,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Тест для садівників: чого не вистачає рослині"
   },
   {
    "id": "155750e185a57240",
@@ -16574,10 +16432,13 @@
    "published": "2026-12-19T18:15:02+00:00",
    "summary": "Stare łyżeczki, widelce i noże, które od lat leżą w kuchennej szufladzie, mogą być poszukiwane przez kolekcjonerów. Szczególnie cenne bywają wyroby ze srebra, przedwojenne komplety oraz sztućce pochodzące z renomowanych wytwórni. Zanim zdecydujesz się je wyrzucić, dokładnie przyjrzyj się kilku szczegółom.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Побут"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Бабусині столові прилади можуть коштувати чимало"
   },
   {
    "id": "fd83cfa56f162f12",
@@ -17449,10 +17310,13 @@
    "published": "2026-12-19T16:22:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Булочки зі спельти й сиру кваркy: рецепт без зайвого"
   },
   {
    "id": "88f621529699cef6",
@@ -17653,10 +17517,13 @@
    "published": "2026-12-19T16:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Різдвяна прикраса зі слойоного тіста за 30 хвилин"
   },
   {
    "id": "8601a9d396cab531",
@@ -17678,10 +17545,13 @@
    "published": "2026-12-19T15:58:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "«Хаос-тренування» для захисту колін лижників"
   },
   {
    "id": "e672ae559992cd18",
@@ -18630,10 +18500,13 @@
    "published": "2026-12-19T14:02:01+00:00",
    "summary": "Kruszące się nadzienie makowca najczęściej oznacza, że masa jest zbyt sucha. Dodatek marcepanu może poprawić jej spoistość i ułatwić krojenie ciasta, a przy okazji nadać mu delikatny migdałowy smak. Ważne są proporcje oraz sposób połączenia marcepanu z makiem.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Мачник як із кондитерської: один секрет проти розтріскування"
   },
   {
    "id": "7f3ad0b87ab7916b",
@@ -19936,10 +19809,13 @@
    "published": "2026-12-19T10:33:36+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Простий рецепт хлібної «квітки» із сиром"
   },
   {
    "id": "56fa3605196ebb21",
@@ -20812,12 +20688,12 @@
    "summary": "Zamiokulkasy to rośliny niezwykle wdzięczne, uważane za wyjątkowo wytrzymałe i bezproblemowe w pielęgnacji. Bywa jednak, że w sezonie grzewczym zaczynają marnieć. Jakie mogą być tego powody i co zrobić, aby uratować roślinę przed usychaniem?",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
-    "Кулінарія"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Замійокулькас узимку: де його поставити"
   },
   {
    "id": "2e8820adc8d686ad",
@@ -20890,11 +20766,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Ялинковий декор своїми руками: підвісна зелена композиція"
   },
   {
    "id": "1a3c3ffc02202a31",
@@ -20904,10 +20781,13 @@
    "published": "2026-12-19T09:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Бабусині румові кульки: солодкий домашній подарунок"
   },
   {
    "id": "83df191dc29dcc59",
@@ -21424,7 +21304,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Міланське печиво: як спекти традиційні різдвяні ласощі"
   },
   {
    "id": "cc957dbc13dea983",
@@ -21632,10 +21513,13 @@
    "published": "2026-12-19T07:26:58+00:00",
    "summary": "Die EU dreht beim Mikroplastik-Verbot weiter an der Schraube. Neben Zahnpasta geraten auch Shampoo und Duschgel unter wachsenden Anpassungsdruck.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Побут"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Зубна паста: виробники змінюють склад"
   },
   {
    "id": "072fcbab50eb0f84",
@@ -21700,7 +21584,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Голубці по-підкарпатськи з грибним соусом"
   },
   {
    "id": "3926605ec1847aa9",
@@ -21901,11 +21786,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сезонна безпека"
+    "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "«Хуртовина» в склянці: швидкий шаровий десерт"
   },
   {
    "id": "e490e8c48a5ff347",
@@ -22007,10 +21893,13 @@
    "published": "2026-12-19T06:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Інше"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Експертка попереджає: головна помилка власників котів"
   },
   {
    "id": "02ff5630a449e62e",
@@ -22103,13 +21992,12 @@
    "summary": "Czysta kanapa to nie tylko kwestia estetyki, ale przede wszystkim zdrowia domowników. Podpowiadamy, jak skutecznie i bezpiecznie wyczyścić wypoczynek przed przyjściem gości, aby prezentował się nienagannie przez całe święta.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія",
-    "Здоров'я"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Як почистити кут: чи працює трюк із сірим милом"
   },
   {
    "id": "9bcac9ea08449a03",
@@ -24224,10 +24112,13 @@
    "published": "2026-12-18T20:30:12+00:00",
    "summary": "Fitness apps love to add or subtract years to your age, but the metric has nothing to do with youth or longevity.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "«Health Age» у застосунках — радше розвага, ніж діагноз"
   },
   {
    "id": "8cfe73ef51c6ef23",
@@ -24425,10 +24316,13 @@
    "published": "2026-12-18T20:00:00+00:00",
    "summary": "You have to log in to see past the first 30 results—unless you're on mobile.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Google обмежив пошук без входу в акаунт: як обійти"
   },
   {
    "id": "57a283490579288e",
@@ -27184,10 +27078,13 @@
    "published": "2026-12-18T16:00:00+00:00",
    "summary": "There's a surprisingly powerful productivity system hiding underneath your simple to-do list.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "10 лайфхаків для користувачів Todoist"
   },
   {
    "id": "82d8d753b9e118d2",
@@ -30050,7 +29947,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Оселедець по-новому: святкова закуска замість класики"
   },
   {
    "id": "e9c6b855b3b1eabb",
@@ -33076,35 +32974,6 @@
    "first_seen": "2026-12-18T17:54:44.046516+00:00"
   },
   {
-   "id": "7d536a9e249284bf",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "НАЦІОНАЛЬНИЙ КЛАСИФІКАТОР УКРАЇНИ Єдиний закупівельний словник ДК 021:2015: 44160000-9 - Магістралі, трубопроводи, труби, обсадні труби, тюбінги та супутні вироби (Трійник 15мм 5130 мідь; Муфта стик 15 мм 5270 мідь; Коліно 90∧ 15мм/2М (кор) 5090 мідь; Перехідник 15*12 5240 мідь; Трійник 12 мм 5130 мідь; Муфта стик 12мм 5270 мідь; Коліно 90∧ 12мм/2М (кор) 5090 мідь)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-016223-a",
-   "published": "2026-12-18T13:03:29.147078+00:00",
-   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ВІННИЦЬКА ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ ІМ. М.І. ПИРОГОВА ВІННИЦЬКОЇ ОБЛАСНОЇ РАДИ\". Очікувана вартість: 1,993 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницька",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-18T17:54:44.046516+00:00"
-  },
-  {
-   "id": "7786a1a030bb367e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Стовп металевий 60х40, сітка секційна 1,73х2,50, кріплення секційної сітки",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-18-016180-a",
-   "published": "2026-12-18T13:03:14.741862+00:00",
-   "summary": "ЛІЦЕЙ №2 КАЛИНІВСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 40,380 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-18T17:54:44.046516+00:00"
-  },
-  {
    "id": "328864c685575d28",
    "source": "krzgromada.gov.ua",
    "title": "Новорічно-різдвяна виставка у Центрі культури і дозвілля",
@@ -33470,18 +33339,6 @@
     "вінницький"
    ],
    "in_title": true,
-   "first_seen": "2026-12-18T12:32:18.852083+00:00"
-  },
-  {
-   "id": "d6006dc22af2e231",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
-   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
-   "published": "2026-12-18T12:32:18.852083+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
   },
   {
@@ -35129,6 +34986,18 @@
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
   },
   {
+   "id": "d6006dc22af2e231",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
+   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
+   "published": "2026-12-18T10:33:49+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T12:32:18.852083+00:00"
+  },
+  {
    "id": "d6affebaa9b607c1",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Повторний аукціон (перший повторний аукціон) з продажу права вимоги",
@@ -35155,11 +35024,12 @@
    "summary": "Jemioła to jeden z najpopularniejszych symboli Bożego Narodzenia na świecie. Pocałunek pod nią wróży miłość, trwałość związku, szczęście i zgodę na nadchodzący rok. Co ciekawe, roślina ta kryje w sobie jednak dużo więcej tajemnic, a w jej moc wierzono już przed wiekami.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Інше"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Чотири речі, яких ви не знали про омелу"
   },
   {
    "id": "398ac1a244c1c3e6",
@@ -36181,7 +36051,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Чизкейк із персиками та крихтою: святкова класика"
   },
   {
    "id": "58a0bf72a934dbf6",
@@ -36631,7 +36502,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Парена свинина: каструля й кілька інгредієнтів"
   },
   {
    "id": "a483597ccd5f1562",
@@ -40081,18 +39953,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "c22d12d4cf7660cb",
    "source": "Google Новини: Вінниця",
    "title": "З Реєстру виключили один з індустріальних парків у Вінниці | Всі Новини Вінниці - Vinbazar.com",
@@ -40197,10 +40057,13 @@
    "published": "2026-12-17T12:43:40+00:00",
    "summary": "Der 21. Dezember 2026 ist der kürzeste Tag des Jahres und wird daher auch Wintersonnenwende genannt. Warum und wo der Tag zelebriert wird.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Інше"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Зимове сонцестояння 2026: коли найкоротший день року"
   },
   {
    "id": "c06998fa65dde5c0",
@@ -41640,6 +41503,18 @@
    "published": "2026-12-17T10:40:00+00:00",
    "summary": "Пошуків: 1000+. Пишуть: Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
    "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T10:35:32+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -47067,18 +46942,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "a37174b5dd498a69",
    "source": "Google Trends: Україна",
    "title": "гомель",
@@ -47461,6 +47324,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "c0faee97c2bebe8f",
@@ -48720,18 +48595,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -62908,5 +62771,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-20T19:50:33.628622+00:00"
+ "updated": "2026-12-20T19:56:14.912063+00:00"
 }
