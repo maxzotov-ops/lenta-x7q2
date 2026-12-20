@@ -47,172 +47,6 @@
  ],
  "status": [
   {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.7,
-   "ts": 1797768193,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.8,
-   "ts": 1797768194,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797768193,
-   "cursor": null
-  },
-  {
-   "source": "Chip Praxistipps (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 6.1,
-   "ts": 1797780800,
-   "cursor": null
-  },
-  {
-   "source": "t-online Leben (DE)",
-   "ok": true,
-   "count": 29,
-   "via": "rss: https://www.t-online.de/leben/feed.rss",
-   "sec": 0.9,
-   "ts": 1797780795,
-   "cursor": null
-  },
-  {
-   "source": "Mein schöner Garten (DE)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1797780798,
-   "cursor": null
-  },
-  {
-   "source": "Onet Kobieta Dom (PL)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://kobieta.onet.pl/.feed",
-   "sec": 0.6,
-   "ts": 1797780795,
-   "cursor": null
-  },
-  {
-   "source": "Interia Zielony (PL)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
-   "sec": 0.2,
-   "ts": 1797780795,
-   "cursor": null
-  },
-  {
-   "source": "Lifehacker (US)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://lifehacker.com/feed/rss",
-   "sec": 3.3,
-   "ts": 1797780798,
-   "cursor": null
-  },
-  {
-   "source": "Stern Lifestyle (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
-   "sec": 0.3,
-   "ts": 1797780795,
-   "cursor": null
-  },
-  {
-   "source": "GEO Wissen (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
-   "sec": 0.4,
-   "ts": 1797780796,
-   "cursor": null
-  },
-  {
-   "source": "Frankfurter Rundschau Ratgeber (DE)",
-   "ok": true,
-   "count": 25,
-   "via": "html-auto",
-   "sec": 3.2,
-   "ts": 1797780799,
-   "cursor": null
-  },
-  {
-   "source": "Öko-Test (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 5.3,
-   "ts": 1797780801,
-   "cursor": null
-  },
-  {
-   "source": "Interia Porady (PL)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://kobieta.interia.pl/feed",
-   "sec": 2.7,
-   "ts": 1797780801,
-   "cursor": null
-  },
-  {
-   "source": "Beszamel (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.7,
-   "ts": 1797780802,
-   "cursor": null
-  },
-  {
-   "source": "Poradnik Zdrowie (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.8,
-   "ts": 1797780803,
-   "cursor": null
-  },
-  {
-   "source": "Better Homes and Gardens (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
-   "sec": 0.4,
-   "ts": 1797780799,
-   "cursor": null
-  },
-  {
-   "source": "Serious Eats (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
-   "sec": 0.1,
-   "ts": 1797780799,
-   "cursor": null
-  },
-  {
-   "source": "Consumer Reports (US)",
-   "ok": true,
-   "count": 2,
-   "via": "html-auto",
-   "sec": 2.3,
-   "ts": 1797780801,
-   "cursor": null
-  },
-  {
    "source": "Вінницька обласна рада",
    "ok": true,
    "count": 10,
@@ -1516,33 +1350,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797786256,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797786256,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 80,
-   "via": "prozorro: стрічка 1 стор., від 20.12 15:23Z, у регіоні 87, без деталей 0, повний прохід",
-   "sec": 13.4,
-   "ts": 1797786269,
-   "cursor": 1797786255
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 0,
@@ -1604,6 +1411,199 @@
    "sec": 1.6,
    "ts": 1797786258,
    "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.7,
+   "ts": 1797768193,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.8,
+   "ts": 1797768194,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797768193,
+   "cursor": null
+  },
+  {
+   "source": "Chip Praxistipps (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 6.1,
+   "ts": 1797780800,
+   "cursor": null
+  },
+  {
+   "source": "t-online Leben (DE)",
+   "ok": true,
+   "count": 29,
+   "via": "rss: https://www.t-online.de/leben/feed.rss",
+   "sec": 0.9,
+   "ts": 1797780795,
+   "cursor": null
+  },
+  {
+   "source": "Mein schöner Garten (DE)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.3,
+   "ts": 1797780798,
+   "cursor": null
+  },
+  {
+   "source": "Onet Kobieta Dom (PL)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://kobieta.onet.pl/.feed",
+   "sec": 0.6,
+   "ts": 1797780795,
+   "cursor": null
+  },
+  {
+   "source": "Interia Zielony (PL)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
+   "sec": 0.2,
+   "ts": 1797780795,
+   "cursor": null
+  },
+  {
+   "source": "Lifehacker (US)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://lifehacker.com/feed/rss",
+   "sec": 3.3,
+   "ts": 1797780798,
+   "cursor": null
+  },
+  {
+   "source": "Stern Lifestyle (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
+   "sec": 0.3,
+   "ts": 1797780795,
+   "cursor": null
+  },
+  {
+   "source": "GEO Wissen (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
+   "sec": 0.4,
+   "ts": 1797780796,
+   "cursor": null
+  },
+  {
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "ok": true,
+   "count": 25,
+   "via": "html-auto",
+   "sec": 3.2,
+   "ts": 1797780799,
+   "cursor": null
+  },
+  {
+   "source": "Öko-Test (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 5.3,
+   "ts": 1797780801,
+   "cursor": null
+  },
+  {
+   "source": "Interia Porady (PL)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://kobieta.interia.pl/feed",
+   "sec": 2.7,
+   "ts": 1797780801,
+   "cursor": null
+  },
+  {
+   "source": "Beszamel (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.7,
+   "ts": 1797780802,
+   "cursor": null
+  },
+  {
+   "source": "Poradnik Zdrowie (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 4.8,
+   "ts": 1797780803,
+   "cursor": null
+  },
+  {
+   "source": "Better Homes and Gardens (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
+   "sec": 0.4,
+   "ts": 1797780799,
+   "cursor": null
+  },
+  {
+   "source": "Serious Eats (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
+   "sec": 0.1,
+   "ts": 1797780799,
+   "cursor": null
+  },
+  {
+   "source": "Consumer Reports (US)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 2.3,
+   "ts": 1797780801,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 4.1,
+   "ts": 1797786785,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797786781,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 78,
+   "via": "prozorro: стрічка 1 стор., від 20.12 16:54Z, у регіоні 85, без деталей 0, повний прохід",
+   "sec": 13.2,
+   "ts": 1797786794,
+   "cursor": 1797786781
   }
  ],
  "items": [
@@ -7529,6 +7529,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
    "id": "19104a0ed7eb235a",
    "source": "kunkivska-gromada.gov.ua",
    "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
@@ -9372,54 +9384,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
-  },
-  {
-   "id": "efd73a10aa51d769",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лют. 2026 18:23 Здійснено чергові кроки для нарощення кредитування та впровадження в Україні норм ЄС",
-   "link": "https://bank.gov.ua/ua/news/all/zdiysneno-chergovi-kroki-dlya-naroschennya-kredituvannya-ta-vprovadjennya-v-ukrayini-norm-yes",
-   "published": "2026-12-20T12:00:19.757115+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "aca848ced36dbc6a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "18 серп. 2026 18:21 Безготівкові розрахунки платіжними картками домінують – результати першого півріччя 2026 року",
-   "link": "https://bank.gov.ua/ua/news/all/bezgotivkovi-rozrahunki-platijnimi-kartkami-dominuyut--rezultati-pershogo-pivrichchya-2026-roku",
-   "published": "2026-12-20T12:00:19.757115+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "da3a43f422fb874a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "3 груд. 2026 15:00 10 запитань та відповідей про плани НБУ щодо зміни валюти курсоутворення",
-   "link": "https://bank.gov.ua/ua/news/all/10-zapitan-ta-vidpovidey-pro-plani-nbu-schodo-zmini-valyuti-kursoutvorennya",
-   "published": "2026-12-20T12:00:19.757115+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "6f1f41e80f778a86",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лист. 2026 13:00 Міжнародні резерви збільшилися до 49,1 млрд дол. США за підсумками жовтня",
-   "link": "https://bank.gov.ua/ua/news/all/mijnarodni-rezervi-zbilshilisya-do-491-mlrd-dol-ssha-za-pidsumkami-jovtnya",
-   "published": "2026-12-20T12:00:19.757115+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
    "id": "cefeb61f1c1073e3",
@@ -13946,150 +13910,6 @@
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
   {
-   "id": "430864019a0c1065",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "6 груд. 2026 11:00 Національний банк ввів у обіг пам’ятну монету до 35-річчя Збройних Сил України",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-vviv-u-obig-pamyatnu-monetu-do-35-richchya-zbroynih-sil-ukrayini",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "e7aa09841638ba69",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронне звернення (аплікаційна форма)",
-   "link": "https://www.pfu.gov.ua/23131-elektronne-zvernennya-aplikatsijna-forma/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "b7fd1248666e51c2",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Зразок форми письмового звернення",
-   "link": "https://www.pfu.gov.ua/33914-zrazok-formy-pysmovogo-zvernennya/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "2c2fab09354add52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Перелік документів, якими керується Фонд у питаннях доступу до публічної інформації",
-   "link": "https://www.pfu.gov.ua/32316-perelik-dokumentiv-yakymy-keruyetsya-fond-u-pytannyah-dostupu-do-publichnoyi-informatsiyi/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "4f4f4544037b72a7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Електронний запит на публічну інформацію",
-   "link": "https://www.pfu.gov.ua/23418-elektronnyj-zapyt-na-publichnu-informatsiyu/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "8b35b842de211eb7",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата допомоги на поховання",
-   "link": "https://www.pfu.gov.ua/1045-viplata-dopomogi-na-pohovannya/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "42ddb44a6a61b830",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Виплата недоотриманих сум пенсій",
-   "link": "https://www.pfu.gov.ua/1043-viplata-nedootrimanih-sum-pensij/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "274fb3db1ecd1720",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Заробітна плата для обчислення пенсії",
-   "link": "https://www.pfu.gov.ua/33659-zarobitna-plata-dlya-obchyslennya-pensiyi-za-vikom/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "458b09f53f5fc828",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Надбавка за понаднормовий стаж",
-   "link": "https://www.pfu.gov.ua/35078-nadbavka-za-ponadnormovyj-stazh/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "1676012ff11f1a9a",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Мінімальний та максимальний розмір",
-   "link": "https://www.pfu.gov.ua/33665-minimalnyj-ta-maksymalnyj-rozmir/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "d0432be815debc49",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Розміри пенсії у зв’язку з втратою годувальника",
-   "link": "https://www.pfu.gov.ua/1413-rozmiri-pensiyi-po-vtrati-goduvalnik/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
-   "id": "ca470270c2450c52",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Підвищення пенсій за віком у разі відстрочки часу її призначення",
-   "link": "https://www.pfu.gov.ua/2680-pidvishhennya-pensij-za-vikom-u-razi-vids/",
-   "published": "2026-12-19T20:13:49.741628+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T20:13:49.741628+00:00"
-  },
-  {
    "id": "84b1a84998284f4f",
    "source": "Google Новини: Вінницька область",
    "title": "Росія атакувала житловий сектор на Вінниччині: є постраждалий і руйнування (фото) - LB.ua",
@@ -15188,30 +15008,6 @@
    "published": "2026-12-19T16:59:34.202414+00:00",
    "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ПОГРЕБИЩЕНСЬКА ЦЕНТРАЛЬНА ЛІКАРНЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 1,260 UAH. Статус: complete.",
    "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T16:56:53.291222+00:00"
-  },
-  {
-   "id": "af32d9fbc86eda4d",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Умови призначення пенсії за вислугу років",
-   "link": "https://www.pfu.gov.ua/4337-umovy-pryznachennya-pensiyi/",
-   "published": "2026-12-19T16:56:53.291222+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T16:56:53.291222+00:00"
-  },
-  {
-   "id": "ab854dc5b7b7ce85",
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "title": "Способи отримання інформації",
-   "link": "https://www.pfu.gov.ua/2799-sposobi-otrimannya-informatsiyi/",
-   "published": "2026-12-19T16:56:53.291222+00:00",
-   "summary": "",
-   "group": "state",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-19T16:56:53.291222+00:00"
@@ -30716,30 +30512,6 @@
    "first_seen": "2026-12-18T17:54:44.046516+00:00"
   },
   {
-   "id": "d6006dc22af2e231",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
-   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
-   "published": "2026-12-18T12:32:18.852083+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-18T12:32:18.852083+00:00"
-  },
-  {
-   "id": "39e2c7e7ea32b6bd",
-   "source": "nszu.gov.ua (НСЗУ)",
-   "title": "Національна служба здоров’я України",
-   "link": "https://nszu.gov.ua/",
-   "published": "2026-12-18T12:32:18.852083+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-18T12:32:18.852083+00:00"
-  },
-  {
    "id": "34517650ef7b15a7",
    "source": "cvk.gov.ua (ЦВК)",
    "title": "Правила внутрішнього розпорядку",
@@ -32858,6 +32630,18 @@
    "published": "2026-12-18T10:37:00+00:00",
    "summary": "Обладнання підвищеного ризику: як безпечно користуватися генератором! ГУ ДСНС України у Кіровоградській області",
    "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T12:32:18.852083+00:00"
+  },
+  {
+   "id": "d6006dc22af2e231",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
+   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
+   "published": "2026-12-18T10:33:49+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
@@ -37176,18 +36960,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "c22d12d4cf7660cb",
    "source": "Google Новини: Вінниця",
    "title": "З Реєстру виключили один з індустріальних парків у Вінниці | Всі Новини Вінниці - Vinbazar.com",
@@ -38738,6 +38510,18 @@
    "published": "2026-12-17T10:40:00+00:00",
    "summary": "Пошуків: 1000+. Пишуть: Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
    "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T10:35:32+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -43664,18 +43448,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "a37174b5dd498a69",
    "source": "Google Trends: Україна",
    "title": "гомель",
@@ -44060,6 +43832,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "c0faee97c2bebe8f",
    "source": "tulchin-rda.gov.ua",
    "title": "9:00 – Загальнонаціональна хвилина мовчання",
@@ -44418,18 +44202,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -53057,6 +52829,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "430864019a0c1065",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "6 груд. 2026 11:00 Національний банк ввів у обіг пам’ятну монету до 35-річчя Збройних Сил України",
+   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-vviv-u-obig-pamyatnu-monetu-do-35-richchya-zbroynih-sil-ukrayini",
+   "published": "2026-12-06T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-19T20:13:49.741628+00:00"
+  },
+  {
    "id": "253db5d326b044b4",
    "source": "vn.dsns.gov.ua (ДСНС) · через Google",
    "title": "Для дітей рятувальників влаштували свято до Дня Святого Миколая - ГУ ДСНС України у Вінницькій області",
@@ -54025,6 +53809,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "da3a43f422fb874a",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "3 груд. 2026 15:00 10 запитань та відповідей про плани НБУ щодо зміни валюти курсоутворення",
+   "link": "https://bank.gov.ua/ua/news/all/10-zapitan-ta-vidpovidey-pro-plani-nbu-schodo-zmini-valyuti-kursoutvorennya",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
    "id": "7d1fb757f7a52dd1",
@@ -56794,5 +56590,5 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   }
  ],
- "updated": "2026-12-20T17:01:24.012834+00:00"
+ "updated": "2026-12-20T17:13:00.973997+00:00"
 }
