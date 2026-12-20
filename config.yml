@@ -12,7 +12,7 @@ max_items: 1500
 # Не показувати новини старші за N днів (0 = без обмеження)
 max_age_days: 30
 # Для окремих вкладок свій строк свіжості (днів)
-max_age_days_group: {lifestyle: 14, science: 45, lots: 45, collections: 60}
+max_age_days_group: {lifestyle: 14, science: 45, lots: 45, collections: 400}
 
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
@@ -553,8 +553,8 @@ sources:
   url: https://www.europeana.eu/
   type: europeana
   group: collections
-  lookback_days: 60
-  min_gap_minutes: 720
+  lookback_days: 400
+  min_gap_minutes: 60
 - name: 'Історія: знаменні й пам''ятні дати Вінниччини 2027 (бібліотека)'
   type: history
   parser: library
