@@ -794,7 +794,54 @@ def fetch_lots_file(src):
     return out
 
 
-FETCHERS = {"lots_file": fetch_lots_file, "science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
+def fetch_europeana(src):
+    """Колекції Europeana (архівні фото, карти, документи, поштівки) зі згадкою Вінниці. Ключ — секрет EUROPEANA_API_KEY (в логах не показується)."""
+    key = os.environ.get("EUROPEANA_API_KEY", "").strip()
+    if not key:
+        src["_via"] = "europeana: немає секрету EUROPEANA_API_KEY"
+        return []
+    from urllib.parse import quote
+    days = src.get("lookback_days", 60)
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%dT00:00:00Z")
+    terms = src.get("terms") or ["Vinnytsia", "Vinnitsa", "Vinnica", "Winnica", "Winniza", "Вінниця", "Винница"]
+    q = "(" + " OR ".join(f'"{t}"' for t in terms) + ")"
+    out, total = [], None
+    try:
+        for page in range(1, 4):
+            u = ("https://api.europeana.eu/record/v2/search.json?rows=100&profile=standard&start=%d&query=%s"
+                 "&qf=%s&sort=timestamp_created+desc&wskey=%s") % (
+                     (page - 1) * 100 + 1, quote(q), quote(f"timestamp_created:[{since} TO *]"), quote(key))
+            r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
+            if r.status_code != 200:
+                src["_via"] = f"europeana: HTTP {r.status_code}"
+                return out
+            j = r.json()
+            total = j.get("totalResults", total)
+            items = j.get("items") or []
+            for w in items:
+                title = (w.get("title") or [""])[0].strip()
+                link = (w.get("edmIsShownAt") or [""])[0] or w.get("guid", "")
+                link = link.split("?")[0] if "europeana.eu" in link else link
+                if not title or not link:
+                    continue
+                bits = ["Europeana"]
+                if w.get("dataProvider"):
+                    bits.append(w["dataProvider"][0])
+                if w.get("year"):
+                    bits.append("Рік: " + str(w["year"][0]))
+                if w.get("country"):
+                    bits.append(w["country"][0])
+                desc = re.sub(r"\s+", " ", (w.get("dcDescription") or [""])[0])[:250]
+                out.append(make_item(src["name"], title[:200], link, _sci_date((w.get("timestamp_created") or "")[:10]), ". ".join(bits) + ". " + desc))
+            if len(items) < 100:
+                break
+    except Exception as e:
+        src["_via"] = "europeana: помилка " + type(e).__name__
+        return out
+    src["_via"] = f"europeana: від {since[:10]}, всього {total}, взято {len(out)}"
+    return out
+
+FETCHERS = {"europeana": fetch_europeana, "lots_file": fetch_lots_file, "science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
 DATE_TYPES = ("auto", "html", "rss")      # джерела, де дата може бути невідомою → читаємо її зі сторінки статті
@@ -1237,7 +1284,7 @@ def main():
 
     DOCS.mkdir(exist_ok=True)
     store_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_feed([i for i in items if i["group"] not in ("history", "lifestyle", "science", "lots")], data["updated"])
+    write_feed([i for i in items if i["group"] not in ("history", "lifestyle", "science", "lots", "collections")], data["updated"])
     for g in groups:
         write_feed([i for i in items if i["group"] == g["id"]], data["updated"], f"feed-{g['id']}.xml", g["title"])
     write_page(data)
