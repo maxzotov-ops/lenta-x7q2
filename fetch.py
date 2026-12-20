@@ -743,9 +743,14 @@ def fetch_science(src):
             out.append(make_item(src["name"], w["title"][0], link_of(w.get("DOI"), ""), _sci_date(ds), summ))
     elif prov == "zenodo":
         from urllib.parse import quote
-        q = " OR ".join(f'"{t}"' for t in SCI_TERMS) + f" AND publication_date:[{since} TO *]"
-        r = get("https://zenodo.org/api/records?size=25&sort=newest&q=" + quote(q), timeout=40).json()
-        for w in (r.get("hits") or {}).get("hits", []):
+        q = "(" + " OR ".join(f'"{t}"' for t in SCI_TERMS) + f") AND publication_date:[{since} TO *]"
+        hits = []
+        for page in (1, 2, 3):                      # без ключа Zenodo віддає ≤25 записів на сторінку
+            h = ((get(f"https://zenodo.org/api/records?size=25&page={page}&sort=newest&q=" + quote(q), timeout=40).json()).get("hits") or {}).get("hits", [])
+            hits += h
+            if len(h) < 25:
+                break
+        for w in hits:
             m = w.get("metadata") or {}
             names = [(c.get("name") or "") for c in m.get("creators", [])]
             desc = re.sub(r"<[^>]+>", " ", m.get("description") or "")
