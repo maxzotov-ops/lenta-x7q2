@@ -662,7 +662,104 @@ def fetch_auto(src):
     src["_via"] = "html-auto"
     return heuristic_items(src, soup, url, src.get("limit", 30))
 
-FETCHERS = {"auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
+
+SCI_TERMS = ["Vinnytsia", "Vinnitsa", "Vinnytsya", "Vinnica", "Winnica", "Winniza", "Вінниця", "Вінниччина", "Винница"]
+
+
+def _sci_date(v):
+    """Дата публікації → ISO UTC; майбутні дати (онлайн-випуск наперед) стискаємо до «зараз»."""
+    if not v:
+        return None
+    v = str(v)[:10]
+    try:
+        d = dt.datetime.fromisoformat(v if len(v) == 10 else v + "-01").replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return None
+    return min(d, dt.datetime.now(dt.timezone.utc)).isoformat()
+
+
+def _oa_abstract(inv, limit=300):
+    if not inv:
+        return ""
+    pos = sorted((p, w) for w, ps in inv.items() for p in ps)
+    return " ".join(w for _, w in pos)[:limit]
+
+
+def fetch_science(src):
+    """Наукові публікації про Вінницю: OpenAlex (згадка в назві/анотації або афіліація), Europe PMC, Crossref, Zenodo.
+    Посилання завжди на DOI (якщо він є) — тому однакові статті з різних баз зливаються за id."""
+    prov, days = src.get("provider", "openalex"), src.get("lookback_days", 40)
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%d")
+    out = []
+
+    def link_of(doi, fallback):
+        doi = (doi or "").replace("https://doi.org/", "").strip()
+        return ("https://doi.org/" + doi) if doi else fallback
+
+    def authors(lst, n=3):
+        lst = [a for a in lst if a]
+        return ", ".join(lst[:n]) + (" та ін" if len(lst) > n else "")
+
+    if prov in ("openalex", "openalex_aff"):
+        field = "title_and_abstract.search" if prov == "openalex" else "raw_affiliation_strings.search"
+        terms = "|".join(SCI_TERMS if prov == "openalex" else ["Vinnytsia", "Vinnitsa", "Вінниця", "Винница"])
+        from urllib.parse import quote
+        tag = "Згадка в тексті" if prov == "openalex" else "Афіліація автора з Вінниці"
+        for page in range(1, 6):
+            u = ("https://api.openalex.org/works?per-page=100&page=%d&sort=publication_date:desc"
+                 "&select=doi,title,publication_date,primary_location,authorships,abstract_inverted_index,id"
+                 "&filter=from_publication_date:%s,%s:%s") % (page, since, field, quote(terms))
+            res = get(u, timeout=40).json().get("results", [])
+            for w in res:
+                title = w.get("title")
+                if not title:
+                    continue
+                loc = (w.get("primary_location") or {}).get("source") or {}
+                names = [(a.get("author") or {}).get("display_name") for a in w.get("authorships", [])]
+                summ = f"{tag}. " + (f"{loc['display_name']}. " if loc.get("display_name") else "") + \
+                       (authors(names) + ". " if names else "") + _oa_abstract(w.get("abstract_inverted_index"))
+                out.append(make_item(src["name"], title, link_of(w.get("doi"), w.get("id") or ""), _sci_date(w.get("publication_date")), summ))
+            if len(res) < 100:
+                break
+    elif prov == "europepmc":
+        q = "(" + " OR ".join(f'"{t}"' for t in SCI_TERMS[:6]) + f") AND (FIRST_PDATE:[{since} TO 3000-01-01])"
+        from urllib.parse import quote
+        r = get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=lite&pageSize=100&sort=P_PDATE_D%20desc&query=" + quote(q), timeout=40).json()
+        for w in (r.get("resultList") or {}).get("result", []):
+            link = link_of(w.get("doi"), f"https://europepmc.org/article/{w.get('source')}/{w.get('id')}")
+            summ = "Згадка в тексті або афіліація. " + (f"{w['journalTitle']}. " if w.get("journalTitle") else "") + (w.get("authorString") or "")[:200]
+            out.append(make_item(src["name"], w.get("title", "").rstrip("."), link, _sci_date(w.get("firstPublicationDate")), summ))
+    elif prov == "crossref":
+        from urllib.parse import quote
+        r = get("https://api.crossref.org/works?rows=100&sort=published&order=desc&select=DOI,title,container-title,issued,author"
+                f"&query.affiliation=Vinnytsia&filter=from-pub-date:{since}", timeout=40).json()
+        for w in (r.get("message") or {}).get("items", []):
+            if not w.get("title"):
+                continue
+            parts = (w.get("issued") or {}).get("date-parts", [[None]])[0]
+            ds = "-".join(f"{p:02d}" if i else str(p) for i, p in enumerate([p for p in parts if p])) if parts and parts[0] else None
+            names = [" ".join(filter(None, [a.get("given"), a.get("family")])) for a in w.get("author", [])]
+            summ = "Афіліація автора з Вінниці. " + ((w.get("container-title") or [""])[0] + ". " if w.get("container-title") else "") + authors(names)
+            out.append(make_item(src["name"], w["title"][0], link_of(w.get("DOI"), ""), _sci_date(ds), summ))
+    elif prov == "zenodo":
+        from urllib.parse import quote
+        q = " OR ".join(f'"{t}"' for t in SCI_TERMS) + f" AND publication_date:[{since} TO *]"
+        r = get("https://zenodo.org/api/records?size=25&sort=newest&q=" + quote(q), timeout=40).json()
+        for w in (r.get("hits") or {}).get("hits", []):
+            m = w.get("metadata") or {}
+            names = [(c.get("name") or "") for c in m.get("creators", [])]
+            desc = re.sub(r"<[^>]+>", " ", m.get("description") or "")
+            summ = "Zenodo, можливо без рецензування. " + authors(names) + ". " + desc[:250]
+            out.append(make_item(src["name"], m.get("title") or w.get("id"), link_of(m.get("doi"), (w.get("links") or {}).get("html", "")), _sci_date(m.get("publication_date")), summ))
+    src["_via"] = f"science/{prov}: від {since}, знайдено {len(out)}"
+    seen, uniq = set(), []
+    for it in out:
+        if it["id"] not in seen and it["link"]:
+            seen.add(it["id"])
+            uniq.append(it)
+    return uniq
+
+FETCHERS = {"science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
 DATE_TYPES = ("auto", "html", "rss")      # джерела, де дата може бути невідомою → читаємо її зі сторінки статті
@@ -1070,7 +1167,7 @@ def main():
 
     DOCS.mkdir(exist_ok=True)
     store_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_feed([i for i in items if i["group"] not in ("history", "lifestyle")], data["updated"])
+    write_feed([i for i in items if i["group"] not in ("history", "lifestyle", "science")], data["updated"])
     for g in groups:
         write_feed([i for i in items if i["group"] == g["id"]], data["updated"], f"feed-{g['id']}.xml", g["title"])
     write_page(data)

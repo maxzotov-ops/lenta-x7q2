@@ -76,7 +76,7 @@ const todayKey = dkey(new Date().toISOString());
 let curDay = todayKey, allMode = false;
 const addDays = (k, n) => { const [y,m,d] = k.split('-').map(Number); return dkey(new Date(y, m-1, d+n, 12).toISOString()); };
 const dayCounts = {}, dayG = {};
-const isSep = i => i.group === 'history' || i.group === 'lifestyle';   // окремі вкладки не потрапляють в «Усе»
+const isSep = i => i.group === 'history' || i.group === 'lifestyle' || i.group === 'science';   // окремі вкладки не потрапляють в «Усе»
 const isHist = i => i.group === 'history';           // «Історія» прив'язана до дня й місяця, не до року
 const mdOf = k => k.slice(5);
 const histMd = {};
@@ -113,7 +113,7 @@ function render() {
   const byDay = !allMode && !q;
   const inScope = i => !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
   const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
-  const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle').reduce((a,[,b]) => a+b, 0);
+  const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
     `<button data-g="${g.id}" class="${g.id === curGroup ? 'on' : ''}">${esc(g.title)} · ${g.id === '*' ? total : (gc[g.id]||0)}</button>`).join('') +
     (curGroup !== '*' ? `<a href="feed-${curGroup}.xml">RSS цієї вкладки</a>` : `<a href="feed.xml">RSS</a>`);
