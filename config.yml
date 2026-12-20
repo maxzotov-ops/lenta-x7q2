@@ -12,7 +12,7 @@ max_items: 1500
 # Не показувати новини старші за N днів (0 = без обмеження)
 max_age_days: 30
 # Для окремих вкладок свій строк свіжості (днів)
-max_age_days_group: {lifestyle: 14, science: 45}
+max_age_days_group: {lifestyle: 14, science: 45, lots: 45}
 
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
@@ -26,12 +26,13 @@ groups:
   - {id: history, title: "Історія"}
   - {id: lifestyle, title: "Лайфстайл"}
   - {id: science, title: "Наука"}
+  - {id: lots, title: "Лоти"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, lifestyle: 600, science: 800, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
+max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 600, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
 
 # «Лайфстайл»: беремо лише матеріали, що підпадають під теми 1–6; відсікаємо політику, зірок, гороскопи, кримінал,
 # закони/штрафи/податки інших країн. Збіг шукається в заголовку, анонсі й адресі статті (німецькою, польською, англійською).
@@ -540,6 +541,13 @@ sources:
   provider: zenodo
   group: science
   min_gap_minutes: 360
+- name: 'Violity: лоти з вінницькою прив''язкою'
+  url: https://violity.com/
+  type: lots_file
+  group: lots
+  file: lots_violity.json
+  label: Violity
+  min_gap_minutes: 1
 - name: 'Історія: знаменні й пам''ятні дати Вінниччини 2027 (бібліотека)'
   type: history
   parser: library

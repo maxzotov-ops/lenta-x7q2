@@ -76,7 +76,7 @@ const todayKey = dkey(new Date().toISOString());
 let curDay = todayKey, allMode = false;
 const addDays = (k, n) => { const [y,m,d] = k.split('-').map(Number); return dkey(new Date(y, m-1, d+n, 12).toISOString()); };
 const dayCounts = {}, dayG = {};
-const isSep = i => i.group === 'history' || i.group === 'lifestyle' || i.group === 'science';   // окремі вкладки не потрапляють в «Усе»
+const isSep = i => i.group === 'history' || i.group === 'lifestyle' || i.group === 'science' || i.group === 'lots';   // окремі вкладки не потрапляють в «Усе»
 const isHist = i => i.group === 'history';           // «Історія» прив'язана до дня й місяця, не до року
 const mdOf = k => k.slice(5);
 const histMd = {};
@@ -113,7 +113,7 @@ function render() {
   const byDay = !allMode && !q;
   const inScope = i => !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
   const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
-  const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science').reduce((a,[,b]) => a+b, 0);
+  const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science' && g !== 'lots').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
     `<button data-g="${g.id}" class="${g.id === curGroup ? 'on' : ''}">${esc(g.title)} · ${g.id === '*' ? total : (gc[g.id]||0)}</button>`).join('') +
     (curGroup !== '*' ? `<a href="feed-${curGroup}.xml">RSS цієї вкладки</a>` : `<a href="feed.xml">RSS</a>`);
@@ -137,7 +137,7 @@ function render() {
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
       <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${i.title_uk ? esc(i.title_uk) : hl(i.title)}</a></h2>${i.title_uk ? `<div class="sub"><i>${esc(i.title)}</i></div>` : ''}
       <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
-      ${i.desc ? `<p>${esc(i.desc)}</p>` : (i.summary && !i.title_uk ? `<p>${hl(i.summary)}</p>` : '')}
+      ${i.desc ? `<p>${esc(i.desc)}</p>` : (i.summary && (!i.title_uk || i.group === 'science') ? `<p>${hl(i.summary)}</p>` : '')}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;
   const bad = DATA.status.filter(s => !s.ok);  // помилки показуємо по всіх джерелах

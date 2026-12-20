@@ -764,7 +764,37 @@ def fetch_science(src):
             uniq.append(it)
     return uniq
 
-FETCHERS = {"science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
+def fetch_lots_file(src):
+    """Лоти колекціонерських аукціонів з вінницькою прив'язкою. Сайти під захистом від ботів (Violity) збирає Claude через Chrome
+    користувача й завантажує файл lots_violity.json: [{"id","url","title","added","ends","price","buy_now","place","q"}]."""
+    p = ROOT / src.get("file", "lots_violity.json")
+    if not p.exists():
+        src["_via"] = "файл лотів ще не завантажено"
+        return []
+    rows = json.loads(p.read_text(encoding="utf-8"))
+    out = []
+    for r in rows:
+        if not r.get("url") or not r.get("title"):
+            continue
+        pub = None
+        if r.get("added"):
+            try:
+                pub = _sci_date(r["added"])
+            except Exception:
+                pub = None
+        bits = [src.get("label", "Violity")]
+        if r.get("price"):
+            bits.append(f"Ціна: {r['price']} грн" + (f", купити зараз: {r['buy_now']} грн" if r.get("buy_now") else ""))
+        if r.get("ends"):
+            bits.append(f"Завершення: {r['ends']}")
+        if r.get("place"):
+            bits.append(r["place"])
+        out.append(make_item(src["name"], r["title"], r["url"], pub, ". ".join(bits) + "."))
+    src["_via"] = f"lots: у файлі {len(rows)}, лотів {len(out)}"
+    return out
+
+
+FETCHERS = {"lots_file": fetch_lots_file, "science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
 DATE_TYPES = ("auto", "html", "rss")      # джерела, де дата може бути невідомою → читаємо її зі сторінки статті
@@ -926,6 +956,40 @@ def lifestyle_llm(cfg, fresh, old, now):
     path.write_text(json.dumps(judged, ensure_ascii=False), encoding="utf-8")
     print(f"[лайфстайл-llm] оцінено {len(verdict)}, взято {sum(1 for i in verdict if isinstance(judged.get(i), dict))}", file=sys.stderr)
     return True
+
+
+def science_manual(cfg, fresh, old, now):
+    """Українські заголовки для «Науки» без API-ключа. Статті показуються одразу (мовою оригіналу); кандидати на переклад
+    складаються в docs/science_pending.json, а раз на день Claude завантажує science_verdicts.json: {id: {"uk": "...", "desc": "..."}}."""
+    ver_p, pend_p = ROOT / "science_verdicts.json", DOCS / "science_pending.json"
+    try:
+        verdicts = json.loads(ver_p.read_text(encoding="utf-8")) if ver_p.exists() else {}
+    except ValueError:
+        verdicts = {}
+    cyr = lambda t: sum("а" <= c.lower() <= "я" or c.lower() in "іїєґ" for c in t) > 0.4 * max(1, sum(c.isalpha() for c in t))
+    need = []
+    for it in list(fresh) + list(old.values()):
+        if it.get("group") != "science":
+            continue
+        v, prev = verdicts.get(it["id"]), old.get(it["id"]) or {}
+        if isinstance(v, dict) and v.get("uk"):
+            it["title_uk"] = v["uk"]
+            if v.get("desc"):
+                it["desc"] = v["desc"]
+        else:
+            for k in ("title_uk", "desc"):
+                if prev.get(k) and not it.get(k):
+                    it[k] = prev[k]
+        if not it.get("title_uk") and not cyr(it["title"]):
+            need.append({k: it.get(k) for k in ("id", "source", "title", "link", "published")})
+    seen, uniq = set(), []
+    for e in sorted(need, key=lambda e: e["published"] or "", reverse=True):
+        if e["id"] not in seen:
+            seen.add(e["id"])
+            uniq.append(e)
+    DOCS.mkdir(exist_ok=True)
+    pend_p.write_text(json.dumps({"generated": now.isoformat(), "items": uniq[:300]}, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"[наука] чекають на український заголовок {len(uniq)}", file=sys.stderr)
 
 
 def lifestyle_manual(cfg, fresh, old, now):
@@ -1130,6 +1194,7 @@ def main():
         lifestyle_llm(cfg, fresh, old, now)
     else:
         lifestyle_manual(cfg, fresh, old, now)
+    science_manual(cfg, fresh, old, now)
     for it in fresh:
         full = it.pop("_full")
         found = sorted({m.group(0) for m in rx.finditer(norm(it["title"] + " " + it["summary"] + " " + full))})
@@ -1172,7 +1237,7 @@ def main():
 
     DOCS.mkdir(exist_ok=True)
     store_path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    write_feed([i for i in items if i["group"] not in ("history", "lifestyle", "science")], data["updated"])
+    write_feed([i for i in items if i["group"] not in ("history", "lifestyle", "science", "lots")], data["updated"])
     for g in groups:
         write_feed([i for i in items if i["group"] == g["id"]], data["updated"], f"feed-{g['id']}.xml", g["title"])
     write_page(data)
