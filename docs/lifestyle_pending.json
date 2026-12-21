@@ -1,172 +1,263 @@
 {
-"generated": "2026-12-20T20:38:24.273012+00:00",
+"generated": "2026-12-21T09:35:41.494983+00:00",
 "items": [
 {
-"id": "56da0f5b9e967e43",
+"id": "df237a2effc9b8f9",
 "source": "t-online Leben (DE)",
-"title": "Leckere Vanillekipferl backen: Rezept für köstliche Weihnachts-Kekse",
-"link": "https://www.t-online.de/leben/essen-und-trinken/rezepte/id_76382452/leckere-vanillekipferl-backen-rezept-fuer-koestliche-weihnachts-kekse.html",
-"published": "2026-12-20T13:54:30+00:00",
-"summary": "Zart-buttrig, süß und mit Vanillearoma: Vanillekipferl. Wir zeigen, wie die Plätzchen gelingen. Mit klassischem Rezept oder die ausgefallene Variante.",
-"tags": [
-"Кулінарія",
-"Здоров'я"
-]
-},
-{
-"id": "39a61781876b1898",
-"source": "t-online Leben (DE)",
-"title": "Nachtisch für Weihnachten: Einfaches Cookie-Dessert mit Weintrauben",
-"link": "https://www.t-online.de/leben/essen-und-trinken/rezepte/id_100247178/nachtisch-fuer-weihnachten-einfaches-cookie-dessert-mit-weintrauben.html",
-"published": "2026-12-20T12:07:07+00:00",
-"summary": "Wir zeigen Ihnen ein Gourmet-Dessert, den Sie mit Cookies und karamellisierten Weintrauben wunderbar zubereiten können.",
-"tags": [
-"Здоров'я"
-]
-},
-{
-"id": "c339ca2f1c0ebe9f",
-"source": "t-online Leben (DE)",
-"title": "Einfacher Nachtisch für Weihnachten: Tiramisu mit Spekulatius | Rezept",
-"link": "https://www.t-online.de/leben/essen-und-trinken/rezepte/id_89088970/einfacher-nachtisch-fuer-weihnachten-tiramisu-mit-spekulatius-rezept.html",
-"published": "2026-12-20T12:01:24+00:00",
-"summary": "Weihnachtliches Tiramisu Rezept: Entdecken Sie, wie Sie mit Gewürzspekulatius und Orangen ein festliches Dessert zaubern. Perfekt für den Adventssonntag!",
-"tags": [
-"Здоров'я"
-]
-},
-{
-"id": "e99f70485a6607cc",
-"source": "t-online Leben (DE)",
-"title": "Gäste empfangen: Diese 9 Dinge sollten Sie unbedingt vermeiden",
-"link": "https://www.t-online.de/leben/alltagswissen/id_100155082/gaeste-empfangen-diese-9-dinge-sollten-sie-unbedingt-vermeiden.html",
-"published": "2026-12-20T13:59:02+00:00",
-"summary": "Eine gelungene Party steht und fällt mit dem Gastgeber. Neun Fehler können die Stimmung schnell ruinieren.",
-"tags": [
-"Здоров'я"
-]
-},
-{
-"id": "bc003e2225d62716",
-"source": "t-online Leben (DE)",
-"title": "Französisch: Wieso Sie Adieu und Sacré Bleu nicht sagen sollten",
-"link": "https://www.t-online.de/leben/alltagswissen/id_100669954/franzoesisch-wieso-sie-adieu-und-sacre-bleu-nicht-sagen-sollten.html",
-"published": "2026-12-07T06:15:24+00:00",
-"summary": "Es gibt Begriffe, die französische Muttersprachler nicht verwenden. Dazu zählen \"Adieu\" und \"Sacrebleu\". Aber was spricht gegen die Ausdrücke?",
+"title": "Sparen: Deutsche kürzen überall – nur beim Urlaub nicht",
+"link": "https://www.t-online.de/leben/reisen/id_101583778/sparen-deutsche-kuerzen-ueberall-nur-beim-urlaub-nicht.html",
+"published": "2026-12-21T09:02:38+00:00",
+"summary": "Fast jeder zweite Deutsche will 2027 Ausgaben streichen. Doch ausgerechnet in einem Bereich bleibt das Budget stabil oder wächst sogar.",
 "tags": []
 },
 {
-"id": "c4f918300fadf7df",
+"id": "78483c649a63775f",
+"source": "t-online Leben (DE)",
+"title": "Hotelsafe sicher oder nicht? So überprüfen Sie die Sicherheit des Tresors",
+"link": "https://www.t-online.de/leben/reisen/hoteltipps/id_100471118/hotelsafe-sicher-oder-nicht-so-ueberpruefen-sie-die-sicherheit-des-tresors.html",
+"published": "2026-12-21T06:16:41+00:00",
+"summary": "Sind Ihre Wertsachen im Tresor im Hotelzimmer wirklich sicher? Mit zwei kleinen Tricks können Sie sich etwas absichern.",
+"tags": []
+},
+{
+"id": "0f8e1cb8fa6db49a",
+"source": "t-online Leben (DE)",
+"title": "Touristen-Fallen in Rom: Vorsicht vor diesen zehn Maschen",
+"link": "https://www.t-online.de/leben/reisen/europa/italien/id_92349430/touristen-fallen-in-rom-vorsicht-vor-diesen-zehn-maschen.html",
+"published": "2026-12-21T06:14:14+00:00",
+"summary": "Im Urlaub erwarten Sie nicht immer nur Sommer, Sonne und Entspannung. Auch in Rom gibt es einiges, worauf Sie achten sollten.",
+"tags": []
+},
+{
+"id": "033ec3707e7edd49",
 "source": "Onet Kobieta Dom (PL)",
-"title": "Księżna Kate i książę William zaskoczyli świąteczną kartką. Zerwali z tradycją",
-"link": "https://kobieta.onet.pl/celebryci/kate-i-william-pokazali-dzieci-na-nowych-zdjeciach-co-za-widok/gdprlph",
-"published": "2026-12-20T15:09:14+00:00",
-"summary": "Księżna Kate i książę William zaprezentowali tegoroczną kartkę bożonarodzeniową. Tym razem przyszły król Wielkiej Brytanii i jego żona postanowili odejść od tradycyjnego, oficjalnego portretu rodzinnego. Zamiast tego pokazali zdjęcia z przygotowań do świąt, na których towarzyszą im dzieci: George, Charlotte i Louis. Nie zabrakło również czworonożnych członków rodziny.",
+"title": "Przerzedzone włosy przy skroniach? Te fryzury będą najlepsze",
+"link": "https://kobieta.onet.pl/uroda/przerzedzone-wlosy-przy-skroniach-te-fryzury-beda-najlepsze/zpym1e3",
+"published": "2026-12-21T09:10:14+00:00",
+"summary": "Warto postawić na krótsze, pełniejsze cięcia i sprytnie dobrany kolor, by optycznie zagęścić włosy.",
+"tags": []
+},
+{
+"id": "ddc867500ff95d12",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Kiedy dziecko jest gotowe na duże łóżko?",
+"link": "https://kobieta.onet.pl/dziecko/przeprowadzka-z-lozeczka-do-lozka-jak-rozpoznac-ten-moment-i-uniknac-stresu/k66t8x0",
+"published": "2026-12-21T08:53:00+00:00",
+"summary": "Szczebelki przestają wystarczać szybciej, niż się wydaje. Po czym poznać, że to już ten moment, i jak przenieść malucha do nowego łóżka bez nocnych dramatów?",
 "tags": [
 "Кулінарія"
 ]
 },
 {
-"id": "b75c738f4be8fa9d",
+"id": "f7171ce65ec40c9d",
 "source": "Onet Kobieta Dom (PL)",
-"title": "Dieta sprzed 30 lat wraca do łask. Królowała przed erą Ozempicu",
-"link": "https://kobieta.onet.pl/warto-wiedziec/dieta-zone-moze-pomoc-schudnac-eksperci-nie-ma-tu-magii/92hq80k",
-"published": "2026-12-20T14:01:00+00:00",
-"summary": "Dieta Zone ma wywoływać to samo uczucie sytości, co zastrzyki na odchudzanie, ale osiąga to poprzez odpowiednio dobrane jedzenie, a nie farmaceutyki. Chcesz wyłączyć uczucie głodu, zmniejszyć stan zapalny i trwale pozbyć się tłuszczu — bez leków na odchudzanie? Na długo przed tym, zanim w dyskusji pojawił się Ozempic, istniała dieta, która obiecywała podobne efekty.",
+"title": "Krzyżówki na dobrą pamięć? Neurolog mówi, co jest skuteczniejsze",
+"link": "https://kobieta.onet.pl/senior/krzyzowki-na-dobra-pamiec-neurolog-mowi-co-jest-skuteczniejsze/2jrpf8f",
+"published": "2026-12-21T08:00:00+00:00",
+"summary": "Rozwiązywanie krzyżówek czy sudoku poprawia głównie umiejętność rozwiązywania tych konkretnych zadań. Aby naprawdę trenować mózg, trzeba uczyć się nowych, trudnych rzeczy.",
+"tags": [
+"Техніка і смартфони"
+]
+},
+{
+"id": "292518032105bc79",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Zawierają więcej wapnia niż śliwki. Idealne dla osób z nadciśnieniem",
+"link": "https://kobieta.onet.pl/senior/zawieraja-wiecej-wapnia-niz-sliwki-idealne-dla-osob-z-nadcisnieniem/jr0vhnh",
+"published": "2026-12-21T07:13:17+00:00",
+"summary": "W miseczkach z suszonymi owocami na świątecznym stole królują u nas tradycyjnie suszone śliwki, rodzynki czy morele. Suszone figi często pozostają w cieniu, choć pod względem niektórych ważnych składników potrafią znacznie wyprzedzić popularne śliwki.",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "75b0b205f8daab87",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Setki szkół zniknęły z mapy Polski. Jest sposób, by ratować kolejne",
+"link": "https://kobieta.onet.pl/wiadomosci/w-polsce-zamknieto-juz-383-szkoly-nowe-przepisy-daja-alternatywe/211nd4z",
+"published": "2026-12-21T06:42:18+00:00",
+"summary": "W ciągu ostatnich trzech lat w Polsce zakończyły działalność 383 szkoły publiczne — podaje \"Rzeczpospolita\". Przy malejącej liczbie uczniów samorządy mierzą się z kosztami utrzymania placówek. Przepisy obowiązujące od kwietnia dają im jednak alternatywę dla całkowitej likwidacji szkół.",
 "tags": []
 },
 {
-"id": "92e23d79ed95b416",
+"id": "8fccef0200984e0e",
 "source": "Onet Kobieta Dom (PL)",
-"title": "\"Mam 54 lata i ciało 35-latki. Wszystko zaczęło się, gdy przestałam pić alkohol\"",
-"link": "https://kobieta.onet.pl/wiadomosci/mam-54-lata-i-cialo-35-latki-wszystko-zaczelo-sie-gdy-przestalam-pic-alkohol/nz2p39g",
-"published": "2026-12-20T13:36:55+00:00",
-"summary": "Ma 54 lata, ale według pomiarów jej wiek metaboliczny odpowiada wiekowi 35-latki. Annie Murray przekonuje, że nie zawdzięcza tego drogim zabiegom ani restrykcyjnym dietom. Jej sekret tkwi w kilku zmianach, które wprowadziła po pięćdziesiątce.",
+"title": "Syndrom zachodzącego słońca. Dlaczego seniorzy stają się pobudzeni wieczorem?",
+"link": "https://kobieta.onet.pl/senior/syndrom-zachodzacego-slonca-dlaczego-seniorzy-staja-sie-pobudzeni-wieczorem/ve1sxld",
+"published": "2026-12-21T05:20:00+00:00",
+"summary": "Jedna z głównych hipotez mówi o zaburzeniach rytmu dobowego — uszkodzony zegar biologiczny utrudnia synchronizację organizmu z cyklem dnia i nocy.",
 "tags": []
 },
 {
-"id": "2503a552104a1031",
+"id": "19bae7a089592ca7",
 "source": "Onet Kobieta Dom (PL)",
-"title": "Tyle może wynieść czternasta emerytura w 2027 r. Nie każdy dostanie świadczenie",
-"link": "https://kobieta.onet.pl/wiadomosci/czternasta-emerytura-w-2027-r-nie-wszyscy-dostana-pelna-kwote/bfwev6h",
-"published": "2026-12-20T12:34:20+00:00",
-"summary": "Czternasta emerytura w 2027 r. może wynieść od 2047,34 zł do 2056,84 zł brutto. Ostateczna kwota będzie zależeć od marcowej waloryzacji. Przy utrzymaniu obecnych zasad pełne świadczenie otrzymają osoby z emeryturą lub rentą do 2900 zł brutto, a wypłata nastąpi bez wniosku.",
-"tags": []
+"title": "Julia pracuje w korporacji, ledwo wiąże koniec z końcem. \"Z prezentami daję sobie spokój\"",
+"link": "https://kobieta.onet.pl/wiadomosci/julia-zarabia-10-tys-na-reke-nie-stac-mnie-na-prezenty-swiateczne-zakupy-ograniczam/6by0fmh",
+"published": "2026-12-21T05:00:00+00:00",
+"summary": "Czy Boże Narodzenie stało się zbyt drogie, czy po prostu mamy już dość świątecznej gorączki zakupowej i wolimy oszczędzać? Polacy zamierzają wydać na tegoroczne święta mniej niż rok temu, ale za tą decyzją nie zawsze stoi pusty portfel. — Koniec z kupowaniem całych siatek jedzenia — deklaruje Janina Myślińska z Krakowa. — W tym roku mikołaja u nas w rodzinie nie będzie — zapowiada Julia Makowska z Warszawy. Coraz więcej osób odkrywa, że magia świąt wcale nie musi oznaczać wydrenowanego do ostatn",
+"tags": [
+"Побут і економія"
+]
 },
 {
-"id": "4211847893163fc0",
+"id": "0f6ab1a78d4fed19",
 "source": "Frankfurter Rundschau Ratgeber (DE)",
-"title": "Venedig außer Saison: Das gibt es nur im Winter in der Lagune",
-"link": "https://www.fr.de/ratgeber/reise/venedig-ausser-saison-das-gibt-es-nur-im-winter-in-der-lagune-zr-94645294.html",
-"published": "2026-12-20T14:35:00+00:00",
+"title": "Nach Schweizer Geheimrezept: Diese Kartoffeln dürfen bei Ihrem Raclette-Abend wirklich nicht fehlen",
+"link": "https://www.fr.de/ratgeber/garten/raclette-kartoffeln-die-besten-sorten-und-tipps-fuer-pfaennchen-zr-94645434.html",
+"published": "2026-12-21T09:00:00+00:00",
+"summary": "",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "dd32127a488a993c",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Italiens Urlauberzahlen im Vergleich: Venetien hängt die Toskana ab",
+"link": "https://www.fr.de/ratgeber/reise/italien-urlaub-venetien-uebertrifft-die-toskana-bei-uebernachtungen-zr-94648283.html",
+"published": "2026-12-21T06:34:05+00:00",
 "summary": "",
 "tags": []
 },
 {
-"id": "5afca71a9cdeea3f",
-"source": "Interia Porady (PL)",
-"title": "Kołocz śląski na święta. Tradycyjny wypiek z kruszonką",
-"link": "https://kobieta.interia.pl/kuchnia/news-kolocz-slaski-na-swieta-tradycyjny-wypiek-z-kruszonka,nId,23590363",
-"published": "2026-12-20T15:01:03+00:00",
-"summary": "Kołocz śląski to tradycyjny wypiek serwowany podczas świąt - zarówno bożonarodzeniowych, jak i wielkanocnych. Wersja z jabłkowym nadzieniem i kruszonką zdecydowanie posmakuje zaproszonym na poczęstunek gościom. Zobacz przepis!",
-"tags": [
-"Кулінарія"
-]
-},
-{
-"id": "38065432a99f7461",
-"source": "Interia Porady (PL)",
-"title": "Skandynawowie nawet po zmroku nie zasłaniają okien. Mają swoje powody",
-"link": "https://kobieta.interia.pl/spoleczenstwo/news-w-polsce-trudno-wyobrazic-sobie-bez-nich-dom-dlaczego-skandy,nId,23585603",
-"published": "2026-12-20T12:37:01+00:00",
-"summary": "Spacerując po ulicach Kopenhagi czy Sztokholmu, po zmroku można przyjrzeć się nie tylko architekturze, ale i wystrojowi wielu mieszkań. Przez niezasłonięte okna widać regały z książkami, obrazy, rodzinne fotografie, a niekiedy nawet domowników jedzących kolację. W Polsce taki widok mógłby wzbudzić zdziwienie. Skąd w Skandynawii wzięło się tak odmienne podejście do zasłaniania okien?",
-"tags": []
-},
-{
-"id": "31e02c3df52c7609",
-"source": "t-online Leben (DE)",
-"title": "Pauschalreisen 2027: Wo Frühbucher günstiger reisen als im Vorjahr",
-"link": "https://www.t-online.de/leben/reisen/id_101582590/pauschalreisen-2027-wo-fruehbucher-guenstiger-reisen-als-im-vorjahr.html",
-"published": "2026-12-20T11:32:34+00:00",
-"summary": "Die Kosten für Pauschalreisen steigen fast überall. Doch wer früh bucht und vergleicht, findet an einigen Zielen Angebote unter dem Vorjahresniveau.",
-"tags": []
-},
-{
-"id": "e4bc9986781dfc04",
-"source": "Onet Kobieta Dom (PL)",
-"title": "Karol III nie zapomniał o młodszym bracie. Andrzej otrzymał niespodziewany prezent",
-"link": "https://kobieta.onet.pl/celebryci/karol-iii-zaskoczyl-brata-przed-swietami-andrzej-otrzymal-prezent/7rx0wkw",
-"published": "2026-12-20T17:32:33+00:00",
-"summary": "Tegoroczne Boże Narodzenie zapowiada się wyjątkowo samotnie dla Andrzeja Mountbatten-Windsora. Były książę Yorku nie weźmie udziału w tradycyjnych świątecznych uroczystościach brytyjskiej rodziny królewskiej w Sandringham. Jak jednak donosi magazyn \"HELLO!\", król Karol III zadbał o to, by jego młodszy brat nie został całkowicie zapomniany. Andrzej otrzymał niespodziewany świąteczny prezent.",
-"tags": []
-},
-{
-"id": "400ac3b1e4cbb2a5",
+"id": "0cc97fdc9ee07fa9",
 "source": "Frankfurter Rundschau Ratgeber (DE)",
-"title": "Spritzgebäck wie von Oma: Das Rezept schmeckt besser als jede Supermarkt-Variante",
-"link": "https://www.fr.de/ratgeber/einfach-tasty/spritzgebaeck-rezept-mit-mandeln-und-orange-selbst-backen-zr-94542693.html",
-"published": "2026-12-20T16:00:00+00:00",
+"title": "Klassischer Kaiserschmarrn: Fluffiger Hüttenzauber mit Rosinen und Puderzucker",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/klassischer-kaiserschmarrn-original-rezept-aus-oesterreich-zr-94645497.html",
+"published": "2026-12-21T06:15:00+00:00",
 "summary": "",
+"tags": []
+},
+{
+"id": "1345711cb831f937",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Warum Islandpferde die Herzen von Groß und Klein erobern",
+"link": "https://www.fr.de/ratgeber/tiere/islaender-pferde-vielseitigkeit-familie-eignung-charakter-erziehung-kinder-erwachsene-zr-94643412.html",
+"published": "2026-12-21T06:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "b6bd569c985918fa",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Achtung im Griechenland-Urlaub: Strengere Verkehrsregeln für Mietwagen",
+"link": "https://www.fr.de/ratgeber/reise/achtung-im-griechenland-urlaub-neue-verbandskasten-pflicht-mehr-digitale-verkehrskontrollen-und-strafen-zr-94648541.html",
+"published": "2026-12-21T09:15:21+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "2dd511f47399609a",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Verbrenner im Elektro-Look – Test: Kia Seltos",
+"link": "https://www.fr.de/ratgeber/auto/verbrenner-im-elektro-look-test-kia-seltos-zr-94648413.html",
+"published": "2026-12-21T08:20:47+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "1eee09dc6cc65f24",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Zuverlässiger Kult – Gebrauchtwagen-Check: Mini (F54 57)",
+"link": "https://www.fr.de/ratgeber/auto/zuverlaessiger-kult-gebrauchtwagen-check-mini-f54-57-zr-94648415.html",
+"published": "2026-12-21T08:20:43+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "0282916cd9b68b10",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Durchblick ohne Kratzer – Tipp: Richtig Eis kratzen",
+"link": "https://www.fr.de/ratgeber/auto/durchblick-ohne-kratzer-tipp-richtig-eis-kratzen-zr-94648416.html",
+"published": "2026-12-21T08:20:40+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "a8f4f7637eca6799",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Von witzig bis nützlich – Versteckte Überraschungen im Auto",
+"link": "https://www.fr.de/ratgeber/auto/von-witzig-bis-nuetzlich-versteckte-ueberraschungen-im-auto-zr-94648417.html",
+"published": "2026-12-21T08:20:37+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "7503c4e35a5b8051",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "„Diese Details sind niemals zufällig“ – Im Gespräch: Stéphane Maiore, Renault Brand Head of Interior Design",
+"link": "https://www.fr.de/ratgeber/auto/diese-details-sind-niemals-zufaellig-im-gespraech-stephane-maiore-renault-brand-head-of-interior-design-zr-94648418.html",
+"published": "2026-12-21T08:20:33+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "fbc370e0d1cac952",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Hinter Türchen 21 im Adventskalender 2026 wartet The Mound: Omen of Cthulhu auf Sie",
+"link": "https://www.fr.de/ratgeber/games/tuerchen-21-the-mound-omen-of-cthulhu-gewinnen-adventskalender-2026-zr-94616172.html",
+"published": "2026-12-21T04:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "39e768578a3b3f30",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Kinderbücher für Weihnachten 2026: Wunderschöne Bilderbuch-Empfehlungen für Kinder",
+"link": "https://www.fr.de/ratgeber/buchtipps/bilder-und-kinderbuecher-2026-geschenke-fuer-kinder-buchtipps-zr-94648433.html",
+"published": "2026-12-21T08:31:22+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "0dd9ce203fd72bc7",
+"source": "Interia Porady (PL)",
+"title": "Milenialsi i zetki biorą urlopy od dorosłości. Idą za trendem un-adulting",
+"link": "https://kobieta.interia.pl/spoleczenstwo/news-milenialsi-i-zetki-biora-urlopy-od-doroslosci-ida-za-trendem,nId,23587925",
+"published": "2026-12-21T06:35:13+00:00",
+"summary": "Przez lata wiele osób uczyło się \"produktywnej dorosłości\". Płacenie rachunków na czas, planowanie kalendarza z dużym wyprzedzeniem, niezliczone kursy podnoszące atrakcyjność na rynku pracy. Pojawiło się przekonanie, że nawet zwykłe hobby powinno być rozwijające i przynosić wymierne korzyści. Dziś życiowe wahadło wychyla się w drugą stronę. Trend un-adulting szturmem podbija zarówno codzienne nawyki, jak i branżę turystyczną. Dorośli w ten sposób fundują sobie legalną przerwę od obowiązków i pow",
+"tags": []
+},
+{
+"id": "afbaaeb015e032bb",
+"source": "Interia Porady (PL)",
+"title": "Wdzięczy się przez 365 dni w roku. Przyciąga wzrok i jest nie do zdarcia",
+"link": "https://kobieta.interia.pl/porady/news-mahonia-pospolita-wdzieczy-sie-przez-365-dni-w-roku-przyciag,nId,23590108",
+"published": "2026-12-21T05:49:05+00:00",
+"summary": "Wiele osób błędnie myśli, że ogród w pełnej krasie jest jedynie wiosną i latem. Oczywiście, jest to krzywdzące stwierdzenie, bo sprytni ogrodnicy komponują go tak, aby oszałamiająco wyglądał przez cały rok - wystarczy zasadzić odpowiednie rośliny. Przykład? Mahonia pospolita, która jest łatwa w uprawie, a na dodatek wygląda interesująco przez 365 dni. Sprawdźmy, co jeszcze może nam zaoferować.",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "7923a414afddd353",
+"source": "Interia Porady (PL)",
+"title": "Pojechałam na narty do Alta Badii. Ile trzeba zapłacić za 3 dni na stoku?",
+"link": "https://kobieta.interia.pl/podroze/news-130-km-tras-widoki-na-dolomity-i-kuchnia-michelin-czym-zachw,nId,23589066",
+"published": "2026-12-21T05:20:04+00:00",
+"summary": "Do Alta Badii przyjeżdżam przede wszystkim na narty, ale szybko przekonuję się, że tutejsze stoki to tylko część atrakcji, jakie oferuje ten region narciarski. Między kolejnymi zjazdami podziwiam imponujące panoramy Dolomitów, zaglądam do górskich schronisk, w których próbuję lokalnych specjałów, a przy okazji poznaję bliżej ladyńskie tradycje i historię mieszkańców tej części włoskich Alp. Po kilku dniach spędzonych w Alta Badii już wiem, że z pewnością wrócę tu jeszcze nieraz.",
 "tags": [
 "Кулінарія"
 ]
 },
 {
-"id": "a46e03981a94f5eb",
+"id": "c3788d7bdf6611c2",
 "source": "Interia Porady (PL)",
-"title": "Nawet mycie okien za darmo. Seniorzy mogą skorzystać z tych usług",
-"link": "https://kobieta.interia.pl/newsy/news-bezplatne-uslugi-dla-seniorow-sprawdz-co-przysluguje-ci-z-ur,nId,23590604",
-"published": "2026-12-20T18:03:01+00:00",
-"summary": "Darmowe leki, przejazdy komunikacją miejską, pomoc prawna, wizyta fachowca, a nawet mycie okien czy transport do lekarza. Seniorzy w Polsce mogą korzystać z wielu bezpłatnych usług i świadczeń. Niektóre uprawnienia nabywają automatycznie wraz z wiekiem, inne wymagają zgłoszenia lub złożenia wniosku.",
-"tags": []
+"title": "Zapomniana słodka zupa z wigilijnych stołów. Była prawdziwym przysmakiem",
+"link": "https://kobieta.interia.pl/kuchnia/news-zupa-migdalowa-na-wigilie-zapomniany-przysmak-polskich-domow,nId,23588738",
+"published": "2026-12-21T04:17:04+00:00",
+"summary": "Nie każdy zna tę wigilijną potrawę, choć dawniej gościła na świątecznych stołach, szczególnie na Kresach Wschodnich. Zupa migdałowa zachwyca delikatnym i słodkim smakiem. Na tegoroczne święta warto ją postawić obok barszczu.",
+"tags": [
+"Кулінарія"
+]
 },
 {
-"id": "f5e1abcdbfb18151",
+"id": "56d1818fa829188e",
 "source": "Interia Porady (PL)",
-"title": "Zapisują się na spotkania, choć nie wiedzą, co będą robić. Hitowy trend",
-"link": "https://kobieta.interia.pl/spoleczenstwo/news-przychodza-sami-wychodza-ze-znajomymi-nowy-sposob-na-samotno,nId,23589504",
-"published": "2026-12-20T17:11:05+00:00",
-"summary": "Nie trzeba mieć planu, konkretnego hobby ani nawet znajomych, z którymi można gdzieś wyjść. Wystarczy przekroczyć próg i dać się zaskoczyć. Zjawisko ma już swoje miejsca, społeczności i nazwy. Co sprawia, że ludzie zaczynają spotykać się bez żadnego konkretnego powodu?",
+"title": "Portugalia na emeryturę? Ten kraj ma wiele do zaoferowania seniorom",
+"link": "https://kobieta.interia.pl/spoleczenstwo/news-portugalia-przyciaga-emerytow-coraz-wiecej-obcokrajowcow-wyb,nId,23590609",
+"published": "2026-12-21T03:46:03+00:00",
+"summary": "Łagodny klimat, bliskość oceanu, spokojniejsze tempo życia i możliwość zamieszkania z dala od zatłoczonych metropolii przyciągają do Portugalii obcokrajowców, również emerytów. Według oficjalnych danych pod koniec 2025 roku w kraju mieszkało niemal 1,6 mln cudzoziemców. To już co siódmy mieszkaniec Portugalii.",
 "tags": []
 }
 ]
