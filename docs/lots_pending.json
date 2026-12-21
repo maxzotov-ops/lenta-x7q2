@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T14:58:24.598200+00:00",
+"generated": "2026-12-21T20:40:59.333107+00:00",
 "items": [
 {
 "id": "f1183fec36a95f51",
@@ -247,13 +247,6 @@
 "published": "2026-07-03T00:00:00+00:00"
 },
 {
-"id": "cb0d1a179f61f8eb",
-"source": "eBay: лоти з Вінницею в назві",
-"title": "Magiczna Winnica Maja Górska Powieść Polska Książka Polish Book Po Polsku",
-"link": "https://www.ebay.de/itm/168457658901",
-"published": "2026-06-14T00:00:00+00:00"
-},
-{
 "id": "c5143267a2a4df82",
 "source": "eBay: лоти з Вінницею в назві",
 "title": "Original-Farbdia, 2. Weltkrieg, Winniza \"ruhender älterer Mann\" 1941",
@@ -352,17 +345,17 @@
 "published": "2026-04-09T00:00:00+00:00"
 },
 {
-"id": "67960cc81e7bd661",
-"source": "eBay: лоти з Вінницею в назві",
-"title": "Wendyjska Winnica. Dolina Nadziei W.Luksusowe Obyczajowa Książka",
-"link": "https://www.ebay.de/itm/168297084988",
-"published": "2026-04-09T00:00:00+00:00"
-},
-{
 "id": "059d1ccdb2b03286",
 "source": "eBay: лоти з Вінницею в назві",
 "title": "Wendyjska Winnica. Cierpkie Grona (Wyd. Luksusowe) Obyczajowa",
 "link": "https://www.ebay.de/itm/168297085146",
+"published": "2026-04-09T00:00:00+00:00"
+},
+{
+"id": "67960cc81e7bd661",
+"source": "eBay: лоти з Вінницею в назві",
+"title": "Wendyjska Winnica. Dolina Nadziei W.Luksusowe Obyczajowa Książka",
+"link": "https://www.ebay.de/itm/168297084988",
 "published": "2026-04-09T00:00:00+00:00"
 },
 {
@@ -429,10 +422,17 @@
 "published": "2026-01-26T00:00:00+00:00"
 },
 {
-"id": "763550a380407174",
+"id": "4ae876fe8b08b3a1",
 "source": "eBay: лоти з Вінницею в назві",
-"title": "Herren T-Shirt Vinnytsia my love Oberteil Gr. S-3XL Geschenkidee Souvenir Präsen",
-"link": "https://www.ebay.de/itm/306732426748",
+"title": "Herren Polo Shirt Vinnytsia my love Oberteil Gr. S-3XL Geschenkidee Souvenir Prä",
+"link": "https://www.ebay.de/itm/297971665016",
+"published": "2026-01-26T00:00:00+00:00"
+},
+{
+"id": "376eaa644c2696cb",
+"source": "eBay: лоти з Вінницею в назві",
+"title": "Damen T-Shirt Vinnytsia my love Oberteil Gr. XS-XXL Geschenkidee Souvenir Präsen",
+"link": "https://www.ebay.de/itm/306732426744",
 "published": "2026-01-26T00:00:00+00:00"
 },
 {
@@ -1120,6 +1120,13 @@
 "title": "Ukraine Military Patch Vinnytsia 24th Volunteer Reserve Company Morale Badge",
 "link": "https://www.ebay.com/itm/158038511516",
 "published": "2026-06-30T00:00:00+00:00"
+},
+{
+"id": "7016a62a0db7b26c",
+"source": "eBay: лоти з Вінницею в назві",
+"title": "NYVA VINNYTSIA 25/26 #10 ZAGORULKO Match Issue Shirt Jersey Ukraine Druha Liha",
+"link": "https://www.ebay.com/itm/137457348540",
+"published": "2026-06-27T00:00:00+00:00"
 },
 {
 "id": "c77cc9bfa0129baf",
