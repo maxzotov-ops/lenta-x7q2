@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T20:40:59.333107+00:00",
+"generated": "2026-12-21T20:53:13.090142+00:00",
 "items": [
 {
 "id": "55649e0bb24a642f",
@@ -17,7 +17,7 @@
 },
 {
 "id": "81e80d71b4909d78",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "Europe PMC: Вінниця",
 "title": "Routine LSC measurements of total alpha and beta activity in Ukraine’s drinking water",
 "link": "https://doi.org/10.21203/rs.3.rs-11623916/v1",
 "published": "2026-11-20T00:00:00+00:00"
@@ -45,7 +45,7 @@
 },
 {
 "id": "c4d1981e22dfe7d3",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "The promotion of environmental knowledge and environmental awareness campaigns in the post-war soviet period (early 1950s – 1970s)",
 "link": "https://doi.org/10.32626/2309-2254.2026-50.210-223",
 "published": "2026-11-19T00:00:00+00:00"
@@ -108,21 +108,21 @@
 },
 {
 "id": "1ae59095cbd60f9c",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "TRANSFORMATION OF THE MOTIVATIONAL SPHERE OF HIGHER EDUCATION STUDENTS WITHIN THE SYSTEM OF SUBJECT-SUBJECT INTERACTION",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-176-181",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "a416a2dc5797200a",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "PSYCHOLOGICAL CHARACTERISTICS OF PRIMARY SCHOOL TEACHERS’ PROFESSIONAL COMMUNICATION WITH PUPILS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-476-480",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "173adecc53ee8050",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "THE EDUCATIONAL POTENTIAL OF MOBILE APPLICATIONS IN THE TRAINING OF MEDICAL STUDENTS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-484-488",
 "published": "2026-11-17T00:00:00+00:00"
@@ -199,7 +199,7 @@
 },
 {
 "id": "c2cd168c87c049bb",
-"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Strategic Priorities for Regulating the Grain Sector and Food Security in Ukraine",
 "link": "https://doi.org/10.32983/2222-0712-2026-3-77-84",
 "published": "2026-11-14T00:00:00+00:00"
@@ -234,7 +234,7 @@
 },
 {
 "id": "bdb72dea7c94e6eb",
-"source": "OpenAlex: автори з Вінниці (афіліація)",
+"source": "Europe PMC: Вінниця",
 "title": "An invariant-guided model for automated detection of anomalous execution regimes from production telemetry",
 "link": "https://doi.org/10.1371/journal.pone.0362583",
 "published": "2026-11-12T00:00:00+00:00"
