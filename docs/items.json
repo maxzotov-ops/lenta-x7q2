@@ -69,6 +69,41 @@
  ],
  "status": [
   {
+   "source": "Вінницька обласна рада",
+   "ok": true,
+   "count": 10,
+   "via": "rss",
+   "sec": 0.9,
+   "ts": 1797888851,
+   "cursor": null
+  },
+  {
+   "source": "vin.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
+   "sec": 9.0,
+   "ts": 1797888859,
+   "cursor": null
+  },
+  {
+   "source": "vinrda.gov.ua",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
+   "sec": 5.4,
+   "ts": 1797888855,
+   "cursor": null
+  },
+  {
+   "source": "vn.cdc.gov.ua",
+   "ok": false,
+   "error": "520 Server Error: <none> for url: https://vn.cdc.gov.ua/news/",
+   "sec": 0.5,
+   "ts": 1797888850,
+   "cursor": null
+  },
+  {
    "source": "vinvk.com.ua (Вінницяоблводоканал)",
    "ok": true,
    "count": 6,
@@ -246,314 +281,6 @@
    "via": "html-auto",
    "sec": 3.1,
    "ts": 1797885674,
-   "cursor": null
-  },
-  {
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 9.7,
-   "ts": 1797885851,
-   "cursor": null
-  },
-  {
-   "source": "naftogaz.com",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 32.4,
-   "ts": 1797885875,
-   "cursor": null
-  },
-  {
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 33.0,
-   "ts": 1797885877,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro.Sale: аукціони Вінниччини",
-   "ok": true,
-   "count": 28,
-   "via": "sale: від 21.12, сторінок 251, записів 2504, у регіоні 28, повний прохід",
-   "sec": 21.6,
-   "ts": 1797885867,
-   "cursor": 1797885846
-  },
-  {
-   "source": "СЕТАМ: аукціони Вінниччини",
-   "ok": true,
-   "count": 25,
-   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
-   "sec": 13.9,
-   "ts": 1797885860,
-   "cursor": null
-  },
-  {
-   "source": "OpenAlex: згадки Вінниці в назві/анотації",
-   "ok": true,
-   "count": 57,
-   "via": "science/openalex: від 2026-11-11, знайдено 57",
-   "sec": 0.6,
-   "ts": 1797885847,
-   "cursor": null
-  },
-  {
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
-   "ok": true,
-   "count": 183,
-   "via": "science/openalex_aff: від 2026-11-11, знайдено 183",
-   "sec": 1.1,
-   "ts": 1797885847,
-   "cursor": null
-  },
-  {
-   "source": "Europe PMC: Вінниця",
-   "ok": true,
-   "count": 13,
-   "via": "science/europepmc: від 2026-11-11, знайдено 13",
-   "sec": 0.7,
-   "ts": 1797885847,
-   "cursor": null
-  },
-  {
-   "source": "Crossref: автори з Вінниці",
-   "ok": true,
-   "count": 59,
-   "via": "science/crossref: від 2026-11-11, знайдено 59",
-   "sec": 2.9,
-   "ts": 1797845916,
-   "cursor": null
-  },
-  {
-   "source": "Zenodo: Вінниця",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=40)",
-   "sec": 77.1,
-   "ts": 1797885924,
-   "cursor": null
-  },
-  {
-   "source": "Europeana: колекції про Вінницю",
-   "ok": true,
-   "count": 300,
-   "via": "europeana: від 2025-11-16, всього 422, взято 300",
-   "sec": 3.8,
-   "ts": 1797885851,
-   "cursor": null
-  },
-  {
-   "source": "eBay: лоти з Вінницею в назві",
-   "ok": true,
-   "count": 390,
-   "via": "ebay: EBAY_DE:96, EBAY_PL:99, EBAY_US:98, EBAY_GB:97; разом 390",
-   "sec": 2.9,
-   "ts": 1797885850,
-   "cursor": null
-  },
-  {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.1,
-   "ts": 1797845916,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.7,
-   "ts": 1797845917,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797845916,
-   "cursor": null
-  },
-  {
-   "source": "Chip Praxistipps (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 6.9,
-   "ts": 1797885854,
-   "cursor": null
-  },
-  {
-   "source": "t-online Leben (DE)",
-   "ok": true,
-   "count": 29,
-   "via": "rss: https://www.t-online.de/leben/feed.rss",
-   "sec": 0.8,
-   "ts": 1797885849,
-   "cursor": null
-  },
-  {
-   "source": "Mein schöner Garten (DE)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 5.2,
-   "ts": 1797885854,
-   "cursor": null
-  },
-  {
-   "source": "Onet Kobieta Dom (PL)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://kobieta.onet.pl/.feed",
-   "sec": 0.6,
-   "ts": 1797885850,
-   "cursor": null
-  },
-  {
-   "source": "Interia Zielony (PL)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
-   "sec": 0.3,
-   "ts": 1797885850,
-   "cursor": null
-  },
-  {
-   "source": "Lifehacker (US)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://lifehacker.com/feed/rss",
-   "sec": 3.7,
-   "ts": 1797885854,
-   "cursor": null
-  },
-  {
-   "source": "Stern Lifestyle (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
-   "sec": 0.4,
-   "ts": 1797885851,
-   "cursor": null
-  },
-  {
-   "source": "GEO Wissen (DE)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
-   "sec": 0.3,
-   "ts": 1797885851,
-   "cursor": null
-  },
-  {
-   "source": "Frankfurter Rundschau Ratgeber (DE)",
-   "ok": true,
-   "count": 25,
-   "via": "html-auto",
-   "sec": 3.7,
-   "ts": 1797885854,
-   "cursor": null
-  },
-  {
-   "source": "Öko-Test (DE)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 6.4,
-   "ts": 1797885857,
-   "cursor": null
-  },
-  {
-   "source": "Interia Porady (PL)",
-   "ok": true,
-   "count": 30,
-   "via": "rss: https://kobieta.interia.pl/feed",
-   "sec": 3.9,
-   "ts": 1797885855,
-   "cursor": null
-  },
-  {
-   "source": "Beszamel (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 2.8,
-   "ts": 1797885857,
-   "cursor": null
-  },
-  {
-   "source": "Poradnik Zdrowie (PL)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1797885857,
-   "cursor": null
-  },
-  {
-   "source": "Better Homes and Gardens (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
-   "sec": 0.8,
-   "ts": 1797885855,
-   "cursor": null
-  },
-  {
-   "source": "Serious Eats (US)",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
-   "sec": 0.8,
-   "ts": 1797885855,
-   "cursor": null
-  },
-  {
-   "source": "Consumer Reports (US)",
-   "ok": true,
-   "count": 2,
-   "via": "html-auto",
-   "sec": 1.8,
-   "ts": 1797885857,
-   "cursor": null
-  },
-  {
-   "source": "Вінницька обласна рада",
-   "ok": true,
-   "count": 10,
-   "via": "rss",
-   "sec": 0.9,
-   "ts": 1797888851,
-   "cursor": null
-  },
-  {
-   "source": "vin.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 9.0,
-   "ts": 1797888859,
-   "cursor": null
-  },
-  {
-   "source": "vinrda.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 5.4,
-   "ts": 1797888855,
-   "cursor": null
-  },
-  {
-   "source": "vn.cdc.gov.ua",
-   "ok": false,
-   "error": "520 Server Error: <none> for url: https://vn.cdc.gov.ua/news/",
-   "sec": 0.5,
-   "ts": 1797888850,
    "cursor": null
   },
   {
@@ -1557,12 +1284,231 @@
    "cursor": null
   },
   {
+   "source": "OpenAlex: згадки Вінниці в назві/анотації",
+   "ok": true,
+   "count": 57,
+   "via": "science/openalex: від 2026-11-11, знайдено 57",
+   "sec": 0.6,
+   "ts": 1797885847,
+   "cursor": null
+  },
+  {
+   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "ok": true,
+   "count": 183,
+   "via": "science/openalex_aff: від 2026-11-11, знайдено 183",
+   "sec": 1.1,
+   "ts": 1797885847,
+   "cursor": null
+  },
+  {
+   "source": "Europe PMC: Вінниця",
+   "ok": true,
+   "count": 13,
+   "via": "science/europepmc: від 2026-11-11, знайдено 13",
+   "sec": 0.7,
+   "ts": 1797885847,
+   "cursor": null
+  },
+  {
+   "source": "Zenodo: Вінниця",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=40)",
+   "sec": 77.1,
+   "ts": 1797885924,
+   "cursor": null
+  },
+  {
+   "source": "Europeana: колекції про Вінницю",
+   "ok": true,
+   "count": 300,
+   "via": "europeana: від 2025-11-16, всього 422, взято 300",
+   "sec": 3.8,
+   "ts": 1797885851,
+   "cursor": null
+  },
+  {
+   "source": "eBay: лоти з Вінницею в назві",
+   "ok": true,
+   "count": 390,
+   "via": "ebay: EBAY_DE:96, EBAY_PL:99, EBAY_US:98, EBAY_GB:97; разом 390",
+   "sec": 2.9,
+   "ts": 1797885850,
+   "cursor": null
+  },
+  {
+   "source": "Chip Praxistipps (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 6.9,
+   "ts": 1797885854,
+   "cursor": null
+  },
+  {
+   "source": "t-online Leben (DE)",
+   "ok": true,
+   "count": 29,
+   "via": "rss: https://www.t-online.de/leben/feed.rss",
+   "sec": 0.8,
+   "ts": 1797885849,
+   "cursor": null
+  },
+  {
+   "source": "Mein schöner Garten (DE)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 5.2,
+   "ts": 1797885854,
+   "cursor": null
+  },
+  {
+   "source": "Onet Kobieta Dom (PL)",
+   "ok": true,
+   "count": 20,
+   "via": "rss: https://kobieta.onet.pl/.feed",
+   "sec": 0.6,
+   "ts": 1797885850,
+   "cursor": null
+  },
+  {
+   "source": "Interia Zielony (PL)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zielony.interia.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='zielony.interia",
+   "sec": 0.3,
+   "ts": 1797885850,
+   "cursor": null
+  },
+  {
+   "source": "Lifehacker (US)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://lifehacker.com/feed/rss",
+   "sec": 3.7,
+   "ts": 1797885854,
+   "cursor": null
+  },
+  {
+   "source": "Stern Lifestyle (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.stern.de/lifestyle/",
+   "sec": 0.4,
+   "ts": 1797885851,
+   "cursor": null
+  },
+  {
+   "source": "GEO Wissen (DE)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.geo.de/wissen/",
+   "sec": 0.3,
+   "ts": 1797885851,
+   "cursor": null
+  },
+  {
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "ok": true,
+   "count": 25,
+   "via": "html-auto",
+   "sec": 3.7,
+   "ts": 1797885854,
+   "cursor": null
+  },
+  {
+   "source": "Öko-Test (DE)",
+   "ok": true,
+   "count": 30,
+   "via": "html-auto",
+   "sec": 6.4,
+   "ts": 1797885857,
+   "cursor": null
+  },
+  {
+   "source": "Interia Porady (PL)",
+   "ok": true,
+   "count": 30,
+   "via": "rss: https://kobieta.interia.pl/feed",
+   "sec": 3.9,
+   "ts": 1797885855,
+   "cursor": null
+  },
+  {
+   "source": "Beszamel (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 2.8,
+   "ts": 1797885857,
+   "cursor": null
+  },
+  {
+   "source": "Poradnik Zdrowie (PL)",
+   "ok": true,
+   "count": 0,
+   "via": "html-auto",
+   "sec": 3.3,
+   "ts": 1797885857,
+   "cursor": null
+  },
+  {
+   "source": "Better Homes and Gardens (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.bhg.com/",
+   "sec": 0.8,
+   "ts": 1797885855,
+   "cursor": null
+  },
+  {
+   "source": "Serious Eats (US)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.seriouseats.com/",
+   "sec": 0.8,
+   "ts": 1797885855,
+   "cursor": null
+  },
+  {
+   "source": "Consumer Reports (US)",
+   "ok": true,
+   "count": 2,
+   "via": "html-auto",
+   "sec": 1.8,
+   "ts": 1797885857,
+   "cursor": null
+  },
+  {
+   "source": "nerc.gov.ua (НКРЕКП)",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 9.2,
+   "ts": 1797889804,
+   "cursor": null
+  },
+  {
+   "source": "naftogaz.com",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 40.4,
+   "ts": 1797889835,
+   "cursor": null
+  },
+  {
+   "source": "pfu.gov.ua (Пенсійний фонд)",
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 26.4,
+   "ts": 1797889821,
+   "cursor": null
+  },
+  {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889018,
+   "sec": 0.6,
+   "ts": 1797889795,
    "cursor": null
   },
   {
@@ -1570,26 +1516,80 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.3,
-   "ts": 1797889018,
+   "sec": 0.6,
+   "ts": 1797889795,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
    "count": 67,
-   "via": "prozorro: стрічка 1 стор., від 21.12 21:11Z, у регіоні 70, без деталей 0, повний прохід",
-   "sec": 9.0,
-   "ts": 1797889027,
-   "cursor": 1797889018
+   "via": "prozorro: стрічка 1 стор., від 21.12 21:26Z, у регіоні 70, без деталей 0, повний прохід",
+   "sec": 11.4,
+   "ts": 1797889806,
+   "cursor": 1797889795
+  },
+  {
+   "source": "Prozorro.Sale: аукціони Вінниччини",
+   "ok": true,
+   "count": 28,
+   "via": "sale: від 21.12, сторінок 251, записів 2508, у регіоні 28, повний прохід",
+   "sec": 17.7,
+   "ts": 1797889812,
+   "cursor": 1797889795
+  },
+  {
+   "source": "СЕТАМ: аукціони Вінниччини",
+   "ok": true,
+   "count": 25,
+   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
+   "sec": 13.0,
+   "ts": 1797889808,
+   "cursor": null
+  },
+  {
+   "source": "Crossref: автори з Вінниці",
+   "ok": true,
+   "count": 67,
+   "via": "science/crossref: від 2026-11-11, знайдено 67",
+   "sec": 2.5,
+   "ts": 1797889797,
+   "cursor": null
   },
   {
    "source": "Violity: лоти з вінницькою прив'язкою",
    "ok": true,
    "count": 428,
    "via": "lots: у файлі 428, лотів 428",
+   "sec": 0.1,
+   "ts": 1797889795,
+   "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.5,
+   "ts": 1797889796,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.5,
+   "ts": 1797889796,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
    "sec": 0.0,
-   "ts": 1797889018,
+   "ts": 1797889795,
    "cursor": null
   },
   {
@@ -1597,8 +1597,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.3,
-   "ts": 1797889018,
+   "sec": 0.5,
+   "ts": 1797889795,
    "cursor": null
   },
   {
@@ -1606,8 +1606,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889018,
+   "sec": 0.6,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1615,8 +1615,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889018,
+   "sec": 0.6,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1624,8 +1624,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889019,
+   "sec": 0.6,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1633,8 +1633,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889019,
+   "sec": 0.6,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1642,8 +1642,8 @@
    "ok": true,
    "count": 15,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889019,
+   "sec": 0.5,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1651,8 +1651,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889019,
+   "sec": 0.6,
+   "ts": 1797889796,
    "cursor": null
   },
   {
@@ -1661,7 +1661,7 @@
    "count": 14,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889019,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1669,8 +1669,8 @@
    "ok": true,
    "count": 15,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889019,
+   "sec": 0.6,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1678,8 +1678,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889019,
+   "sec": 0.6,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1688,7 +1688,7 @@
    "count": 10,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889019,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1696,8 +1696,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889019,
+   "sec": 0.5,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1705,8 +1705,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1714,8 +1714,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.3,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1723,8 +1723,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.6,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1732,8 +1732,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.6,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1742,7 +1742,7 @@
    "count": 10,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889020,
+   "ts": 1797889797,
    "cursor": null
   },
   {
@@ -1750,8 +1750,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1760,7 +1760,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889020,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1769,7 +1769,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889020,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1777,8 +1777,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1786,8 +1786,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1795,8 +1795,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889020,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1804,8 +1804,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1813,8 +1813,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.5,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1823,7 +1823,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889021,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1831,8 +1831,8 @@
    "ok": true,
    "count": 15,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889021,
+   "sec": 0.6,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1841,7 +1841,7 @@
    "count": 19,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1797889021,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1850,7 +1850,7 @@
    "count": 4,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889021,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1859,7 +1859,7 @@
    "count": 13,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889021,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1868,7 +1868,7 @@
    "count": 1,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889021,
+   "ts": 1797889798,
    "cursor": null
   },
   {
@@ -1876,8 +1876,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.5,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1885,17 +1885,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889021,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vmrofficial · Вінницька міська рада",
-   "ok": true,
-   "count": 0,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.6,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1904,7 +1895,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.4,
-   "ts": 1797889021,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1912,8 +1903,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.5,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1921,8 +1912,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889021,
+   "sec": 0.5,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1930,8 +1921,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1939,8 +1930,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1949,7 +1940,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889022,
+   "ts": 1797889799,
    "cursor": null
   },
   {
@@ -1957,8 +1948,8 @@
    "ok": true,
    "count": 7,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -1966,8 +1957,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -1975,8 +1966,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -1985,7 +1976,7 @@
    "count": 13,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889022,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -1993,17 +1984,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
-   "cursor": null
-  },
-  {
-   "source": "t.me/UkrzaliznytsiaInfo · Укрзалізниця",
-   "ok": true,
-   "count": 0,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.5,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2011,8 +1993,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.5,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2020,8 +2002,8 @@
    "ok": true,
    "count": 18,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889022,
+   "sec": 0.8,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2030,7 +2012,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1797889022,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2038,8 +2020,8 @@
    "ok": true,
    "count": 7,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2047,8 +2029,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889022,
+   "sec": 0.7,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2056,8 +2038,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889022,
+   "sec": 0.6,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2066,7 +2048,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889023,
+   "ts": 1797889800,
    "cursor": null
   },
   {
@@ -2074,8 +2056,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889023,
+   "sec": 0.7,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2083,17 +2065,8 @@
    "ok": true,
    "count": 18,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
-   "cursor": null
-  },
-  {
-   "source": "t.me/TanyaRybakVinnytsia · #вінницькіштучки",
-   "ok": true,
-   "count": 0,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889023,
+   "sec": 0.6,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2101,8 +2074,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889023,
+   "sec": 0.5,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2110,8 +2083,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889023,
+   "sec": 0.5,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2119,8 +2092,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889023,
+   "sec": 0.7,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2129,7 +2102,7 @@
    "count": 12,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889023,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2137,8 +2110,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
+   "sec": 0.6,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2147,7 +2120,7 @@
    "count": 14,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889023,
+   "ts": 1797889801,
    "cursor": null
   },
   {
@@ -2155,8 +2128,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889023,
+   "sec": 0.7,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2164,8 +2137,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
+   "sec": 0.7,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2173,8 +2146,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
+   "sec": 0.6,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2182,8 +2155,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
+   "sec": 0.6,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2191,8 +2164,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889023,
+   "sec": 0.6,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2200,8 +2173,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889024,
+   "sec": 0.7,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2209,8 +2182,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889024,
+   "sec": 0.5,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2218,8 +2191,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889023,
+   "sec": 0.5,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2228,7 +2201,7 @@
    "count": 12,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889024,
+   "ts": 1797889802,
    "cursor": null
   },
   {
@@ -2237,16 +2210,31 @@
    "count": 9,
    "via": "telegram",
    "sec": 0.5,
-   "ts": 1797889024,
+   "ts": 1797889802,
    "cursor": null
   },
   {
-   "source": "t.me/vpudpo1973 · Вінницьке вище професійне училище ДПО",
-   "ok": true,
-   "count": 0,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889024,
+   "source": "president.gov.ua",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.president.gov.ua/rss/news.rss",
+   "sec": 0.2,
+   "ts": 1797889802,
+   "cursor": null
+  },
+  {
+   "source": "mev.gov.ua (Міненерго)",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://mev.gov.ua/rss.xml",
+   "sec": 0.2,
+   "ts": 1797889802,
+   "cursor": null
+  },
+  {
+   "source": "uz.gov.ua (Укрзалізниця)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.uz.gov.ua', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uz.gov.ua', p",
+   "sec": 25.4,
+   "ts": 1797889827,
    "cursor": null
   }
  ],
@@ -4641,8 +4629,10 @@
    "published": "2027-08-01T12:00:00+00:00",
    "summary": "",
    "group": "history",
-   "mentions": [],
-   "in_title": false,
+   "mentions": [
+    "вінничан"
+   ],
+   "in_title": true,
    "first_seen": "2026-12-16T17:43:39.621229+00:00"
   },
   {
@@ -7160,8 +7150,10 @@
    "published": "2027-02-24T12:00:00+00:00",
    "summary": "",
    "group": "history",
-   "mentions": [],
-   "in_title": false,
+   "mentions": [
+    "вінничани"
+   ],
+   "in_title": true,
    "first_seen": "2026-12-16T17:43:39.621229+00:00"
   },
   {
@@ -7246,8 +7238,10 @@
    "published": "2027-02-20T12:00:00+00:00",
    "summary": "",
    "group": "history",
-   "mentions": [],
-   "in_title": false,
+   "mentions": [
+    "вінничани"
+   ],
+   "in_title": true,
    "first_seen": "2026-12-16T17:43:39.621229+00:00"
   },
   {
@@ -8173,6 +8167,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
    "id": "c64940cd6ed28926",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Аукціон на передачу в оренду частини нежитлового вбудованого приміщення за адресою м.Бершадь, вул.Героїв України,11",
@@ -8225,6 +8231,128 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
+  },
+  {
+   "id": "55c02b5ff4ca0deb",
+   "source": "Crossref: автори з Вінниці",
+   "title": "MODULATION OF THE SUSCEPTIBILITY OF RK-13 CELL CULTURE TO HERPES SIMPLEX VIRUS TYPE 1 UNDER THE INFLUENCE OF SUBCYTOTOXIC CONCENTRATIONS OF ANTISEPTICS",
+   "link": "https://doi.org/10.32402/dovkil2026.04.068",
+   "published": "2026-12-21T21:49:57.675239+00:00",
+   "summary": "Афіліація автора з Вінниці. Environment & Health. N.A. Bobyr, S.T. Omelchuk, O.A. Nazarchuk та ін",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "3764ebd93499b486",
+   "source": "Crossref: автори з Вінниці",
+   "title": "DETERMINATION OF THE ANAL POSITION INDEX IN HEALTHY CHILDREN AND CHILDREN WITH VESICOURETERAL REFLUX",
+   "link": "https://doi.org/10.32402/dovkil2026.04.046",
+   "published": "2026-12-21T21:49:57.675068+00:00",
+   "summary": "Афіліація автора з Вінниці. Environment & Health. A.A. Savitska",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "9e92ea8d8e7a4f7f",
+   "source": "Crossref: автори з Вінниці",
+   "title": "FEATURES OF THE INFLUENCE OF A PSYCHOLOGICALLY FAVORABLE PREVENTIVE EDUCATIONAL ENVIRONMENT ON THE LEADING CHARACTERISTICS OF STUDENTS’ PERSONALITY TRAITS",
+   "link": "https://doi.org/10.32402/dovkil2026.04.006",
+   "published": "2026-12-21T21:49:57.674786+00:00",
+   "summary": "Афіліація автора з Вінниці. Environment & Health. I.V. Serheta, D.O. Khrychikov",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "0a4f211d972a694e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Молоко та вершки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024857-a",
+   "published": "2026-12-21T21:47:39.562471+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД СОБОЛІВСЬКОЇ СІЛЬСЬКОЇ РАДИ \"ВЕЛИКОМОЧУЛЬСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА-САДОК) \"КАЗКА\". Очікувана вартість: 518 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "b57b32825a2c7c3d",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Олія",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024852-a",
+   "published": "2026-12-21T21:46:38.215691+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 1,216 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "0049cb3a597484ce",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Кухонне приладдя",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024842-a",
+   "published": "2026-12-21T21:44:02.671618+00:00",
+   "summary": "Великокісницький ліцей Ямпільської міської ради Вінницької області. Очікувана вартість: 5,334 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "26546ba32966e6f9",
+   "source": "t.me/kpszsu · Повітряні Сили ЗС",
+   "title": "🛵 БпЛА курсом на Харків з півночі.",
+   "link": "https://t.me/kpszsu/106889",
+   "published": "2026-12-21T21:42:58+00:00",
+   "summary": "🛵 БпЛА курсом на Харків з півночі.",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "19f2a5b5eabaf1dc",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Свіжі овочі та фрукти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024836-a",
+   "published": "2026-12-21T21:42:45.157050+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 5,680 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "0d5c583783d44e01",
+   "source": "t.me/kpszsu · Повітряні Сили ЗС",
+   "title": "🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин.",
+   "link": "https://t.me/kpszsu/106888",
+   "published": "2026-12-21T21:40:15+00:00",
+   "summary": "🏍 Чернігівщина: Реактивні БпЛА курсом на Ніжин.",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
   },
   {
    "id": "1936e79c9ae68255",
@@ -15206,18 +15334,6 @@
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
   },
   {
-   "id": "2abd8195c32d24b4",
-   "source": "krzgromada.gov.ua",
-   "title": "Повідомлення про постійні комісії селищної ради 22-24 грудня 2026 року",
-   "link": "https://krzgromada.gov.ua/news/1797859289/",
-   "published": "2026-12-21T14:58:24.598200+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T14:58:24.598200+00:00"
-  },
-  {
    "id": "a95dae660a4865d6",
    "source": "Google Новини: Вінниця",
    "title": "Росіяни вдарили по центру Жмеринки: попередньо, є троє травмованих - Суспільне | Новини",
@@ -21635,6 +21751,18 @@
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
   },
   {
+   "id": "2abd8195c32d24b4",
+   "source": "krzgromada.gov.ua",
+   "title": "Повідомлення про постійні комісії селищної ради 22-24 грудня 2026 року",
+   "link": "https://krzgromada.gov.ua/news/1797859289/",
+   "published": "2026-12-21T13:16:29+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T14:58:24.598200+00:00"
+  },
+  {
    "id": "84e2334c0bc0632b",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Електрична енергія, без розподілу",
@@ -23368,54 +23496,6 @@
     "вінниця"
    ],
    "in_title": true,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "8d2c6836559846b6",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Лінолеум",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013952-a",
-   "published": "2026-12-21T12:46:46.849907+00:00",
-   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ ГАЙСИНСЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 6,374 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "92e199e23d5ee7cc",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Канцтовари",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013991-a",
-   "published": "2026-12-21T12:46:41.855491+00:00",
-   "summary": "ФІНАНСОВЕ УПРАВЛІННЯ МУРАФСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 1,215 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "b8a7670b0c804f16",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Утилізація сміття та поводження із сміттям",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013993-a",
-   "published": "2026-12-21T12:46:37.017588+00:00",
-   "summary": "ЛІЦЕЙ № 2 ГНІВАНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 1,300 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "39cd5378008cb00c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Сіль кам'яна",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-014000-a",
-   "published": "2026-12-21T12:46:36.707257+00:00",
-   "summary": "Державна установа \" Табір для тримання військовополонених \"Захід 2 \". Очікувана вартість: 23,400 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-21T12:54:30.711341+00:00"
   },
   {
@@ -25222,18 +25302,6 @@
    "first_seen": "2026-12-21T11:40:49.779657+00:00"
   },
   {
-   "id": "25c7aae889339c27",
-   "source": "murkur-gromada.gov.ua",
-   "title": "КНП “Мурованокуриловецька ЦРЛ” повідомляє: з 1 січня 2027 року змінюються вимоги до формування електронних направлень!",
-   "link": "https://murkur-gromada.gov.ua/news/1797853052/",
-   "published": "2026-12-21T11:40:49.779657+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T11:40:49.779657+00:00"
-  },
-  {
    "id": "52221788c5f2d6f3",
    "source": "Google Trends: Україна",
    "title": "топливо",
@@ -25251,6 +25319,18 @@
    "title": "Звіт про свою роботу за 2026 рік депутата Мурованокуриловецької селищної ради від Політичної Партії “Слуга Народу”, голови депутатської фракції “Слуга народу у Мурованокуриловецькій селищній раді” Рубанського Володимира Івановича",
    "link": "https://murkur-gromada.gov.ua/news/1797853179/",
    "published": "2026-12-21T11:37:57+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:40:49.779657+00:00"
+  },
+  {
+   "id": "25c7aae889339c27",
+   "source": "murkur-gromada.gov.ua",
+   "title": "КНП “Мурованокуриловецька ЦРЛ” повідомляє: з 1 січня 2027 року змінюються вимоги до формування електронних направлень!",
+   "link": "https://murkur-gromada.gov.ua/news/1797853052/",
+   "published": "2026-12-21T11:35:32+00:00",
    "summary": "",
    "group": "oblast",
    "mentions": [],
@@ -28796,12 +28876,12 @@
    "published": "2026-12-21T00:00:00+00:00",
    "summary": "Афіліація автора з Вінниці. Eastern Europe: Economy, Business and Management. Nataliia Bohatska",
    "group": "science",
+   "title_uk": "Управління фінансовими ресурсами підприємства: планування, аналіз і джерела залучення",
    "mentions": [
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00",
-   "title_uk": "Управління фінансовими ресурсами підприємства: планування, аналіз і джерела залучення"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "799f2a91d875b3ce",
@@ -28811,12 +28891,12 @@
    "published": "2026-12-21T00:00:00+00:00",
    "summary": "Афіліація автора з Вінниці. Eastern Europe: Economy, Business and Management. Alona Tanasiichuk, Anastasiia Savchuk, Anna Bolkhovitina та ін",
    "group": "science",
+   "title_uk": "Оцінювання ефективності рекламних і PR-кампаній у нових медіа за допомогою аналітики даних і штучного інтелекту",
    "mentions": [
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00",
-   "title_uk": "Оцінювання ефективності рекламних і PR-кампаній у нових медіа за допомогою аналітики даних і штучного інтелекту"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "6943378153a99db6",
@@ -28914,6 +28994,62 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
+  },
+  {
+   "id": "5ba7a708652d1f54",
+   "source": "Crossref: автори з Вінниці",
+   "title": "INSURANCE COMPANIES AS INVESTORS IN THE SECURITIES MARKET OF UKRAINE: OPPORTUNITIES, RISKS AND PROSPECTS UNDER MARTIAL LAW AND POST-WAR RECOVERY",
+   "link": "https://doi.org/10.30525/978-9934-26-723-9-7",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Афіліація автора з Вінниці. Global Economic Transformations: Innovation, Digitalisation and Sustainable Development. Oksana Buha, Nataliia Bakalova, Olena Zharikova",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "a3de75f0867e6672",
+   "source": "Crossref: автори з Вінниці",
+   "title": "FROM CAPABILITY TO EVIDENCE: A TASK-LEVEL FRAMEWORK FOR AI-INTEGRATED DIGITAL MARKETING",
+   "link": "https://doi.org/10.30525/978-9934-26-723-9-2",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Афіліація автора з Вінниці. Global Economic Transformations: Innovation, Digitalisation and Sustainable Development. Liliia Blagodyr",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "c1dadd3d912278d6",
+   "source": "Crossref: автори з Вінниці",
+   "title": "Institutional Capacity of Local Governments for Managing Environmental Safety",
+   "link": "https://doi.org/10.5755/j01.erem.82.4.45412",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Афіліація автора з Вінниці. Environmental Research, Engineering and Management. Hennadii Mazur, Mykola Motornyi, Petro Melnyk та ін",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "35e174175f488739",
+   "source": "Crossref: автори з Вінниці",
+   "title": "STRATEGIC FRAMEWORK OF THE STRUCTURALLYFUNCTIONAL TRANSFORMATION OF UKRAINIAN RAILWAY TRANSPORT SYSTEM IN ACCORDANCE WITH EU STANDARDS",
+   "link": "https://doi.org/10.30525/978-9934-26-723-9-34",
+   "published": "2026-12-21T00:00:00+00:00",
+   "summary": "Афіліація автора з Вінниці. Global Economic Transformations: Innovation, Digitalisation and Sustainable Development. Olena Lozhachevska, Olexander Krasnoshtan, Frantisek Bures",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
   },
   {
    "id": "164498dfa9412084",
@@ -33038,6 +33174,20 @@
    "first_seen": "2026-12-21T20:40:59.333107+00:00"
   },
   {
+   "id": "6a5ecc542dc9c381",
+   "source": "Crossref: автори з Вінниці",
+   "title": "CIRCULAR BUSINESS MODELS AS A TOOL FOR ENHANCING VALUE ADDED IN AGRI-FOOD VALUE CHAINS IN BEEF CATTLE FARMING",
+   "link": "https://doi.org/10.26661/2522-1566/2026-4/38-06",
+   "published": "2026-12-20T00:00:00+00:00",
+   "summary": "Афіліація автора з Вінниці. Management and Entrepreneurship: Trends of Development. Serhii Holembivskyi",
+   "group": "science",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "da1bf413c3944403",
    "source": "t.me/SCzatoryVinnytsia",
    "title": "‼️ ПОВІТРЯНА ТРИВОГА ‼️ Пройдіть в найближче укриття.",
@@ -34619,6 +34769,30 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T20:40:59.333107+00:00"
+  },
+  {
+   "id": "1dba42790eda6afe",
+   "source": "naftogaz.com",
+   "title": "Нафтогаз представив у Вашингтоні досвід захисту критичної інфраструктури",
+   "link": "https://www.naftogaz.com/news/naftohaz-predstavyv-u-vashynhtoni-dosvid-zakhystu-krytychnoyi-infrastruktury",
+   "published": "2026-12-19T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "a237985fefc38191",
+   "source": "naftogaz.com",
+   "title": "За тиждень рф вісім разів атакувала об’єкти Нафтогазу",
+   "link": "https://www.naftogaz.com/news/russia-attacks-naftogaz-group-facilities-8-times-in-one-week",
+   "published": "2026-12-19T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
   },
   {
    "id": "63c868782fa5ed6b",
@@ -41015,6 +41189,18 @@
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
+   "id": "f50444bd4b6e97f8",
+   "source": "naftogaz.com",
+   "title": "Унаслідок російської атаки в Краматорську загинув працівник Групи Нафтогаз, ще одного поранено",
+   "link": "https://www.naftogaz.com/news/russian-attack-kills-naftogaz-group-employee-and-injures-another-in-kramatorsk",
+   "published": "2026-12-18T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "034e44e19e244764",
    "source": "Google Новини: Вінниччина",
    "title": "На Вінниччині водій збив пішохода та втік з місця ДТП - Ukr.net",
@@ -42816,11 +43002,11 @@
   },
   {
    "id": "8a605e3a1d69eb13",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Intellectual information systems in management of economic efficiency of agricultural enterprises",
    "link": "https://doi.org/10.36887/2415-8453-2026-4-23",
    "published": "2026-12-18T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Ukrainian Journal of Applied Economics and Technology. Valeriia Yu. Vovk. The purpose of the article is to substantiate the application of intelligent information systems (IIS) to manage the economic efficiency of agricultural enterprises and to develop a methodological approach to evaluating the results of their implementation. The research methodology is based on system",
+   "summary": "Афіліація автора з Вінниці. Ukrainian Journal of Applied Economics and Technology. Valeriia Vovk",
    "group": "science",
    "title_uk": "Інтелектуальні інформаційні системи в управлінні економічною ефективністю аграрних підприємств",
    "mentions": [
@@ -45055,18 +45241,6 @@
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
   },
   {
-   "id": "f78607664381dfb9",
-   "source": "orativska-gromada.gov.ua",
-   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
-   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
-   "published": "2026-12-17T12:53:40.751417+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-17T12:53:40.751417+00:00"
-  },
-  {
    "id": "82ea964b6ba029c7",
    "source": "votg.gov.ua",
    "title": "Навчання з підприємництва для ветеранів і ветеранок",
@@ -46332,6 +46506,30 @@
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
+   "id": "d1d61d4f8cfab30d",
+   "source": "naftogaz.com",
+   "title": "рф атакувала газовидобувний об'єкт Нафтогазу на Харківщині",
+   "link": "https://www.naftogaz.com/news/russia-attacks-naftogaz-gas-production-facility-in-kharkiv-region",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
+   "id": "7d79cdf6d010c453",
+   "source": "naftogaz.com",
+   "title": "Представники Групи Нафтогаз долучилися до розробки стратегії з питань ветеранів у Хартії стійкості людського капіталу",
+   "link": "https://www.naftogaz.com/news/naftogaz-group-contributes-to-veteran-policy-development-under-the-human-capital-resilience-charter",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "8d40d08d10810e47",
    "source": "Onet Kobieta Dom (PL)",
    "title": "Wystarczy kilka kropli dziennie. Prosty i tani sposób na odporność w sezonie zimowym",
@@ -46615,6 +46813,18 @@
    "published": "2026-12-17T10:40:00+00:00",
    "summary": "Пошуків: 1000+. Пишуть: Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
    "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-17T12:53:40.751417+00:00"
+  },
+  {
+   "id": "f78607664381dfb9",
+   "source": "orativska-gromada.gov.ua",
+   "title": "ВІЙСЬКОВИЙ ОБЛІК ПРИЗОВНИКІВ",
+   "link": "https://orativska-gromada.gov.ua/news/1797503792/",
+   "published": "2026-12-17T10:35:32+00:00",
+   "summary": "",
+   "group": "oblast",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-17T12:53:40.751417+00:00"
@@ -51973,6 +52183,18 @@
    "first_seen": "2026-12-21T20:40:59.333107+00:00"
   },
   {
+   "id": "01acd966a1e485aa",
+   "source": "naftogaz.com",
+   "title": "росія атакувала видобувний об’єкт Нафтогазу на Сумщині",
+   "link": "https://www.naftogaz.com/news/russia-attacks-naftogaz-production-facility-in-sumy-region",
+   "published": "2026-12-16T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "b0b516d78ee586c1",
    "source": "vin.gov.ua",
    "title": "Підтримуєте ветеранську спільноту? Розкажіть про свою організацію",
@@ -52557,18 +52779,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "a37174b5dd498a69",
    "source": "Google Trends: Україна",
    "title": "гомель",
@@ -52916,6 +53126,18 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
+  },
+  {
    "id": "c0faee97c2bebe8f",
    "source": "tulchin-rda.gov.ua",
    "title": "9:00 – Загальнонаціональна хвилина мовчання",
@@ -53259,11 +53481,11 @@
   },
   {
    "id": "8e4d62f5047312a0",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Hidden morphological heterogeneity in bilateral knee osteoarthritis: A morphotype-based radiographic study",
    "link": "https://doi.org/10.25259/jmsr_382_2026",
    "published": "2026-12-16T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Journal of Musculoskeletal Surgery and Research. R.I. Blonskyi, L. O. Kylymniuk, Volodymyr Kovalchuk та ін. Objectives: The aim of this study was to compare side-to-side agreement of conventional radiographic parameters and morphotype classification in patients with bilateral medial knee osteoarthritis (OA) and to determine whether morphotype stratification can identify hidden morphological heterogeneity",
+   "summary": "Афіліація автора з Вінниці. Journal of Musculoskeletal Surgery and Research. Roman Blonskyi, Liubov Kylymniuk, Volodymyr Kovalchuk та ін",
    "group": "science",
    "title_uk": "Прихована морфологічна неоднорідність при двосторонньому остеоартрозі колін: рентгенографічне дослідження за морфотипами",
    "mentions": [
@@ -54447,18 +54669,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-21T11:21:24.192523+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -58393,6 +58603,18 @@
    "first_seen": "2026-12-15T20:56:34.659223+00:00"
   },
   {
+   "id": "1e9746ef927f0fc6",
+   "source": "naftogaz.com",
+   "title": "Нафтогаз запускає програму розвитку управлінців спільно з KSE Business School",
+   "link": "https://www.naftogaz.com/news/naftogaz-launches-management-development-programme-with-kse-business-school",
+   "published": "2026-12-14T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "47452fe0dda3c82e",
    "source": "viitivtsi-gromada.gov.ua",
    "title": "Шкідливий вплив алкоголю та психотропних речовин на організм в підлітковому віці",
@@ -58923,11 +59145,11 @@
   },
   {
    "id": "2e32db0fdbb3e31d",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Integral assessment of flow asymmetry and pressure losses before an ultrasonic flowmeter DN 100 based on CFD simulation results",
    "link": "https://doi.org/10.15407/vidbir2026.54.005",
    "published": "2026-12-14T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vìdbìr ì obrobka ìnformacìï. Yosyp Y. Bilynsky, Andrii Stetsenko. A methodology for the integral assessment of flow-profile asymmetry and hydraulic losses in a DN100 pipeline based on computational fluid dynamics (CFD) simulation results and measurements obtained with a two-channel chordal ultrasonic flowmeter is presented. The proposed approach is intended to eva",
+   "summary": "Афіліація автора з Вінниці. Information extraction and processing. Y. Y. Bilynskyi, A. A. Stetsenko",
    "group": "science",
    "title_uk": "Комплексна оцінка асиметрії потоку та втрат тиску перед ультразвуковим витратоміром DN 100 за результатами CFD-моделювання",
    "mentions": [
@@ -58952,11 +59174,11 @@
   },
   {
    "id": "ff77fe89c83df389",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "The impact of military risks on business marketing of enterprises",
    "link": "https://doi.org/10.37405/2221-1187.2026.450-463",
    "published": "2026-12-14T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Management of Economy: Theory and Practice. Chumachenko’s Annals. Віталій Мазур, Yuliia M. Yarova. The article examines the impact of military risks on the business marketing system of enterprises in Ukraine under conditions of full-scale armed aggression. The essence of the concept of «military risk» in relation to marketing activity is disclosed, and it is proposed to define it as the probabili",
+   "summary": "Афіліація автора з Вінниці. Management of Economy Theory and Practice Chumachenko’s Annals. V. Mazur, Yu. Yarova",
    "group": "science",
    "title_uk": "Вплив військових ризиків на маркетинг бізнесу підприємств",
    "mentions": [
@@ -61063,6 +61285,18 @@
    "first_seen": "2026-12-21T12:54:30.711341+00:00"
   },
   {
+   "id": "64a334d11cb93792",
+   "source": "naftogaz.com",
+   "title": "росія атакувала ТЕЦ Нафтогазу в Херсоні",
+   "link": "https://www.naftogaz.com/news/russia-attacks-naftogaz-chp-plant-in-kherson",
+   "published": "2026-12-11T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:49:55.029854+00:00"
+  },
+  {
    "id": "135cc7408865d336",
    "source": "shpykivska-gromada.gov.ua",
    "title": "Допоможімо Роману Співаку отримати шанс на лікування!",
@@ -62802,14 +63036,16 @@
   },
   {
    "id": "f541db92e1774544",
-   "source": "Europe PMC: Вінниця",
+   "source": "Crossref: автори з Вінниці",
    "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis",
    "link": "https://doi.org/10.1161/strokeaha.126.057043",
    "published": "2026-12-10T00:00:00+00:00",
-   "summary": "Згадка в тексті або афіліація. Stroke. Aslan T, Neto GAM, de Souza AC, Budinčević H, Sylaja PN, Sedani R, Sari I, Nguyen TH, Suwanwela NC, Nulkhasanah A, Collantes ME, Martins SO, Munoz Collazos M, Moskovko S, Gdovinová Z, Karliński MA, Pa",
+   "summary": "Афіліація автора з Вінниці. Stroke. Taha Aslan, Geraldo A. Maranhao Neto, Ana C. de Souza та ін",
    "group": "science",
    "title_uk": "Пакет допомоги та внутрішньолікарняні результати при внутрішньомозковому крововиливі: міжнародний аналіз за даними реєстру",
-   "mentions": [],
+   "mentions": [
+    "вінниці"
+   ],
    "in_title": false,
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
@@ -65526,11 +65762,11 @@
   },
   {
    "id": "448f044c3759f807",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "BETWEEN EAST AND WEST. MYSTERY OF BIRTH BY BOHDAN SEHIN IN THE CONTEXT OF THE EAST – WEST CULTURAL PARADIGM",
    "link": "https://doi.org/10.24193/subbmusica.2026.2.06",
    "published": "2026-12-07T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Studia Universitatis Babeş-Bolyai Musica. Olena Mykolaivna Yakymchuk, Marianna Kopytsia. The works of the Ukrainian composer Bohdan Sehin (born in 1976) are well known not only in Ukraine, but also abroad. His works are performed by both domestic and foreign musicians. The cycle Between East and West. Mystery of Birth consists of five parts, in which religious and mythological themes ar",
+   "summary": "Афіліація автора з Вінниці. Studia Universitatis Babes-Bolyai Musica. Olena YAKYMCHUK, Marianna KOPYTSIA",
    "group": "science",
    "title_uk": "Між Сходом і Заходом: «Таємниця народження» Богдана Сегіна в контексті культурної парадигми Схід — Захід",
    "mentions": [
@@ -68585,11 +68821,11 @@
   },
   {
    "id": "87717ae0b619491c",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Artificial Intelligence and Modern Linguistics: Transformation of Language Communication and New Approaches to Natural Language Analysis",
    "link": "https://doi.org/10.70517/revcc2624241",
    "published": "2026-12-02T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Revista Cultura Científica. Vita Sakhatska, Яна Чорна, Inna Korniienko та ін. Large language models (LLMs) have become both mediators of linguistic communication and instruments of language analysis. They edit and generate messages on behalf of human communicators, while linguistic researchers increasingly employ them to annotate texts. Published assessments of machine annota",
+   "summary": "Афіліація автора з Вінниці. Revista Cultura Científica. Vita Sakhatska, Yana Chorna, Inna Korniienko та ін",
    "group": "science",
    "title_uk": "Штучний інтелект і сучасна лінгвістика: трансформація мовної комунікації та нові підходи до обробки природної мови",
    "mentions": [
@@ -68997,11 +69233,11 @@
   },
   {
    "id": "2ffdc7e21e283b03",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "International standards for assessing seafarers' competence and the legal limits of artificial intelligence use in Ukraine",
    "link": "https://doi.org/10.33744/2663-6352/2026-2-20-544-552",
    "published": "2026-12-01T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. DICTUM FACTUM. Galyna Muliar, Світлана Іванівна Хом’яченко, V. V. Fales. The article examines legal conditions for using artificial intelligence (AI) to assess seafarers’ competence in Ukraine under the STCW Convention and Code, national certification rules and relevant EU law. It distinguishes automated technical processing from algorithmic conclusions that may affect a",
+   "summary": "Афіліація автора з Вінниці. DICTUM FACTUM. H. V. Muliar, S. I. Khomiachenko, V. V. Fales",
    "group": "science",
    "title_uk": "Міжнародні стандарти оцінювання компетентності моряків і правові межі використання штучного інтелекту в Україні",
    "mentions": [
@@ -69012,11 +69248,11 @@
   },
   {
    "id": "ee00d8c5061bc0c3",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Evaluating the effectiveness of extracurricular activities in educational robotics",
    "link": "https://doi.org/10.1088/1742-6596/3363/1/012033",
    "published": "2026-12-01T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Journal of Physics Conference Series. Оксана Віталіївна Клочко, I A Tverdokhlib, V I Klochko та ін. Educational robotics serves as an integrating means of implementing STEM education tasks, as it combines theoretical knowledge from various scientific disciplines with practical activities (design, programming, testing). Its key function is to create conditions for interdisciplinary integration, the",
+   "summary": "Афіліація автора з Вінниці. Journal of Physics: Conference Series. O V Klochko, I A Tverdokhlib, V I Klochko та ін",
    "group": "science",
    "title_uk": "Оцінювання ефективності позаурочних занять з освітньої робототехніки",
    "mentions": [
@@ -69027,11 +69263,11 @@
   },
   {
    "id": "aae9e2693013180d",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Mathematical landscape mini-park as an integration of 3D-technologies into the university educational environment",
    "link": "https://doi.org/10.1088/1742-6596/3363/1/012004",
    "published": "2026-12-01T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Journal of Physics Conference Series. O P Kosovets, M M Kovtoniuk, O M Soia та ін. This article investigates the pedagogical potential of 3D-technologies and their practical application for modernizing the educational process, particularly in the fields of mathematics and informatics. The strategic feasibility of integrating three-dimensional technologies is substantiated, despite",
+   "summary": "Афіліація автора з Вінниці. Journal of Physics: Conference Series. O P Kosovets, M M Kovtoniuk, O M Soia та ін",
    "group": "science",
    "title_uk": "Математичний ландшафтний міні-парк як інтеграція 3D-технологій в освітнє середовище університету",
    "mentions": [
@@ -69487,11 +69723,11 @@
   },
   {
    "id": "5c1ed45ca490311d",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "INNOVATIVE TECHNOLOGIES FOR INSTALLATION AND INTEGRATION OF POWER EQUIPMENT AND AUTOMATED CONTROL SYSTEMS IN THE AGRO-INDUSTRIAL COMPLEX",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-5",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Mykola Kolisnyk. The article reviews and systematizes contemporary scientific and technical approaches to the installation and integration of electrical power equipment and automated control systems at agro-industrial facilities. This topic is relevant because electrical supply, protection, process automation, diagn",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Mykola KOLISNYK",
    "group": "science",
    "title_uk": "Інноваційні технології монтажу та інтеграції силового обладнання й автоматизованих систем керування в агропромисловому комплексі",
    "mentions": [
@@ -69514,11 +69750,11 @@
   },
   {
    "id": "1c690cca38f5c28b",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "AGRARIAN RECEIPTS AND AGRARIAN NOTES AS MODERN INSTRUMENTS FOR FINANCING BUSINESS ACTIVITIES",
    "link": "https://doi.org/10.37128/2411-4413-2026-4-8",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity. Larysa Vdovenko, Olha S. Chernenko, О. Л. Руда. The article explores the role of agricultural receipts and agricultural notes as modern instruments for financing the operations of enterprises. The importance of utilizing these instruments is substantiated in the context of creating favorable conditions for the sustainable development of the agric",
+   "summary": "Афіліація автора з Вінниці. \"EСONOMY FINANСES MANAGEMENT Topical issues of science and practical activity\". Larysa VDOVENKO, Olha CHERNENKO, Oksana RUDA",
    "group": "science",
    "title_uk": "Аграрні розписки та аграрні ноти як сучасні інструменти фінансування підприємницької діяльності",
    "mentions": [
@@ -69555,11 +69791,11 @@
   },
   {
    "id": "cadf7121c8ea7ba7",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "PROBABILISTIC-DYNAMIC MODELLING OF SPATIAL SEED PLACEMENT ACCOUNTING FOR SEEDER ROW UNIT VIBRATIONS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-3",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Vitalii Yaropud, Олександр Тихий. The article addresses the scientific and technical problem of improving the accuracy of spatial seed placement during seeder row unit operation under vibration disturbances and non-uniform seed delivery. Approaches to assessing seeding quality, modelling seed motion in seed tubes, investigating work",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Vitalii YAROPUD, Oleksandr TYKHYY",
    "group": "science",
    "title_uk": "Імовірнісно-динамічне моделювання просторового розміщення насіння з урахуванням вібрацій висівних секцій сівалки",
    "mentions": [
@@ -69570,11 +69806,11 @@
   },
   {
    "id": "6061081e3852fbb1",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "PREDICTING METAL FORMABILITY IN LOCAL ROTARY FORMING PROCESSES WITH ACCOUNT FOR NON-MONOTONIC LOADING PATHS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-12",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Andrii Shtuts, Roman Vakulenko, Nazar Hryhorenko та ін. Local rotary forming (LRF) processes – face rolling, flow forming, roll profiling and surface plastic deformation – are characterised by a small deformation zone through which every material particle passes repeatedly, so the loading path is essentially non-monotonic and complex. Plasticity diagrams",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Andrii SHTUTS, Roman VAKULENKO, Nazar HRYHORENKO та ін",
    "group": "science",
    "title_uk": "Прогнозування формовності металу в локальних ротаційних процесах формування з урахуванням немонотонних траєкторій навантаження",
    "mentions": [
@@ -69585,11 +69821,11 @@
   },
   {
    "id": "971a83f754b7e802",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "TECHNOLOGY FOR MANUFACTURING METAL CASTINGS FOR ENERGY EQUIPMENT USING 3D-PRINTED FRAME-SHELL PATTERNS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-13",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr S. Doroshenko, Olexander Yanchenko, Oleksandr Khomenko. A method for FFF 3D printing of lightweight patterns made of biodegradable polylactide (PLA) for lost foam casting (LFC) was developed and experimentally tested. Instead of replicating the cellular structure of expanded polystyrene (EPS), the concept of a frame-shell metamaterial with an internal sp",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr DOROSHENKO, Oleksandr YANCHENKO, Oleksandr KHOMENKO",
    "group": "science",
    "title_uk": "Технологія виготовлення металевих виливків для енергетичного обладнання із застосуванням 3D-друкованих каркасно-оболонкових моделей",
    "mentions": [
@@ -69600,11 +69836,11 @@
   },
   {
    "id": "f5eb1098c38c6ad1",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "JUSTIFICATION OF THE KINEMATIC PARAMETERS FOR REGULAR MACRORELIEF FORMATION USING SELF-ROTATING BROACHING BLOCKS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-7",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Savelii Kukharets, Yuriy Paladiychuk, АРТУР ГОРОВИЙ та ін. The article examines the formation of a regular macrorelief on an internal cylindrical surface through the intersection of right- and left-handed helical grooves produced by self-rotating broaching blocks. The study aims to establish the relationship between tool motion parameters and relief cell ge",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Savelii KUKHARETS, Yuriy PALADIYCHUK, Inna TELIATNYK та ін",
    "group": "science",
    "title_uk": "Обґрунтування кінематичних параметрів формування регулярного мікрорельєфу самообертовими блоками прошивок",
    "mentions": [
@@ -69615,11 +69851,11 @@
   },
   {
    "id": "f7d25427e1756131",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "EFFECT OF PETROL SLOSHING ON THE DYNAMICS OF TWO TANK WAGONS UNDER DIFFERENT MOTION MODES",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-11",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr Gurey, Андрій Павлович Поляков. This paper investigates the dynamic behaviour of a coupled system consisting of two four-axle tank wagons of type 15-1443 designed for transporting petrol. Particular attention is given to the interaction between liquid cargo movement and the mechanical elements of the wagon coupling system during i",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr HUREI, Andrii POLIAKOV",
    "group": "science",
    "title_uk": "Вплив хлюпання бензину на динаміку двох цистерн за різних режимів руху",
    "mentions": [
@@ -69630,11 +69866,11 @@
   },
   {
    "id": "52260815e9d9fe85",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DYNAMIC MODEL OF A TWO-AXIS LABORATORY MIXER AND ANALYSIS OF DRIVE AND REACTION LOADS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-1",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Grygorii Kaletnik, Ihor Kupchuk. This study investigates the drive and reaction loads of a two-axis laboratory mixer whose vessel rotates about its own axis while being carried by a rotating frame. The aim was to determine how the mass and inertia properties of the moving assemblies, the vessel setting angle, and the prescribed mot",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Grygorii KALETNIK, Ihor KUPCHUK",
    "group": "science",
    "title_uk": "Динамічна модель двовісного лабораторного змішувача та аналіз приводних і реактивних навантажень",
    "mentions": [
@@ -69645,11 +69881,11 @@
   },
   {
    "id": "17cc3454055538bf",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "JUSTIFICATION OF PARAMETERS AND OPERATING MODES OF BIOGAS PLANTS FOR PROCESSING ORGANIC WASTE FROM THE AGRO-INDUSTRIAL COMPLEX",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-10",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Oleksii Tokarchuk, Dina M. Tokarchuk. Improving the design parameters and operating modes of biogas plants is an important engineering task aimed at increasing the efficiency of organic waste processing in the agro-industrial complex and ensuring the rational use of energy resources. The efficiency of anaerobic digestion depends on bior",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Oleksii TOKARCHUK, Dina TOKARCHUK",
    "group": "science",
    "title_uk": "Обґрунтування параметрів і режимів роботи біогазових установок для переробки органічних відходів агропромислового комплексу",
    "mentions": [
@@ -69675,11 +69911,11 @@
   },
   {
    "id": "83a3513fb31c7273",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "ENHANCEMENT OF THE TECHNOLOGICAL PERFORMANCE OF ROOT CROP HARVESTING MACHINES",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-21",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Olena Trukhanska, Maksym Hadaichuk. One of the important areas of development of modern agro-industrial production is increasing the efficiency of mechanized technological processes of growing and harvesting technical crops, such as sugar beets, carrots, chicory, which are used as raw materials for the food, pharmaceutical and bioener",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Olena Trukhanska, Maksym Hadaichuk",
    "group": "science",
    "title_uk": "Підвищення технологічної ефективності машин для збирання коренеплодів",
    "mentions": [
@@ -69690,11 +69926,11 @@
   },
   {
    "id": "c6aa57f6152d2f4c",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DETERMINATION OF RATIONAL VIBRATION STRESS RELIEF PARAMETERS FOR STRUCTURES OF VARYING STIFFNESS TO REDUCE RESIDUAL STRESSES IN WELDED JOINTS",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-13",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Andrii Slabkyi, Dmytro Bakalets, Vladyslav Polishuk. This study addresses the current scientific and technical problem of determining rational parameters for vibratory and combined thermal-vibratory treatments aimed at relieving residual stresses in welded joints of structures with varying degrees of stiffness. The physical and mechanical mechanisms g",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Andrii Slabkiy, Dmytro Bacalets, Vladyslav Polishchuk",
    "group": "science",
    "title_uk": "Визначення раціональних параметрів вібраційного зняття напружень для конструкцій різної жорсткості з метою зменшення залишкових напружень",
    "mentions": [
@@ -69705,11 +69941,11 @@
   },
   {
    "id": "b1b0c00ece5c50fe",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "ADAPTIVE INTEGRATION MODEL OF PARTNERSHIP BETWEEN AGRICULTURAL AND TOURISM ENTERPRISES ON THE BASIS OF CLUSTER INTERACTION",
    "link": "https://doi.org/10.37128/2411-4413-2026-4-6",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity. Olena Polova, Ярослав Дідух, Vadym Havryliuk. The article is devoted to the study of the theoretical and applied principles of the formation of agrotourism clusters as an institutional form of integration of the agricultural sector with the sphere of rural, phyto- and medical tourism. The scientific approaches to clustering in the tourism secto",
+   "summary": "Афіліація автора з Вінниці. \"EСONOMY FINANСES MANAGEMENT Topical issues of science and practical activity\". Olena POLOVA, Yaroslav DIDUKH, Vadym HAVRYLIUK",
    "group": "science",
    "title_uk": "Адаптивна інтеграційна модель партнерства аграрних і туристичних підприємств на основі кластерної взаємодії",
    "mentions": [
@@ -69720,11 +69956,11 @@
   },
   {
    "id": "728968c8a97f12b8",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "STRATEGIC MARKETING OF THE ENTERPRISES IN AGRI-FOOD SECTOR OF ECONOMY: MODERN CONCEPTS AND DIRECTIONS OF DEVELOPMENT",
    "link": "https://doi.org/10.37128/2411-4413-2026-4-9",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity. Roman V. Lohosha, Anatolii Prylutskyi, Оксана Кубай та ін. The article substantiates the theoretical and methodological foundations and contemporary development directions of strategic marketing in the enterprises of the agri-food complex amid market transformation, digitalization, European integration, and increasing requirements for business sustainabilit",
+   "summary": "Афіліація автора з Вінниці. \"EСONOMY FINANСES MANAGEMENT Topical issues of science and practical activity\". Roman LOHOSHA, Anatolii PRYLUTSKYI, Оksana KUBAI та ін",
    "group": "science",
    "title_uk": "Стратегічний маркетинг підприємств агропродовольчого сектору економіки: сучасні концепції та напрями розвитку",
    "mentions": [
@@ -69735,11 +69971,11 @@
   },
   {
    "id": "196a0687a12817c5",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "JUSTIFICATION OF OPERATING PARAMETERS OF A VIBRATORY ROTARY MILL FOR GRINDING MICRONIZED SOYBEANS",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-7",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Hanna Pantsyreva, Yevhenii Volynets, Igor Nishchakov та ін. The selection of operating parameters for a vibratory rotary mill intended for grinding micronized soybeans is examined. The mill combines vertical oscillations with the rotation of a cylindrical chamber about a horizontal axis. Preliminary investigation of grinding media motion is considered a stag",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Hanna Pantsyreva, Yevhenii Volynets, Ihor Nishchakov та ін",
    "group": "science",
    "title_uk": "Обґрунтування робочих параметрів вібраційного роторного млина для подрібнення мікронізованої сої",
    "mentions": [
@@ -69750,11 +69986,11 @@
   },
   {
    "id": "51f7025cae2b2425",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "MATHEMATICAL MODELING OF DEFORMATION AND LOOSENING CONDITIONS OF A DRY LEAF–STEM BIOMASS LAYER ON SEPARATING DRUMS",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-16",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Oleh SIMAKOV. The theoretical prerequisites for deformation and cyclic loosening of a dry leaf–stem biomass layer during interaction with the finger elements of a multi-drum fractionator are considered. The purpose of the study is to establish the relationship between the spatial orientation of stems, layer thick",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Oleh SIMAKOV",
    "group": "science",
    "title_uk": "Математичне моделювання умов деформації та розпушування шару сухої листостеблової біомаси на сепараційних барабанах",
    "mentions": [
@@ -69765,11 +70001,11 @@
   },
   {
    "id": "807725efeeecd9b9",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "THEORETICAL SUBSTANTIATION OF THE MOTION PATTERNS OF ORGANIC-MINERAL FERTILIZER PARTICLES IN A ROTARY WORKING UNIT",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-19",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr Rutkevych, МАКСИМ КАЖУРО. The article substantiates the scientific and technical principles for improving the uniformity of organic-mineral fertilizer application using rotary working units of manure spreaders. The relevance of the study is determined by the polydispersity of organic-mineral mixtures and significant variabil",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Volodymyr RUTKEVYCH, Maksym KAZHURO",
    "group": "science",
    "title_uk": "Теоретичне обґрунтування закономірностей руху частинок органо-мінеральних добрив у роторному робочому органі",
    "mentions": [
@@ -69780,11 +70016,11 @@
   },
   {
    "id": "cbaee868c1e2e744",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "THEORETICAL AND METHODOLOGICAL FOUNDATIONS OF ADAPTING OF INTERNATIONAL EXPERIENCE IN FORMING THE BIOMETHANE ECONOMY INTO UKRAINIAN PRACTICE",
    "link": "https://doi.org/10.37128/2411-4413-2026-4-12",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity. Nataliya Zdyrko, Illia A. Chikov. The formation of a biomethane economy is a key component of the global energy transition; however, Ukraine lacks a holistic theoretical and methodological framework for adapting international experience, which leads to fragmented policy and institutional decisions as the sector transitions from a de",
+   "summary": "Афіліація автора з Вінниці. \"EСONOMY FINANСES MANAGEMENT Topical issues of science and practical activity\". Inna HONCHARUK, Illia CHIKOV",
    "group": "science",
    "title_uk": "Теоретичні та методологічні засади адаптації міжнародного досвіду формування біометанової економіки в Україні",
    "mentions": [
@@ -69795,11 +70031,11 @@
   },
   {
    "id": "4348ab3f7b0607a1",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DEVELOPMENT OF A TWO-CHAMBER MIXER FOR FORMING A MULTICOMPONENT FUEL MIXTURE",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-10",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Serhii Burlaka, Dmytro Datsiuk, А. В. Колечко та ін. This article addresses the relevant scientific and technical challenge of improving the efficiency of using alternative fuels in diesel engines through the development of a two-chamber mixer designed for the preparation and supply of a multicomponent fuel. A design concept is proposed for a device t",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Serhii Burlaka, Dmytro Datsiuk, Alina Kolechko та ін",
    "group": "science",
    "title_uk": "Розробка двокамерного змішувача для формування багатокомпонентної паливної суміші",
    "mentions": [
@@ -69810,11 +70046,11 @@
   },
   {
    "id": "7bf5195451a24fff",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "MATHEMATICAL MODELLING OF THE DYNAMICS OF DISPERSED PARTICLES IN A LIQUID MEDIUM UNDER SPATIAL VIBRATIONS",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-3",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Oleksandr Polishchuk, Yurii Sviashchuk. The motion of small solid particles of a dispersed phase in a viscous liquid filling a technological vessel that performs spatial (multi-component) harmonic vibrations is considered. The mathematical model is based on the Maxey-Riley (Basset-Boussinesq-Oseen) equation and accounts for the added-mass",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Oleksandr Polishchuk, Yurii Sviashchuk",
    "group": "science",
    "title_uk": "Математичне моделювання динаміки дисперсних частинок у рідкому середовищі за просторових вібрацій",
    "mentions": [
@@ -69825,11 +70061,11 @@
   },
   {
    "id": "a44859cfad9d5b81",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "PREDICTING SURFACE LAYER DEFORMABILITY AND CONTROLLING THE QUALITY OF TANTALUM WIRE AND MICROWIRE IN RESOURCE-SAVING PROCESSES OF DRAWING, ROLLER DIE PROFILING AND SURFACE PLASTIC DEFORMATION",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-17",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Andrii Shtuts, Mykhailo Zamrii, Igor Tverdokhlib та ін. Tantalum wire and microwire with a diameter below 0.15 mm are critical semi-finished products for anode leads of electrolytic capacitors, vacuum electronic devices, medical implants and chemical equipment, while tantalum is a strategic critical raw material with limited sources of supply. Drawing of",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Andrii Shtuts, Mykhailo Zamrii, Igor Tverdokhlib та ін",
    "group": "science",
    "title_uk": "Прогнозування деформованості поверхневого шару та контроль якості танталового дроту й мікродроту в ресурсоощадних процесах",
    "mentions": [
@@ -69840,11 +70076,11 @@
   },
   {
    "id": "5f686b4e5a4c5211",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DESIGN AND TECHNOLOGICAL CLASSIFICATION OF GRAIN THROWERS AND PROMISING DIRECTIONS FOR THEIR IMPROVEMENT",
    "link": "https://doi.org/10.37128/2520-6168-2026-4-14",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Igor Tverdokhlib, Inna TELIATNYK, Д. В. Борисюк. Improving the efficiency of post-harvest grain processing is one of the priorities of modern agricultural production, aimed at preserving grain quality, reducing product losses, and minimizing energy and labor costs. Particular importance is attached to improving the design of grain throwers as mobi",
+   "summary": "Афіліація автора з Вінниці. ENGINEERING ENERGY TRANSPORT AIC. Ihor TVERDOKHLIB, Oleh KOVALCHUK, Dmytro BORYSIUK",
    "group": "science",
    "title_uk": "Конструктивно-технологічна класифікація зерномітальних машин і перспективні напрями їх удосконалення",
    "mentions": [
@@ -69855,11 +70091,11 @@
   },
   {
    "id": "4a8f8f82f85ebfb8",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "MATHEMATICAL MODELING OF THE ACCURACY OF BULK MIXTURE HETEROGENEITY ASSESSMENT AS A FUNCTION OF SAMPLE SIZE AND NUMBER DURING MIXING",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-23",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Ihor Kupchuk, Ельчин Бахтияр огли Алієв, Oleksandr Kobets. The accuracy of bulk mixture heterogeneity assessment using the coefficient of variation of component concentration depends on the sampling scale and the spatial coverage of the mixture. This study aimed to develop a mathematical model to support the selection of sample size and number while account",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Ihor Kupchuk, Elchin Aliiev, Oleksandr Kobets",
    "group": "science",
    "title_uk": "Математичне моделювання точності оцінювання неоднорідності сипкої суміші залежно від розміру та кількості проб",
    "mentions": [
@@ -69870,11 +70106,11 @@
   },
   {
    "id": "fd3f1b50f19633d6",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "RESULTS OF RESEARCH ON A VIBRATORY FERTILIZER METERING DEVICE",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-6",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Dmytro Kondratuk, Ihor Babyn, Pavlo Luts. The article presents the results of theoretical, laboratory, and laboratory-field studies of a vibratory fertilizer metering device designed for the local row application of mineral fertilizers. The use of controlled vibration to stabilize the discharge of bulk fertilizer from the hopper, destroy ar",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Dmytro Kondratuk, Ihor Babyn, Pavlo Luts",
    "group": "science",
    "title_uk": "Результати досліджень вібраційного пристрою для дозування добрив",
    "mentions": [
@@ -69885,11 +70121,11 @@
   },
   {
    "id": "eb9568235be0720a",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "THEORETICAL ANALYSIS OF KINEMATIC MODES OF LEAF–STEM BIOMASS MOTION IN A MULTI-DRUM FRACTIONATOR",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-8",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Oleh SIMAKOV. The efficiency of mechanical fractionation of dry leaf–stem biomass is determined by the nature of its movement through the working zone and the intensity of the action of the finger elements of the separating drums. The aim of the study is to theoretically establish the regularities of the kinemati",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Oleh Simakov",
    "group": "science",
    "title_uk": "Теоретичний аналіз кінематичних режимів руху листостеблової біомаси в багатобарабанному фракціонаторі",
    "mentions": [
@@ -69900,11 +70136,11 @@
   },
   {
    "id": "6df66570c6a8ed68",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "MATHEMATICAL MODELLING OF COMBUSTION AND THE WORKING PROCESS OF A FOUR-COMPONENT TWO-PHASE FUEL MIXTURE",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-11",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Roman Lysenko, Ivan LYZHYN. A mathematical model and computer simulations have been developed for combustion of a four-component two-phase fuel consisting of biomethane and a liquid blend of diesel fuel, biodiesel and bioethanol. Component proportions, evaporation, heat-release dynamics and their relationship with engine opera",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Roman Lysenko, Ivan Lyzhyn",
    "group": "science",
    "title_uk": "Математичне моделювання горіння та робочого процесу чотирикомпонентної двофазної паливної суміші",
    "mentions": [
@@ -69915,11 +70151,11 @@
   },
   {
    "id": "94d5130f1259eaf3",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "PRODUCT SALE OPERATIONS: TAXATION, ACCOUNTING AND REPORTING",
    "link": "https://doi.org/10.37128/2411-4413-2026-4-2",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. EСONOMY. FINANСES. MANAGEMENT: Topical issues of science and practical activity. Nataliya Zdyrko, Tatiana Korpaniuk, О. С. Якубишин. The article examines the theoretical and practical aspects of product sales operations at agricultural enterprises in the context of accounting, taxation, and reporting. The role of product sales as the final stage of the operating cycle is substantiated, as this process ensures the transformation o",
+   "summary": "Афіліація автора з Вінниці. \"EСONOMY FINANСES MANAGEMENT Topical issues of science and practical activity\". Olena PODOLIANCHUK, Tetiana KORPANIUK, Oleh YAKUBYSHYN",
    "group": "science",
    "title_uk": "Операції з продажу продукції: оподаткування, облік і звітність",
    "mentions": [
@@ -69930,11 +70166,11 @@
   },
   {
    "id": "d4748bc57a750ee9",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "EFFECT OF TEMPERATURE CONDITIONS AND FEED PIPE GEOMETRY ON THE STABILITY OF MINCED MEAT SUPPLY TO FORMING EQUIPMENT",
    "link": "https://doi.org/10.37128/2306-8744-2026-4-24",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Vitalii Yaropud, Yurii Polievoda, Oleksii Tokarchuk. The article examines the effects of channel geometry, wall slip, and heat transfer on the feeding of minced meat to forming equipment. The choice of geometry for the distribution system is justified, and the thermal and energy constraints on heating are identified. Technical solutions for flow branc",
+   "summary": "Афіліація автора з Вінниці. Vibrations in engineering and technology. Vitalii Yaropud, Yurii Polievoda, Oleksii Tokarchuk",
    "group": "science",
    "title_uk": "Вплив температурних умов і геометрії подавальної труби на стабільність подачі м'ясного фаршу до формувального обладнання",
    "mentions": [
@@ -69990,11 +70226,11 @@
   },
   {
    "id": "7a2e458e95083cc4",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "CONCEPTUAL AND METHODOLOGICAL APPROACH TO THE FUNCTIONAL-SYNERGETIC SYNTHESIS OF MOBILE INTELLIGENT TECHNOLOGICAL MACHINES",
    "link": "https://doi.org/10.51587/9798-9510-90027-2026-030-184-210",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. GS Publishing Services eBooks. Sergiy Kovalevskyy. Modern mechanical engineering is developing under shortening product life cycles, a shift from mass customisation to mass personalisation, highly variable order volumes and strict energy-and resource-efficiency constraints, which together define the transition to the Industry 5.0 paradigm 1 . A conv",
+   "summary": "Афіліація автора з Вінниці. Global Synergy of Economy, Technology, and Humanities: Resilience Strategies for Ukraine. Sergiy KOVALEVSKYY",
    "group": "science",
    "title_uk": "Концептуально-методологічний підхід до функціонально-синергетичного синтезу мобільних інтелектуальних технологічних машин",
    "mentions": [
@@ -70050,11 +70286,11 @@
   },
   {
    "id": "433003eb2fd0b257",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DIFFERENTIATING CRISIS REACTIONS FROM CLINICALLY SIGNIFICANT PSYCHOLOGICAL SYMPTOMS: A CONCEPTUAL MODEL OF CRISIS COUNSELING",
    "link": "https://doi.org/10.31108/1.2026.12.11.16",
    "published": "2026-11-30T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. PSYCHOLOGICAL JOURNAL. Iryna Vlasenko, Olena Kamyshna. Background. Prolonged wartime threats complicate the differentiation between adaptive crisis reactions and clinically significant psychological symptoms, increasing the risks of both excessive pathologization of psychological distress and delayed referral to specialized care. Aim. To provide a theor",
+   "summary": "Афіліація автора з Вінниці. PSYCHOLOGICAL JOURNAL. Iryna Vlasenko, Olena Kamyshna",
    "group": "science",
    "title_uk": "Розмежування кризових реакцій і клінічно значущих психологічних симптомів: концептуальна модель кризового консультування",
    "mentions": [
@@ -70980,12 +71216,12 @@
    "published": "2026-11-26T00:00:00+00:00",
    "summary": "Афіліація автора з Вінниці. International Journal of Literature and Arts. Shulha Volodymyrovych",
    "group": "science",
+   "title_uk": "Генеалогія Одіна в контексті історичного знання",
    "mentions": [
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00",
-   "title_uk": "Генеалогія Одіна в контексті історичного знання"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
   {
    "id": "90f409e246040f49",
@@ -71721,11 +71957,11 @@
   },
   {
    "id": "c3a153cc2decb52b",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Mean-C Thresholding with Noise-Adaptive Offset for OCR of Low-Contrast Receipts: Analysis, Benchmark, and Resource Model for Stream-Based Implementation",
    "link": "https://doi.org/10.3390/electronics15225437",
    "published": "2026-11-20T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Electronics. Роман Ліщук, Volodymyr Yu. Kucheruk, Павло Ігорович Кулаков та ін. Binarization of fiscal receipts becomes difficult when the thermal printing has faded and lighting is uneven. We investigate the classical local rule Mean−C, T=m−C, which requires only a single integral representation or one set of line buffers. The authors analyze when its absolute shift outperform",
+   "summary": "Афіліація автора з Вінниці. Electronics. Roman Lishchuk, Volodymyr Kucheruk, Pavlo Kulakov та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -71775,11 +72011,11 @@
   },
   {
    "id": "c4d1981e22dfe7d3",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "The promotion of environmental knowledge and environmental awareness campaigns in the post-war soviet period (early 1950s – 1970s)",
    "link": "https://doi.org/10.32626/2309-2254.2026-50.210-223",
    "published": "2026-11-19T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Scientific Papers of the Kamianets-Podilskyi National Ivan Ohiienko University History. Юрій Зінько, Інна Мазур. The purpose of the study is to provide a comprehensive examination of the main directions, forms, and means of disseminating environmental protection knowledge in the Ukrainian SSR in the 1950s–1970s, as well as to determine the role of public organizations, the academic and creative intelligentsia,",
+   "summary": "Афіліація автора з Вінниці. Scientific Papers of the Kamianets-Podilskyi National Ivan Ohiienko University. History. Yurii Zinko, Inna Mazur",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -71789,11 +72025,11 @@
   },
   {
    "id": "1b903948e4966efd",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "The establishment and operation of the territorial bodies of the migration service in the Volyn region (1994–1996): a historical perspective",
    "link": "https://doi.org/10.32626/2309-2254.2026-49.233-246",
    "published": "2026-11-19T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Scientific Papers of the Kamianets-Podilskyi National Ivan Ohiienko University History. Olexandr Vitiuk. The purpose of the study is to conduct a comprehensive historical analysis of the formation and functioning of the territorial bodies of the migration service in the Volyn Oblast (1994–1996). The research methodology is based on a combination of the principles of historicism, scientific objectivity,",
+   "summary": "Афіліація автора з Вінниці. Scientific Papers of the Kamianets-Podilskyi National Ivan Ohiienko University. History. Oleksandr Vitiuk",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -71887,11 +72123,11 @@
   },
   {
    "id": "7af3a2141663ca92",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Repeated passive aromatherapy in mathematics classrooms: no within-lesson psycho-emotional change and challenges of sustained olfactory exposure",
    "link": "https://doi.org/10.3389/feduc.2026.1982806",
    "published": "2026-11-18T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Frontiers in Education. Алла Прус, Olha Matiash, Tamila Kolomiiets та ін. This pilot study investigated psycho-emotional and academic correlates of repeated passive aromatherapy across several weeks of mathematics lessons, and examined whether reduced odour perception limits this delivery mode. A quasi-experimental design with non-equivalent control groups was conducted w",
+   "summary": "Афіліація автора з Вінниці. Frontiers in Education. Alla Prus, Olha Matiash, Tamila Kolomiiets та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -71997,11 +72233,11 @@
   },
   {
    "id": "1ae59095cbd60f9c",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "TRANSFORMATION OF THE MOTIVATIONAL SPHERE OF HIGHER EDUCATION STUDENTS WITHIN THE SYSTEM OF SUBJECT-SUBJECT INTERACTION",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-176-181",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Volodymyr Shakhov, Vladyslav Shakhov. The scientific article investigates the complex problem of the formation and dynamics of motivation in the educational and professional activity of university students within the framework of ongoing educational reforms. The study aims to determine the specific psychological and pedagogical features",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Volodymyr Shakhov, Vladyslav Shakhov",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72011,11 +72247,11 @@
   },
   {
    "id": "a416a2dc5797200a",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "PSYCHOLOGICAL CHARACTERISTICS OF PRIMARY SCHOOL TEACHERS’ PROFESSIONAL COMMUNICATION WITH PUPILS",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-476-480",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. N. Oliinyk. The article explores the psychological characteristics of primary school teachers’ professional communication with pupils in the context of the modern educational process. The relevance of studying professional communication as an important factor in effective pedagogical interaction, the emotional",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Nataliia Oliinyk",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72025,11 +72261,11 @@
   },
   {
    "id": "173adecc53ee8050",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "THE EDUCATIONAL POTENTIAL OF MOBILE APPLICATIONS IN THE TRAINING OF MEDICAL STUDENTS",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-484-488",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Е. М. Остапенко, O. V Ivashchuk, Tetiana Revina. In this study, the authors examine the pedagogical potential of mobile applications in the professional training of medical students against the backdrop of the digital transformation of the educational environment. The relevance of this study stems from the active introduction of digital technologi",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Emiliya Ostapenko, Olena Ivashchuk, Tetiana Revina",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72039,11 +72275,11 @@
   },
   {
    "id": "08744293f93bd343",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Machine Learning–Based Prediction of Stroke and Systemic Embolism in Patients with Atrial Fibrillation: A Comparative Real-World Study",
    "link": "https://doi.org/10.9734/ajcr/2026/v9i1414",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Jeffrey Chidumebi Nebonta, Chipuruime I. Ideh, Benjamin O. C. Echendu та ін. Background: Risk stratification for ischaemic stroke and systemic embolism in atrial fibrillation (AF) typically relies on clinical scores with predefined predictors. This study compared conventional CHA₂DS₂-VASc scoring with logistic regression and machine learning models using routine clinical dat",
+   "summary": "Афіліація автора з Вінниці. Asian Journal of Cardiology Research. Jeffrey Chidumebi Nebonta, Chipuruime I. Ideh, Benjamin O. C. Echendu та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72067,11 +72303,11 @@
   },
   {
    "id": "fe609c3e9fe98d52",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "ANTHROPOGENESIS AND THE EVOLUTION OF THE HUMAN NERVOUS SYSTEM: A HISTORICAL-PEDAGOGICAL ANALYSIS",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-107-113",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Сергій Пугач, Інесса Миколаївна Візнюк, Сергій Сергійович Долинний та ін. The article presents a historical and pedagogical analysis of the problem of anthropogenesis through the prism of the evolution of the human nervous system as one of the determining factors of human biological, mental, and sociocultural development. The aim of the article is to carry out a historica",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Serhii Puhach, Inessa Vizniuk, Serhii Dolynnyi та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72081,11 +72317,11 @@
   },
   {
    "id": "8242ee7badb46b4f",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "MIXED RESEARCH METHODS AS A TOOL FOR THE COMPREHENSIVE EVALUATION OF FOREIGN LANGUAGE TEACHING IN HIGHER EDUCATION",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-64-68",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Оксана Кравчук, Liudmyla Luzanova, Вікторія Імбер. This article provides a theoretical justification for the use of mixed research methods as a tool for the comprehensive assessment of foreign language teaching in higher education. The relevance of the issue stems from the multi-faceted nature of foreign language training, the effectiveness of which",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Oksana Kravchuk, Liudmyla Luzanova, Viktoriia Imber",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72095,11 +72331,11 @@
   },
   {
    "id": "2e199b4525e34c9d",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "FORMATION OF ARTISTIC DESIGN COMPETENCE OF FUTURE MAKERS OF ARTISTIC METAL PRODUCTS IN THE PROCESS OF STUDYING MATERIALS SCIENCE",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-443-448",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Оксана Марущак, Iryna Shymkova, Evgenij Steshyn. The article considers the problem of forming artistic and design competence of future producers of artistic metal products in the process of studying materials science. The relevance of the study is due to the contradiction between the need to form in future specialists the ability to reasonably cho",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Oksana Marushchak, Iryna Shymkova, Evgenij Steshyn",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72109,11 +72345,11 @@
   },
   {
    "id": "466ef17d7158c159",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "DIGITALIZATION OF EDUCATION IN UKRAINE AND IN GERMANY: COMPARATIVE ANALYSIS",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-458-462",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Dmytro Matiiuk. The article highlights the characteristics of the digitalisation of education in Ukraine and Germany. The scientific works by the leading Ukrainian and foreign scholars on this subject have been analyzed, which has made it possible to define the concept of a “digital learning environment” and to ide",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Dmytro Matiiuk",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72137,11 +72373,11 @@
   },
   {
    "id": "d36e0c2bd7649b0d",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "ASSESSING STUDENTS’ PROGRESS IN THE COURSE OF FOREIGN LANGUAGE TRAINING: MOTIVATIONAL IMPLICATIONS",
    "link": "https://doi.org/10.36550/2415-7988-2026-1-225-819-823",
    "published": "2026-11-17T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Oleg Yatsyshin. Foreign language teaching and learning at higher education institutions is a complex process carried out with the view to developing future specialists’ communicative competence. It rests upon distinct pillars and takes into account diverse prerequisites. Creating relevant motivational framework of",
+   "summary": "Афіліація автора з Вінниці. Academic Notes Series Pedagogical Science. Oleg Yatsyshin",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72263,11 +72499,11 @@
   },
   {
    "id": "c2cd168c87c049bb",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Strategic Priorities for Regulating the Grain Sector and Food Security in Ukraine",
    "link": "https://doi.org/10.32983/2222-0712-2026-3-77-84",
    "published": "2026-11-14T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. THE PROBLEMS OF ECONOMY. Viktor V. Koval, Меркулов Микола Миколайович, Iryna M. Honcharova та ін. This article examines approaches to the strategic regulation of Ukraine’s grain sector amid contemporary challenges. Based on an analysis of theoretical and methodological frameworks regarding the functioning of grain and grain-product markets, as well as key statistical data on supply fluctuations",
+   "summary": "Афіліація автора з Вінниці. THE PROBLEMS OF ECONOMY. Viktor V. Koval, Mykola M. Merkulov, Iryna M. Honcharova та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72277,11 +72513,11 @@
   },
   {
    "id": "875bf0e0a1b2a211",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Service and Dealer Infrastructure of the Agricultural Machinery Market: Current State, Problems and Development Directions",
    "link": "https://doi.org/10.32983/2222-0712-2026-3-85-98",
    "published": "2026-11-14T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. THE PROBLEMS OF ECONOMY. Roman V. Lohosha, Nataliya V. Germaniuk. The article substantiates the theoretical, methodological and applied foundations for the development of service and dealer infrastructure in Ukraine’s agricultural machinery market. The aim of the study is to systematise the functions of service and dealer networks, identify key constraints on thei",
+   "summary": "Афіліація автора з Вінниці. THE PROBLEMS OF ECONOMY. Roman V. Lohosha, Nataliya V. Germaniuk",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -72401,13 +72637,15 @@
   },
   {
    "id": "bdb72dea7c94e6eb",
-   "source": "Europe PMC: Вінниця",
+   "source": "Crossref: автори з Вінниці",
    "title": "An invariant-guided model for automated detection of anomalous execution regimes from production telemetry",
    "link": "https://doi.org/10.1371/journal.pone.0362583",
    "published": "2026-11-12T00:00:00+00:00",
-   "summary": "Згадка в тексті або афіліація. PLoS One. Kovtun V, Huralnyk F, Huralnyk A, Yankiv M, Alsayaydeh JAJ.",
+   "summary": "Афіліація автора з Вінниці. PLOS One. Viacheslav Kovtun, Frederic Huralnyk, Artem Huralnyk та ін",
    "group": "science",
-   "mentions": [],
+   "mentions": [
+    "вінниці"
+   ],
    "in_title": false,
    "first_seen": "2026-12-21T20:40:59.333107+00:00"
   },
@@ -72455,11 +72693,11 @@
   },
   {
    "id": "1f12247703707eeb",
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "source": "Crossref: автори з Вінниці",
    "title": "Artificial Intelligence–Based Prediction of Major Adverse Cardiovascular Events Following Acute Myocardial Infarction: A Retrospective Cohort Study",
    "link": "https://doi.org/10.9734/ajrcd/2026/v8i1173",
    "published": "2026-11-11T00:00:00+00:00",
-   "summary": "Афіліація автора з Вінниці. Jeffrey Chidumebi Nebonta, Chipuruime I. Ideh, Benjamin O. C. Echendu та ін. Background: Major adverse cardiovascular events (MACE) remain a substantial contributor to morbidity and mortality following acute myocardial infarction (AMI). Conventional risk prediction models may inadequately capture complex relationships among clinical predictors. This study evaluated the predi",
+   "summary": "Афіліація автора з Вінниці. Asian Journal of Research in Cardiovascular Diseases. Jeffrey Chidumebi Nebonta, Chipuruime I. Ideh, Benjamin O. C. Echendu та ін",
    "group": "science",
    "mentions": [
     "вінниці"
@@ -77601,5 +77839,5 @@
    "first_seen": "2026-12-21T10:59:39.719448+00:00"
   }
  ],
- "updated": "2026-12-21T21:34:10.389629+00:00"
+ "updated": "2026-12-21T21:49:55.029854+00:00"
 }
