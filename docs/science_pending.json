@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-21T21:49:55.029854+00:00",
+"generated": "2026-12-21T21:59:07.134159+00:00",
 "items": [
 {
 "id": "55c02b5ff4ca0deb",
@@ -72,13 +72,6 @@
 "published": "2026-11-21T00:00:00+00:00"
 },
 {
-"id": "c3a153cc2decb52b",
-"source": "Crossref: автори з Вінниці",
-"title": "Mean-C Thresholding with Noise-Adaptive Offset for OCR of Low-Contrast Receipts: Analysis, Benchmark, and Resource Model for Stream-Based Implementation",
-"link": "https://doi.org/10.3390/electronics15225437",
-"published": "2026-11-20T00:00:00+00:00"
-},
-{
 "id": "81e80d71b4909d78",
 "source": "Europe PMC: Вінниця",
 "title": "Routine LSC measurements of total alpha and beta activity in Ukraine’s drinking water",
@@ -93,6 +86,13 @@
 "published": "2026-11-20T00:00:00+00:00"
 },
 {
+"id": "c3a153cc2decb52b",
+"source": "Crossref: автори з Вінниці",
+"title": "Mean-C Thresholding with Noise-Adaptive Offset for OCR of Low-Contrast Receipts: Analysis, Benchmark, and Resource Model for Stream-Based Implementation",
+"link": "https://doi.org/10.3390/electronics15225437",
+"published": "2026-11-20T00:00:00+00:00"
+},
+{
 "id": "83eaef41135936c2",
 "source": "Europe PMC: Вінниця",
 "title": "World Congress on Osteoporosis, Osteoarthritis and Musculoskeletal Diseases (WCO-IOF-ESCEO 2026)",
@@ -100,17 +100,17 @@
 "published": "2026-11-20T00:00:00+00:00"
 },
 {
-"id": "1b903948e4966efd",
-"source": "Crossref: автори з Вінниці",
-"title": "The establishment and operation of the territorial bodies of the migration service in the Volyn region (1994–1996): a historical perspective",
-"link": "https://doi.org/10.32626/2309-2254.2026-49.233-246",
-"published": "2026-11-19T00:00:00+00:00"
-},
-{
 "id": "c4d1981e22dfe7d3",
 "source": "Crossref: автори з Вінниці",
 "title": "The promotion of environmental knowledge and environmental awareness campaigns in the post-war soviet period (early 1950s – 1970s)",
 "link": "https://doi.org/10.32626/2309-2254.2026-50.210-223",
+"published": "2026-11-19T00:00:00+00:00"
+},
+{
+"id": "1b903948e4966efd",
+"source": "Crossref: автори з Вінниці",
+"title": "The establishment and operation of the territorial bodies of the migration service in the Volyn region (1994–1996): a historical perspective",
+"link": "https://doi.org/10.32626/2309-2254.2026-49.233-246",
 "published": "2026-11-19T00:00:00+00:00"
 },
 {
@@ -121,17 +121,17 @@
 "published": "2026-11-19T00:00:00+00:00"
 },
 {
-"id": "7af3a2141663ca92",
-"source": "Crossref: автори з Вінниці",
-"title": "Repeated passive aromatherapy in mathematics classrooms: no within-lesson psycho-emotional change and challenges of sustained olfactory exposure",
-"link": "https://doi.org/10.3389/feduc.2026.1982806",
-"published": "2026-11-18T00:00:00+00:00"
-},
-{
 "id": "da3f26fce93702a7",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "Data and code: household expenditures in Ukrainian cities during the war — housing rent costs and consumer goods prices",
 "link": "https://doi.org/10.5281/zenodo.24352381",
+"published": "2026-11-18T00:00:00+00:00"
+},
+{
+"id": "7af3a2141663ca92",
+"source": "Crossref: автори з Вінниці",
+"title": "Repeated passive aromatherapy in mathematics classrooms: no within-lesson psycho-emotional change and challenges of sustained olfactory exposure",
+"link": "https://doi.org/10.3389/feduc.2026.1982806",
 "published": "2026-11-18T00:00:00+00:00"
 },
 {
@@ -163,17 +163,17 @@
 "published": "2026-11-18T00:00:00+00:00"
 },
 {
-"id": "fe609c3e9fe98d52",
-"source": "Crossref: автори з Вінниці",
-"title": "ANTHROPOGENESIS AND THE EVOLUTION OF THE HUMAN NERVOUS SYSTEM: A HISTORICAL-PEDAGOGICAL ANALYSIS",
-"link": "https://doi.org/10.36550/2415-7988-2026-1-225-107-113",
-"published": "2026-11-17T00:00:00+00:00"
-},
-{
 "id": "1ae59095cbd60f9c",
 "source": "Crossref: автори з Вінниці",
 "title": "TRANSFORMATION OF THE MOTIVATIONAL SPHERE OF HIGHER EDUCATION STUDENTS WITHIN THE SYSTEM OF SUBJECT-SUBJECT INTERACTION",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-176-181",
+"published": "2026-11-17T00:00:00+00:00"
+},
+{
+"id": "a416a2dc5797200a",
+"source": "Crossref: автори з Вінниці",
+"title": "PSYCHOLOGICAL CHARACTERISTICS OF PRIMARY SCHOOL TEACHERS’ PROFESSIONAL COMMUNICATION WITH PUPILS",
+"link": "https://doi.org/10.36550/2415-7988-2026-1-225-476-480",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
@@ -184,17 +184,24 @@
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
-"id": "d36e0c2bd7649b0d",
-"source": "Crossref: автори з Вінниці",
-"title": "ASSESSING STUDENTS’ PROGRESS IN THE COURSE OF FOREIGN LANGUAGE TRAINING: MOTIVATIONAL IMPLICATIONS",
-"link": "https://doi.org/10.36550/2415-7988-2026-1-225-819-823",
-"published": "2026-11-17T00:00:00+00:00"
-},
-{
 "id": "08744293f93bd343",
 "source": "Crossref: автори з Вінниці",
 "title": "Machine Learning–Based Prediction of Stroke and Systemic Embolism in Patients with Atrial Fibrillation: A Comparative Real-World Study",
 "link": "https://doi.org/10.9734/ajcr/2026/v9i1414",
+"published": "2026-11-17T00:00:00+00:00"
+},
+{
+"id": "e127b5ee9051de55",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Controlled Bottleneck Formation via Evidence-Audited PRB Allocation in Virtual 5G/O-RAN Testbeds",
+"link": "https://doi.org/10.5281/zenodo.24306152",
+"published": "2026-11-17T00:00:00+00:00"
+},
+{
+"id": "fe609c3e9fe98d52",
+"source": "Crossref: автори з Вінниці",
+"title": "ANTHROPOGENESIS AND THE EVOLUTION OF THE HUMAN NERVOUS SYSTEM: A HISTORICAL-PEDAGOGICAL ANALYSIS",
+"link": "https://doi.org/10.36550/2415-7988-2026-1-225-107-113",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
@@ -219,17 +226,10 @@
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
-"id": "a416a2dc5797200a",
+"id": "d36e0c2bd7649b0d",
 "source": "Crossref: автори з Вінниці",
-"title": "PSYCHOLOGICAL CHARACTERISTICS OF PRIMARY SCHOOL TEACHERS’ PROFESSIONAL COMMUNICATION WITH PUPILS",
-"link": "https://doi.org/10.36550/2415-7988-2026-1-225-476-480",
-"published": "2026-11-17T00:00:00+00:00"
-},
-{
-"id": "e127b5ee9051de55",
-"source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "Controlled Bottleneck Formation via Evidence-Audited PRB Allocation in Virtual 5G/O-RAN Testbeds",
-"link": "https://doi.org/10.5281/zenodo.24306152",
+"title": "ASSESSING STUDENTS’ PROGRESS IN THE COURSE OF FOREIGN LANGUAGE TRAINING: MOTIVATIONAL IMPLICATIONS",
+"link": "https://doi.org/10.36550/2415-7988-2026-1-225-819-823",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
@@ -275,13 +275,6 @@
 "published": "2026-11-13T00:00:00+00:00"
 },
 {
-"id": "bdb72dea7c94e6eb",
-"source": "Crossref: автори з Вінниці",
-"title": "An invariant-guided model for automated detection of anomalous execution regimes from production telemetry",
-"link": "https://doi.org/10.1371/journal.pone.0362583",
-"published": "2026-11-12T00:00:00+00:00"
-},
-{
 "id": "21288c94a04ca286",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "Hybrid Markov Regime-Switching and Hurdle modeling of last-mile livestock logistics in Ukraine under systemic volatility",
@@ -296,18 +289,18 @@
 "published": "2026-11-12T00:00:00+00:00"
 },
 {
+"id": "bdb72dea7c94e6eb",
+"source": "Crossref: автори з Вінниці",
+"title": "An invariant-guided model for automated detection of anomalous execution regimes from production telemetry",
+"link": "https://doi.org/10.1371/journal.pone.0362583",
+"published": "2026-11-12T00:00:00+00:00"
+},
+{
 "id": "77fafbf8c8ab5a35",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Does a Self-Learning Migration Agent Learn? An Audited Evaluation of Evidence-Graded Experience Memory for Oracle-to-PostgreSQL Migration",
 "link": "https://doi.org/10.48550/arxiv.2611.16143",
 "published": "2026-11-12T00:00:00+00:00"
-},
-{
-"id": "1f12247703707eeb",
-"source": "Crossref: автори з Вінниці",
-"title": "Artificial Intelligence–Based Prediction of Major Adverse Cardiovascular Events Following Acute Myocardial Infarction: A Retrospective Cohort Study",
-"link": "https://doi.org/10.9734/ajrcd/2026/v8i1173",
-"published": "2026-11-11T00:00:00+00:00"
 },
 {
 "id": "94cb261c72f5204d",
@@ -321,6 +314,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Evidence-Gated PRB Experiment Orchestration and Offline Audit Software for a Virtual 5G/O-RAN Testbed",
 "link": "https://doi.org/10.5281/zenodo.24133264",
+"published": "2026-11-11T00:00:00+00:00"
+},
+{
+"id": "1f12247703707eeb",
+"source": "Crossref: автори з Вінниці",
+"title": "Artificial Intelligence–Based Prediction of Major Adverse Cardiovascular Events Following Acute Myocardial Infarction: A Retrospective Cohort Study",
+"link": "https://doi.org/10.9734/ajrcd/2026/v8i1173",
 "published": "2026-11-11T00:00:00+00:00"
 },
 {

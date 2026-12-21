@@ -1189,6 +1189,15 @@
    "cursor": null
   },
   {
+   "source": "nerc.gov.ua (НКРЕКП)",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 9.2,
+   "ts": 1797889804,
+   "cursor": null
+  },
+  {
    "source": "dpss.gov.ua (Держпродспоживслужба)",
    "ok": true,
    "count": 4,
@@ -1213,6 +1222,24 @@
    "via": "rss: https://uhe.gov.ua/rss.xml",
    "sec": 1.3,
    "ts": 1797889016,
+   "cursor": null
+  },
+  {
+   "source": "naftogaz.com",
+   "ok": true,
+   "count": 9,
+   "via": "html-auto",
+   "sec": 40.4,
+   "ts": 1797889835,
+   "cursor": null
+  },
+  {
+   "source": "pfu.gov.ua (Пенсійний фонд)",
+   "ok": true,
+   "count": 20,
+   "via": "html-auto",
+   "sec": 26.4,
+   "ts": 1797889821,
    "cursor": null
   },
   {
@@ -1284,6 +1311,24 @@
    "cursor": null
   },
   {
+   "source": "Prozorro.Sale: аукціони Вінниччини",
+   "ok": true,
+   "count": 28,
+   "via": "sale: від 21.12, сторінок 251, записів 2508, у регіоні 28, повний прохід",
+   "sec": 17.7,
+   "ts": 1797889812,
+   "cursor": 1797889795
+  },
+  {
+   "source": "СЕТАМ: аукціони Вінниччини",
+   "ok": true,
+   "count": 25,
+   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
+   "sec": 13.0,
+   "ts": 1797889808,
+   "cursor": null
+  },
+  {
    "source": "OpenAlex: згадки Вінниці в назві/анотації",
    "ok": true,
    "count": 57,
@@ -1311,6 +1356,15 @@
    "cursor": null
   },
   {
+   "source": "Crossref: автори з Вінниці",
+   "ok": true,
+   "count": 67,
+   "via": "science/crossref: від 2026-11-11, знайдено 67",
+   "sec": 2.5,
+   "ts": 1797889797,
+   "cursor": null
+  },
+  {
    "source": "Zenodo: Вінниця",
    "ok": false,
    "error": "HTTPSConnectionPool(host='zenodo.org', port=443): Read timed out. (read timeout=40)",
@@ -1334,6 +1388,33 @@
    "via": "ebay: EBAY_DE:96, EBAY_PL:99, EBAY_US:98, EBAY_GB:97; разом 390",
    "sec": 2.9,
    "ts": 1797885850,
+   "cursor": null
+  },
+  {
+   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
+   "ok": true,
+   "count": 293,
+   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
+   "sec": 1.5,
+   "ts": 1797889796,
+   "cursor": null
+  },
+  {
+   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
+   "ok": true,
+   "count": 14,
+   "via": "history/nrada: подій 14",
+   "sec": 1.5,
+   "ts": 1797889796,
+   "cursor": null
+  },
+  {
+   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
+   "ok": true,
+   "count": 165,
+   "via": "history/file: подій 165",
+   "sec": 0.0,
+   "ts": 1797889795,
    "cursor": null
   },
   {
@@ -1476,744 +1557,6 @@
    "cursor": null
   },
   {
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 9.2,
-   "ts": 1797889804,
-   "cursor": null
-  },
-  {
-   "source": "naftogaz.com",
-   "ok": true,
-   "count": 9,
-   "via": "html-auto",
-   "sec": 40.4,
-   "ts": 1797889835,
-   "cursor": null
-  },
-  {
-   "source": "pfu.gov.ua (Пенсійний фонд)",
-   "ok": true,
-   "count": 20,
-   "via": "html-auto",
-   "sec": 26.4,
-   "ts": 1797889821,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889795,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889795,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 67,
-   "via": "prozorro: стрічка 1 стор., від 21.12 21:26Z, у регіоні 70, без деталей 0, повний прохід",
-   "sec": 11.4,
-   "ts": 1797889806,
-   "cursor": 1797889795
-  },
-  {
-   "source": "Prozorro.Sale: аукціони Вінниччини",
-   "ok": true,
-   "count": 28,
-   "via": "sale: від 21.12, сторінок 251, записів 2508, у регіоні 28, повний прохід",
-   "sec": 17.7,
-   "ts": 1797889812,
-   "cursor": 1797889795
-  },
-  {
-   "source": "СЕТАМ: аукціони Вінниччини",
-   "ok": true,
-   "count": 25,
-   "via": "setam: сторінок 9, лотів 25, по сторінках [20, 5, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
-   "sec": 13.0,
-   "ts": 1797889808,
-   "cursor": null
-  },
-  {
-   "source": "Crossref: автори з Вінниці",
-   "ok": true,
-   "count": 67,
-   "via": "science/crossref: від 2026-11-11, знайдено 67",
-   "sec": 2.5,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "Violity: лоти з вінницькою прив'язкою",
-   "ok": true,
-   "count": 428,
-   "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.1,
-   "ts": 1797889795,
-   "cursor": null
-  },
-  {
-   "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
-   "ok": true,
-   "count": 293,
-   "via": "history/library: подій 293, по місяцях [41, 33, 23, 16, 29, 24, 19, 20, 30, 19, 20, 19], без дня 1, збій порядку 0, без точної дати (на 1-ше число) 17, пропущено біографій героїв 58",
-   "sec": 1.5,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "Історія: календар пам'ятних дат 2027 (Нацрада)",
-   "ok": true,
-   "count": 14,
-   "via": "history/nrada: подій 14",
-   "sec": 1.5,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "Історія: святкові й пам'ятні дні 2027 (закон)",
-   "ok": true,
-   "count": 165,
-   "via": "history/file: подій 165",
-   "sec": 0.0,
-   "ts": 1797889795,
-   "cursor": null
-  },
-  {
-   "source": "t.me/kpszsu · Повітряні Сили ЗС",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889795,
-   "cursor": null
-  },
-  {
-   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/ladyzhyn_info · Ладижин Інфо",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/UOCVin · Вінницька єпархія УПЦ",
-   "ok": true,
-   "count": 6,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnichany · Ми Вінничани: Медіацентр",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
-   "ok": true,
-   "count": 15,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/VinnytsiaODA · Вінницька ОДА/ОВА",
-   "ok": true,
-   "count": 16,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889796,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnitsa_info · Вінниця.info",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/moment_vinnytsia · Вінниця Момент",
-   "ok": true,
-   "count": 15,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnicatruexa · Труха Вінниця",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/mnb_vinn · Вінниця Місто над Бугом",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
-   "ok": true,
-   "count": 16,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/zakarpatskaODA · Віктор Микита (Закарпаття)",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinrada · Вінницька обласна Рада",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinbazar_fast · Новини Вінниця Vinbazar",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/bilozirlarysa · Лариса Білозір",
-   "ok": true,
-   "count": 12,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/Koretskyi_official · Сергій Корецький",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889797,
-   "cursor": null
-  },
-  {
-   "source": "t.me/svyrydenkoy · Юлія Свириденко",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/Ukrenergo · Укренерго",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/NataliaZabolotna_VinODA · Наталія Заболотна ОВА",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/I_Vyhivskyi · Іван Вигівський МВС",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/DPSUkr · ДПСУ",
-   "ok": true,
-   "count": 17,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/UA_Military_Police · Військова служба правопорядку ЗСУ",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/minjustofficial · Мін'юст",
-   "ok": true,
-   "count": 5,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/zatyshnoVinnytsia · Затишно space Вінниця",
-   "ok": true,
-   "count": 4,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/i_mariupol_vin · ЯМаріуполь. Вінниця",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/dmytro_lubinetzs · Омбудсман Лубінець",
-   "ok": true,
-   "count": 15,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnytsia_city_court · Вінницький міський суд",
-   "ok": true,
-   "count": 19,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/Koord_shtab · Координаційний штаб (полонені)",
-   "ok": true,
-   "count": 4,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/borzova_i_n · Ірина Борзова",
-   "ok": true,
-   "count": 13,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/bershad_sos · Бершадська ТГ",
-   "ok": true,
-   "count": 1,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889798,
-   "cursor": null
-  },
-  {
-   "source": "t.me/MinInfraUA · Мінрозвитку (МінІнфра)",
-   "ok": true,
-   "count": 5,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/KlymenkoUA_Official · Ігор Клименко (МВС)",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/kryzhopilinfo · Крижопільська громада",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.4,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/morgunovofficial · Сергій Моргунов",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/koziatynskamiskarada · Козятинська міськрада",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/khmilnyk_patrolpolice · Патрульна поліція Хмільницького району",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/meteovnua · Прогноз погоди ЦГМ",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/dou_vinnytsia · dou_vinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889799,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SBUkr · СБУ",
-   "ok": true,
-   "count": 7,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/district_vn · Вінницько-Хутірський СО ВМР",
-   "ok": true,
-   "count": 12,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/patrolpolice_vinnytsia · Патрульна поліція Вінницької області",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/energyofukraine · МІНЕНЕРГО",
-   "ok": true,
-   "count": 13,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/PohodaNatalka · Погода від Наталки Діденко",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vas_gov_ua · Вінницький апеляційний суд",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/andrewkovalov · Андрій Ковальов",
-   "ok": true,
-   "count": 18,
-   "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/igorsmelyansky · Igor Smelyansky",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vingaz · Вінницька філія Газмережі",
-   "ok": true,
-   "count": 7,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnytsiawolves · Vinnytsia Wolves",
-   "ok": true,
-   "count": 13,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinvoda_info · Вінницяобленводоканал",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnytsia_ocu · Вінницько-Барська єпархія ПЦУ",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889800,
-   "cursor": null
-  },
-  {
-   "source": "t.me/ProkuraturaVin · Вінницька обласна прокуратура",
-   "ok": true,
-   "count": 5,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/footballvinnytsia · Футбольна Вінниччина",
-   "ok": true,
-   "count": 18,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/Vinnytsia_to_go · Моя Вінниця Афіша",
-   "ok": true,
-   "count": 10,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinn_maf · Вінницька міська асоціація футболу",
-   "ok": true,
-   "count": 4,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/AFVO_official · Асоціація футзалу Вінницької області",
-   "ok": true,
-   "count": 16,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/ukrposhta_news · Укрпошта News",
-   "ok": true,
-   "count": 12,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/roadcontrolvn · Дорожний Контроль Вінниця",
-   "ok": true,
-   "count": 17,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vmrdsp · Департамент соцполітики ВМР",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889801,
-   "cursor": null
-  },
-  {
-   "source": "t.me/VolodymyrGroysman · Volodymyr Groysman",
-   "ok": true,
-   "count": 19,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/centr_hotovnosti_vinnytsia · Центр готовності цивільних Вінниця",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnitsaboxing · Федерація боксу Вінницької області",
-   "ok": true,
-   "count": 6,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/VinProstir · Простір для дітей, молоді та сімей",
-   "ok": true,
-   "count": 14,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/NyvaVinnytsya · ФК Нива Вінниця",
-   "ok": true,
-   "count": 19,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinnrff · ВРАФ Вінницька районна асоціація футболу",
-   "ok": true,
-   "count": 16,
-   "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/ssd_vinOVA · Служба у справах дітей ОВА",
-   "ok": true,
-   "count": 8,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/vinmol_dsmp · Вінниччина молодіжна ДСМП",
-   "ok": true,
-   "count": 6,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/podzharenkokateryna · Катерина Поджаренко",
-   "ok": true,
-   "count": 12,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
-   "source": "t.me/OleksiiKuleba · Олексій Кулеба",
-   "ok": true,
-   "count": 9,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797889802,
-   "cursor": null
-  },
-  {
    "source": "president.gov.ua",
    "ok": false,
    "error": "403 Client Error: Forbidden for url: https://www.president.gov.ua/rss/news.rss",
@@ -2235,6 +1578,680 @@
    "error": "HTTPSConnectionPool(host='www.uz.gov.ua', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uz.gov.ua', p",
    "sec": 25.4,
    "ts": 1797889827,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 66,
+   "via": "prozorro: стрічка 1 стор., від 21.12 21:39Z, у регіоні 69, без деталей 0, повний прохід",
+   "sec": 10.3,
+   "ts": 1797890357,
+   "cursor": 1797890347
+  },
+  {
+   "source": "Violity: лоти з вінницькою прив'язкою",
+   "ok": true,
+   "count": 428,
+   "via": "lots: у файлі 428, лотів 428",
+   "sec": 0.0,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/kpszsu · Повітряні Сили ЗС",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.8,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/ladyzhyn_info · Ладижин Інфо",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/UOCVin · Вінницька єпархія УПЦ",
+   "ok": true,
+   "count": 6,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnichany · Ми Вінничани: Медіацентр",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
+   "ok": true,
+   "count": 15,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/VinnytsiaODA · Вінницька ОДА/ОВА",
+   "ok": true,
+   "count": 16,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnitsa_info · Вінниця.info",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/moment_vinnytsia · Вінниця Момент",
+   "ok": true,
+   "count": 15,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890347,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnicatruexa · Труха Вінниця",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/mnb_vinn · Вінниця Місто над Бугом",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
+   "ok": true,
+   "count": 16,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/zakarpatskaODA · Віктор Микита (Закарпаття)",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinrada · Вінницька обласна Рада",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinbazar_fast · Новини Вінниця Vinbazar",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/bilozirlarysa · Лариса Білозір",
+   "ok": true,
+   "count": 12,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/Koretskyi_official · Сергій Корецький",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/svyrydenkoy · Юлія Свириденко",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/Ukrenergo · Укренерго",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/NataliaZabolotna_VinODA · Наталія Заболотна ОВА",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/I_Vyhivskyi · Іван Вигівський МВС",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/DPSUkr · ДПСУ",
+   "ok": true,
+   "count": 17,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/UA_Military_Police · Військова служба правопорядку ЗСУ",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/minjustofficial · Мін'юст",
+   "ok": true,
+   "count": 5,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/zatyshnoVinnytsia · Затишно space Вінниця",
+   "ok": true,
+   "count": 4,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/i_mariupol_vin · ЯМаріуполь. Вінниця",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/dmytro_lubinetzs · Омбудсман Лубінець",
+   "ok": true,
+   "count": 15,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnytsia_city_court · Вінницький міський суд",
+   "ok": true,
+   "count": 19,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/Koord_shtab · Координаційний штаб (полонені)",
+   "ok": true,
+   "count": 4,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/borzova_i_n · Ірина Борзова",
+   "ok": true,
+   "count": 13,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/bershad_sos · Бершадська ТГ",
+   "ok": true,
+   "count": 1,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890348,
+   "cursor": null
+  },
+  {
+   "source": "t.me/MinInfraUA · Мінрозвитку (МінІнфра)",
+   "ok": true,
+   "count": 5,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/KlymenkoUA_Official · Ігор Клименко (МВС)",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/kryzhopilinfo · Крижопільська громада",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/morgunovofficial · Сергій Моргунов",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/koziatynskamiskarada · Козятинська міськрада",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/khmilnyk_patrolpolice · Патрульна поліція Хмільницького району",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/meteovnua · Прогноз погоди ЦГМ",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/dou_vinnytsia · dou_vinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SBUkr · СБУ",
+   "ok": true,
+   "count": 7,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/district_vn · Вінницько-Хутірський СО ВМР",
+   "ok": true,
+   "count": 12,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/patrolpolice_vinnytsia · Патрульна поліція Вінницької області",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/energyofukraine · МІНЕНЕРГО",
+   "ok": true,
+   "count": 13,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/PohodaNatalka · Погода від Наталки Діденко",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vas_gov_ua · Вінницький апеляційний суд",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/andrewkovalov · Андрій Ковальов",
+   "ok": true,
+   "count": 18,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/igorsmelyansky · Igor Smelyansky",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vingaz · Вінницька філія Газмережі",
+   "ok": true,
+   "count": 7,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnytsiawolves · Vinnytsia Wolves",
+   "ok": true,
+   "count": 13,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinvoda_info · Вінницяобленводоканал",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnytsia_ocu · Вінницько-Барська єпархія ПЦУ",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/ProkuraturaVin · Вінницька обласна прокуратура",
+   "ok": true,
+   "count": 5,
+   "via": "telegram",
+   "sec": 0.4,
+   "ts": 1797890349,
+   "cursor": null
+  },
+  {
+   "source": "t.me/footballvinnytsia · Футбольна Вінниччина",
+   "ok": true,
+   "count": 18,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/Vinnytsia_to_go · Моя Вінниця Афіша",
+   "ok": true,
+   "count": 10,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinn_maf · Вінницька міська асоціація футболу",
+   "ok": true,
+   "count": 4,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/AFVO_official · Асоціація футзалу Вінницької області",
+   "ok": true,
+   "count": 16,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/ukrposhta_news · Укрпошта News",
+   "ok": true,
+   "count": 12,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/roadcontrolvn · Дорожний Контроль Вінниця",
+   "ok": true,
+   "count": 17,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vmrdsp · Департамент соцполітики ВМР",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/VolodymyrGroysman · Volodymyr Groysman",
+   "ok": true,
+   "count": 19,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/centr_hotovnosti_vinnytsia · Центр готовності цивільних Вінниця",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnitsaboxing · Федерація боксу Вінницької області",
+   "ok": true,
+   "count": 6,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/VinProstir · Простір для дітей, молоді та сімей",
+   "ok": true,
+   "count": 14,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/NyvaVinnytsya · ФК Нива Вінниця",
+   "ok": true,
+   "count": 19,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnrff · ВРАФ Вінницька районна асоціація футболу",
+   "ok": true,
+   "count": 16,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/ssd_vinOVA · Служба у справах дітей ОВА",
+   "ok": true,
+   "count": 8,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinmol_dsmp · Вінниччина молодіжна ДСМП",
+   "ok": true,
+   "count": 6,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1797890350,
+   "cursor": null
+  },
+  {
+   "source": "t.me/podzharenkokateryna · Катерина Поджаренко",
+   "ok": true,
+   "count": 12,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890351,
+   "cursor": null
+  },
+  {
+   "source": "t.me/OleksiiKuleba · Олексій Кулеба",
+   "ok": true,
+   "count": 9,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797890351,
+   "cursor": null
+  },
+  {
+   "source": "vmr.gov.ua (Вінницька міська рада)",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.vmr.gov.ua', port=443): Max retries exceeded with url: /novyny-mista (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vmr",
+   "sec": 25.4,
+   "ts": 1797890375,
+   "cursor": null
+  },
+  {
+   "source": "vn.npu.gov.ua (Поліція Вінниччини)",
+   "ok": true,
+   "count": 0,
+   "via": "html",
+   "sec": 0.9,
+   "ts": 1797890351,
    "cursor": null
   }
  ],
@@ -8231,6 +8248,62 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
+  },
+  {
+   "id": "b1c40a953dac21f9",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Оброблені фрукти та овочі",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024894-a",
+   "published": "2026-12-21T21:56:18.598247+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 798 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:59:07.134159+00:00"
+  },
+  {
+   "id": "bb4492cb887196ca",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Мило рідке",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024875-a",
+   "published": "2026-12-21T21:52:48.107136+00:00",
+   "summary": "Великокісницький ліцей Ямпільської міської ради Вінницької області. Очікувана вартість: 4,850 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:59:07.134159+00:00"
+  },
+  {
+   "id": "4575365e59a234aa",
+   "source": "t.me/kpszsu · Повітряні Сили ЗС",
+   "title": "🏍 Чернігівщина: Реактивний БпЛА курсом на Ічню/Прилуки.",
+   "link": "https://t.me/kpszsu/106890",
+   "published": "2026-12-21T21:50:58+00:00",
+   "summary": "🏍 Чернігівщина: Реактивний БпЛА курсом на Ічню/Прилуки.",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:59:07.134159+00:00"
+  },
+  {
+   "id": "323942adff6627fb",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Картопля",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024866-a",
+   "published": "2026-12-21T21:50:24.879122+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 2,900 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:59:07.134159+00:00"
   },
   {
    "id": "55c02b5ff4ca0deb",
@@ -23457,45 +23530,6 @@
    "group": "oblast",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "2880350cfac0a677",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "44320000-9 - Кабелі та супутня продукція",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013727-a",
-   "published": "2026-12-21T12:47:16.924049+00:00",
-   "summary": "Тульчинський центр первинної медико-санітарної допомоги Тульчинської міської ради. Очікувана вартість: 11,668 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "4cb458def6d3d538",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Теплова енергія",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-007326-a",
-   "published": "2026-12-21T12:47:11.656014+00:00",
-   "summary": "ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ №8 \"БАРВІНОК\" ЖМЕРИНСЬКОЇ МІСЬКОЇ ТЕРИТОРІАЛЬНОЇ ГРОМАДИ . Очікувана вартість: 183,065 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "7b2055f1b1f4302d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги з виготовлення проектної документації по об’єкту: «Влаштування комерційного вузла обліку теплової енергії в КНТ «Перше Вінницьке територіальне медичне об´єднання» на будівлю господарського корпусу за адресою: м. Вінниця, Хмельницьке шосе, 98-Б» (код ДК 021:2015: 71240000-2 -Архітектурні інженерні та планувальні послуги)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-014022-a",
-   "published": "2026-12-21T12:46:48.932543+00:00",
-   "summary": "Комунальне некомерційне товариство \"Перше Вінницьке територіальне медичне об’єднання\". Очікувана вартість: 13,700 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницьке",
-    "вінниця"
-   ],
-   "in_title": true,
    "first_seen": "2026-12-21T12:54:30.711341+00:00"
   },
   {
@@ -77839,5 +77873,5 @@
    "first_seen": "2026-12-21T10:59:39.719448+00:00"
   }
  ],
- "updated": "2026-12-21T21:49:55.029854+00:00"
+ "updated": "2026-12-21T21:59:07.134159+00:00"
 }
