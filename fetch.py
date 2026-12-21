@@ -1259,8 +1259,9 @@ def main():
     if cfg.get("max_age_days"):
         cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).isoformat()
         gages = cfg.get("max_age_days_group") or {}
-        items = [i for i in items if i["published"] >= cutoff and
-                 (i.get("group") not in gages or i["published"] >= (now - dt.timedelta(days=gages[i["group"]])).isoformat())]
+        items = [i for i in items if i["published"] >= (
+                 (now - dt.timedelta(days=gages[i["group"]])).isoformat() if i.get("group") in gages
+                 else cutoff)]
     items.sort(key=lambda i: i["published"], reverse=True)
     # ліміт — на кожну вкладку окремо, щоб потік закупівель не витісняв новини
     caps = cfg.get("max_items_per_group") or {}
