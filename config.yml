@@ -554,7 +554,12 @@ sources:
   type: europeana
   group: collections
   lookback_days: 400
-  min_gap_minutes: 1
+  min_gap_minutes: 360
+- name: 'eBay: лоти з Вінницею в назві'
+  url: https://www.ebay.com/
+  type: ebay
+  group: lots
+  min_gap_minutes: 180
 - name: 'Історія: знаменні й пам''ятні дати Вінниччини 2027 (бібліотека)'
   type: history
   parser: library

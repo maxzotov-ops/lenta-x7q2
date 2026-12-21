@@ -848,7 +848,51 @@ def fetch_europeana(src):
     src["_via"] = f"europeana: від {since[:10]}, всього {total}, взято {len(out)}"
     return out
 
-FETCHERS = {"europeana": fetch_europeana, "lots_file": fetch_lots_file, "science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
+def fetch_ebay(src):
+    """Оголошення eBay (Browse API) зі згадкою Вінниці: листівки, карти, значки, монети. Ключі — секрети EBAY_CLIENT_ID / EBAY_CLIENT_SECRET."""
+    cid, sec = os.environ.get("EBAY_CLIENT_ID", "").strip(), os.environ.get("EBAY_CLIENT_SECRET", "").strip()
+    if not cid or not sec:
+        src["_via"] = "ebay: немає секретів EBAY_CLIENT_ID/EBAY_CLIENT_SECRET"
+        return []
+    out, stats = [], []
+    try:
+        r = requests.post("https://api.ebay.com/identity/v1/oauth2/token", auth=(cid, sec), timeout=30,
+                          headers={"User-Agent": UA}, data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"})
+        if r.status_code != 200:
+            src["_via"] = f"ebay: токен HTTP {r.status_code}"
+            return []
+        tok = r.json().get("access_token", "")
+        terms = src.get("terms") or ["Vinnytsia", "Vinnitsa", "Vinnica", "Winnica", "Winniza", "Вінниця", "Винница"]
+        q = "(" + ",".join(terms) + ")"
+        for mp in src.get("marketplaces") or ["EBAY_DE", "EBAY_PL", "EBAY_US", "EBAY_GB"]:
+            rr = requests.get("https://api.ebay.com/buy/browse/v1/item_summary/search", timeout=40,
+                              headers={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": mp, "User-Agent": UA},
+                              params={"q": q, "limit": 100, "sort": "newlyListed"})
+            if rr.status_code != 200:
+                stats.append(f"{mp}:HTTP {rr.status_code}")
+                continue
+            got = 0
+            for w in rr.json().get("itemSummaries") or []:
+                title = (w.get("title") or "").strip()
+                link = (w.get("itemWebUrl") or "").split("?")[0]
+                if not title or not link or not EUR_RX.search(title):
+                    continue                                  # лишаємо лише ті, де Вінниця є в назві
+                pr = w.get("price") or {}
+                bits = ["eBay " + mp.replace("EBAY_", "")]
+                if pr.get("value"):
+                    bits.append(f"Ціна: {pr['value']} {pr.get('currency', '')}")
+                if (w.get("itemLocation") or {}).get("country"):
+                    bits.append("Країна: " + w["itemLocation"]["country"])
+                out.append(make_item(src["name"], title[:200], link, _sci_date((w.get("itemCreationDate") or "")[:10]), ". ".join(bits) + "."))
+                got += 1
+            stats.append(f"{mp}:{got}")
+    except Exception as e:
+        src["_via"] = "ebay: помилка " + type(e).__name__
+        return out
+    src["_via"] = "ebay: " + ", ".join(stats) + f"; разом {len(out)}"
+    return out
+
+FETCHERS = {"ebay": fetch_ebay, "europeana": fetch_europeana, "lots_file": fetch_lots_file, "science": fetch_science, "auto": fetch_auto, "rss": fetch_rss, "trends": fetch_trends, "html": fetch_html, "telegram": fetch_telegram, "probe": fetch_probe, "prozorro": fetch_prozorro, "prozorro_sale": fetch_prozorro_sale, "setam": fetch_setam, "history": fetch_history}
 
 
 DATE_TYPES = ("auto", "html", "rss")      # джерела, де дата може бути невідомою → читаємо її зі сторінки статті
