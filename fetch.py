@@ -794,6 +794,9 @@ def fetch_lots_file(src):
     return out
 
 
+EUR_RX = re.compile(r"vinnyts|vinnit|vinnic|winnic|winniz|вінниц|винниц|вінничч", re.I)
+
+
 def fetch_europeana(src):
     """Колекції Europeana (архівні фото, карти, документи, поштівки) зі згадкою Вінниці. Ключ — секрет EUROPEANA_API_KEY (в логах не показується)."""
     key = os.environ.get("EUROPEANA_API_KEY", "").strip()
@@ -824,7 +827,11 @@ def fetch_europeana(src):
                 link = link.split("?")[0] if "europeana.eu" in link else link
                 if not title or not link:
                     continue
-                bits = ["Europeana"]
+                blob = json.dumps({k: v for k, v in w.items() if k not in ("guid", "link", "edmPreview", "edmIsShownBy", "rights", "id")}, ensure_ascii=False)
+                m = EUR_RX.search(blob)
+                if not m:
+                    continue                                  # повнотекстовий пошук Europeana дає багато шуму — лишаємо лише записи, де справді є Вінниця
+                bits = ["Europeana", "Збіг: " + m.group(0)]
                 if w.get("dataProvider"):
                     bits.append(w["dataProvider"][0])
                 if w.get("year"):
@@ -1256,6 +1263,7 @@ def main():
     items = list(old.values())
     for i in items:
         i.setdefault("group", "oblast")
+    items = [i for i in items if i.get("group") != "collections" or EUR_RX.search((i.get("title") or "") + " " + (i.get("summary") or ""))]
     if cfg.get("max_age_days"):
         cutoff = (now - dt.timedelta(days=cfg["max_age_days"])).isoformat()
         gages = cfg.get("max_age_days_group") or {}

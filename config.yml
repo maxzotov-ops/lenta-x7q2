@@ -554,7 +554,7 @@ sources:
   type: europeana
   group: collections
   lookback_days: 400
-  min_gap_minutes: 60
+  min_gap_minutes: 1
 - name: 'Історія: знаменні й пам''ятні дати Вінниччини 2027 (бібліотека)'
   type: history
   parser: library
