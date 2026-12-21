@@ -84,6 +84,130 @@ sources:
 - name: vn.cdc.gov.ua
   url: https://vn.cdc.gov.ua/news/
   group: city
+- name: 'osvita.vmr.gov.ua (Департамент освіти ВМР)'
+  url: https://osvita.vmr.gov.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vin.tax.gov.ua (ГУ ДПС у Вінницькій області)'
+  url: https://vin.tax.gov.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vmte.vn.ua (Вінницяміськтеплоенерго)'
+  url: https://vmte.vn.ua/public/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinvk.com.ua (Вінницяоблводоканал)'
+  url: https://vinvk.com.ua/uk/
+  group: city
+  min_gap_minutes: 180
+- name: 'kpvote.com.ua (Вінницяоблтеплоенерго)'
+  url: https://kpvote.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'depo.vn.ua (Вінницька транспортна компанія)'
+  url: https://depo.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'ecovin.com.ua (ЕкоВін)'
+  url: https://ecovin.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinkombinat.com (Комбінат комунальних підприємств)'
+  url: https://vinkombinat.com/
+  group: city
+  min_gap_minutes: 180
+- name: 'voobti.com.ua (ВООБТІ)'
+  url: https://voobti.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vn.grmu.com.ua (Газорозподільні мережі України, Вінницька філія)'
+  url: https://vn.grmu.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vin.enera.ua (Енера Вінниця)'
+  url: https://vin.enera.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinnytsia.city (Visit Vinnytsia, туристичний сайт)'
+  url: https://vinnytsia.city/
+  group: city
+  min_gap_minutes: 180
+- name: 'vokl.org (Обласна клінічна лікарня ім. Пирогова)'
+  url: https://vokl.org/
+  group: city
+  min_gap_minutes: 180
+- name: 'prco.vn.ua (Подільський регіональний центр онкології)'
+  url: https://www.prco.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vodkl.org.ua (Обласна дитяча клінічна лікарня)'
+  url: https://vodkl.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'mkl3.vn.ua (Міська клінічна лікарня №3)'
+  url: https://mkl3.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'cpmsd1vn.com (ЦПМСД №1)'
+  url: https://www.cpmsd1vn.com/
+  group: city
+  min_gap_minutes: 180
+- name: 'vincentr4.pmsd.net.ua (ЦПМСД №4)'
+  url: https://vincentr4.pmsd.net.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vincentr5.pmsd.org.ua (ЦПМСД №5)'
+  url: https://vincentr5.pmsd.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'academia.vinnica.ua (Вінницька академія безперервної освіти)'
+  url: http://academia.vinnica.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vmvpu.vn.ua (Коледж цифрових технологій та підприємництва)'
+  url: https://vmvpu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vtc.vn.ua (Вінницький технічний фаховий коледж)'
+  url: https://vtc.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch1.vn.ua (Гуманітарний ліцей №1)'
+  url: https://sch1.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vin11.licey.org.ua (Ліцей №11)'
+  url: https://vin11.licey.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 's26.edu.vn.ua (Ліцей №26)'
+  url: https://s26.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch32.edu.vn.ua (Ліцей №32)'
+  url: https://sch32.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinobu.vn.ua (Обласна бібліотека для юнацтва)'
+  url: https://vinobu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vincppk.vn.ua (Регіональний центр підвищення кваліфікації)'
+  url: https://vincppk.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'ardvin.org.ua (Агенція регіонального розвитку)'
+  url: https://ardvin.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'gromada.vn.ua (Фонд громади «Подільська громада»)'
+  url: https://gromada.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinncharity.org.ua (БФ «Вінниця — комфортне та безпечне місто»)'
+  url: https://vinncharity.org.ua/
+  group: city
+  min_gap_minutes: 180
 - name: vin.gp.gov.ua · через Google
   url: https://news.google.com/rss/search?q=site%3Avin.gp.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
   group: city
