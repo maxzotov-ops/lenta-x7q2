@@ -84,68 +84,20 @@ sources:
 - name: vn.cdc.gov.ua
   url: https://vn.cdc.gov.ua/news/
   group: city
-- name: 'osvita.vmr.gov.ua (Департамент освіти ВМР)'
-  url: https://osvita.vmr.gov.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vin.tax.gov.ua (ГУ ДПС у Вінницькій області)'
-  url: https://vin.tax.gov.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vmte.vn.ua (Вінницяміськтеплоенерго)'
-  url: https://vmte.vn.ua/public/
-  group: city
-  min_gap_minutes: 180
 - name: 'vinvk.com.ua (Вінницяоблводоканал)'
   url: https://vinvk.com.ua/uk/
-  group: city
-  min_gap_minutes: 180
-- name: 'kpvote.com.ua (Вінницяоблтеплоенерго)'
-  url: https://kpvote.com.ua/
   group: city
   min_gap_minutes: 180
 - name: 'depo.vn.ua (Вінницька транспортна компанія)'
   url: https://depo.vn.ua/
   group: city
   min_gap_minutes: 180
-- name: 'ecovin.com.ua (ЕкоВін)'
-  url: https://ecovin.com.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vinkombinat.com (Комбінат комунальних підприємств)'
-  url: https://vinkombinat.com/
-  group: city
-  min_gap_minutes: 180
-- name: 'voobti.com.ua (ВООБТІ)'
-  url: https://voobti.com.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vn.grmu.com.ua (Газорозподільні мережі України, Вінницька філія)'
-  url: https://vn.grmu.com.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vin.enera.ua (Енера Вінниця)'
-  url: https://vin.enera.ua/
-  group: city
-  min_gap_minutes: 180
 - name: 'vinnytsia.city (Visit Vinnytsia, туристичний сайт)'
   url: https://vinnytsia.city/
   group: city
   min_gap_minutes: 180
-- name: 'vokl.org (Обласна клінічна лікарня ім. Пирогова)'
-  url: https://vokl.org/
-  group: city
-  min_gap_minutes: 180
 - name: 'prco.vn.ua (Подільський регіональний центр онкології)'
   url: https://www.prco.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vodkl.org.ua (Обласна дитяча клінічна лікарня)'
-  url: https://vodkl.org.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'mkl3.vn.ua (Міська клінічна лікарня №3)'
-  url: https://mkl3.vn.ua/
   group: city
   min_gap_minutes: 180
 - name: 'cpmsd1vn.com (ЦПМСД №1)'
@@ -156,20 +108,12 @@ sources:
   url: https://vincentr4.pmsd.net.ua/
   group: city
   min_gap_minutes: 180
-- name: 'vincentr5.pmsd.org.ua (ЦПМСД №5)'
-  url: https://vincentr5.pmsd.org.ua/
-  group: city
-  min_gap_minutes: 180
 - name: 'academia.vinnica.ua (Вінницька академія безперервної освіти)'
   url: http://academia.vinnica.ua/
   group: city
   min_gap_minutes: 180
 - name: 'vmvpu.vn.ua (Коледж цифрових технологій та підприємництва)'
   url: https://vmvpu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vtc.vn.ua (Вінницький технічний фаховий коледж)'
-  url: https://vtc.vn.ua/
   group: city
   min_gap_minutes: 180
 - name: 'sch1.vn.ua (Гуманітарний ліцей №1)'
@@ -184,28 +128,280 @@ sources:
   url: https://s26.edu.vn.ua/
   group: city
   min_gap_minutes: 180
-- name: 'sch32.edu.vn.ua (Ліцей №32)'
-  url: https://sch32.edu.vn.ua/
+- name: 'sch20.vn.ua (Ліцей №20)'
+  url: https://sch20.vn.ua/
   group: city
   min_gap_minutes: 180
-- name: 'vinobu.vn.ua (Обласна бібліотека для юнацтва)'
-  url: https://vinobu.vn.ua/
+- name: 'sch22.edu.vn.ua (Ліцей №22)'
+  url: https://sch22.edu.vn.ua/
   group: city
   min_gap_minutes: 180
-- name: 'vincppk.vn.ua (Регіональний центр підвищення кваліфікації)'
-  url: https://vincppk.vn.ua/
+- name: 'sch27.edu.vn.ua (Ліцей №27)'
+  url: https://sch27.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch29.edu.vn.ua (Ліцей №29)'
+  url: https://sch29.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch30.edu.vn.ua (Ліцей №30 ім. Шевченка)'
+  url: http://sch30.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vl31.vn.ua (Ліцей №31)'
+  url: https://vl31.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch33.edu.vn.ua (Ліцей №33)'
+  url: https://sch33.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch2.edu.vn.ua (Ліцей №2)'
+  url: https://sch2.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch3.edu.vn.ua (Ліцей №3 ім. Коцюбинського)'
+  url: https://sch3.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vl4.edu.vn.ua (Ліцей №4)'
+  url: https://vl4.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch6.edu.vn.ua (Ліцей №6)'
+  url: https://sch6.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch7.edu.vn.ua (Ліцей №7 ім. Сухомовського)'
+  url: https://sch7.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vl8.edu.vn.ua (Ліцей №8)'
+  url: https://vl8.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vl9.edu.vn.ua (Ліцей №9)'
+  url: https://vl9.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch10.edu.vn.ua (Ліцей №10)'
+  url: http://sch10.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: '12school.com.ua (Ліцей №12)'
+  url: https://12school.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch13.edu.vn.ua (Ліцей №13)'
+  url: https://sch13.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch15.edu.vn.ua (Ліцей №15)'
+  url: https://sch15.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch16.edu.vn.ua (Ліцей №16)'
+  url: http://sch16.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'pmg17.vn.ua (Фізико-математичний ліцей №17)'
+  url: http://pmg17.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch18.edu.vn.ua (Ліцей №18)'
+  url: http://sch18.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch19.edu.vn.ua (Ліцей №19)'
+  url: https://sch19.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: '21.vn.ua (Ліцей №21)'
+  url: https://21.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch23.edu.vn.ua (Ліцей №23)'
+  url: https://sch23.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'site.sch35.net (Ліцей №35)'
+  url: https://site.sch35.net/
+  group: city
+  min_gap_minutes: 180
+- name: 'vcnuft.vn.ua (Вінницький фаховий коледж НУХТ)'
+  url: https://vcnuft.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnzcpto1.vn.ua (Індустріальний професійний коледж)'
+  url: https://dnzcpto1.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'epfk.vn.ua (Економіко-правовий фаховий коледж)'
+  url: https://epfk.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'sch11.edu.vn.ua (Ліцей №11, основний сайт)'
+  url: https://sch11.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz9.edu.vn.ua (ЗДО №9)'
+  url: https://dnz9.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'zdo10.edu.vn.ua (ЗДО №10)'
+  url: https://zdo10.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz11.dnz.in.ua (ЗДО №11)'
+  url: https://dnz11.dnz.in.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz14.dnz.in.ua (ЗДО №14)'
+  url: https://dnz14.dnz.in.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz18.edu.vn.ua (ЗДО №18)'
+  url: https://dnz18.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'zdo20.edu.vn.ua (ЗДО №20)'
+  url: https://zdo20.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'olenka.vn.ua (ЗДО №21)'
+  url: https://olenka.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'nezabudka.vn.ua (ЗДО №28)'
+  url: https://nezabudka.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz37.edu.vn.ua (ЗДО №37)'
+  url: https://dnz37.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz43.edu.vn.ua (ЗДО №43)'
+  url: https://dnz43.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'zdo58.dnz.in.ua (ЗДО №58)'
+  url: https://zdo58.dnz.in.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'dnz60.edu.vn.ua (ЗДО №60)'
+  url: http://dnz60.edu.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vndnz77.org.ua (ЗДО №77)'
+  url: https://vndnz77.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'amadeya.com (Ліцей «Амадея»)'
+  url: https://amadeya.com/
+  group: city
+  min_gap_minutes: 180
+- name: 'babybestvin.vn.ua (ЗДО «Бейбі бест»)'
+  url: https://babybestvin.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'frankolibrary.com (Дитячий ресурс бібліотеки ім. Франка)'
+  url: https://frankolibrary.com/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinbiblio.com.ua (Міська централізована бібліотечна система)'
+  url: https://vinbiblio.com.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'lib.vntu.edu.ua (Бібліотека ВНТУ)'
+  url: https://lib.vntu.edu.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'new.vnmu.edu.ua/library (Бібліотека ВНМУ)'
+  url: https://new.vnmu.edu.ua/library
+  group: city
+  min_gap_minutes: 180
+- name: 'library.vspu.edu.ua (Бібліотека ВДПУ)'
+  url: https://library.vspu.edu.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'library.donnu.edu.ua (Бібліотека ДонНУ)'
+  url: https://library.donnu.edu.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vinmedlib.org.ua (Медична бібліотека ВОУНБ)'
+  url: https://vinmedlib.org.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vsau.org/studentamm/biblioteka (Бібліотека ВНАУ)'
+  url: https://vsau.org/studentamm/biblioteka
+  group: city
+  min_gap_minutes: 180
+- name: 'vtei.com.ua (Бібліотека Вінницького торговельно-економічного інституту ДТЕУ)'
+  url: http://www.vtei.com.ua/index.php/theme/biblioteka
+  group: city
+  min_gap_minutes: 180
+- name: 'ir.vtei.edu.ua (Репозиторій Вінницького торговельно-економічного інституту ДТЕУ)'
+  url: https://ir.vtei.edu.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vna.court.gov.ua (Вінницький апеляційний суд)'
+  url: https://vna.court.gov.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'filarm.vn.ua (обласна філармонія)'
+  url: https://filarm.vn.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vin.dcz.gov.ua (обласний центр зайнятості)'
+  url: https://vin.dcz.gov.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vn.ukrstat.gov.ua (статистика області)'
+  url: https://www.vn.ukrstat.gov.ua/
+  group: city
+  min_gap_minutes: 180
+- name: 'vn.npu.gov.ua (поліція) · через Google'
+  url: https://news.google.com/rss/search?q=site%3Avn.npu.gov.ua%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: театри, філармонія, музеї · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%D1%82%D0%B5%D0%B0%D1%82%D1%80%20OR%20%D1%84%D1%96%D0%BB%D0%B0%D1%80%D0%BC%D0%BE%D0%BD%D1%96%D1%8F%20OR%20%D0%BC%D1%83%D0%B7%D0%B5%D0%B9%20OR%20%D0%B2%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Нива Вінниця, футбол · через Google'
+  url: https://news.google.com/rss/search?q=%22%D0%9D%D0%B8%D0%B2%D0%B0%22%20%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: спорт, змагання · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%D1%81%D0%BF%D0%BE%D1%80%D1%82%20%D0%B7%D0%BC%D0%B0%D0%B3%D0%B0%D0%BD%D0%BD%D1%8F%20%D1%87%D0%B5%D0%BC%D0%BF%D1%96%D0%BE%D0%BD%D0%B0%D1%82%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: транспорт, трамвай, маршрути · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%D1%82%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9%20OR%20%D1%82%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%D0%B1%D1%83%D1%81%20OR%20%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D0%B8%20OR%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: відключення світла й води · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%D0%B2%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F%20OR%20%D0%B3%D1%80%D0%B0%D1%84%D1%96%D0%BA%D0%B8%20OR%20%D0%B0%D0%B2%D0%B0%D1%80%D1%96%D1%8F%29%20%28%D1%81%D0%B2%D1%96%D1%82%D0%BB%D0%BE%20OR%20%D0%B2%D0%BE%D0%B4%D0%B0%20OR%20%D0%BE%D0%BF%D0%B0%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: ІТ Асоціація, бізнес · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%22%D0%86%D0%A2%20%D0%90%D1%81%D0%BE%D1%86%D1%96%D0%B0%D1%86%D1%96%D1%8F%22%20OR%20%D0%86%D0%A2-%D0%BA%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%20OR%20%D0%B1%D1%96%D0%B7%D0%BD%D0%B5%D1%81%20OR%20%D1%96%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D1%96%D1%97%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: суди, вироки · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%D1%81%D1%83%D0%B4%20%D0%B2%D0%B8%D1%80%D0%BE%D0%BA%20OR%20%D1%83%D1%85%D0%B2%D0%B0%D0%BB%D0%B0%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: Громадський бюджет, ЦНАП, рішення міськради · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%22%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%20%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D1%85%20%D1%96%D0%BD%D1%96%D1%86%D1%96%D0%B0%D1%82%D0%B8%D0%B2%22%20OR%20%D0%A6%D0%9D%D0%90%D0%9F%20OR%20%D0%B2%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%BE%D0%BC%20OR%20%D1%81%D0%B5%D1%81%D1%96%D1%8F%20%D0%BC%D1%96%D1%81%D1%8C%D0%BA%D1%80%D0%B0%D0%B4%D0%B8%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
+  group: city
+  min_gap_minutes: 180
+- name: 'Вінниця: екологія, благоустрій, ремонт доріг · через Google'
+  url: https://news.google.com/rss/search?q=%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20%28%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%83%D1%81%D1%82%D1%80%D1%96%D0%B9%20OR%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B4%D0%BE%D1%80%D1%96%D0%B3%20OR%20%D0%B5%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D1%96%D1%8F%20OR%20%D0%BE%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F%29%20when%3A14d&hl=uk&gl=UA&ceid=UA:uk
   group: city
   min_gap_minutes: 180
 - name: 'ardvin.org.ua (Агенція регіонального розвитку)'
   url: https://ardvin.org.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'gromada.vn.ua (Фонд громади «Подільська громада»)'
-  url: https://gromada.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vinncharity.org.ua (БФ «Вінниця — комфортне та безпечне місто»)'
-  url: https://vinncharity.org.ua/
   group: city
   min_gap_minutes: 180
 - name: vin.gp.gov.ua · через Google
