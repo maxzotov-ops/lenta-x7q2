@@ -1359,33 +1359,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 11,
-   "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797845912,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.5,
-   "ts": 1797845912,
-   "cursor": null
-  },
-  {
-   "source": "Prozorro: закупівлі Вінниччини",
-   "ok": true,
-   "count": 491,
-   "via": "prozorro: стрічка 13 стор., від 20.12 20:28Z, у регіоні 689, без деталей 0, повний прохід",
-   "sec": 141.9,
-   "ts": 1797846053,
-   "cursor": 1797845912
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 4,
@@ -1446,15 +1419,6 @@
    "via": "science/zenodo: від 2026-11-11, знайдено 64",
    "sec": 4.4,
    "ts": 1797845918,
-   "cursor": null
-  },
-  {
-   "source": "Violity: лоти з вінницькою прив'язкою",
-   "ok": true,
-   "count": 428,
-   "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.0,
-   "ts": 1797845914,
    "cursor": null
   },
   {
@@ -1630,6 +1594,42 @@
    "via": "html-auto",
    "sec": 1.5,
    "ts": 1797845922,
+   "cursor": null
+  },
+  {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 11,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1797846209,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.6,
+   "ts": 1797846209,
+   "cursor": null
+  },
+  {
+   "source": "Prozorro: закупівлі Вінниччини",
+   "ok": true,
+   "count": 78,
+   "via": "prozorro: стрічка 2 стор., від 21.12 09:28Z, у регіоні 102, без деталей 0, повний прохід",
+   "sec": 24.8,
+   "ts": 1797846233,
+   "cursor": 1797846208
+  },
+  {
+   "source": "Violity: лоти з вінницькою прив'язкою",
+   "ok": true,
+   "count": 428,
+   "via": "lots: у файлі 428, лотів 428",
+   "sec": 0.1,
+   "ts": 1797846208,
    "cursor": null
   }
  ],
@@ -7556,6 +7556,18 @@
    "first_seen": "2026-12-16T18:36:47.310576+00:00"
   },
   {
+   "id": "00a8ad0172cb4000",
+   "source": "radabershad.gov.ua",
+   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
+   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-15T20:18:21.788092+00:00"
+  },
+  {
    "id": "19104a0ed7eb235a",
    "source": "kunkivska-gromada.gov.ua",
    "title": "року о 14 годині відбудеться позачергова 63 сесія Кунківської сільської ради 8 скликання. На сесію запрошуються депутати сільської ради, керівники відділів.",
@@ -7820,6 +7832,229 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
+   "id": "72edff7dc8e3c586",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги з обробки даних",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006814-a",
+   "published": "2026-12-21T09:43:25.988335+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ПЛИСКІВСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 780 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "23d97fa573137c6b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Металопластикова конструкція (двері металопластикові 2040 х 1040 мм, білі) (ДК 021:2015 “44210000-5 Конструкції та їх частини”)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006849-a",
+   "published": "2026-12-21T09:43:22.116162+00:00",
+   "summary": "ДЕРЖАВНА УСТАНОВА \"ТЕРИТОРІАЛЬНЕ МЕДИЧНЕ ОБ'ЄДНАННЯ МІНІСТЕРСТВА ВНУТРІШНІХ СПРАВ УКРАЇНИ ПО ВІННИЦЬКІЙ ОБЛАСТІ\". Очікувана вартість: 13,905 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "e8080147c3f6edf8",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "ДК 021:2015 :09210000-4 Мастильні засоби (Олива для АКПП та ГУР Barrel ATF DIII 1л.).",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006815-a",
+   "published": "2026-12-21T09:43:11.207834+00:00",
+   "summary": "Комунальне некомерційне підприємство \"Жмеринська центральна районна лікарня\" Жмеринської міської ради. Очікувана вартість: 420 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "f354d84f52a83a8b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "22600000-6 Чорнила",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006774-a",
+   "published": "2026-12-21T09:42:09.615568+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ВИЩЕ ПРОФЕСІЙНЕ УЧИЛИЩЕ М.ПОГРЕБИЩЕ\" ВІННИЦЬКОЇ ОБЛАСНОЇ РАДИ. Очікувана вартість: 510 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "5542633374aaf5c0",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Пакетний перемикач електричних кіл",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006622-a",
+   "published": "2026-12-21T09:41:42.580906+00:00",
+   "summary": "Шаргородський ліцей № 2 Шаргородської міської ради Жмеринського району Вінницької області. Очікувана вартість: 5,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "416b9b6fec89f4e0",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Силовий мідний кабель ВВГ",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006731-a",
+   "published": "2026-12-21T09:41:40.595144+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ №3 М. ВІННИЦІ\". Очікувана вартість: 194,004 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "ffd153385e245a2c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Заправка картриджа БФП НР",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006449-a",
+   "published": "2026-12-21T09:41:24.742348+00:00",
+   "summary": "Могилів-Подільська районна державна лікарня ветеринарної медицини. Очікувана вартість: 500 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
+   "id": "56bb2bf8a0f1b9ae",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Клеї",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006756-a",
+   "published": "2026-12-21T09:41:14.322754+00:00",
+   "summary": "Комунальний заклад \"Ліцей №7 Козятинської міської ради Вінницької області\". Очікувана вартість: 575 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "464a344f9ab18ed4",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електрична енергія",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006700-a",
+   "published": "2026-12-21T09:41:11.870455+00:00",
+   "summary": "Територіальне управління Державної судової адміністрації України в Вінницькій області. Очікувана вартість: 237,463 UAH. Подача пропозицій до 2026-12-24 00:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "96a382e7443e1ce2",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Виготовлення планкових щитів",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006725-a",
+   "published": "2026-12-21T09:40:50.022371+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"УЛАНІВСЬКИЙ ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\" УЛАНІВСЬКОЇ СІЛЬСЬКОЇ РАДИ ХМІЛЬНИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,224 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "fcce9d6aeae879f3",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуга по заправці, відновленню картриджів та по технічному обслуговуванню та ремонту офісної та комп'ютерної техніки.",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006719-a",
+   "published": "2026-12-21T09:40:49.429321+00:00",
+   "summary": "Комунальна установа \"Обласний пансіонат для осіб з інвалідністю та осіб похилого віку\". Очікувана вартість: 1,906 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "aaffff2df3db5b45",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Інформаційно-технічне обслуговування та ремонт техніки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006683-a",
+   "published": "2026-12-21T09:40:30.243431+00:00",
+   "summary": "Комунальний заклад \" Публічна бібліотека\" Жмеринської міської територіальної громади. Очікувана вартість: 1,450 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "0cd43ec8f9e8de0b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електропостачання житлового будинку за адресою: Гайсинський (Бершадський) р-н, с. Чернятка, вул. Судачка, буд. 33 (Кравець Д.П.) 2026/2009/13450",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006750-a",
+   "published": "2026-12-21T09:40:21.262012+00:00",
+   "summary": "АТ Вінницяобленерго. Очікувана вартість: 169,465 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницяобленерго"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "3df5aeb53b20773d",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електрична енергія",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-17-021125-a",
+   "published": "2026-12-21T09:40:14.871120+00:00",
+   "summary": "КП Браїлів-комунсервіс. Очікувана вартість: 365,742 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "8981bc45b75a2117",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Риба свіжоморожена хек б\\г (ДК021:2015- 15520000-6 \"Риба,рибне філе та інше мясо риби морожене)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006236-a",
+   "published": "2026-12-21T09:39:24.395886+00:00",
+   "summary": "БУГАКІВСЬКА ГІМНАЗІЯ БРАЦЛАВСЬКОЇ СЕЛИЩНОЇ РАДИ (БУГАКІВСЬКА ГІМНАЗІЯ). Очікувана вартість: 4,180 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
+   "id": "ffd2a06c959ce8a1",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Конструкції та їх частини",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006693-a",
+   "published": "2026-12-21T09:39:18.300494+00:00",
+   "summary": "Комунальна Установа \"Центр надання соціальних послуг\" Гайсинської міської ради. Очікувана вартість: 2,800 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:43:28.476880+00:00"
+  },
+  {
+   "id": "5818eef15981d5a6",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Інформаційні послуги",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-005924-a",
+   "published": "2026-12-21T09:39:16.682935+00:00",
+   "summary": "КУ Тростянецької селищної ради \"Тростянецький трудовий архів\". Очікувана вартість: 1,000 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
    "id": "bfa094da2b3b8348",
    "source": "Zenodo: Вінниця",
    "title": "РОЛЬ ДИЗАЙНУ У ФОРМУВАННІ МІЖКУЛЬТУРНОЇ КОМПЕТЕНТНОСТІ СТАРШОКЛАСНИКІВ В УМОВАХ ЄВРОІНТЕГРАЦІЇ",
@@ -7944,294 +8179,6 @@
    "published": "2026-12-21T09:35:50.421905+00:00",
    "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ПУБЛІЧНА БІБЛІОТЕКА\" ОЛЬГОПІЛЬСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 1,142 UAH. Статус: complete.",
    "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "18b75cbacd8c1f29",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Моніторинг ринку електричної енергії",
-   "link": "https://www.nerc.gov.ua/monitoring-rinku-elektrichnoyi-energiyi",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "b78f99beea406fba",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Моніторинг ринку природного газу",
-   "link": "https://www.nerc.gov.ua/monitoring-rinku-prirodnogo-gazu",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "b08130642fcc43c4",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Моніторинг сфери централізованого водопостачання та централізованого водовідведення",
-   "link": "https://www.nerc.gov.ua/monitoring-sferi-centralizovanogo-vodopostachannya-ta-centralizovanogo-vodovidvedennya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "88d91c8ea1b9c442",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Моніторинг сфери теплопостачання",
-   "link": "https://www.nerc.gov.ua/monitoring-sferi-teplopostachannya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "d4bd642ef697dad2",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Доброчесність та прозорість/REMIT",
-   "link": "https://www.nerc.gov.ua/dobrochesnist-ta-prozorist-remit",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "82e7658ce2e0d0b4",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Електронне звернення з питань електроенергетики",
-   "link": "https://www.nerc.gov.ua/elektronne-zvernennya-elektroenergetika",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "e20e47d4294b6b62",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Електронне звернення з питань постачання/розподілу природного газу",
-   "link": "https://www.nerc.gov.ua/elektronne-zvernennya-postachannyarozpodil-prirodnogo-gazu",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "4c39678e8a5c12dc",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Електронне звернення з питань теплопостачання",
-   "link": "https://www.nerc.gov.ua/elektronne-zvernennya-teplopostachannya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "e122415f6a7ce5df",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Електронне звернення з питань водопостачання та водовідведення",
-   "link": "https://www.nerc.gov.ua/elektronne-zvernennya-vodopostachannya-ta-vodovidvedennya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "b0c6733f83699a80",
-   "source": "nerc.gov.ua (НКРЕКП)",
-   "title": "Приєднання до електричнихмереж",
-   "link": "https://www.nerc.gov.ua/priyednannya-do-elektrichnihmerezh",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "7f24965fbb90669f",
-   "source": "dpss.gov.ua (Держпродспоживслужба)",
-   "title": "Підвищення професійної компетентності",
-   "link": "https://dpss.gov.ua/pidvishchennya-profesijnoyi-kompetentnosti",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "ecf103ffc6c6e137",
-   "source": "dpss.gov.ua (Держпродспоживслужба)",
-   "title": "Часті запитання та відповіді",
-   "link": "https://dpss.gov.ua/chasti-zapitannya-ta-vidpovidi",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "b8b1bc0f33c4986a",
-   "source": "dpss.gov.ua (Держпродспоживслужба)",
-   "title": "ДОЗВІЛ на обробку персональних даних",
-   "link": "https://dpss.gov.ua/dozvil-na-obrobku-personalnykh-danykh",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "240b768bca8be1e1",
-   "source": "dpss.gov.ua (Держпродспоживслужба)",
-   "title": "ПОВІДОМЛЕННЯ про обробку персональних даних",
-   "link": "https://dpss.gov.ua/povidomlennia-pro-obrobku-personalnykh-danykh",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "82ec74fe59420874",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "17 груд. 2026 21:53 Національний банк забезпечить безперервність управління та послідовність своєї політики",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-zabezpechit-bezperervnist-upravlinnya-ta-poslidovnist-svoyeyi-politiki",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "20f3455ad66068f0",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "4 черв. 2025 16:25 В Україні запрацює новий тип фінансової установи – банк фінансової інклюзії – парламент ухвалив відповідний закон",
-   "link": "https://bank.gov.ua/ua/news/all/v-ukrayini-zapratsyuye-noviy-tip-finansovoyi-ustanovi--bank-finansovoyi-inklyuziyi--parlament-uhvaliv-vidpovidniy-zakon",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "9a035885af651341",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "3 груд. 2026 15:00 Національний банк розпочав реалізацію плану зі зміни валюти курсоутворення",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-rozpochav-realizatsiyu-planu-zi-zmini-valyuti-kursoutvorennya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "df73f930ca0685eb",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "17 груд. 2026 14:00 Національний банк України зберіг облікову ставку на рівні 16,5%",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-ukrayini-zberig-oblikovu-stavku-na-rivni-165",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "f3527f5926fe6ddb",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "29 черв. 2026 12:30 Триває найдовший період кредитної експансії за понад п'ятнадцять років – Звіт про фінансову стабільність",
-   "link": "https://bank.gov.ua/ua/news/all/trivaye-naydovshiy-period-kreditnoyi-ekspansiyi-za-ponad-pyatnadtsyat-rokiv--zvit-pro-finansovu-stabilnist",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "efd73a10aa51d769",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лют. 2026 18:23 Здійснено чергові кроки для нарощення кредитування та впровадження в Україні норм ЄС",
-   "link": "https://bank.gov.ua/ua/news/all/zdiysneno-chergovi-kroki-dlya-naroschennya-kredituvannya-ta-vprovadjennya-v-ukrayini-norm-yes",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "aca848ced36dbc6a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "18 серп. 2026 18:21 Безготівкові розрахунки платіжними картками домінують – результати першого півріччя 2026 року",
-   "link": "https://bank.gov.ua/ua/news/all/bezgotivkovi-rozrahunki-platijnimi-kartkami-dominuyut--rezultati-pershogo-pivrichchya-2026-roku",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "da3a43f422fb874a",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "3 груд. 2026 15:00 10 запитань та відповідей про плани НБУ щодо зміни валюти курсоутворення",
-   "link": "https://bank.gov.ua/ua/news/all/10-zapitan-ta-vidpovidey-pro-plani-nbu-schodo-zmini-valyuti-kursoutvorennya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "6f1f41e80f778a86",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "5 лист. 2026 13:00 Міжнародні резерви збільшилися до 49,1 млрд дол. США за підсумками жовтня",
-   "link": "https://bank.gov.ua/ua/news/all/mijnarodni-rezervi-zbilshilisya-do-491-mlrd-dol-ssha-za-pidsumkami-jovtnya",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "430864019a0c1065",
-   "source": "bank.gov.ua (НБУ)",
-   "title": "6 груд. 2026 11:00 Національний банк ввів у обіг пам’ятну монету до 35-річчя Збройних Сил України",
-   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-vviv-u-obig-pamyatnu-monetu-do-35-richchya-zbroynih-sil-ukrayini",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
@@ -8393,18 +8340,6 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
-   "id": "39e2c7e7ea32b6bd",
-   "source": "nszu.gov.ua (НСЗУ)",
-   "title": "Національна служба здоров’я України",
-   "link": "https://nszu.gov.ua/",
-   "published": "2026-12-21T09:35:41.494983+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
    "id": "ee7efb5b6b0708ed",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "папір офісний",
@@ -8469,18 +8404,6 @@
    "mentions": [
     "вінницької"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "ffd153385e245a2c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Заправка картриджа БФП НР",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006449-a",
-   "published": "2026-12-21T09:33:36.340412+00:00",
-   "summary": "Могилів-Подільська районна державна лікарня ветеринарної медицини. Очікувана вартість: 500 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
@@ -8701,18 +8624,6 @@
     "вінницького"
    ],
    "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "8981bc45b75a2117",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Риба свіжоморожена хек б\\г (ДК021:2015- 15520000-6 \"Риба,рибне філе та інше мясо риби морожене)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-006236-a",
-   "published": "2026-12-21T09:28:26.288790+00:00",
-   "summary": "БУГАКІВСЬКА ГІМНАЗІЯ БРАЦЛАВСЬКОЇ СЕЛИЩНОЇ РАДИ (БУГАКІВСЬКА ГІМНАЗІЯ). Очікувана вартість: 4,180 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
@@ -9030,18 +8941,6 @@
    "mentions": [
     "вінницької"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "5818eef15981d5a6",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Інформаційні послуги",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-005924-a",
-   "published": "2026-12-21T09:22:01.512180+00:00",
-   "summary": "КУ Тростянецької селищної ради \"Тростянецький трудовий архів\". Очікувана вартість: 1,000 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
@@ -29669,30 +29568,6 @@
    "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
   {
-   "id": "53b8a5b7e816a127",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "картопля",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001241-a",
-   "published": "2026-12-19T10:19:46.470626+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЖМЕРИНСЬКИЙ ЛІЦЕЙ №5\". Очікувана вартість: 3,072 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "adac2556a8866e23",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "макарон тв. сортів",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001219-a",
-   "published": "2026-12-19T10:16:10.557389+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЖМЕРИНСЬКИЙ ЛІЦЕЙ №5\". Очікувана вартість: 10,800 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
    "id": "3d8907a6567616ef",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Прокурор Луганської області взяв участь в урочистостях, присвячених Дню Перемоги над нацизмом у Другій світовій війні - Новини та публікації - Луганська обласна прокуратура",
@@ -29705,18 +29580,6 @@
    "first_seen": "2026-12-19T20:13:49.741628+00:00"
   },
   {
-   "id": "fec6f5dd6e005d1b",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Мастильні засоби",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-024901-a",
-   "published": "2026-12-19T10:13:12.635311+00:00",
-   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 37,568 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
    "id": "9d2d940ca4d2bb84",
    "source": "dpsu.gov.ua (ДПСУ) · через Google",
    "title": "До уваги громадян, які планують перетинати українсько-румунський кордон через пункт пропуску «Солотвино – Сігету-Мармацієй» - ДПСУ",
@@ -29725,20 +29588,6 @@
    "summary": "До уваги громадян, які планують перетинати українсько-румунський кордон через пункт пропуску «Солотвино – Сігету-Мармацієй» ДПСУ",
    "group": "state",
    "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "568b0ef590fe10ef",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "какао порошок (80 г)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001196-a",
-   "published": "2026-12-19T10:11:43.147742+00:00",
-   "summary": "ХОМЕНКІВСЬКИЙ ЛІЦЕЙ ДЖУРИНСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 9,220 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
    "in_title": false,
    "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
@@ -29757,20 +29606,6 @@
    "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
   {
-   "id": "ce3304821eaf6a34",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Роботи з виконання функцій контролю та технічного нагляду за будівельними роботами на об’єкті будівництва.",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001183-a",
-   "published": "2026-12-19T10:10:06.668978+00:00",
-   "summary": "Квартирно-експлуатаційний відділ міста Вінниця (КЕВ м. Вінниця). Очікувана вартість: 20,000 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
    "id": "7e6510f4795a1112",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Виконувач обов’язків прокурора Луганської області повідомив про підозру депутату сільської ради у сприянні та організації псевдореферендуму на підтримку «ЛНР» 2014 року - Новини та публікації - Луганська обласна прокуратура",
@@ -29781,44 +29616,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "96278d753a3a918d",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Борошно, крупа",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001001-a",
-   "published": "2026-12-19T10:05:41.508279+00:00",
-   "summary": "Комунальний заклад \"Нечуївська спеціальна школа\" Вінницької обласної Ради. Очікувана вартість: 1,833 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "3dc63f78e4a62636",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Механічні запасні частини, крім двигунів і частин двигунів за кодом CPV за ДК 021:2015-34320000-6 (Підшипник, ковпак важеля механізму перемикання передач, комплект шкворнів із втулками, наконечник рульової тяги, манжета маточини, прокладки, диск зчеплення, муфта підшипника, диск натискний)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001170-a",
-   "published": "2026-12-19T10:05:31.834030+00:00",
-   "summary": "комунальне некомерційне підприємство \"Могилів-Подільська окружна лікарня інтенсивного лікування\" Могилів-Подільської міської ради. Очікувана вартість: 11,625 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "55d4f4ccffc16c17",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Ремонт принтерів.",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001147-a",
-   "published": "2026-12-19T10:01:59.904007+00:00",
-   "summary": "ЛІЦЕЙ № 2 СЕЛИЩА КРИЖОПІЛЬ КРИЖОПІЛЬСЬКОЇ СЕЛИЩНОЇ РАДИ. Очікувана вартість: 3,540 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
   {
    "id": "8bd6a857e7f9e221",
@@ -29845,65 +29642,6 @@
    "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
   {
-   "id": "3cd3c3cce63f290f",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Роботи з виконання функцій контролю та технічного нагляду за будівельними роботами на об’єкті будівництва.",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-001114-a",
-   "published": "2026-12-19T09:56:10.376360+00:00",
-   "summary": "Квартирно-експлуатаційний відділ міста Вінниця (КЕВ м. Вінниця). Очікувана вартість: 48,060 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "3dc09730c7c940a8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "44530000-4 Кріпильні деталі",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-000779-a",
-   "published": "2026-12-19T09:53:32.542567+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 250 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "54e3d3c4bf56e20c",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "31220000-4 Елементи електричних схем",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-000776-a",
-   "published": "2026-12-19T09:52:29.176473+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 592 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "b2ab53efa8287b80",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "44320000-9 Кабелі та супутня продукція",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-000767-a",
-   "published": "2026-12-19T09:51:28.506087+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,513 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
    "id": "53fa9d383085bf2e",
    "source": "Google Trends: Україна",
    "title": "роберто де дзербі",
@@ -29912,36 +29650,6 @@
    "summary": "Пошуків: 200+. Пишуть: Роберто Де Дзербі: «Потрібно розібратися з останньою травмою Мудрика, а потім зможемо поговорити з ним і з «Челсі»",
    "group": "trends",
    "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "99caae098c551467",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "44320000-9 Кабелі та супутня продукція",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-000758-a",
-   "published": "2026-12-19T09:49:48.971844+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,800 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-19T11:54:57.301612+00:00"
-  },
-  {
-   "id": "25c50b035dec5e8a",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "39710000-2 Електричні побутові прилади",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-19-000750-a",
-   "published": "2026-12-19T09:49:00.487626+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ\" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 56,580 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
    "in_title": false,
    "first_seen": "2026-12-19T11:54:57.301612+00:00"
   },
@@ -35650,18 +35358,6 @@
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
   },
   {
-   "id": "d6006dc22af2e231",
-   "source": "orativska-gromada.gov.ua",
-   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
-   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
-   "published": "2026-12-18T12:32:18.852083+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-18T12:32:18.852083+00:00"
-  },
-  {
    "id": "5a3ff184a7d5cee0",
    "source": "Google Новини: Вінниччина",
    "title": "На Вінниччині водій збив пішохода та втік з місця ДТП: поліція встановила порушника - Ukr.net",
@@ -36939,6 +36635,18 @@
    "title": "Відбулося чергове засідання виконавчого комітету",
    "link": "https://stryzhavska-rada.gov.ua/news/1797492277/",
    "published": "2026-12-18T10:37:05+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-18T12:32:18.852083+00:00"
+  },
+  {
+   "id": "d6006dc22af2e231",
+   "source": "orativska-gromada.gov.ua",
+   "title": "Гідрометеорологічні умови на період з 18 по 22 грудня 2026 р.",
+   "link": "https://orativska-gromada.gov.ua/news/1797590389/",
+   "published": "2026-12-18T10:33:49+00:00",
    "summary": "",
    "group": "oblast",
    "mentions": [],
@@ -41839,6 +41547,30 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-17T17:44:32.847033+00:00"
+  },
+  {
+   "id": "82ec74fe59420874",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "17 груд. 2026 21:53 Національний банк забезпечить безперервність управління та послідовність своєї політики",
+   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-zabezpechit-bezperervnist-upravlinnya-ta-poslidovnist-svoyeyi-politiki",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
+   "id": "df73f930ca0685eb",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "17 груд. 2026 14:00 Національний банк України зберіг облікову ставку на рівні 16,5%",
+   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-ukrayini-zberig-oblikovu-stavku-na-rivni-165",
+   "published": "2026-12-17T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "282dd857c6bd61f4",
@@ -48302,18 +48034,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-16T08:59:13.531446+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T08:59:13.531446+00:00"
-  },
-  {
    "id": "a37174b5dd498a69",
    "source": "Google Trends: Україна",
    "title": "гомель",
@@ -48696,6 +48416,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
+  },
+  {
+   "id": "fcafe781881aeaf9",
+   "source": "gaysin-rda.gov.ua",
+   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
+   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
+   "published": "2026-12-16T07:01:47+00:00",
+   "summary": "",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-16T08:59:13.531446+00:00"
   },
   {
    "id": "c0faee97c2bebe8f",
@@ -50003,18 +49735,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-16T12:05:21.367558+00:00"
-  },
-  {
-   "id": "00a8ad0172cb4000",
-   "source": "radabershad.gov.ua",
-   "title": "року відбудеться 179 чергове засідання виконавчого комітету Бершадської міської ради",
-   "link": "https://radabershad.gov.ua/news/board/10196-29-grudnya-2026-roku-vidbudetsya-179-chergove-zasidannya-vikonavchogo-komitetu-bershadskoj-miskoj-radi.html",
-   "published": "2026-12-15T20:18:21.788092+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-15T20:18:21.788092+00:00"
   },
   {
    "id": "2957e975fa33a502",
@@ -60600,6 +60320,18 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
+   "id": "430864019a0c1065",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "6 груд. 2026 11:00 Національний банк ввів у обіг пам’ятну монету до 35-річчя Збройних Сил України",
+   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-vviv-u-obig-pamyatnu-monetu-do-35-richchya-zbroynih-sil-ukrayini",
+   "published": "2026-12-06T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
    "id": "253db5d326b044b4",
    "source": "vn.dsns.gov.ua (ДСНС) · через Google",
    "title": "Для дітей рятувальників влаштували свято до Дня Святого Миколая - ГУ ДСНС України у Вінницькій області",
@@ -61733,6 +61465,30 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
+  },
+  {
+   "id": "9a035885af651341",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "3 груд. 2026 15:00 Національний банк розпочав реалізацію плану зі зміни валюти курсоутворення",
+   "link": "https://bank.gov.ua/ua/news/all/natsionalniy-bank-rozpochav-realizatsiyu-planu-zi-zmini-valyuti-kursoutvorennya",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+  },
+  {
+   "id": "da3a43f422fb874a",
+   "source": "bank.gov.ua (НБУ)",
+   "title": "3 груд. 2026 15:00 10 запитань та відповідей про плани НБУ щодо зміни валюти курсоутворення",
+   "link": "https://bank.gov.ua/ua/news/all/10-zapitan-ta-vidpovidey-pro-plani-nbu-schodo-zmini-valyuti-kursoutvorennya",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "7d1fb757f7a52dd1",
@@ -64735,5 +64491,5 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   }
  ],
- "updated": "2026-12-21T09:35:41.494983+00:00"
+ "updated": "2026-12-21T09:43:28.476880+00:00"
 }
