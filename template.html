@@ -137,8 +137,8 @@ function render() {
   $('list').innerHTML = head + rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
       <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title_uk || i.title)}</a></h2>${i.title_uk ? `<div class="sub"><i>${esc(i.title)}</i></div>` : ''}
-      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !hasKw(i.title_uk || i.title) ? ' · <mark>згадка в тексті: ' + esc(i.mentions.join(', ')) + '</mark>' : ''}</div>
-      ${i.desc ? `<p>${hl(i.desc)}</p>` : (i.summary && (!i.title_uk || i.group === 'science') ? `<p>${hl(i.summary)}</p>` : '')}
+      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !hasKw((i.title_uk || i.title) + ' ' + (i.desc || '') + ' ' + (i.summary || '')) ? ' · <mark>згадка в тексті: ' + esc(i.mentions.join(', ')) + '</mark>' : ''}</div>
+      ${i.desc ? `<p>${hl(i.desc)}</p>` : (i.summary && (!i.title_uk || i.group === 'science' || hasKw(i.summary)) ? `<p>${hl(i.summary)}</p>` : '')}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;
   const bad = DATA.status.filter(s => !s.ok);  // помилки показуємо по всіх джерелах

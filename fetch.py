@@ -1102,7 +1102,8 @@ def lots_manual(cfg, fresh, old, now):
     for it in list(fresh) + list(old.values()):
         if it.get("group") != "lots":
             continue
-        v, prev = verdicts.get(it["id"]), old.get(it["id"]) or {}
+        m = re.search(r"/itm/(\d+)", it.get("link") or "")
+        v, prev = verdicts.get(it["id"]) or (verdicts.get("itm:" + m.group(1)) if m else None), old.get(it["id"]) or {}
         if isinstance(v, dict) and v.get("uk"):
             it["title_uk"] = v["uk"]
         elif prev.get("title_uk") and not it.get("title_uk"):

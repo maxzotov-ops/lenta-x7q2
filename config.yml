@@ -6,6 +6,20 @@
 keywords:
   - вінниц
   - вінниччин
+  - вінничч
+  - вінничан
+  - винниц
+  - винничин
+  - винничч
+  - vinnyts
+  - vinnits
+  - vinnic
+  - vinnyc
+  - vinnitz
+  - vinytsia
+  - winnic
+  - winniz
+  - winnit
 
 # Скільки новин зберігати в архіві (старіші відпадають)
 max_items: 1500
@@ -33,7 +47,7 @@ groups:
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 600, collections: 400, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
+max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 1000, collections: 400, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
 
 # «Лайфстайл»: беремо лише матеріали, що підпадають під теми 1–6; відсікаємо політику, зірок, гороскопи, кримінал,
 # закони/штрафи/податки інших країн. Збіг шукається в заголовку, анонсі й адресі статті (німецькою, польською, англійською).
