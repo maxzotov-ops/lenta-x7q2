@@ -222,6 +222,87 @@
    "cursor": null
   },
   {
+   "source": "sch30.edu.vn.ua (Ліцей №30 ім. Шевченка)",
+   "ok": true,
+   "count": 9,
+   "via": "rss: http://sch30.edu.vn.ua/index.php?format=feed&type=rss",
+   "sec": 4.0,
+   "ts": 1797886397,
+   "cursor": null
+  },
+  {
+   "source": "sch6.edu.vn.ua (Ліцей №6)",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://sch6.edu.vn.ua/feed/",
+   "sec": 2.8,
+   "ts": 1797886395,
+   "cursor": null
+  },
+  {
+   "source": "sch7.edu.vn.ua (Ліцей №7 ім. Сухомовського)",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://sch7.edu.vn.ua/feed",
+   "sec": 5.9,
+   "ts": 1797886399,
+   "cursor": null
+  },
+  {
+   "source": "pmg17.vn.ua (Фізико-математичний ліцей №17)",
+   "ok": true,
+   "count": 10,
+   "via": "rss: https://pmg17.vn.ua/feed/",
+   "sec": 5.2,
+   "ts": 1797886402,
+   "cursor": null
+  },
+  {
+   "source": "epfk.vn.ua (Економіко-правовий фаховий коледж)",
+   "ok": true,
+   "count": 9,
+   "via": "rss: https://epfk.vn.ua/feed",
+   "sec": 5.1,
+   "ts": 1797886403,
+   "cursor": null
+  },
+  {
+   "source": "vinbiblio.com.ua (Міська централізована бібліотечна система)",
+   "ok": true,
+   "count": 9,
+   "via": "rss: https://vinbiblio.com.ua/feed/",
+   "sec": 3.2,
+   "ts": 1797886409,
+   "cursor": null
+  },
+  {
+   "source": "lib.vntu.edu.ua (Бібліотека ВНТУ)",
+   "ok": true,
+   "count": 6,
+   "via": "html-auto",
+   "sec": 3.4,
+   "ts": 1797886410,
+   "cursor": null
+  },
+  {
+   "source": "library.donnu.edu.ua (Бібліотека ДонНУ)",
+   "ok": true,
+   "count": 10,
+   "via": "html-auto",
+   "sec": 4.2,
+   "ts": 1797886412,
+   "cursor": null
+  },
+  {
+   "source": "vna.court.gov.ua (Вінницький апеляційний суд)",
+   "ok": true,
+   "count": 12,
+   "via": "html-auto",
+   "sec": 5.0,
+   "ts": 1797886415,
+   "cursor": null
+  },
+  {
    "source": "ardvin.org.ua (Агенція регіонального розвитку)",
    "ok": true,
    "count": 4,
@@ -1725,609 +1806,12 @@
    "cursor": null
   },
   {
-   "source": "sch20.vn.ua (Ліцей №20)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.2,
-   "ts": 1797886397,
-   "cursor": null
-  },
-  {
-   "source": "sch22.edu.vn.ua (Ліцей №22)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch22.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.6,
-   "ts": 1797886393,
-   "cursor": null
-  },
-  {
-   "source": "sch27.edu.vn.ua (Ліцей №27)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch27.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.5,
-   "ts": 1797886393,
-   "cursor": null
-  },
-  {
-   "source": "sch29.edu.vn.ua (Ліцей №29)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch29.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 1.5,
-   "ts": 1797886394,
-   "cursor": null
-  },
-  {
-   "source": "sch30.edu.vn.ua (Ліцей №30 ім. Шевченка)",
-   "ok": true,
-   "count": 9,
-   "via": "rss: http://sch30.edu.vn.ua/index.php?format=feed&type=rss",
-   "sec": 4.0,
-   "ts": 1797886397,
-   "cursor": null
-  },
-  {
-   "source": "vl31.vn.ua (Ліцей №31)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 5.0,
-   "ts": 1797886398,
-   "cursor": null
-  },
-  {
-   "source": "sch33.edu.vn.ua (Ліцей №33)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch33.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.8,
-   "ts": 1797886393,
-   "cursor": null
-  },
-  {
-   "source": "sch2.edu.vn.ua (Ліцей №2)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://sch2.edu.vn.ua/feed/",
-   "sec": 6.7,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "sch3.edu.vn.ua (Ліцей №3 ім. Коцюбинського)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 5.0,
-   "ts": 1797886398,
-   "cursor": null
-  },
-  {
-   "source": "vl4.edu.vn.ua (Ліцей №4)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='vl4.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vl4.edu.vn.ua', port",
-   "sec": 25.4,
-   "ts": 1797886418,
-   "cursor": null
-  },
-  {
-   "source": "sch6.edu.vn.ua (Ліцей №6)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://sch6.edu.vn.ua/feed/",
-   "sec": 2.8,
-   "ts": 1797886395,
-   "cursor": null
-  },
-  {
-   "source": "sch7.edu.vn.ua (Ліцей №7 ім. Сухомовського)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://sch7.edu.vn.ua/feed",
-   "sec": 5.9,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "vl8.edu.vn.ua (Ліцей №8)",
-   "ok": true,
-   "count": 7,
-   "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1797886398,
-   "cursor": null
-  },
-  {
-   "source": "vl9.edu.vn.ua (Ліцей №9)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.5,
-   "ts": 1797886397,
-   "cursor": null
-  },
-  {
-   "source": "sch10.edu.vn.ua (Ліцей №10)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 3.4,
-   "ts": 1797886397,
-   "cursor": null
-  },
-  {
-   "source": "12school.com.ua (Ліцей №12)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://12school.com.ua/feed/",
-   "sec": 4.7,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "sch13.edu.vn.ua (Ліцей №13)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch13.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.5,
-   "ts": 1797886396,
-   "cursor": null
-  },
-  {
-   "source": "sch15.edu.vn.ua (Ліцей №15)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://sch15.edu.vn.ua/feed/",
-   "sec": 2.0,
-   "ts": 1797886398,
-   "cursor": null
-  },
-  {
-   "source": "sch16.edu.vn.ua (Ліцей №16)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 7.0,
-   "ts": 1797886404,
-   "cursor": null
-  },
-  {
-   "source": "pmg17.vn.ua (Фізико-математичний ліцей №17)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://pmg17.vn.ua/feed/",
-   "sec": 5.2,
-   "ts": 1797886402,
-   "cursor": null
-  },
-  {
-   "source": "sch18.edu.vn.ua (Ліцей №18)",
-   "ok": false,
-   "error": "HTTPConnectionPool(host='sch18.edu.vn.ua', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='sch18.edu.vn.ua', por",
-   "sec": 25.2,
-   "ts": 1797886422,
-   "cursor": null
-  },
-  {
-   "source": "sch19.edu.vn.ua (Ліцей №19)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch19.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.6,
-   "ts": 1797886397,
-   "cursor": null
-  },
-  {
-   "source": "21.vn.ua (Ліцей №21)",
-   "ok": true,
-   "count": 30,
-   "via": "html-auto",
-   "sec": 4.1,
-   "ts": 1797886402,
-   "cursor": null
-  },
-  {
-   "source": "sch23.edu.vn.ua (Ліцей №23)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch23.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.6,
-   "ts": 1797886398,
-   "cursor": null
-  },
-  {
-   "source": "site.sch35.net (Ліцей №35)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 1.7,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "vcnuft.vn.ua (Вінницький фаховий коледж НУХТ)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1797886403,
-   "cursor": null
-  },
-  {
-   "source": "dnzcpto1.vn.ua (Індустріальний професійний коледж)",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 5.2,
-   "ts": 1797886403,
-   "cursor": null
-  },
-  {
-   "source": "epfk.vn.ua (Економіко-правовий фаховий коледж)",
-   "ok": true,
-   "count": 9,
-   "via": "rss: https://epfk.vn.ua/feed",
-   "sec": 5.1,
-   "ts": 1797886403,
-   "cursor": null
-  },
-  {
-   "source": "sch11.edu.vn.ua (Ліцей №11, основний сайт)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sch11.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.5,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "dnz9.edu.vn.ua (ЗДО №9)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dnz9.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY",
-   "sec": 0.6,
-   "ts": 1797886399,
-   "cursor": null
-  },
-  {
-   "source": "zdo10.edu.vn.ua (ЗДО №10)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://zdo10.edu.vn.ua/index.php/feed/",
-   "sec": 5.7,
-   "ts": 1797886405,
-   "cursor": null
-  },
-  {
-   "source": "dnz11.dnz.in.ua (ЗДО №11)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 9.0,
-   "ts": 1797886408,
-   "cursor": null
-  },
-  {
-   "source": "dnz14.dnz.in.ua (ЗДО №14)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 8.1,
-   "ts": 1797886408,
-   "cursor": null
-  },
-  {
-   "source": "dnz18.edu.vn.ua (ЗДО №18)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dnz18.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.6,
-   "ts": 1797886400,
-   "cursor": null
-  },
-  {
-   "source": "zdo20.edu.vn.ua (ЗДО №20)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1797886405,
-   "cursor": null
-  },
-  {
-   "source": "olenka.vn.ua (ЗДО №21)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='olenka.vn.ua', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='olenka.vn.ua', port=4",
-   "sec": 10.0,
-   "ts": 1797886412,
-   "cursor": null
-  },
-  {
-   "source": "nezabudka.vn.ua (ЗДО №28)",
-   "ok": true,
-   "count": 5,
-   "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1797886406,
-   "cursor": null
-  },
-  {
-   "source": "dnz37.edu.vn.ua (ЗДО №37)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dnz37.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.5,
-   "ts": 1797886403,
-   "cursor": null
-  },
-  {
-   "source": "dnz43.edu.vn.ua (ЗДО №43)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dnz43.edu.vn.ua', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF",
-   "sec": 0.6,
-   "ts": 1797886404,
-   "cursor": null
-  },
-  {
-   "source": "zdo58.dnz.in.ua (ЗДО №58)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 8.5,
-   "ts": 1797886412,
-   "cursor": null
-  },
-  {
-   "source": "dnz60.edu.vn.ua (ЗДО №60)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: http://dnz60.edu.vn.ua/?feed=rss2",
-   "sec": 2.1,
-   "ts": 1797886405,
-   "cursor": null
-  },
-  {
-   "source": "vndnz77.org.ua (ЗДО №77)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.5,
-   "ts": 1797886407,
-   "cursor": null
-  },
-  {
-   "source": "amadeya.com (Ліцей «Амадея»)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1797886407,
-   "cursor": null
-  },
-  {
-   "source": "babybestvin.vn.ua (ЗДО «Бейбі бест»)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 3.7,
-   "ts": 1797886408,
-   "cursor": null
-  },
-  {
-   "source": "frankolibrary.com (Дитячий ресурс бібліотеки ім. Франка)",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 27.5,
-   "ts": 1797886432,
-   "cursor": null
-  },
-  {
-   "source": "vinbiblio.com.ua (Міська централізована бібліотечна система)",
-   "ok": true,
-   "count": 9,
-   "via": "rss: https://vinbiblio.com.ua/feed/",
-   "sec": 3.2,
-   "ts": 1797886409,
-   "cursor": null
-  },
-  {
-   "source": "lib.vntu.edu.ua (Бібліотека ВНТУ)",
-   "ok": true,
-   "count": 6,
-   "via": "html-auto",
-   "sec": 3.4,
-   "ts": 1797886410,
-   "cursor": null
-  },
-  {
-   "source": "new.vnmu.edu.ua/library (Бібліотека ВНМУ)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 5.5,
-   "ts": 1797886413,
-   "cursor": null
-  },
-  {
-   "source": "library.vspu.edu.ua (Бібліотека ВДПУ)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.6,
-   "ts": 1797886412,
-   "cursor": null
-  },
-  {
-   "source": "library.donnu.edu.ua (Бібліотека ДонНУ)",
-   "ok": true,
-   "count": 10,
-   "via": "html-auto",
-   "sec": 4.2,
-   "ts": 1797886412,
-   "cursor": null
-  },
-  {
-   "source": "vinmedlib.org.ua (Медична бібліотека ВОУНБ)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://vinmedlib.org.ua/?format=feed&type=rss",
-   "sec": 1.6,
-   "ts": 1797886410,
-   "cursor": null
-  },
-  {
-   "source": "vsau.org/studentamm/biblioteka (Бібліотека ВНАУ)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 6.4,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "vtei.com.ua (Бібліотека Вінницького торговельно-економічного інституту ДТЕУ)",
-   "ok": true,
-   "count": 14,
-   "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1797886413,
-   "cursor": null
-  },
-  {
-   "source": "ir.vtei.edu.ua (Репозиторій Вінницького торговельно-економічного інституту ДТЕУ)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1797886414,
-   "cursor": null
-  },
-  {
-   "source": "vna.court.gov.ua (Вінницький апеляційний суд)",
-   "ok": true,
-   "count": 12,
-   "via": "html-auto",
-   "sec": 5.0,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "filarm.vn.ua (обласна філармонія)",
-   "ok": true,
-   "count": 0,
-   "via": "html-auto",
-   "sec": 4.6,
-   "ts": 1797886416,
-   "cursor": null
-  },
-  {
-   "source": "vin.dcz.gov.ua (обласний центр зайнятості)",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://vin.dcz.gov.ua/rss.xml",
-   "sec": 3.3,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "vn.ukrstat.gov.ua (статистика області)",
-   "ok": true,
-   "count": 1,
-   "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.2,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "vn.npu.gov.ua (поліція) · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 1.9,
-   "ts": 1797886414,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: театри, філармонія, музеї · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.2,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "Нива Вінниця, футбол · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.4,
-   "ts": 1797886415,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: спорт, змагання · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.5,
-   "ts": 1797886416,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: транспорт, трамвай, маршрути · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.8,
-   "ts": 1797886417,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: відключення світла й води · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.8,
-   "ts": 1797886418,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: ІТ Асоціація, бізнес · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.5,
-   "ts": 1797886417,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: суди, вироки · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.7,
-   "ts": 1797886418,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: Громадський бюджет, ЦНАП, рішення міськради · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 3.0,
-   "ts": 1797886418,
-   "cursor": null
-  },
-  {
-   "source": "Вінниця: екологія, благоустрій, ремонт доріг · через Google",
-   "ok": true,
-   "count": 38,
-   "via": "rss: https://news.google.com/rss",
-   "sec": 2.7,
-   "ts": 1797886418,
-   "cursor": null
-  },
-  {
    "source": "t.me/vinnpol",
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797886416,
+   "sec": 0.5,
+   "ts": 1797887507,
    "cursor": null
   },
   {
@@ -2335,26 +1819,26 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1797886417,
+   "sec": 0.5,
+   "ts": 1797887507,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 71,
-   "via": "prozorro: стрічка 1 стор., від 21.12 20:34Z, у регіоні 72, без деталей 0, повний прохід",
-   "sec": 12.8,
-   "ts": 1797886429,
-   "cursor": 1797886416
+   "count": 65,
+   "via": "prozorro: стрічка 1 стор., від 21.12 20:43Z, у регіоні 67, без деталей 0, повний прохід",
+   "sec": 8.7,
+   "ts": 1797887516,
+   "cursor": 1797887507
   },
   {
    "source": "Violity: лоти з вінницькою прив'язкою",
    "ok": true,
    "count": 428,
    "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.1,
-   "ts": 1797886416,
+   "sec": 0.0,
+   "ts": 1797887507,
    "cursor": null
   }
  ],
@@ -8347,6 +7831,101 @@
    "first_seen": "2026-12-18T12:32:18.852083+00:00"
   },
   {
+   "id": "80d5925a31ec3432",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Цукор",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024697-a",
+   "published": "2026-12-21T21:10:35.621841+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 840 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "862fff3154a703a0",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Бордюр пресований сірий 100*20*8 см Декорбетон",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024624-a",
+   "published": "2026-12-21T21:10:09.288772+00:00",
+   "summary": "Комунальний заклад \"Тростянецький селищний центр фізичної культури і спорту\". Очікувана вартість: 41,990 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "6c0d45b2fef0a10e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Молоко та вершки (Молоко коров'яче пастеризоване, 2,5%, плівка поліетиленова, ДСТУ 2661, 900-1000г)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024677-a",
+   "published": "2026-12-21T21:07:49.247821+00:00",
+   "summary": "ВІДДІЛ ОСВІТИ ТА СПОРТУ БЕРШАДСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 274,500 UAH. Подача пропозицій до 2026-12-24 08:30. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "9e5eec6c5a681ebf",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Яйця",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024671-a",
+   "published": "2026-12-21T21:06:20.830334+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 600 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "46735c27599f122e",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Фруктові та овочеві соки (сік)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024655-a",
+   "published": "2026-12-21T21:04:12.129808+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ № 59 ВІННИЦЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 6,672 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "ce6c00880b22c88f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Крупи в асортименті",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024623-a",
+   "published": "2026-12-21T20:58:04.215763+00:00",
+   "summary": "Комунальний заклад \"Новоприлуцька гімназія Турбівської селищної ради Вінницького району Вінницької області\". Очікувана вартість: 16,178 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницького",
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T21:11:47.309451+00:00"
+  },
+  {
+   "id": "92b21a6669aa8e5f",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Природний газ",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024572-a",
+   "published": "2026-12-21T20:55:09.662504+00:00",
+   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 204,631 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T20:53:13.090142+00:00"
+  },
+  {
    "id": "16b846e85704ade2",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Макарони",
@@ -8358,18 +7937,6 @@
     "вінницького",
     "вінницької"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-21T20:53:13.090142+00:00"
-  },
-  {
-   "id": "92b21a6669aa8e5f",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Природний газ",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-024572-a",
-   "published": "2026-12-21T20:47:46.599672+00:00",
-   "summary": "Басейнове управління водних ресурсів річки Південний Буг. Очікувана вартість: 204,631 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T20:53:13.090142+00:00"
   },
@@ -22515,84 +22082,6 @@
    "summary": "Управління освіти, молоді та спорту Калинівської міської ради. Очікувана вартість: 46,150 UAH. Статус: complete.",
    "group": "procure",
    "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "ff5de777dfea72f7",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги з розподілу електричної енергії",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-16-009955-a",
-   "published": "2026-12-21T12:43:54.323809+00:00",
-   "summary": "Виконавчий комітет Могилів-Подільської міської ради. Очікувана вартість: 23,731 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "b65716b4e6175a20",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "вода мінеральна негазована 6 л",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013412-a",
-   "published": "2026-12-21T12:43:17.686730+00:00",
-   "summary": "Опорний заклад Теплицької селищної ради \"Теплицька загальноосвітня школа І-ІІІ ступенів №2\". Очікувана вартість: 1,564 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "c2beabe55e16feae",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "катрідж",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013826-a",
-   "published": "2026-12-21T12:43:04.874950+00:00",
-   "summary": "Комунальний опорний заклад \"Махнівський ліцей Махнівської сільської ради Хмільницького району Вінницької області\". Очікувана вартість: 4,560 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "002a25c53ab538b6",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Молоко",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013809-a",
-   "published": "2026-12-21T12:43:00.435945+00:00",
-   "summary": "ОПОРНИЙ ЗАКЛАД \"СОБОЛІВСЬКА ЗАГАЛЬНООСВІТНЯ ШКОЛА I-III СТУПЕНІВ СОБОЛІВСЬКОЇ СІЛЬСЬКОЇ РАДИ\". Очікувана вартість: 6,930 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "7a9e8160d30463c8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Циліндр гальмивний (ДК 021:2015 34330000-9 Запасні частини до вантажних транспортних засобів, фургонів та легкових автомобілів)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013830-a",
-   "published": "2026-12-21T12:42:49.697919+00:00",
-   "summary": "ВІННИЦЬКА ОБЛАСНА ФІЛАРМОНІЯ ІМ. М.Д.ЛЕОНТОВИЧА. Очікувана вартість: 320 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницька"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-21T12:54:30.711341+00:00"
-  },
-  {
-   "id": "f272e7cf0a95d79e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Послуги технічного обслуговування і ремонту офісної техніки (послуги з заправки картриджів. Послуги з відновлення картриджів)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-013787-a",
-   "published": "2026-12-21T12:42:44.642759+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"МУЗЕЙ ВІННИЦІ\". Очікувана вартість: 9,978 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінниці"
-   ],
    "in_title": false,
    "first_seen": "2026-12-21T12:54:30.711341+00:00"
   },
@@ -77346,5 +76835,5 @@
    "first_seen": "2026-12-21T10:59:39.719448+00:00"
   }
  ],
- "updated": "2026-12-21T20:53:13.090142+00:00"
+ "updated": "2026-12-21T21:11:47.309451+00:00"
 }
