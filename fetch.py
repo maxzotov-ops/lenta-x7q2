@@ -1144,6 +1144,14 @@ def lifestyle_manual(cfg, fresh, old, now):
     keep, added = [], 0
     for it in fresh:
         if it.get("group") != "lifestyle" or it["id"] in old:
+            v0 = verdicts.get(it["id"])
+            if it.get("group") == "lifestyle" and ok(v0):   # уточнення вердикту для вже відомих записів
+                if v0.get("uk"):
+                    it["title_uk"] = v0["uk"]
+                if v0.get("desc"):
+                    it["desc"] = v0["desc"]
+                if v0.get("topic"):
+                    it["tags"] = [v0["topic"]]
             keep.append(it)
             continue
         v = verdicts.get(it["id"])
