@@ -1430,6 +1430,15 @@
    "cursor": null
   },
   {
+   "source": "eBay: лоти з Вінницею в назві",
+   "ok": true,
+   "count": 392,
+   "via": "ebay: EBAY_DE:96, EBAY_PL:100, EBAY_US:98, EBAY_GB:98; разом 392",
+   "sec": 2.0,
+   "ts": 1797852086,
+   "cursor": null
+  },
+  {
    "source": "Історія: знаменні й пам'ятні дати Вінниччини 2027 (бібліотека)",
    "ok": true,
    "count": 293,
@@ -1597,45 +1606,38 @@
   },
   {
    "source": "t.me/vinnpol",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://t.me/s/vinnpol",
-   "sec": 0.4,
-   "ts": 1797852084,
+   "ok": true,
+   "count": 11,
+   "via": "telegram",
+   "sec": 1.1,
+   "ts": 1797852658,
    "cursor": null
   },
   {
    "source": "t.me/SCzatoryVinnytsia",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://t.me/s/SCzatoryVinnytsia",
-   "sec": 0.4,
-   "ts": 1797852084,
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.9,
+   "ts": 1797852658,
    "cursor": null
   },
   {
    "source": "Prozorro: закупівлі Вінниччини",
    "ok": true,
-   "count": 69,
-   "via": "prozorro: стрічка 2 стор., від 21.12 10:49Z, у регіоні 85, без деталей 0, повний прохід",
-   "sec": 18.5,
-   "ts": 1797852102,
-   "cursor": 1797852084
+   "count": 64,
+   "via": "prozorro: стрічка 2 стор., від 21.12 11:11Z, у регіоні 85, без деталей 0, повний прохід",
+   "sec": 21.7,
+   "ts": 1797852679,
+   "cursor": 1797852657
   },
   {
    "source": "Violity: лоти з вінницькою прив'язкою",
    "ok": true,
    "count": 428,
    "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.1,
-   "ts": 1797852084,
-   "cursor": null
-  },
-  {
-   "source": "eBay: лоти з Вінницею в назві",
-   "ok": true,
-   "count": 392,
-   "via": "ebay: EBAY_DE:96, EBAY_PL:100, EBAY_US:98, EBAY_GB:98; разом 392",
-   "sec": 2.0,
-   "ts": 1797852086,
+   "sec": 0.0,
+   "ts": 1797852657,
    "cursor": null
   }
  ],
@@ -7984,16 +7986,269 @@
    "first_seen": "2026-12-21T10:42:30.369480+00:00"
   },
   {
+   "id": "aa7b91d662721de0",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "33760000-5 Туалетний папір, паперові рушники",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010685-a",
+   "published": "2026-12-21T11:30:53.026456+00:00",
+   "summary": "Комунальний заклад \"Дошкільний навчальний заклад №72 Вінницької міської ради\". Очікувана вартість: 31,920 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "10a5ba279bcaaf53",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Фарба MGF Mattlatex в/е латекс матова 14 кг 040 А",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010724-a",
+   "published": "2026-12-21T11:30:51.975491+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КОЗЯТИНСЬКА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ\" КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ. Очікувана вартість: 55,130 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "38345c97ed55e31c",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Компресор для автомобіля Вінницького обласного центру зайнятості.",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010714-a",
+   "published": "2026-12-21T11:30:31.897617+00:00",
+   "summary": "ВІННИЦЬКИЙ ОБЛАСНИЙ ЦЕНТР ЗАЙНЯТОСТІ. Очікувана вартість: 1,900 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницький",
+    "вінницького"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
    "id": "74205d799342dde3",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Послуги радіомовлення",
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010365-a",
-   "published": "2026-12-21T11:20:50.820268+00:00",
-   "summary": "КП \"Тульчинкомунсервіс\". Очікувана вартість: 6,000 UAH. Статус: active.",
+   "published": "2026-12-21T11:30:10.500971+00:00",
+   "summary": "КП \"Тульчинкомунсервіс\". Очікувана вартість: 6,000 UAH. Статус: complete.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T11:21:24.192523+00:00"
+  },
+  {
+   "id": "6f5c12030b354247",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Прапори національні",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010675-a",
+   "published": "2026-12-21T11:30:06.803172+00:00",
+   "summary": "Комунальний заклад \"Центр культури та дозвілля\" Ольгопільської сільської ради. Очікувана вартість: 2,500 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "f51c076ec0033289",
+   "source": "t.me/vinnpol",
+   "title": "Заступник Міністра внутрішніх справ України Олексій Григорович презентував команді Головного сервісного центру МВС…",
+   "link": "https://t.me/vinnpol/37655",
+   "published": "2026-12-21T11:29:48+00:00",
+   "summary": "Заступник Міністра внутрішніх справ України Олексій Григорович презентував команді Головного сервісного центру МВС стратегічні орієнтири розвитку на 2027–2029 роки. Серед ключових напрямів – цифровізація послуг, інтеграція інформаційних систем, автоматизація процесів та розвиток професійної команди. 💬 Під час заходу також підбили підсумки роботи ГСЦ МВС за 2026 рік і визначили пріоритети на наступний рік. Стратегія передбачає п’ять ключових цілей: спрощення та підвищення доступності послуг, розв",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "89a9cc3873fe4d6a",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Готові будівельні конструкції та їхні елементи",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010654-a",
+   "published": "2026-12-21T11:29:10.008862+00:00",
+   "summary": "Відокремлений структурний підрозділ \"Ладижинський фаховий коледж Вінницького національного аграрного університету\". Очікувана вартість: 5,130 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [
+    "вінницького"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "72223d6d6c15f8b0",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Вішалка настінна подвійна",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010603-a",
+   "published": "2026-12-21T11:28:41.373823+00:00",
+   "summary": "ЛІЦЕЙ №2 КАЛИНІВСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 6,100 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "87ec0d4935b24173",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Хліб",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010536-a",
+   "published": "2026-12-21T11:27:40.864536+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ОБОДІВСЬКИЙ ЛІЦЕЙ\" ОБОДІВСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 9,600 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "fe440323590663de",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Молоко 2,5%",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010549-a",
+   "published": "2026-12-21T11:26:32.985489+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЖМЕРИНСЬКИЙ ЛІЦЕЙ №2\". Очікувана вартість: 6,300 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "3bff100d556003bd",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Сік “Яблучно-виноградний” 0.200 л Садочок",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010029-a",
+   "published": "2026-12-21T11:26:20.491287+00:00",
+   "summary": "КНП \"Томашпільська центральна районна лікарня\". Очікувана вартість: 420 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:21:24.192523+00:00"
+  },
+  {
+   "id": "fac82ecf611c2873",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Послуги заправки та відновлення картриджів друкувальних пристроїв та копіювальної техніки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010518-a",
+   "published": "2026-12-21T11:26:13.022445+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ ЯКУШИНЕЦЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 1,680 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "c9f60a3fe1eba385",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Розробка проєктно-кошторисної документації",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010151-a",
+   "published": "2026-12-21T11:25:35.390434+00:00",
+   "summary": "Заклад загальної середньої освіти І-ІІІ ступенів с. Губник Гайсинської міської ради. Очікувана вартість: 519,175 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:21:24.192523+00:00"
+  },
+  {
+   "id": "d55e76c9595d88cb",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Технічне обслуговування і ремонт офісної техніки",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-008882-a",
+   "published": "2026-12-21T11:25:14.119325+00:00",
+   "summary": "Відділ комунальної власності, житлово-комунального господарства та архітектури Війтівецької сільської ради. Очікувана вартість: 5,500 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T10:42:30.369480+00:00"
+  },
+  {
+   "id": "eb9ba39172c05261",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Серветки вологі, рушники паперові , туалетний папір",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010501-a",
+   "published": "2026-12-21T11:24:43.251587+00:00",
+   "summary": "КП Центр культури та дозвілля \"Райдуга\" Сутисківської селищної ради. Очікувана вартість: 1,231 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "ab82e6afae3d4df1",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Офісне обладнання",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010489-a",
+   "published": "2026-12-21T11:24:41.911654+00:00",
+   "summary": "Комунальний заклад \"Брацлавський спортивний ліцей\"Вінницької обласної Ради. Очікувана вартість: 3,532 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [
+    "вінницької"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "1193061595b86c0b",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Молочні продукти",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010477-a",
+   "published": "2026-12-21T11:23:53.886726+00:00",
+   "summary": "КУ Центр надання соціальних послуг Томашпільської селещної ради. Очікувана вартість: 5,625 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "9a73c6ae20bd2f84",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Електрична енергія, з розподілом",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010395-a",
+   "published": "2026-12-21T11:23:17.634890+00:00",
+   "summary": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ІВАНІВСЬКИЙ ЦЕНТР ПЕРВИННОЇ МЕДИКО-САНІТАРНОЇ ДОПОМОГИ\" ІВАНІВСЬКОЇ СІЛЬСЬКОЇ РАДИ. Очікувана вартість: 1,192,100 UAH. Подача пропозицій до 2026-12-25 13:20. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "f94145fe4c225921",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Овочі (в асортименті)",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010440-a",
+   "published": "2026-12-21T11:22:58.547822+00:00",
+   "summary": "Комунальний заклад \"Староприлуцька спеціальна школа\". Очікувана вартість: 426 UAH. Статус: active.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "82c51fd7cbd0d5b6",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Сіль йодована",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010404-a",
+   "published": "2026-12-21T11:22:23.468500+00:00",
+   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЖМЕРИНСЬКИЙ ЛІЦЕЙ №4\". Очікувана вартість: 700 UAH. Статус: complete.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
+  },
+  {
+   "id": "584c26a2434d4fef",
+   "source": "Prozorro: закупівлі Вінниччини",
+   "title": "Масло \"Селянське\" фасоване, 72,5% жиру,200г /ТМ РадиМо/",
+   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010379-a",
+   "published": "2026-12-21T11:22:12.039980+00:00",
+   "summary": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ГАЙСИНСЬКА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ ГАЙСИНСЬКОЇ МІСЬКОЇ РАДИ\". Очікувана вартість: 205,250 UAH. Подача пропозицій до 2026-12-28 03:00. Статус: active.tendering.",
+   "group": "procure",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-21T11:30:57.487274+00:00"
   },
   {
    "id": "9630c80dce310e1f",
@@ -8141,18 +8396,6 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
-   "id": "c9f60a3fe1eba385",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Розробка проєктно-кошторисної документації",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010151-a",
-   "published": "2026-12-21T11:14:50.658469+00:00",
-   "summary": "Заклад загальної середньої освіти І-ІІІ ступенів с. Губник Гайсинської міської ради. Очікувана вартість: 519,175 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T11:21:24.192523+00:00"
-  },
-  {
    "id": "36643eeae60d22da",
    "source": "Prozorro: закупівлі Вінниччини",
    "title": "Хліб нарізний (пшеничний, житньо-пшеничний)",
@@ -8227,18 +8470,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010032-a",
    "published": "2026-12-21T11:11:30.815755+00:00",
    "summary": "КУ ТРОСТЯНЕЦЬКИЙ КОМУНАЛЬНИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ (ЯСЛА-САДОК)ЗАГАЛЬНОГО РОЗВИТКУ \"КОЛОСОК\". Очікувана вартість: 5,688 UAH. Статус: active.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T11:21:24.192523+00:00"
-  },
-  {
-   "id": "3bff100d556003bd",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Сік “Яблучно-виноградний” 0.200 л Садочок",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-010029-a",
-   "published": "2026-12-21T11:11:30.112197+00:00",
-   "summary": "КНП \"Томашпільська центральна районна лікарня\". Очікувана вартість: 420 UAH. Статус: active.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
@@ -9161,18 +9392,6 @@
    "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-008871-a",
    "published": "2026-12-21T10:34:58.508666+00:00",
    "summary": "ПОГРЕБИЩЕНСЬКА МІСЬКА РАДА. Очікувана вартість: 4,980 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T10:42:30.369480+00:00"
-  },
-  {
-   "id": "d55e76c9595d88cb",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Технічне обслуговування і ремонт офісної техніки",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-21-008882-a",
-   "published": "2026-12-21T10:34:52.053098+00:00",
-   "summary": "Відділ комунальної власності, житлово-комунального господарства та архітектури Війтівецької сільської ради. Очікувана вартість: 5,500 UAH. Статус: active.",
    "group": "procure",
    "mentions": [],
    "in_title": false,
@@ -18269,10 +18488,13 @@
    "published": "2026-12-21T06:14:53+00:00",
    "summary": "Der 21. Dezember 2026 ist der kürzeste Tag des Jahres und wird daher auch Wintersonnenwende genannt. Warum und wo der Tag zelebriert wird.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Інше"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Зимове сонцестояння 2026: коли найкоротший день року"
   },
   {
    "id": "a0c511b73e6297bc",
@@ -19094,7 +19316,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Управління фінансовими ресурсами підприємства: планування, аналіз і джерела залучення"
   },
   {
    "id": "799f2a91d875b3ce",
@@ -19108,7 +19331,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Оцінювання ефективності рекламних і PR-кампаній у нових медіа за допомогою аналітики даних і штучного інтелекту"
   },
   {
    "id": "6943378153a99db6",
@@ -23645,35 +23869,6 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
-   "id": "79c43740bf82c3a3",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Канцелярські товари(папір офісний А4, папка-вуса \"Economix\", фотопапір \"Magic\" глянцевий)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000777-a",
-   "published": "2026-12-20T11:59:18.123080+00:00",
-   "summary": "Комунальний заклад дошкільної освіти \"Веселка\" с.Багринівці Літинської селищної ради Вінницької області. Очікувана вартість: 782 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "f578d658a3da5057",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Шнур азбестовий",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000778-a",
-   "published": "2026-12-20T11:56:48.092339+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ТУРБІВСЬКА ДИТЯЧО-ЮНАЦЬКА СПОРТИВНА ШКОЛА ТУРБІВСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 1,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
    "id": "831d690e2de5aa84",
    "source": "dsns.gov.ua (ДСНС) · через Google",
    "title": "росія знову атакувала Одещину - Державна служба з надзвичайних ситуацій",
@@ -23710,46 +23905,6 @@
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
-   "id": "45570abf322e83b2",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Комп'ютерна миша BT Defender Accura MM-275",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000748-a",
-   "published": "2026-12-20T11:47:39.864828+00:00",
-   "summary": "Комунальний заклад дошкільної освіти \"Веселка\" с.Багринівці Літинської селищної ради Вінницької області. Очікувана вартість: 317 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "3b5c27285b291f5f",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Свічки накалу",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000747-a",
-   "published": "2026-12-20T11:47:22.287619+00:00",
-   "summary": "ЛІЦЕЙ ІМЕНІ ІВАНА БОГУНА ЯМПІЛЬСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 2,400 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "f638b53320c7ac00",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "ДК 021:2015:09210000-4: Мастильні засоби",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000741-a",
-   "published": "2026-12-20T11:45:24.846502+00:00",
-   "summary": "Комунальне некомерційне підприємство \"Багатопрофільна лікарня\" Тиврівської селищної ради. Очікувана вартість: 4,080 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
    "id": "2e449165c9cc669f",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "У стислі строки розслідувано да розглянуто судом кримінальне провадження за фактом умисного вбивства - Луганська обласна прокуратура",
@@ -23760,34 +23915,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "d2c867d020caf754",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Гайка",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000731-a",
-   "published": "2026-12-20T11:40:44.482919+00:00",
-   "summary": "ЛІЦЕЙ ІМЕНІ ІВАНА БОГУНА ЯМПІЛЬСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 150 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "7c1ed651794a745b",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Фруктові та овочеві соки",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000732-a",
-   "published": "2026-12-20T11:40:35.154676+00:00",
-   "summary": "ЗВЕДЕНІВСЬКИЙ ЛІЦЕЙ ДЖУРИНСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 5,480 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
    "id": "bdcfbd37672161d3",
@@ -23830,21 +23957,6 @@
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
-   "id": "2a980b2ed656beb2",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Цемент",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000723-a",
-   "published": "2026-12-20T11:38:05.028632+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ ТУРБІВСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 3,055 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
    "id": "c1cafb32d8f4c349",
    "source": "gp.gov.ua (Офіс генпрокурора) · через Google",
    "title": "Прокуратура відстояла у апеляційному суді заборону самочинного будівництва на землях водного фонду - Чернівецька обласна прокуратура",
@@ -23884,34 +23996,6 @@
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
   {
-   "id": "f68a120eaf383ca8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "М'ясо (свинина, яловичина, філе куряче охолоджене)",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000718-a",
-   "published": "2026-12-20T11:34:55.326359+00:00",
-   "summary": "Комунальний заклад дошкільної освіти \"Веселка\" с.Багринівці Літинської селищної ради Вінницької області. Очікувана вартість: 8,674 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "10a0c3be085b98fe",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Цукор",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000716-a",
-   "published": "2026-12-20T11:33:57.967062+00:00",
-   "summary": "ЗВЕДЕНІВСЬКИЙ ЛІЦЕЙ ДЖУРИНСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,050 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
    "id": "358cc90e471189f3",
    "source": "vin.gp.gov.ua · через Google",
    "title": "15000 доларів за фіктивний шлюб з військовозобов’язаним задля перетину кордону – жмеринчанку обвинувачено у незаконній схемі - Новини та публікації - Вінницька обласна прокуратура",
@@ -23926,35 +24010,6 @@
    "first_seen": "2026-12-21T10:42:30.369480+00:00"
   },
   {
-   "id": "18e3423e650e0dd8",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Ялинкова гирлянда",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000715-a",
-   "published": "2026-12-20T11:32:40.089602+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЦЕНТР КУЛЬТУРИ ТА ДОЗВІЛЛЯ ТУРБІВСЬКОЇ СЕЛИЩНОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ\". Очікувана вартість: 1,500 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "736b6cb75bcd918f",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Какао",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000712-a",
-   "published": "2026-12-20T11:30:04.680412+00:00",
-   "summary": "Комунальний заклад дошкільної освіти \"Веселка\" с.Багринівці Літинської селищної ради Вінницької області. Очікувана вартість: 67 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
    "id": "2ab661ba1a72f9a0",
    "source": "Google Trends: Україна",
    "title": "біатлоніст",
@@ -23963,20 +24018,6 @@
    "summary": "Пошуків: 100+. Пишуть: ЗСУ ліквідували дворазового чемпіона світу з біатлону, який воював проти України",
    "group": "trends",
    "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "f370dcffc1ddd03b",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Рідина \"Адблю\"",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000711-a",
-   "published": "2026-12-20T11:29:18.506398+00:00",
-   "summary": "ЛІЦЕЙ ІМЕНІ ІВАНА БОГУНА ЯМПІЛЬСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 1,200 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
    "in_title": false,
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
@@ -23991,49 +24032,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
-  },
-  {
-   "id": "6591a3c433733c7e",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Сіль",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000707-a",
-   "published": "2026-12-20T11:27:23.828941+00:00",
-   "summary": "ЗВЕДЕНІВСЬКИЙ ЛІЦЕЙ ДЖУРИНСЬКОЇ СІЛЬСЬКОЇ РАДИ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 800 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "bccae9f085e7a207",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "Горох",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000701-a",
-   "published": "2026-12-20T11:26:26.564114+00:00",
-   "summary": "Комунальний заклад дошкільної освіти \"Веселка\" с.Багринівці Літинської селищної ради Вінницької області. Очікувана вартість: 114 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "d8e14e1eeea88b78",
-   "source": "Prozorro: закупівлі Вінниччини",
-   "title": "хліб білий",
-   "link": "https://prozorro.gov.ua/tender/UA-2026-12-20-000696-a",
-   "published": "2026-12-20T11:23:57.950235+00:00",
-   "summary": "КОМУНАЛЬНИЙ ЗАКЛАД \"ЧЕРЕМОШНЕНСЬКИЙ ЗАКЛАД ДОШКІЛЬНОЇ ОСВІТИ \" ПОГРЕБИЩЕНСЬКОЇ МІСЬКОЇ РАДИ ВІННИЦЬКОГО РАЙОНУ ВІННИЦЬКОЇ ОБЛАСТІ. Очікувана вартість: 300 UAH. Статус: complete.",
-   "group": "procure",
-   "mentions": [
-    "вінницького",
-    "вінницької"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
    "id": "ddf24620b37dfb9d",
@@ -24203,10 +24201,13 @@
    "published": "2026-12-20T11:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Інше"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Їдете на Різдво: скільки часу коти можуть лишатися самі"
   },
   {
    "id": "0d8a0d9393eb2bd1",
@@ -24872,11 +24873,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Чому кактуси й сукуленти раптово гниють: не робіть цієї помилки з поливом"
   },
   {
    "id": "7dbe8a0c91623f47",
@@ -25449,12 +25451,12 @@
    "summary": "Domowe zapasy pozwalają zaoszczędzić pieniądze, ograniczyć częstotliwość zakupów i zabezpieczyć się na wypadek choroby czy awarii. Niektóre produkty dostępne w dyskontach można przechowywać przez wiele lat. Trzeba jednak wiedzieć, które z nich wybrać i jak zadbać o ich trwałość.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
     "Кулінарія"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Ви купуєте їх у «Біедронці» й «Лідлі». Вони можуть лежати в шафці роками"
   },
   {
    "id": "f3464af2d45214bb",
@@ -25595,10 +25597,13 @@
    "published": "2026-12-20T07:54:30+00:00",
    "summary": "Allergiker verlassen sich auf Warnhinweise wie \"Kann Spuren enthalten\". Die EU will diese Kennzeichnung nun vereinheitlichen – mit ungewissem Ausgang.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Безпека"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "«Може містити сліди»: ЄС хоче змінити формулювання на упаковках"
   },
   {
    "id": "393afb6bd8b1914a",
@@ -26417,10 +26422,13 @@
    "published": "2026-12-20T06:15:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Запіканка з савойської капусти та бекону: ситна страва з фаршем і картопляним пюре"
   },
   {
    "id": "4bfd1f85e190850b",
@@ -26543,11 +26551,12 @@
    "summary": "Niezależnie od pory roku storczyki wdzięczą się na parapetach. Bujnie rosną i obficie kwitną, ale zazwyczaj tylko na parapetach sąsiadów. Jeśli nasze egzemplarze są mizerne, a widok pąków kwiatowych jest raczej mglistym wspomnieniem, możemy sytuację naprostować. Wcale nie musimy kupować odżywek i nawozów, wystarczy wykonać jeden, delikatny i łatwy zabieg: wyczyścić liście storczyka.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Суміш для листя орхідеї: протріть, і рослина краще ростиме"
   },
   {
    "id": "7a66145ab55152b5",
@@ -26558,12 +26567,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Кулінарія",
-    "Здоров'я"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "П'ять зимових «зірок» для курячої годівнички: свіжий корм для здоров'я птиці взимку"
   },
   {
    "id": "7403eedf8856fbf3",
@@ -26573,10 +26582,13 @@
    "published": "2026-12-20T06:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Кулінарія"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Ялинка з антипасті: креативна різдвяна закуска, що прикрасить святковий стіл"
   },
   {
    "id": "6d06f7dd23d839cc",
@@ -27014,7 +27026,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Замість вінегрету роблю салат із порея з яблуком і солоними огірками"
   },
   {
    "id": "ad582d2634756174",
@@ -27073,12 +27086,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Сад і рослини"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Гортензії на зимівлі: цвіль, що відбирає навесні цвітіння"
   },
   {
    "id": "9c1726d75872331e",
@@ -28628,7 +28641,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Набір даних і відтворюваний артефакт із спільного моделювання безпеки бездротових мереж 5G/БПЛА для моніторингу безпеки за допомогою ШІ"
   },
   {
    "id": "9caa86fd3b9f6fd4",
@@ -29598,10 +29612,13 @@
    "published": "2026-12-19T18:15:02+00:00",
    "summary": "Stare łyżeczki, widelce i noże, które od lat leżą w kuchennej szufladzie, mogą być poszukiwane przez kolekcjonerów. Szczególnie cenne bywają wyroby ze srebra, przedwojenne komplety oraz sztućce pochodzące z renomowanych wytwórni. Zanim zdecydujesz się je wyrzucić, dokładnie przyjrzyj się kilku szczegółom.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Побут"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Маєте бабусині столові прибори? Вони можуть коштувати значно більше, ніж здається"
   },
   {
    "id": "fd83cfa56f162f12",
@@ -31583,12 +31600,12 @@
    "summary": "Zamiokulkasy to rośliny niezwykle wdzięczne, uważane za wyjątkowo wytrzymałe i bezproblemowe w pielęgnacji. Bywa jednak, że w sezonie grzewczym zaczynają marnieć. Jakie mogą być tego powody i co zrobić, aby uratować roślinę przed usychaniem?",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
-    "Кулінарія"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Замійокулькас узимку потребує іншого місця: остерігайтеся сусідства з батареєю"
   },
   {
    "id": "c3535340d63eb166",
@@ -32085,10 +32102,13 @@
    "published": "2026-12-19T07:26:58+00:00",
    "summary": "Die EU dreht beim Mikroplastik-Verbot weiter an der Schraube. Neben Zahnpasta geraten auch Shampoo und Duschgel unter wachsenden Anpassungsdruck.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Зубна паста: багатьом виробникам доведеться змінити рецептуру"
   },
   {
    "id": "8b71f6f886f28387",
@@ -32141,7 +32161,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Голубці по-підкарпатськи з грибним соусом: добре на свята й не тільки"
   },
   {
    "id": "3926605ec1847aa9",
@@ -32560,13 +32581,12 @@
    "summary": "Czysta kanapa to nie tylko kwestia estetyki, ale przede wszystkim zdrowia domowników. Podpowiadamy, jak skutecznie i bezpiecznie wyczyścić wypoczynek przed przyjściem gości, aby prezentował się nienagannie przez całe święta.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія",
-    "Здоров'я"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Як чистити кутовий диван: прийом із сірим милом справді працює"
   },
   {
    "id": "9bcac9ea08449a03",
@@ -34251,10 +34271,13 @@
    "published": "2026-12-18T20:30:12+00:00",
    "summary": "Fitness apps love to add or subtract years to your age, but the metric has nothing to do with youth or longevity.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Показник «біологічного віку» — це насправді лише «бали марнославства»"
   },
   {
    "id": "93a2a44ba4e93be4",
@@ -34315,10 +34338,13 @@
    "published": "2026-12-18T20:00:00+00:00",
    "summary": "You have to log in to see past the first 30 results—unless you're on mobile.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Google обмежує результати пошуку для незалогінених користувачів (але є обхідний шлях)"
   },
   {
    "id": "f64ed2c119f4d3f2",
@@ -35263,10 +35289,13 @@
    "published": "2026-12-18T16:00:00+00:00",
    "summary": "There's a surprisingly powerful productivity system hiding underneath your simple to-do list.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "10 лайфхаків для користувачів Todoist"
   },
   {
    "id": "1d6179f8931bdf78",
@@ -35837,7 +35866,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T15:30:25.186187+00:00"
+   "first_seen": "2026-12-20T15:30:25.186187+00:00",
+   "title_uk": "Замість класичних оселедців приготуйте цю версію: гості попросять рецепт"
   },
   {
    "id": "8e062f8247a496b7",
@@ -40695,7 +40725,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Оцінювання затримки, тривалості черги та квоти часу за неповною телеметрією O-RAN"
   },
   {
    "id": "fc6eab3c4d693514",
@@ -40967,10 +40998,13 @@
    "published": "2026-12-17T20:30:00+00:00",
    "summary": "Say goodbye to AI summaries in your search results.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Розширення для браузера, що блокує ШІ-огляди Google"
   },
   {
    "id": "6f17e0a3a0d944b9",
@@ -41242,12 +41276,13 @@
    "summary": "Tapicerowane krzesła szybko się brudzą, szczególnie jeśli stoją przy stole w jadalni lub kuchni. Plamy po kawie, herbacie, tłuszczu czy jedzeniu można jednak usunąć bez prania całego mebla. Wystarczy dobrać sposób czyszczenia do rodzaju zabrudzenia i materiału obicia.",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія",
-    "Кулінарія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Як вичистити оббивку стільців: на кожну пляму свій спосіб",
+   "desc": "Поради щодо виведення різних плям з тканинної оббивки."
   },
   {
    "id": "9ca806f6a5df0674",
@@ -41287,11 +41322,12 @@
    "summary": "Haustiere sollen gesund bleiben und sich trotz Gefangenschaft nicht langweilen. Kein einfaches Unterfangen bei sogenannten Fluchttieren. Spielzeuge können hier Abhilfe schaffen, doch einige sind gefährlich.",
    "group": "lifestyle",
    "tags": [
-    "Здоров'я"
+    "Інше"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Що загрожує хом'якам та іншим гризунам у клітці: застереження"
   },
   {
    "id": "70f5667409478a0a",
@@ -41345,7 +41381,8 @@
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Проста закуска на святковий стіл: риба замість смаженого коропа"
   },
   {
    "id": "97441a6a69bedfc1",
@@ -41459,10 +41496,13 @@
    "published": "2026-12-17T16:23:03+00:00",
    "summary": "Ciężkie zasłony, kolekcje bibelotów, wysłużone narzuty czy meble pamiętające czasy PRL-u - wyposażenie mieszkania często zdradza, do którego pokolenia należą jego właściciele. Nie oznacza to jednak, że wszystkich starych przedmiotów trzeba się pozbyć. Niektóre warto odnowić, inne mogą mieć wartość kolekcjonerską.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Побут"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Ці предмети старять інтер'єр: деякі можна замінити"
   },
   {
    "id": "909eabc776dcc8a2",
@@ -41845,12 +41885,13 @@
    "summary": "Grudniowa odwilż to dobra okazja, by zajrzeć do ogrodu i sprawdzić, w jakiej kondycji są rośliny po pierwszych mrozach. Choć większość z nich znajduje się już w stanie zimowego spoczynku, nie oznacza to, że można o nich całkowicie zapomnieć. Kilka prostych czynności może uchronić je przed uszkodzeniami, gdy temperatura ponownie spadnie poniżej zera.",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
-    "Сезонна безпека"
+    "Сад"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:37:03.614325+00:00"
+   "first_seen": "2026-12-17T18:37:03.614325+00:00",
+   "title_uk": "Кілька градусів тепла: час зазирнути в сад — це може врятувати рослини",
+   "desc": "Що перевірити в саду під час грудневої відлиги."
   },
   {
    "id": "32b45d26e438fca1",
@@ -43174,10 +43215,13 @@
    "published": "2026-12-17T12:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Як вимкнути Meta AI у WhatsApp і прибрати синє коло"
   },
   {
    "id": "552553ed720b08d6",
@@ -43187,10 +43231,14 @@
    "published": "2026-12-17T12:00:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Фальшиві ШІ-боти: мільйони запитів шукають паролі",
+   "desc": "Зловмисники видають себе за пошукових роботів ШІ-сервісів."
   },
   {
    "id": "e4eb2d06cabcdca6",
@@ -43425,10 +43473,13 @@
    "published": "2026-12-17T11:07:49+00:00",
    "summary": "Über den Decathlon Marketplace verkaufte Trainingsbänke können zu Verletzungen führen. Sie werden zurückgerufen.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Безпека"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Відкликання Decathlon: два фітнес-пристрої треба повернути"
   },
   {
    "id": "9f4f2105284342fc",
@@ -43998,10 +44049,13 @@
    "published": "2026-12-17T07:12:00+00:00",
    "summary": "",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Видаляти волосся в носі: чи це хороша ідея"
   },
   {
    "id": "f4ade80014d86d06",
@@ -45342,7 +45396,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Модель складності турбодекодування: Python-скрипти для таблиць EMO і графіків складності"
   },
   {
    "id": "abc2161ea8ae9cd2",
@@ -45354,7 +45409,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Дані й код до дослідження інституційного розриву між Україною та країнами Центральної і Східної Європи"
   },
   {
    "id": "ff8496383817c033",
@@ -45366,7 +45422,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Paracelsus Harness: детермінована система добування та перевірки клінічних параметрів для медичних LLM з відкритими вагами"
   },
   {
    "id": "5a8a6704446e266e",
@@ -45412,10 +45469,13 @@
    "published": "2026-12-16T21:07:07+00:00",
    "summary": "Apple finally added a forced dark mode to Safari with iOS 27.3.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Темна тема майже для будь-якого сайту"
   },
   {
    "id": "778d7333a0238ce5",
@@ -45572,10 +45632,13 @@
    "published": "2026-12-16T18:45:00+00:00",
    "summary": "iOS 27.3 is out, but Live Rewind and Siri Recap are not.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Техніка"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Apple прибрала дві суперечливі функції"
   },
   {
    "id": "c8af0f36efced7f2",
@@ -49262,12 +49325,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини",
-    "Здоров'я"
+    "Інше"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Пестициди в біопродуктах: чи можна довіряти екомаркуванню"
   },
   {
    "id": "cb5e45ee0b32cd3a",
@@ -50569,7 +50632,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Rhipicephalus rossicus Yakimov & Kohl-Yakimova 1911 (іксодовий кліщ)"
   },
   {
    "id": "fce444295f444044",
@@ -50581,7 +50645,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Dermacentor marginatus (іксодовий кліщ)"
   },
   {
    "id": "585f6d79b32bd73c",
@@ -50593,7 +50658,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Dermacentor reticulatus (іксодовий кліщ)"
   },
   {
    "id": "3cda4352063a32d6",
@@ -50605,7 +50671,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Цифрові копії метричних книг Державного архіву Хмельницької області: фонд 18 — церкви Подільської та Волинської губерній (1769–1927)"
   },
   {
    "id": "ad79a6c43197b768",
@@ -53229,7 +53296,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Код Maple та експериментальні дані: атака вкладення LLL на задачу навчання з помилками (LWE) у Maple 9.5"
   },
   {
    "id": "cdd87f307a2596ac",
@@ -56496,10 +56564,13 @@
    "published": "2026-12-12T05:42:00+00:00",
    "summary": "Falsches Schuhwerk, fehlende Erholung, eintönige Strecken: Laufverletzungen haben meist vermeidbare Ursachen.",
    "group": "lifestyle",
-   "tags": [],
+   "tags": [
+    "Здоров'я"
+   ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-18T06:29:21.093824+00:00"
+   "first_seen": "2026-12-18T06:29:21.093824+00:00",
+   "title_uk": "Біг: прийоми, що допоможуть уникнути травм"
   },
   {
    "id": "e68262f024c6240a",
@@ -57389,11 +57460,12 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Сад і рослини"
+    "Інше"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T22:22:36.600244+00:00"
+   "first_seen": "2026-12-17T22:22:36.600244+00:00",
+   "title_uk": "Пестициди майже в усіх ялинках, за даними BUND"
   },
   {
    "id": "b17aff9c4c5d34da",
@@ -58052,7 +58124,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "KARTA: українська деколоніальна думка. Анотований путівник"
   },
   {
    "id": "0d4bcdcb0c661a03",
@@ -58064,7 +58137,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Додаткові матеріали до систематичного огляду «Когнітивний борг у розробці програмного забезпечення з великими мовними моделями»"
   },
   {
    "id": "0e968077dbb2edae",
@@ -59129,7 +59203,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Перша знахідка Hieracium glaucinum subsp. similatum (Asteraceae) в Україні та нотатки про агрегат H. maculatum"
   },
   {
    "id": "bacc53400e036614",
@@ -59141,7 +59216,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Цифрові копії Українського інституту національної пам'яті: «Реабілітовані історією. Вінницька область»"
   },
   {
    "id": "369824ecb36e3815",
@@ -59153,7 +59229,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Поправка на приєднану масу повітря залежно від розміру в симуляції тканини в реальному часі"
   },
   {
    "id": "6432070f8ef8815f",
@@ -59969,7 +60046,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Інформаційні системи, моделі та алгоритми для застосування в соціальних і медико-екологічних дослідженнях"
   },
   {
    "id": "bffaffda07865421",
@@ -59981,7 +60059,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Код для відтворення: точні межі ефективності нерівностей байєсівського ризику зі спільною вагою для гауссових сумішей"
   },
   {
    "id": "ec34cbeb8a812e53",
@@ -60190,11 +60269,13 @@
    "summary": "",
    "group": "lifestyle",
    "tags": [
-    "Побут і економія"
+    "Побут"
    ],
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-17T18:21:03.540051+00:00"
+   "first_seen": "2026-12-17T18:21:03.540051+00:00",
+   "title_uk": "Пліснява в квартирі: як розпізнати і прибрати",
+   "desc": "Відео-інструкція з виявлення та видалення плісняви."
   },
   {
    "id": "4c352518221fe02f",
@@ -60770,7 +60851,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Асиметрія впливу магнітного поля на обмін катіонів та аніонів: кількісна оцінка за параметром ζ"
   },
   {
    "id": "a89fc599c6ed258b",
@@ -61798,7 +61880,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Обробка інформації датчика дифузного відбиття світла на мікроконтролері FPGA PSoC5"
   },
   {
    "id": "ea09dce738bd0ea2",
@@ -61810,7 +61893,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "MGRAF: багатогранулярне злиття з урахуванням надійності для оцінювання пози людини в ліжку"
   },
   {
    "id": "c44db6a752119d8f",
@@ -62226,7 +62310,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Набір даних: аграрний економічний потенціал і стійкість в Україні — ентропійно зважений індекс і траєкторії відновлення регіонів, 2020–2025"
   },
   {
    "id": "bccf3329205e1ba3",
@@ -62238,7 +62323,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Непряма частотно-часова діагностика утворення та розвитку черг у системах 5G/O-RAN: математичні основи й синтетична перевірка"
   },
   {
    "id": "c73b479b90364e34",
@@ -62250,7 +62336,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN: синтетичний набір даних для частотно-часової діагностики утворення та розвитку черг"
   },
   {
    "id": "8397dfdeb339d9c9",
@@ -62262,7 +62349,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN: частотно-часова діагностика черг, синтетичне моделювання та програмне забезпечення спектрального аналізу"
   },
   {
    "id": "a76eda6d61ffcb50",
@@ -63083,7 +63171,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Ретроспективна відтворюваність ідентифікації динамічних систем і керування PRB з обмеженням черги у віртуальних тестових стендах 5G/O-RAN: адекватність моделі, експериментальні компроміси та обмеження доказів"
   },
   {
    "id": "0f11a7f7466a4dd1",
@@ -63095,7 +63184,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN A19–A21-R: офлайн-відтворення та програмне забезпечення для наукового побудови графіків"
   },
   {
    "id": "4e75c808a2279fdf",
@@ -63107,7 +63197,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN A19–A21-R: похідні дані для ретроспективної ідентифікації систем і керування PRB з обмеженням черги"
   },
   {
    "id": "a71a26c22a008860",
@@ -63838,7 +63929,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Фінансове лідерство та стійкість бізнесу в умовах невизначеності"
   },
   {
    "id": "dca06c0b9e472404",
@@ -63850,7 +63942,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Набір даних і скрипти аналізу: багатокритеріальна оптимізація безклінкерного в'яжучого з фосфогіпсу, вугільного шлаку та вапна методом поверхні відгуку"
   },
   {
    "id": "0ebbf6660d24b1d3",
@@ -65992,7 +66085,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Sci-O-RAN M3.0: похідні метрики часу, обрізання I/Q і цифрового обміну для Tb4-TS10"
   },
   {
    "id": "df4ed4dd93830be2",
@@ -66006,7 +66100,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Парацетамол як основа мультимодальної післяопераційної анальгезії: критичний огляд доказів"
   },
   {
    "id": "9f7b75ee0f254f4c",
@@ -66032,7 +66127,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Метрологічна кваліфікація цифрових апаратних тестових стендів у масштабованому часі для досліджень 5G/O-RAN на основі доказів: ретроспективний аналіз насичення I/Q, часових характеристик і готовності до експериментів"
   },
   {
    "id": "c4aeb353837a1a86",
@@ -66044,7 +66140,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN M3.0: офлайн-повторний аналіз доказів і програмне забезпечення для метрологічних рисунків"
   },
   {
    "id": "b14d12ebb1a296a7",
@@ -66056,7 +66153,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN M3.0: похідні метрики часу, обрізання I/Q і цифрового обміну для Tb4-TS10"
   },
   {
    "id": "96d5c3162dc33f40",
@@ -66231,7 +66329,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Молоді морські черепахи Glarichelys з олігоцену Чехії та Польщі: нові відомості про ранній онтогенез і поширення роду"
   },
   {
    "id": "3cd5abe40786b677",
@@ -66243,7 +66342,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Соціальні та гуманітарні ініціативи «Просвіти» і Союзу українських націоналістичних студентів у Райхскомісаріаті Україна"
   },
   {
    "id": "4451fba72a9cb3a3",
@@ -66257,7 +66357,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Sci-O-RAN Tb4-TS10: міст відтворення ZeroMQ–RFNoC з урахуванням доказів, контролери інтеграції 5G і програмне забезпечення ретроспективного аудиту"
   },
   {
    "id": "b05dbe176008ceb8",
@@ -66271,7 +66372,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Захист спільного буфера TPSB для сервісів кібербезпеки: корпус повторів, результати експериментів і код для відтворення"
   },
   {
    "id": "2ed82aea15c12e2a",
@@ -66285,7 +66387,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Sci-O-RAN Tb4-TS10: експериментальні докази та статистичний набір даних для нативного 5G на цифровому апаратному стенді USRP X310 у масштабованому часі"
   },
   {
    "id": "f4b2de52dc5e9e70",
@@ -66299,7 +66402,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Валідація цифрового апаратного стенда 5G у масштабованому часі на USRP X310 на основі доказів: архітектура, експериментальні результати та обмеження"
   },
   {
    "id": "bf27708e6412c487",
@@ -66325,7 +66429,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Захист спільного буфера TPSB для сервісів кібербезпеки: корпус повторів, результати експериментів і код для відтворення"
   },
   {
    "id": "70336bf0e8e315de",
@@ -66337,7 +66442,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Валідація цифрового апаратного стенда 5G у масштабованому часі на USRP X310 на основі доказів: архітектура, експериментальні результати та обмеження"
   },
   {
    "id": "8b50d43973788e27",
@@ -66349,7 +66455,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN Tb4-TS10: експериментальні докази та статистичний набір даних для нативного 5G на цифровому апаратному стенді USRP X310 у масштабованому часі"
   },
   {
    "id": "2f7800e647b61b68",
@@ -66361,7 +66468,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN Tb4-TS10: міст відтворення ZeroMQ–RFNoC з урахуванням доказів, контролери інтеграції 5G і програмне забезпечення ретроспективного аудиту"
   },
   {
    "id": "b11b07ac26d5819b",
@@ -66462,7 +66570,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Програмний інструментарій для кваліфікації Open5GS і відновлення після збоїв у віртуальному стенді O-RAN"
   },
   {
    "id": "a59a9f27abc6ca74",
@@ -66476,7 +66585,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Клінічне та мікробіологічне обґрунтування застосування ветеринарного препарату «Азитродев» при вторинних бактеріальних інфекціях шкіри собак"
   },
   {
    "id": "14a2bb3633ef75ef",
@@ -66490,7 +66600,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Кваліфікація віртуального ядра 5G для досліджень O-RAN на основі доказів: експериментальний аналіз збоїв, відновлення та обмеження інтеграції"
   },
   {
    "id": "ec0be70594ac8063",
@@ -66504,7 +66615,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Головний біль від надмірного вживання ліків в Африці: поширеність, препарати та доступ до анальгетиків. Систематичний огляд і метааналіз"
   },
   {
    "id": "412fd9096279bd3c",
@@ -66518,7 +66630,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Експериментальні докази кваліфікації ядра 5G, аналізу збоїв і відновлення у віртуальному стенді O-RAN (Tb4)"
   },
   {
    "id": "38b9d9392a6ac090",
@@ -66532,7 +66645,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Зменшення фазового шуму в синтезаторах частоти на швидких однопотокових квантових логічних елементах за допомогою багатофазних SFQ-перетворювачів"
   },
   {
    "id": "c517450be6fb4bc6",
@@ -66546,7 +66660,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Генеалогія Одіна в контексті історичного знання"
   },
   {
    "id": "90f409e246040f49",
@@ -66558,7 +66673,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Кваліфікація віртуального ядра 5G для досліджень O-RAN на основі доказів: експериментальний аналіз збоїв, відновлення та обмеження інтеграції"
   },
   {
    "id": "68b96d46291a495f",
@@ -66570,7 +66686,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Експериментальні докази кваліфікації ядра 5G, аналізу збоїв і відновлення у віртуальному стенді O-RAN (Tb4)"
   },
   {
    "id": "0c9a1e8476990495",
@@ -66582,7 +66699,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Програмний інструментарій для кваліфікації Open5GS і відновлення після збоїв у віртуальному стенді O-RAN"
   },
   {
    "id": "db0113193c4b7d55",
@@ -66818,7 +66936,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Розділ 14. Інтерактивні технології розвитку професійно орієнтованої іншомовної компетентності майбутніх учителів в умовах цифрової трансформації освіти"
   },
   {
    "id": "4860eff044ccaabc",
@@ -66860,7 +66979,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Порівняльна характеристика нейропроліферативних зон гіпокампа та субвентрикулярної зони мозку"
   },
   {
    "id": "10621a19276208f0",
@@ -67111,7 +67231,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Sci-O-RAN Tb4: офлайн-інструменти перевірки та виправлення джерела gNB"
   },
   {
    "id": "07464a46c51def16",
@@ -67125,7 +67246,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Цифрова кваліфікація Sci-O-RAN Tb4 з аудитом доказів"
   },
   {
    "id": "cba3c5434fd1e27b",
@@ -67139,7 +67261,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
+   "first_seen": "2026-12-20T17:01:24.012834+00:00",
+   "title_uk": "Sci-O-RAN Tb4: аудитовані цифрові базові лінії та інженерні докази"
   },
   {
    "id": "7c1f04e40587c0aa",
@@ -67151,7 +67274,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Цифрова кваліфікація Sci-O-RAN Tb4 з аудитом доказів"
   },
   {
    "id": "c75295d057d44cf8",
@@ -67163,7 +67287,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN Tb4: аудитовані цифрові базові лінії та інженерні докази"
   },
   {
    "id": "e8ef989f57a0f1f9",
@@ -67175,7 +67300,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
+   "first_seen": "2026-12-21T09:35:41.494983+00:00",
+   "title_uk": "Sci-O-RAN Tb4: офлайн-інструменти перевірки та виправлення джерела gNB"
   },
   {
    "id": "ca014fc2657af649",
@@ -71396,5 +71522,5 @@
    "first_seen": "2026-12-21T10:59:39.719448+00:00"
   }
  ],
- "updated": "2026-12-21T11:21:24.192523+00:00"
+ "updated": "2026-12-21T11:30:57.487274+00:00"
 }
