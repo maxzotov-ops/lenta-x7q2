@@ -1201,6 +1201,53 @@ def lifestyle_manual(cfg, fresh, old, now):
     print(f"[лайфстайл] у черзі на оцінку {len(pending)}, схвалено зараз {added}, відхилених у пам'яті {len(rejected)}", file=sys.stderr)
 
 
+
+DEEP_BUDGET = 300
+DEEP_SKIP_GROUPS = {"trends"}   # у «Трендах» немає статей; решта вкладок перевіряється повністю
+
+
+def deep_scan(fresh, old, rx):
+    """Глибокий пошук «вінницького сліду»: для нових записів, де ключа немає в заголовку/анонсі,
+    відкриваємо сторінку статті й шукаємо ключі в усьому тексті (хоч одне слово в кінці).
+    Текст в items.json не зберігається — лише позначка збігів. Блокування/403/429 не обходимо."""
+    from urllib.parse import urlparse
+    cand = []
+    for it in fresh:
+        if it.get("group") in DEEP_SKIP_GROUPS:
+            continue
+        prev = old.get(it["id"])
+        if prev and prev.get("deep"):
+            continue
+        host = urlparse(it["link"]).netloc
+        if not host or host.endswith("t.me") or host == "news.google.com":
+            continue
+        if rx.search(norm(it["title"] + " " + it["summary"] + " " + it["_full"])):
+            continue
+        cand.append(it)
+    cand = cand[:DEEP_BUDGET]
+
+    def work(it):
+        try:
+            r = requests.get(it["link"], headers={"User-Agent": UA}, timeout=15)
+            if r.status_code != 200 or "html" not in r.headers.get("content-type", ""):
+                return
+            soup = BeautifulSoup(r.content, "html.parser")
+            for t in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
+                t.decompose()
+            root = (soup.select_one("[itemprop=articleBody]") or soup.find("article") or soup.find("main")
+                    or soup.select_one(".entry-content, .post-content, .article-content, .news-text") or soup.body)
+            if root is not None:
+                it["_full"] = clean(root.get_text(" "))[:30000]
+                it["deep"] = True
+        except Exception:
+            pass
+
+    if cand:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            list(ex.map(work, cand))
+        print(f"deep scan: {len(cand)} перевірено, ok {sum(1 for i in cand if i.get('deep'))}")
+
+
 def resolve_dates(cfg, fresh, old, now):
     """Новини без власної дати не вважаємо «щойно з'явилися»: беремо дату зі статті; немає дати — не показуємо."""
     stype = {s["name"]: s.get("type", "auto") for s in cfg["sources"]}
@@ -1326,6 +1373,7 @@ def main():
     use_llm = bool(os.environ.get("ANTHROPIC_API_KEY"))
     lifestyle_filter(cfg, fresh, need_topic=False)
     resolve_dates(cfg, fresh, old, now)
+    deep_scan(fresh, old, rx)
     if use_llm:
         lifestyle_llm(cfg, fresh, old, now)
     else:
@@ -1335,9 +1383,12 @@ def main():
     for it in fresh:
         full = it.pop("_full")
         found = sorted({m.group(0) for m in rx.finditer(norm(it["title"] + " " + it["summary"] + " " + full))})
+        prev = old.get(it["id"])
+        if prev and prev.get("deep"):          # глибокий збіг, знайдений раніше, не губимо
+            found = sorted(set(found) | set(prev.get("mentions", [])))
+            it["deep"] = True
         it["mentions"] = found
         it["in_title"] = bool(rx.search(norm(it["title"])))
-        prev = old.get(it["id"])
         it["first_seen"] = prev["first_seen"] if prev else now.isoformat()
         if it.get("group") != "history" and (not it["published"] or it["published"] > (now + dt.timedelta(days=1)).isoformat()):
             it["published"] = it["first_seen"]  # немає дати або помилково «з майбутнього»
