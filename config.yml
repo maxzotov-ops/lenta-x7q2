@@ -898,3 +898,19 @@ sources:
   url: https://www.uz.gov.ua/rss
   type: rss
   group: state
+- name: vmr.gov.ua (Вінницька міська рада)
+  url: https://www.vmr.gov.ua/novyny-mista
+  type: html
+  item: ul.news-city-list li
+  title: h4.title-small
+  link: a[href]
+  date: span.news-data
+  group: city
+  min_gap_minutes: 60
+- name: vn.npu.gov.ua (Поліція Вінниччини)
+  url: https://vn.npu.gov.ua/news/
+  type: html
+  item: .timeline-item.posts
+  title: a.timeline-item_content-title
+  group: city
+  min_gap_minutes: 60
