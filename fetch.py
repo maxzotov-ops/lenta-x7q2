@@ -1090,6 +1090,31 @@ def science_manual(cfg, fresh, old, now):
     print(f"[наука] чекають на український заголовок {len(uniq)}", file=sys.stderr)
 
 
+def lots_manual(cfg, fresh, old, now):
+    """Українські заголовки для «Лотів» (eBay та ін.): lots_verdicts.json {id: {"uk": "..."}}; кандидати — docs/lots_pending.json."""
+    ver_p, pend_p = ROOT / "lots_verdicts.json", DOCS / "lots_pending.json"
+    try:
+        verdicts = json.loads(ver_p.read_text(encoding="utf-8")) if ver_p.exists() else {}
+    except ValueError:
+        verdicts = {}
+    cyr = lambda t: sum("а" <= c.lower() <= "я" or c.lower() in "іїєґ" for c in t) > 0.4 * max(1, sum(c.isalpha() for c in t))
+    need, seen = [], set()
+    for it in list(fresh) + list(old.values()):
+        if it.get("group") != "lots":
+            continue
+        v, prev = verdicts.get(it["id"]), old.get(it["id"]) or {}
+        if isinstance(v, dict) and v.get("uk"):
+            it["title_uk"] = v["uk"]
+        elif prev.get("title_uk") and not it.get("title_uk"):
+            it["title_uk"] = prev["title_uk"]
+        if not it.get("title_uk") and not cyr(it["title"]) and it["id"] not in seen:
+            seen.add(it["id"])
+            need.append({k: it.get(k) for k in ("id", "source", "title", "link", "published")})
+    DOCS.mkdir(exist_ok=True)
+    pend_p.write_text(json.dumps({"generated": now.isoformat(), "items": need[:300]}, ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"[лоти] чекають на український заголовок {len(need)}", file=sys.stderr)
+
+
 def lifestyle_manual(cfg, fresh, old, now):
     """Відбір «Лайфстайлу» без API-ключа. Збирач складає кандидатів у docs/lifestyle_pending.json; раз на день Claude
     оцінює їх і завантажує lifestyle_verdicts.json. Вердикт: схвалення = {"topic","uk"}; відхилення = 0 або
@@ -1293,6 +1318,7 @@ def main():
     else:
         lifestyle_manual(cfg, fresh, old, now)
     science_manual(cfg, fresh, old, now)
+    lots_manual(cfg, fresh, old, now)
     for it in fresh:
         full = it.pop("_full")
         found = sorted({m.group(0) for m in rx.finditer(norm(it["title"] + " " + it["summary"] + " " + full))})

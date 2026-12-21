@@ -93,6 +93,7 @@ const dayLabel = k => { const [y,m,d] = k.split('-').map(Number); return new Dat
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const stems = DATA.keywords.map(k => k.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/і/g,'[іi]'));
 const hlRx = new RegExp('(^|[^\\p{L}\\p{N}_])((?:' + stems.join('|') + ')[\\p{L}\\p{N}_]*)', 'giu');
+const hasKw = s => new RegExp(hlRx.source, 'iu').test(s || '');
 const hl = s => esc(s).replace(hlRx, (m, pre, w) => pre + '<mark>' + w + '</mark>');
 
 // «нове» = з'явилось після попереднього візиту
@@ -135,9 +136,9 @@ function render() {
   const head = (cg.note || (cg.links||[]).length) ? `<div class="sub" style="margin:8px 0 14px;padding:10px 12px;border:1px solid #ddd;border-radius:8px">${cg.note ? '<p style="margin:0 0 6px">' + esc(cg.note) + '</p>' : ''}${(cg.links||[]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" style="margin-right:14px">${esc(l.title)}</a>`).join('')}</div>` : '';
   $('list').innerHTML = head + rows.slice(0, shown).map(i => `
     <article class="${i.mentions.length ? 'hit' : ''} ${lastVisit && seenAt(i) > lastVisit ? 'fresh' : ''}">
-      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${i.title_uk ? esc(i.title_uk) : hl(i.title)}</a></h2>${i.title_uk ? `<div class="sub"><i>${esc(i.title)}</i></div>` : ''}
-      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !i.in_title ? ' · згадка в тексті: ' + esc(i.mentions.join(', ')) : ''}</div>
-      ${i.desc ? `<p>${esc(i.desc)}</p>` : (i.summary && (!i.title_uk || i.group === 'science') ? `<p>${hl(i.summary)}</p>` : '')}
+      <h2><a href="${esc(i.link)}" target="_blank" rel="noopener">${hl(i.title_uk || i.title)}</a></h2>${i.title_uk ? `<div class="sub"><i>${esc(i.title)}</i></div>` : ''}
+      <div class="sub"><b>${esc(i.source)}</b> · ${isHist(i) ? new Date(i.published).toLocaleDateString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric'}) : fmt(i.published)}${(i.tags||[]).length ? ' · ' + esc(i.tags.join(', ')) : ''}${i.mentions.length && !hasKw(i.title_uk || i.title) ? ' · <mark>згадка в тексті: ' + esc(i.mentions.join(', ')) + '</mark>' : ''}</div>
+      ${i.desc ? `<p>${hl(i.desc)}</p>` : (i.summary && (!i.title_uk || i.group === 'science') ? `<p>${hl(i.summary)}</p>` : '')}
     </article>`).join('') || `<p>${byDay ? 'За цей день новин немає.' : 'Нічого не знайдено.'}</p>`;
   $('more').hidden = rows.length <= shown;
   const bad = DATA.status.filter(s => !s.ok);  // помилки показуємо по всіх джерелах
