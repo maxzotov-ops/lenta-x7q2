@@ -88,10 +88,6 @@ sources:
   url: https://vinvk.com.ua/uk/
   group: city
   min_gap_minutes: 180
-- name: 'depo.vn.ua (Вінницька транспортна компанія)'
-  url: https://depo.vn.ua/
-  group: city
-  min_gap_minutes: 180
 - name: 'vinnytsia.city (Visit Vinnytsia, туристичний сайт)'
   url: https://vinnytsia.city/
   group: city
