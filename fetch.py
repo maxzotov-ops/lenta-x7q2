@@ -1272,6 +1272,10 @@ def main():
             if it.get("group") == "orgs":        # «Установи» об'єднано з «Місто»
                 it["group"] = "city"
             old[it["id"]] = it
+    # прибрати старі записи джерел, яких уже немає в конфігу (вкладки область/місто/держава)
+    _names = {s["name"] for s in cfg["sources"]}
+    old = {k: v for k, v in old.items()
+           if not (v.get("group") in (None, "", "oblast", "city", "state") and v.get("source") not in _names)}
 
     fresh, status = [], []
     offline = sys.argv[sys.argv.index("--offline") + 1] if "--offline" in sys.argv else None
