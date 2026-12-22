@@ -81,7 +81,7 @@ const isSep = i => i.group === 'history' || i.group === 'lifestyle' || i.group =
 const isHist = i => i.group === 'history';           // «Історія» прив'язана до дня й місяця, не до року
 const mdOf = k => k.slice(5);
 const histMd = {};
-DATA.items.forEach(i => { if (isHist(i)) { const m = mdOf(dkey(i.published)); histMd[m] = (histMd[m]||0) + 1; } else { const k = dkey(i.published); const g = i.group; (dayG[g] = dayG[g]||{})[k] = (dayG[g][k]||0) + 1; if (!isSep(i)) dayCounts[k] = (dayCounts[k]||0) + 1; } });
+DATA.items.forEach(i => { if (isHist(i)) { const m = mdOf(dkey(i.group === 'lifestyle' ? (i.first_seen || i.published) : i.published)); histMd[m] = (histMd[m]||0) + 1; } else { const k = dkey(i.group === 'lifestyle' ? (i.first_seen || i.published) : i.published); const g = i.group; (dayG[g] = dayG[g]||{})[k] = (dayG[g][k]||0) + 1; if (!isSep(i)) dayCounts[k] = (dayCounts[k]||0) + 1; } });
 const HY = '2027';                                  // «Історія» — календар 2027 року, дат 2026 року в ній не буває
 const toHY = k => HY + k.slice(4);
 const clampHY = k => k < HY + '-01-01' ? HY + '-01-01' : k > HY + '-12-31' ? HY + '-12-31' : k;
@@ -114,7 +114,7 @@ function render() {
   // пошук і режим «увесь архів» ігнорують вибраний день
   const NODAY = new Set(['collections','lots']);          // ці вкладки — каталоги, а не стрічка днів: показуємо все
   const byDay = !allMode && !q && !NODAY.has(curGroup);
-  const inScope = i => NODAY.has(i.group) || !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
+  const inScope = i => NODAY.has(i.group) || !byDay || (isHist(i) ? mdOf(dkey(i.group === 'lifestyle' ? (i.first_seen || i.published) : i.published)) === mdOf(curDay) : dkey(i.group === 'lifestyle' ? (i.first_seen || i.published) : i.published) === curDay);
   const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[tabOf(i)] = (gc[tabOf(i)]||0) + 1; });
   const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science' && g !== 'lots' && g !== 'collections').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>

@@ -567,23 +567,8 @@ sources:
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
-- name: Interia Zielony (PL)
-  url: https://zielony.interia.pl/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
 - name: Lifehacker (US)
   url: https://lifehacker.com/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Stern Lifestyle (DE)
-  url: https://www.stern.de/lifestyle/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: GEO Wissen (DE)
-  url: https://www.geo.de/wissen/
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
@@ -609,16 +594,6 @@ sources:
   min_gap_minutes: 120
 - name: Poradnik Zdrowie (PL)
   url: https://www.poradnikzdrowie.pl/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Better Homes and Gardens (US)
-  url: https://www.bhg.com/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Serious Eats (US)
-  url: https://www.seriouseats.com/
   group: lifestyle
   limit: 30
   min_gap_minutes: 120
