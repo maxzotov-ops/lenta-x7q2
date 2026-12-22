@@ -69,7 +69,8 @@
 const DATA = __DATA__;
 const $ = id => document.getElementById(id);
 const PAGE = 60; let shown = PAGE;
-const GROUPS = DATA.groups || [{id:'oblast',title:'Область'}];
+const GROUPS = (DATA.groups || [{id:'oblast',title:'Область'}]).filter(g => g.id !== 'collections');   // «Колекції» показуємо в одній вкладці з «Лотами»
+const tabOf = i => i.group === 'collections' ? 'lots' : i.group;
 let curGroup = (GROUPS[0] || {}).id;
 const dkey = iso => { const d = new Date(iso), p = n => String(n).padStart(2,'0'); return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); };
 const todayKey = dkey(new Date().toISOString());
@@ -114,13 +115,13 @@ function render() {
   const NODAY = new Set(['collections','lots']);          // ці вкладки — каталоги, а не стрічка днів: показуємо все
   const byDay = !allMode && !q && !NODAY.has(curGroup);
   const inScope = i => NODAY.has(i.group) || !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
-  const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
+  const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[tabOf(i)] = (gc[tabOf(i)]||0) + 1; });
   const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science' && g !== 'lots' && g !== 'collections').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
     `<button data-g="${g.id}" class="${g.id === curGroup ? 'on' : ''}">${esc(g.title)} · ${g.id === '*' ? total : (gc[g.id]||0)}</button>`).join('') +
     (curGroup !== '*' ? `<a href="feed-${curGroup}.xml">RSS цієї вкладки</a>` : `<a href="feed.xml">RSS</a>`);
   const rows = DATA.items.filter(i =>
-    (curGroup === '*' ? !isSep(i) : i.group === curGroup) &&
+    (curGroup === '*' ? !isSep(i) : tabOf(i) === curGroup) &&
     inScope(i) &&
     (!src || i.source === src) && (!only || i.mentions.length) &&
     (!q || (i.title + ' ' + (i.title_uk||'') + ' ' + i.summary).toLowerCase().includes(q)));
