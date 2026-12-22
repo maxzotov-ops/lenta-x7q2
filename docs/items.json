@@ -1564,8 +1564,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972546,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1573,8 +1573,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972546,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1582,8 +1582,8 @@
    "ok": true,
    "count": 428,
    "via": "lots: у файлі 428, лотів 428",
-   "sec": 0.1,
-   "ts": 1797972545,
+   "sec": 0.0,
+   "ts": 1797972626,
    "cursor": null
   },
   {
@@ -1591,8 +1591,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972546,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1600,8 +1600,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.4,
-   "ts": 1797972546,
+   "sec": 1.0,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1609,8 +1609,8 @@
    "ok": true,
    "count": 15,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972546,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1618,8 +1618,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1797972546,
+   "sec": 0.8,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1627,8 +1627,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972546,
+   "sec": 1.0,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1636,8 +1636,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972546,
+   "sec": 0.9,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1645,8 +1645,8 @@
    "ok": true,
    "count": 7,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972546,
+   "sec": 0.6,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1654,8 +1654,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972546,
+   "sec": 0.8,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1663,8 +1663,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1797972546,
+   "sec": 0.8,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1672,8 +1672,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972546,
+   "sec": 0.8,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1681,8 +1681,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1690,8 +1690,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1699,8 +1699,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1708,8 +1708,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972547,
+   "sec": 0.6,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1717,8 +1717,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1727,7 +1727,7 @@
    "count": 12,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972547,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1735,8 +1735,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1745,7 +1745,7 @@
    "count": 10,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972547,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1753,8 +1753,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972627,
    "cursor": null
   },
   {
@@ -1762,8 +1762,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1771,8 +1771,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972547,
+   "sec": 0.8,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1780,8 +1780,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972547,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1790,7 +1790,7 @@
    "count": 9,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972547,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1799,7 +1799,7 @@
    "count": 5,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972547,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1807,8 +1807,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1817,7 +1817,7 @@
    "count": 6,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972548,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1826,7 +1826,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972548,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1834,8 +1834,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972548,
+   "sec": 0.8,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1843,8 +1843,8 @@
    "ok": true,
    "count": 7,
    "via": "telegram",
-   "sec": 1.3,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1852,8 +1852,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1861,8 +1861,8 @@
    "ok": true,
    "count": 7,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1870,8 +1870,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972548,
+   "sec": 0.9,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1880,7 +1880,7 @@
    "count": 14,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972548,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1889,7 +1889,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972548,
+   "ts": 1797972628,
    "cursor": null
   },
   {
@@ -1898,7 +1898,7 @@
    "count": 4,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1797972548,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1907,7 +1907,7 @@
    "count": 9,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972548,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1915,8 +1915,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1924,8 +1924,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972548,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1933,8 +1933,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1943,7 +1943,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972548,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1951,8 +1951,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972549,
+   "sec": 0.8,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1961,7 +1961,7 @@
    "count": 17,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972549,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1969,8 +1969,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1978,8 +1978,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1987,8 +1987,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -1996,8 +1996,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972549,
+   "sec": 0.8,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -2005,8 +2005,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.9,
+   "ts": 1797972629,
    "cursor": null
   },
   {
@@ -2014,8 +2014,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.9,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2024,7 +2024,7 @@
    "count": 13,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972549,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2032,8 +2032,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2041,8 +2041,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972549,
+   "sec": 0.7,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2050,8 +2050,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972549,
+   "sec": 0.8,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2060,7 +2060,7 @@
    "count": 18,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972549,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2069,7 +2069,7 @@
    "count": 10,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972549,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2077,8 +2077,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1797972549,
+   "sec": 0.6,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2086,8 +2086,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972550,
+   "sec": 0.8,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2095,8 +2095,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972550,
+   "sec": 0.7,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2105,7 +2105,7 @@
    "count": 17,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972550,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2114,7 +2114,7 @@
    "count": 14,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972550,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2122,8 +2122,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1797972550,
+   "sec": 0.8,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2132,7 +2132,7 @@
    "count": 9,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972550,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2141,7 +2141,7 @@
    "count": 6,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972550,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2149,8 +2149,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1797972550,
+   "sec": 0.7,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2158,8 +2158,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1797972550,
+   "sec": 0.7,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2168,7 +2168,7 @@
    "count": 17,
    "via": "telegram",
    "sec": 0.9,
-   "ts": 1797972550,
+   "ts": 1797972631,
    "cursor": null
   },
   {
@@ -2177,7 +2177,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972550,
+   "ts": 1797972631,
    "cursor": null
   },
   {
@@ -2186,7 +2186,7 @@
    "count": 6,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1797972550,
+   "ts": 1797972630,
    "cursor": null
   },
   {
@@ -2194,8 +2194,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1797972551,
+   "sec": 0.8,
+   "ts": 1797972631,
    "cursor": null
   },
   {
@@ -2204,7 +2204,7 @@
    "count": 9,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1797972550,
+   "ts": 1797972631,
    "cursor": null
   }
  ],
