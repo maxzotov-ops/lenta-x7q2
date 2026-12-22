@@ -35,7 +35,6 @@ groups:
   - {id: state, title: "Держава"}
   - {id: google, title: "Google Новини"}
   - {id: trends, title: "Тренди Google"}
-  - {id: procure, title: "Закупівлі"}
   - {id: auctions, title: "Аукціони"}
   - {id: history, title: "Історія"}
   - {id: lifestyle, title: "Лайфстайл"}
@@ -47,7 +46,7 @@ groups:
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 1000, collections: 400, history: 1500, oblast: 1500, procure: 800, auctions: 500, state: 600}
+max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 1000, collections: 400, history: 1500, oblast: 1500, auctions: 500, state: 600}
 
 # «Лайфстайл»: беремо лише матеріали, що підпадають під теми 1–6; відсікаємо політику, зірок, гороскопи, кримінал,
 # закони/штрафи/податки інших країн. Збіг шукається в заголовку, анонсі й адресі статті (німецькою, польською, англійською).
@@ -470,11 +469,6 @@ sources:
 - name: t.me/SCzatoryVinnytsia
   type: telegram
   channel: SCzatoryVinnytsia
-- name: 'Prozorro: закупівлі Вінниччини'
-  url: https://prozorro.gov.ua/
-  type: prozorro
-  group: procure
-  region: Вінниц
 - name: 'Prozorro.Sale: аукціони Вінниччини'
   url: https://prozorro.sale/
   type: prozorro_sale
@@ -886,31 +880,3 @@ sources:
   type: telegram
   channel: OleksiiKuleba
   group: state
-- name: president.gov.ua
-  url: https://www.president.gov.ua/rss/news.rss
-  type: rss
-  group: state
-- name: mev.gov.ua (Міненерго)
-  url: https://mev.gov.ua/rss.xml
-  type: rss
-  group: state
-- name: uz.gov.ua (Укрзалізниця)
-  url: https://www.uz.gov.ua/rss
-  type: rss
-  group: state
-- name: vmr.gov.ua (Вінницька міська рада)
-  url: https://www.vmr.gov.ua/novyny-mista
-  type: html
-  item: ul.news-city-list li
-  title: h4.title-small
-  link: a[href]
-  date: span.news-data
-  group: city
-  min_gap_minutes: 60
-- name: vn.npu.gov.ua (Поліція Вінниччини)
-  url: https://vn.npu.gov.ua/news/
-  type: html
-  item: .timeline-item.posts
-  title: a.timeline-item_content-title
-  group: city
-  min_gap_minutes: 60
