@@ -111,8 +111,9 @@ const fmt = iso => new Date(iso).toLocaleString('uk-UA', {day:'2-digit',month:'2
 function render() {
   const q = $('q').value.trim().toLowerCase(), src = $('src').value, only = $('onlyhit').checked;
   // пошук і режим «увесь архів» ігнорують вибраний день
-  const byDay = !allMode && !q;
-  const inScope = i => !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
+  const NODAY = new Set(['collections','lots']);          // ці вкладки — каталоги, а не стрічка днів: показуємо все
+  const byDay = !allMode && !q && !NODAY.has(curGroup);
+  const inScope = i => NODAY.has(i.group) || !byDay || (isHist(i) ? mdOf(dkey(i.published)) === mdOf(curDay) : dkey(i.published) === curDay);
   const gc = {}; DATA.items.forEach(i => { if (inScope(i)) gc[i.group] = (gc[i.group]||0) + 1; });
   const total = Object.entries(gc).filter(([g]) => g !== 'history' && g !== 'lifestyle' && g !== 'science' && g !== 'lots' && g !== 'collections').reduce((a,[,b]) => a+b, 0);
   $('tabs').innerHTML = [{id:'*',title:'Усе'}, ...GROUPS].map(g =>
