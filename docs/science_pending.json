@@ -1,61 +1,82 @@
 {
-"generated": "2026-12-21T22:33:33.266423+00:00",
+"generated": "2026-12-22T13:52:29.501484+00:00",
 "items": [
 {
 "id": "55c02b5ff4ca0deb",
 "source": "Crossref: автори з Вінниці",
 "title": "MODULATION OF THE SUSCEPTIBILITY OF RK-13 CELL CULTURE TO HERPES SIMPLEX VIRUS TYPE 1 UNDER THE INFLUENCE OF SUBCYTOTOXIC CONCENTRATIONS OF ANTISEPTICS",
 "link": "https://doi.org/10.32402/dovkil2026.04.068",
-"published": "2026-12-21T21:49:57.675239+00:00"
+"published": "2026-12-22T13:55:33.716876+00:00"
 },
 {
 "id": "3764ebd93499b486",
 "source": "Crossref: автори з Вінниці",
 "title": "DETERMINATION OF THE ANAL POSITION INDEX IN HEALTHY CHILDREN AND CHILDREN WITH VESICOURETERAL REFLUX",
 "link": "https://doi.org/10.32402/dovkil2026.04.046",
-"published": "2026-12-21T21:49:57.675068+00:00"
+"published": "2026-12-22T13:55:33.716768+00:00"
 },
 {
 "id": "9e92ea8d8e7a4f7f",
 "source": "Crossref: автори з Вінниці",
 "title": "FEATURES OF THE INFLUENCE OF A PSYCHOLOGICALLY FAVORABLE PREVENTIVE EDUCATIONAL ENVIRONMENT ON THE LEADING CHARACTERISTICS OF STUDENTS’ PERSONALITY TRAITS",
 "link": "https://doi.org/10.32402/dovkil2026.04.006",
-"published": "2026-12-21T21:49:57.674786+00:00"
+"published": "2026-12-22T13:55:33.716577+00:00"
 },
 {
-"id": "5ba7a708652d1f54",
-"source": "Crossref: автори з Вінниці",
-"title": "INSURANCE COMPANIES AS INVESTORS IN THE SECURITIES MARKET OF UKRAINE: OPPORTUNITIES, RISKS AND PROSPECTS UNDER MARTIAL LAW AND POST-WAR RECOVERY",
-"link": "https://doi.org/10.30525/978-9934-26-723-9-7",
-"published": "2026-12-21T00:00:00+00:00"
+"id": "9c99a72459d6237c",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Integration of geochemical and magnetic studies of surface deposits at the areas impacted by military activity",
+"link": "https://doi.org/10.17721/1728-2713.115.03",
+"published": "2026-12-22T13:55:28.888377+00:00"
+},
+{
+"id": "b2cc68bafa2a76fd",
+"source": "Zenodo: Вінниця",
+"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
+"link": "https://doi.org/10.5281/zenodo.25527674",
+"published": "2026-12-22T00:00:00+00:00"
 },
 {
 "id": "a3de75f0867e6672",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "FROM CAPABILITY TO EVIDENCE: A TASK-LEVEL FRAMEWORK FOR AI-INTEGRATED DIGITAL MARKETING",
 "link": "https://doi.org/10.30525/978-9934-26-723-9-2",
 "published": "2026-12-21T00:00:00+00:00"
 },
 {
-"id": "c1dadd3d912278d6",
-"source": "Crossref: автори з Вінниці",
-"title": "Institutional Capacity of Local Governments for Managing Environmental Safety",
-"link": "https://doi.org/10.5755/j01.erem.82.4.45412",
-"published": "2026-12-21T00:00:00+00:00"
-},
-{
 "id": "35e174175f488739",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "STRATEGIC FRAMEWORK OF THE STRUCTURALLYFUNCTIONAL TRANSFORMATION OF UKRAINIAN RAILWAY TRANSPORT SYSTEM IN ACCORDANCE WITH EU STANDARDS",
 "link": "https://doi.org/10.30525/978-9934-26-723-9-34",
 "published": "2026-12-21T00:00:00+00:00"
 },
 {
+"id": "5ba7a708652d1f54",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "INSURANCE COMPANIES AS INVESTORS IN THE SECURITIES MARKET OF UKRAINE: OPPORTUNITIES, RISKS AND PROSPECTS UNDER MARTIAL LAW AND POST-WAR RECOVERY",
+"link": "https://doi.org/10.30525/978-9934-26-723-9-7",
+"published": "2026-12-21T00:00:00+00:00"
+},
+{
+"id": "c1dadd3d912278d6",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Institutional Capacity of Local Governments for Managing Environmental Safety",
+"link": "https://doi.org/10.5755/j01.erem.82.4.45412",
+"published": "2026-12-21T00:00:00+00:00"
+},
+{
 "id": "6a5ecc542dc9c381",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "CIRCULAR BUSINESS MODELS AS A TOOL FOR ENHANCING VALUE ADDED IN AGRI-FOOD VALUE CHAINS IN BEEF CATTLE FARMING",
 "link": "https://doi.org/10.26661/2522-1566/2026-4/38-06",
 "published": "2026-12-20T00:00:00+00:00"
+},
+{
+"id": "5bf45355680bd809",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Intercultural Competence of Future Managers within the Structure of Their Professional Competence",
+"link": "https://openalex.org/W7252508075",
+"published": "2026-12-14T00:00:00+00:00"
 },
 {
 "id": "55649e0bb24a642f",
@@ -72,8 +93,15 @@
 "published": "2026-11-21T00:00:00+00:00"
 },
 {
+"id": "4d3e0176f342ccd5",
+"source": "Zenodo: Вінниця",
+"title": "MABEM reproducibility package for Ukrainian nominative–vocative alternations",
+"link": "https://doi.org/10.5281/zenodo.24420555",
+"published": "2026-11-21T00:00:00+00:00"
+},
+{
 "id": "81e80d71b4909d78",
-"source": "Europe PMC: Вінниця",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "Routine LSC measurements of total alpha and beta activity in Ukraine’s drinking water",
 "link": "https://doi.org/10.21203/rs.3.rs-11623916/v1",
 "published": "2026-11-20T00:00:00+00:00"
@@ -87,7 +115,7 @@
 },
 {
 "id": "c3a153cc2decb52b",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Mean-C Thresholding with Noise-Adaptive Offset for OCR of Low-Contrast Receipts: Analysis, Benchmark, and Resource Model for Stream-Based Implementation",
 "link": "https://doi.org/10.3390/electronics15225437",
 "published": "2026-11-20T00:00:00+00:00"
@@ -100,15 +128,22 @@
 "published": "2026-11-20T00:00:00+00:00"
 },
 {
+"id": "cb29338c499ee190",
+"source": "Zenodo: Вінниця",
+"title": "Experimental Dataset for SISO PRB-to-Throughput Identification (T1–T6)",
+"link": "https://doi.org/10.5281/zenodo.24392710",
+"published": "2026-11-20T00:00:00+00:00"
+},
+{
 "id": "c4d1981e22dfe7d3",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "The promotion of environmental knowledge and environmental awareness campaigns in the post-war soviet period (early 1950s – 1970s)",
 "link": "https://doi.org/10.32626/2309-2254.2026-50.210-223",
 "published": "2026-11-19T00:00:00+00:00"
 },
 {
 "id": "1b903948e4966efd",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "The establishment and operation of the territorial bodies of the migration service in the Volyn region (1994–1996): a historical perspective",
 "link": "https://doi.org/10.32626/2309-2254.2026-49.233-246",
 "published": "2026-11-19T00:00:00+00:00"
@@ -129,7 +164,7 @@
 },
 {
 "id": "7af3a2141663ca92",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Repeated passive aromatherapy in mathematics classrooms: no within-lesson psycho-emotional change and challenges of sustained olfactory exposure",
 "link": "https://doi.org/10.3389/feduc.2026.1982806",
 "published": "2026-11-18T00:00:00+00:00"
@@ -163,29 +198,57 @@
 "published": "2026-11-18T00:00:00+00:00"
 },
 {
+"id": "b6a7c64c9c431dcd",
+"source": "Zenodo: Вінниця",
+"title": "Data and code: household expenditures in Ukrainian cities during the war — housing rent costs and consumer goods prices",
+"link": "https://doi.org/10.5281/zenodo.24352382",
+"published": "2026-11-18T00:00:00+00:00"
+},
+{
+"id": "945c7d210ec436bb",
+"source": "Zenodo: Вінниця",
+"title": "Sci-O-RAN Tb4: X310 RX Benchmark Evidence and Synthetic Replay Test Dataset",
+"link": "https://doi.org/10.5281/zenodo.24335264",
+"published": "2026-11-18T00:00:00+00:00"
+},
+{
+"id": "87cb16eab4dadea7",
+"source": "Zenodo: Вінниця",
+"title": "Evidence-Audited USRP X310 Receive Benchmarks and Offline RFNoC Replay Tests",
+"link": "https://doi.org/10.5281/zenodo.24335170",
+"published": "2026-11-18T00:00:00+00:00"
+},
+{
+"id": "ef1e778fbe0e6ae0",
+"source": "Zenodo: Вінниця",
+"title": "Sci-O-RAN Tb4: Offline RFNoC Replay and X310 RX Evidence Audit Software",
+"link": "https://doi.org/10.5281/zenodo.24335216",
+"published": "2026-11-18T00:00:00+00:00"
+},
+{
 "id": "1ae59095cbd60f9c",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "TRANSFORMATION OF THE MOTIVATIONAL SPHERE OF HIGHER EDUCATION STUDENTS WITHIN THE SYSTEM OF SUBJECT-SUBJECT INTERACTION",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-176-181",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "a416a2dc5797200a",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "PSYCHOLOGICAL CHARACTERISTICS OF PRIMARY SCHOOL TEACHERS’ PROFESSIONAL COMMUNICATION WITH PUPILS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-476-480",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "173adecc53ee8050",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "THE EDUCATIONAL POTENTIAL OF MOBILE APPLICATIONS IN THE TRAINING OF MEDICAL STUDENTS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-484-488",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "08744293f93bd343",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Machine Learning–Based Prediction of Stroke and Systemic Embolism in Patients with Atrial Fibrillation: A Comparative Real-World Study",
 "link": "https://doi.org/10.9734/ajcr/2026/v9i1414",
 "published": "2026-11-17T00:00:00+00:00"
@@ -199,37 +262,44 @@
 },
 {
 "id": "fe609c3e9fe98d52",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "ANTHROPOGENESIS AND THE EVOLUTION OF THE HUMAN NERVOUS SYSTEM: A HISTORICAL-PEDAGOGICAL ANALYSIS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-107-113",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "8242ee7badb46b4f",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "MIXED RESEARCH METHODS AS A TOOL FOR THE COMPREHENSIVE EVALUATION OF FOREIGN LANGUAGE TEACHING IN HIGHER EDUCATION",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-64-68",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "2e199b4525e34c9d",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "FORMATION OF ARTISTIC DESIGN COMPETENCE OF FUTURE MAKERS OF ARTISTIC METAL PRODUCTS IN THE PROCESS OF STUDYING MATERIALS SCIENCE",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-443-448",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "466ef17d7158c159",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "DIGITALIZATION OF EDUCATION IN UKRAINE AND IN GERMANY: COMPARATIVE ANALYSIS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-458-462",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
 "id": "d36e0c2bd7649b0d",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "ASSESSING STUDENTS’ PROGRESS IN THE COURSE OF FOREIGN LANGUAGE TRAINING: MOTIVATIONAL IMPLICATIONS",
 "link": "https://doi.org/10.36550/2415-7988-2026-1-225-819-823",
+"published": "2026-11-17T00:00:00+00:00"
+},
+{
+"id": "f87a835b6fcfce2b",
+"source": "Zenodo: Вінниця",
+"title": "Controlled Bottleneck Formation via Evidence-Audited PRB Allocation in Virtual 5G/O-RAN Testbeds",
+"link": "https://doi.org/10.5281/zenodo.24306153",
 "published": "2026-11-17T00:00:00+00:00"
 },
 {
@@ -254,15 +324,43 @@
 "published": "2026-11-16T00:00:00+00:00"
 },
 {
+"id": "3eee2ed64b80512d",
+"source": "Zenodo: Вінниця",
+"title": "Roadmap for Decarbonisation of Industries (M8)",
+"link": "https://doi.org/10.5281/zenodo.24973414",
+"published": "2026-11-16T00:00:00+00:00"
+},
+{
+"id": "508809c32aec8775",
+"source": "Zenodo: Вінниця",
+"title": "Composite web interface quality index with limited compensability: sensitivity to weights and aggregation",
+"link": "https://doi.org/10.5281/zenodo.24833744",
+"published": "2026-11-16T00:00:00+00:00"
+},
+{
+"id": "a0b8501672d57806",
+"source": "Zenodo: Вінниця",
+"title": "Sci-O-RAN: Adaptive PRB Allocation, Native RLC Queue and UDP Traffic Measurements - Adaptive C2",
+"link": "https://doi.org/10.5281/zenodo.24286664",
+"published": "2026-11-16T00:00:00+00:00"
+},
+{
+"id": "442166cf2af8207c",
+"source": "Zenodo: Вінниця",
+"title": "Sci-O-RAN: Native RLC Queue, UDP Traffic and Confirmed PRB Allocation Measurements - FIXED26 Baseline",
+"link": "https://doi.org/10.5281/zenodo.24286646",
+"published": "2026-11-16T00:00:00+00:00"
+},
+{
 "id": "c2cd168c87c049bb",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "Strategic Priorities for Regulating the Grain Sector and Food Security in Ukraine",
 "link": "https://doi.org/10.32983/2222-0712-2026-3-77-84",
 "published": "2026-11-14T00:00:00+00:00"
 },
 {
 "id": "875bf0e0a1b2a211",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Service and Dealer Infrastructure of the Agricultural Machinery Market: Current State, Problems and Development Directions",
 "link": "https://doi.org/10.32983/2222-0712-2026-3-85-98",
 "published": "2026-11-14T00:00:00+00:00"
@@ -272,6 +370,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Psychological Consequences of Ambiguous Loss Among Personnel of the State Emergency Service of Ukraine: An Empirical Assessment",
 "link": "https://doi.org/10.5281/zenodo.24200849",
+"published": "2026-11-13T00:00:00+00:00"
+},
+{
+"id": "9a2b57520ac4d473",
+"source": "Zenodo: Вінниця",
+"title": "Psychological Consequences of Ambiguous Loss Among Personnel of the State Emergency Service of Ukraine: An Empirical Assessment",
+"link": "https://doi.org/10.5281/zenodo.24200850",
 "published": "2026-11-13T00:00:00+00:00"
 },
 {
@@ -290,7 +395,7 @@
 },
 {
 "id": "bdb72dea7c94e6eb",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "An invariant-guided model for automated detection of anomalous execution regimes from production telemetry",
 "link": "https://doi.org/10.1371/journal.pone.0362583",
 "published": "2026-11-12T00:00:00+00:00"
@@ -300,6 +405,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Does a Self-Learning Migration Agent Learn? An Audited Evaluation of Evidence-Graded Experience Memory for Oracle-to-PostgreSQL Migration",
 "link": "https://doi.org/10.48550/arxiv.2611.16143",
+"published": "2026-11-12T00:00:00+00:00"
+},
+{
+"id": "eabd986fa60be900",
+"source": "Zenodo: Вінниця",
+"title": "First record of the boxelder bug Boisea trivittata (Hemiptera, Rhopalidae) in Europe",
+"link": "https://doi.org/10.5281/zenodo.24173737",
 "published": "2026-11-12T00:00:00+00:00"
 },
 {
