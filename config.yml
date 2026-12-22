@@ -26,7 +26,7 @@ max_items: 1500
 # Не показувати новини старші за N днів (0 = без обмеження)
 max_age_days: 30
 # Для окремих вкладок свій строк свіжості (днів)
-max_age_days_group: {lifestyle: 14, science: 45, lots: 45, collections: 400}
+max_age_days_group: {lifestyle: 14, science: 45, lots: 45}
 
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
@@ -40,13 +40,12 @@ groups:
   - {id: lifestyle, title: "Лайфстайл"}
   - {id: science, title: "Наука"}
   - {id: lots, title: "Лоти"}
-  - {id: collections, title: "Колекції"}
 
 # Не опитувати джерело частіше, ніж раз на стільки хвилин (щадимо сайти; Telegram — завжди)
 min_gap_minutes: 50
 
 # Ліміт записів на кожну вкладку (щоб великі потоки не витісняли інші)
-max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 1000, collections: 400, history: 1500, oblast: 1500, auctions: 500, state: 600}
+max_items_per_group: {default: 400, lifestyle: 600, science: 800, lots: 1000, history: 1500, oblast: 1500, auctions: 500, state: 600}
 
 # «Лайфстайл»: беремо лише матеріали, що підпадають під теми 1–6; відсікаємо політику, зірок, гороскопи, кримінал,
 # закони/штрафи/податки інших країн. Збіг шукається в заголовку, анонсі й адресі статті (німецькою, польською, англійською).
@@ -427,14 +426,6 @@ sources:
   url: https://www.naftogaz.com/news
   group: state
   limit: 20
-- name: pfu.gov.ua (Пенсійний фонд)
-  url: https://www.pfu.gov.ua/prestsentr/novini/
-  group: state
-  limit: 20
-- name: nszu.gov.ua (НСЗУ)
-  url: https://nszu.gov.ua/novini
-  group: state
-  limit: 20
 - name: cvk.gov.ua (ЦВК)
   url: https://www.cvk.gov.ua/novini.html
   group: state
@@ -515,12 +506,6 @@ sources:
   file: lots_violity.json
   label: Violity
   min_gap_minutes: 1
-- name: 'Europeana: колекції про Вінницю'
-  url: https://www.europeana.eu/
-  type: europeana
-  group: collections
-  lookback_days: 400
-  min_gap_minutes: 360
 - name: 'eBay: лоти з Вінницею в назві'
   url: https://www.ebay.com/
   type: ebay
@@ -550,57 +535,42 @@ sources:
 - name: Chip Praxistipps (DE)
   url: https://praxistipps.chip.de/
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: t-online Leben (DE)
   url: https://www.t-online.de/leben/
   group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Mein schöner Garten (DE)
-  url: https://www.mein-schoener-garten.de/
-  group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Onet Kobieta Dom (PL)
   url: https://kobieta.onet.pl/dom
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Lifehacker (US)
   url: https://lifehacker.com/
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Frankfurter Rundschau Ratgeber (DE)
   url: https://www.fr.de/ratgeber/
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Öko-Test (DE)
   url: https://www.oekotest.de/
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Interia Porady (PL)
   url: https://porady.interia.pl/
   group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Beszamel (PL)
-  url: https://beszamel.se.pl/
-  group: lifestyle
-  limit: 30
-  min_gap_minutes: 120
-- name: Poradnik Zdrowie (PL)
-  url: https://www.poradnikzdrowie.pl/
-  group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: Consumer Reports (US)
   url: https://www.consumerreports.org/
   group: lifestyle
-  limit: 30
+  limit: 60
   min_gap_minutes: 120
 - name: 't.me/kpszsu · Повітряні Сили ЗС'
   type: telegram
