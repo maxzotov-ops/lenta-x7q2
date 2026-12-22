@@ -1,33 +1,40 @@
 {
-"generated": "2026-12-22T13:52:29.501484+00:00",
+"generated": "2026-12-22T20:23:37.320386+00:00",
 "items": [
 {
+"id": "9e92ea8d8e7a4f7f",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "FEATURES OF THE INFLUENCE OF A PSYCHOLOGICALLY FAVORABLE PREVENTIVE EDUCATIONAL ENVIRONMENT ON THE LEADING CHARACTERISTICS OF STUDENTS’ PERSONALITY TRAITS",
+"link": "https://doi.org/10.32402/dovkil2026.04.006",
+"published": "2026-12-22T20:26:36.948148+00:00"
+},
+{
 "id": "55c02b5ff4ca0deb",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "MODULATION OF THE SUSCEPTIBILITY OF RK-13 CELL CULTURE TO HERPES SIMPLEX VIRUS TYPE 1 UNDER THE INFLUENCE OF SUBCYTOTOXIC CONCENTRATIONS OF ANTISEPTICS",
 "link": "https://doi.org/10.32402/dovkil2026.04.068",
-"published": "2026-12-22T13:55:33.716876+00:00"
+"published": "2026-12-22T20:26:36.947870+00:00"
 },
 {
 "id": "3764ebd93499b486",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "DETERMINATION OF THE ANAL POSITION INDEX IN HEALTHY CHILDREN AND CHILDREN WITH VESICOURETERAL REFLUX",
 "link": "https://doi.org/10.32402/dovkil2026.04.046",
-"published": "2026-12-22T13:55:33.716768+00:00"
-},
-{
-"id": "9e92ea8d8e7a4f7f",
-"source": "Crossref: автори з Вінниці",
-"title": "FEATURES OF THE INFLUENCE OF A PSYCHOLOGICALLY FAVORABLE PREVENTIVE EDUCATIONAL ENVIRONMENT ON THE LEADING CHARACTERISTICS OF STUDENTS’ PERSONALITY TRAITS",
-"link": "https://doi.org/10.32402/dovkil2026.04.006",
-"published": "2026-12-22T13:55:33.716577+00:00"
+"published": "2026-12-22T20:26:36.947522+00:00"
 },
 {
 "id": "9c99a72459d6237c",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "Integration of geochemical and magnetic studies of surface deposits at the areas impacted by military activity",
 "link": "https://doi.org/10.17721/1728-2713.115.03",
-"published": "2026-12-22T13:55:28.888377+00:00"
+"published": "2026-12-22T20:26:36.428676+00:00"
+},
+{
+"id": "319fe7f1eb9b0abb",
+"source": "Zenodo: Вінниця",
+"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
+"link": "https://doi.org/10.5281/zenodo.25535726",
+"published": "2026-12-22T00:00:00+00:00"
 },
 {
 "id": "b2cc68bafa2a76fd",
