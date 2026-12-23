@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-23T19:43:57.135949+00:00",
+"generated": "2026-12-23T23:52:34.350556+00:00",
 "items": [
 {
 "id": "a17b4748f2cdd4c3",
@@ -661,6 +661,47 @@
 "link": "https://kobieta.interia.pl/podcasty/mental-strefa/video-kryzys-wychowawczy-w-dobie-gadzetow-prof-mariusz-jedrzejko-w,nId,23591343",
 "published": "2026-12-23T14:15:04+00:00",
 "summary": "Czy jako rodzice popełniamy błędy, fundując dzieciom cyfrowy świat bez ograniczeń? Prof. Mariusz Jędrzejko wyjaśnia, dlaczego obecność i jasne reguły są ważniejsze od gadżetów oraz jak uratować relacje w rodzinie.",
+"tags": []
+},
+{
+"id": "63c4b9b72349cf10",
+"source": "t-online Leben (DE)",
+"title": "Raclette: Dieses Fleisch darf nicht ins Pfännchen",
+"link": "https://www.t-online.de/leben/essen-und-trinken/einkaufen/id_101061366/raclette-dieses-fleisch-darf-nicht-ins-pfaennchen.html",
+"published": "2026-12-23T06:33:35+00:00",
+"summary": "Schwere Infektionen nach dem Raclette-Essen? Das ist durchaus möglich, wenn die falschen Lebensmittel auf den Tisch kommen.",
+"tags": [
+"Кулінарія",
+"Здоров'я"
+]
+},
+{
+"id": "6f3dcf2f2104f08c",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Reformer do pilatesu w domu. 5 propozycji na prezent dla miłośników aktywności",
+"link": "https://kobieta.onet.pl/zdrowie/fitness/reformer-do-pilatesu-w-domu-5-propozycji-na-prezent-dla-milosnikow-aktywnosci/p7h8gkl",
+"published": "2026-12-23T23:00:00+00:00",
+"summary": "Pilates w domowym zaciszu? Reformer może być ciekawym prezentem dla osoby, która chce rozwijać swoją praktykę i ćwiczyć w dogodnym czasie. Dzięki ruchomej platformie i systemowi oporu pozwala angażować różne partie mięśni. Sprawdź pięć modeli dla miłośników świadomego ruchu i domowych treningów.",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "6f6d071b67b4b520",
+"source": "Lifehacker (US)",
+"title": "10 of the Best 'Dirty' Secret Santa Gifts",
+"link": "https://lifehacker.com/work/best-dirty-secret-santa-gifts?utm_medium=RSS",
+"published": "2026-12-23T20:30:37+00:00",
+"summary": "Just raunchy enough to get a little gasp, but still stay on the nice list.",
+"tags": []
+},
+{
+"id": "18b503d55eb0beb7",
+"source": "Lifehacker (US)",
+"title": "Proton Now Offers a Private Alternative to Google Translate",
+"link": "https://lifehacker.com/tech/proton-now-offers-a-private-alternative-to-google-translate?utm_medium=RSS",
+"published": "2026-12-23T19:30:00+00:00",
+"summary": "Proton Translate seems like a viable (and private) alternative to other translation apps.",
 "tags": []
 }
 ]

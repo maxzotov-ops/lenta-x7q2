@@ -61,12 +61,48 @@
  ],
  "status": [
   {
+   "source": "OpenAlex: згадки Вінниці в назві/анотації",
+   "ok": true,
+   "count": 58,
+   "via": "science/openalex: від 2026-11-13, знайдено 58",
+   "sec": 0.8,
+   "ts": 1798055218,
+   "cursor": null
+  },
+  {
+   "source": "OpenAlex: автори з Вінниці (афіліація)",
+   "ok": true,
+   "count": 213,
+   "via": "science/openalex_aff: від 2026-11-13, знайдено 213",
+   "sec": 1.5,
+   "ts": 1798055219,
+   "cursor": null
+  },
+  {
+   "source": "Europe PMC: Вінниця",
+   "ok": true,
+   "count": 13,
+   "via": "science/europepmc: від 2026-11-13, знайдено 13",
+   "sec": 1.5,
+   "ts": 1798055219,
+   "cursor": null
+  },
+  {
    "source": "Crossref: автори з Вінниці",
    "ok": true,
    "count": 71,
    "via": "science/crossref: від 2026-11-13, знайдено 71",
    "sec": 8.3,
    "ts": 1798033213,
+   "cursor": null
+  },
+  {
+   "source": "Zenodo: Вінниця",
+   "ok": true,
+   "count": 61,
+   "via": "science/zenodo: від 2026-11-13, знайдено 61",
+   "sec": 5.2,
+   "ts": 1798055223,
    "cursor": null
   },
   {
@@ -101,17 +137,16 @@
    "ok": true,
    "count": 10,
    "via": "rss",
-   "sec": 0.8,
-   "ts": 1798055038,
+   "sec": 0.9,
+   "ts": 1798069955,
    "cursor": null
   },
   {
    "source": "vin.gov.ua",
-   "ok": true,
-   "count": 10,
-   "via": "rss: https://www.vin.gov.ua/?format=feed&type=rss",
-   "sec": 11.0,
-   "ts": 1798055048,
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.vin.gov.ua/",
+   "sec": 21.6,
+   "ts": 1798069976,
    "cursor": null
   },
   {
@@ -119,8 +154,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://www.vinrda.gov.ua/?format=feed&type=rss",
-   "sec": 7.2,
-   "ts": 1798055044,
+   "sec": 7.3,
+   "ts": 1798069961,
    "cursor": null
   },
   {
@@ -128,8 +163,8 @@
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 6.8,
-   "ts": 1798055044,
+   "sec": 6.5,
+   "ts": 1798069960,
    "cursor": null
   },
   {
@@ -137,8 +172,8 @@
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 11.8,
-   "ts": 1798055048,
+   "sec": 10.8,
+   "ts": 1798069965,
    "cursor": null
   },
   {
@@ -146,8 +181,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://vinnytsia.city/feed",
-   "sec": 8.3,
-   "ts": 1798055045,
+   "sec": 6.1,
+   "ts": 1798069960,
    "cursor": null
   },
   {
@@ -155,8 +190,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://www.prco.vn.ua/feed/",
-   "sec": 3.5,
-   "ts": 1798055040,
+   "sec": 3.4,
+   "ts": 1798069957,
    "cursor": null
   },
   {
@@ -165,7 +200,7 @@
    "count": 20,
    "via": "rss: https://www.cpmsd1vn.com/blog-feed.xml",
    "sec": 0.3,
-   "ts": 1798055037,
+   "ts": 1798069954,
    "cursor": null
   },
   {
@@ -173,8 +208,8 @@
    "ok": true,
    "count": 12,
    "via": "html-auto",
-   "sec": 21.2,
-   "ts": 1798055058,
+   "sec": 20.6,
+   "ts": 1798069975,
    "cursor": null
   },
   {
@@ -183,7 +218,7 @@
    "count": 30,
    "via": "html-auto",
    "sec": 6.9,
-   "ts": 1798055044,
+   "ts": 1798069961,
    "cursor": null
   },
   {
@@ -191,8 +226,8 @@
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 4.8,
-   "ts": 1798055042,
+   "sec": 4.7,
+   "ts": 1798069959,
    "cursor": null
   },
   {
@@ -200,8 +235,8 @@
    "ok": true,
    "count": 21,
    "via": "html-auto",
-   "sec": 7.3,
-   "ts": 1798055044,
+   "sec": 4.1,
+   "ts": 1798069958,
    "cursor": null
   },
   {
@@ -209,8 +244,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 5.0,
-   "ts": 1798055042,
+   "sec": 3.8,
+   "ts": 1798069958,
    "cursor": null
   },
   {
@@ -218,8 +253,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://s26.edu.vn.ua/feed/",
-   "sec": 3.0,
-   "ts": 1798055041,
+   "sec": 2.7,
+   "ts": 1798069957,
    "cursor": null
   },
   {
@@ -227,8 +262,8 @@
    "ok": true,
    "count": 9,
    "via": "rss: http://sch30.edu.vn.ua/index.php?format=feed&type=rss",
-   "sec": 3.7,
-   "ts": 1798055044,
+   "sec": 4.0,
+   "ts": 1798069961,
    "cursor": null
   },
   {
@@ -237,7 +272,7 @@
    "count": 10,
    "via": "rss: https://sch6.edu.vn.ua/feed/",
    "sec": 2.7,
-   "ts": 1798055043,
+   "ts": 1798069960,
    "cursor": null
   },
   {
@@ -245,8 +280,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://sch7.edu.vn.ua/feed",
-   "sec": 5.7,
-   "ts": 1798055047,
+   "sec": 6.0,
+   "ts": 1798069964,
    "cursor": null
   },
   {
@@ -254,8 +289,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://pmg17.vn.ua/feed/",
-   "sec": 5.1,
-   "ts": 1798055047,
+   "sec": 4.9,
+   "ts": 1798069963,
    "cursor": null
   },
   {
@@ -263,8 +298,8 @@
    "ok": true,
    "count": 9,
    "via": "rss: https://epfk.vn.ua/feed",
-   "sec": 5.2,
-   "ts": 1798055048,
+   "sec": 4.9,
+   "ts": 1798069964,
    "cursor": null
   },
   {
@@ -272,8 +307,8 @@
    "ok": true,
    "count": 9,
    "via": "rss: https://vinbiblio.com.ua/feed/",
-   "sec": 3.4,
-   "ts": 1798055047,
+   "sec": 3.1,
+   "ts": 1798069963,
    "cursor": null
   },
   {
@@ -282,7 +317,7 @@
    "count": 6,
    "via": "html-auto",
    "sec": 3.5,
-   "ts": 1798055047,
+   "ts": 1798069964,
    "cursor": null
   },
   {
@@ -290,8 +325,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 3.3,
-   "ts": 1798055047,
+   "sec": 2.2,
+   "ts": 1798069963,
    "cursor": null
   },
   {
@@ -300,7 +335,7 @@
    "count": 12,
    "via": "html-auto",
    "sec": 5.6,
-   "ts": 1798055050,
+   "ts": 1798069966,
    "cursor": null
   },
   {
@@ -309,7 +344,7 @@
    "count": 4,
    "via": "html-auto",
    "sec": 3.4,
-   "ts": 1798055047,
+   "ts": 1798069965,
    "cursor": null
   },
   {
@@ -317,8 +352,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://cerkva.vn.ua/index.php?format=feed&type=rss",
-   "sec": 1.9,
-   "ts": 1798055047,
+   "sec": 1.7,
+   "ts": 1798069963,
    "cursor": null
   },
   {
@@ -326,8 +361,8 @@
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 5.9,
-   "ts": 1798055053,
+   "sec": 4.7,
+   "ts": 1798069967,
    "cursor": null
   },
   {
@@ -336,7 +371,7 @@
    "count": 10,
    "via": "rss: https://hram.ros.ua/feed/",
    "sec": 1.2,
-   "ts": 1798055048,
+   "ts": 1798069964,
    "cursor": null
   },
   {
@@ -344,8 +379,8 @@
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 6.0,
-   "ts": 1798055053,
+   "sec": 5.2,
+   "ts": 1798069968,
    "cursor": null
   },
   {
@@ -353,8 +388,8 @@
    "ok": true,
    "count": 1,
    "via": "rss: https://www.vn.ukrstat.gov.ua/index.php?format=feed&type=rss",
-   "sec": 3.4,
-   "ts": 1798055051,
+   "sec": 2.8,
+   "ts": 1798069966,
    "cursor": null
   },
   {
@@ -362,8 +397,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: http://vntu.edu.ua/rss.xml",
-   "sec": 1.9,
-   "ts": 1798055049,
+   "sec": 2.0,
+   "ts": 1798069966,
    "cursor": null
   },
   {
@@ -371,8 +406,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://www.niva-v.com.ua/feed",
-   "sec": 8.9,
-   "ts": 1798055056,
+   "sec": 8.2,
+   "ts": 1798069972,
    "cursor": null
   },
   {
@@ -380,8 +415,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://vinwood.gov.ua/rss.xml",
-   "sec": 4.7,
-   "ts": 1798055052,
+   "sec": 4.3,
+   "ts": 1798069968,
    "cursor": null
   },
   {
@@ -389,8 +424,8 @@
    "ok": true,
    "count": 5,
    "via": "rss: https://vintest.org.ua/feed/",
-   "sec": 3.3,
-   "ts": 1798055051,
+   "sec": 3.4,
+   "ts": 1798069968,
    "cursor": null
   },
   {
@@ -398,8 +433,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://news.donnu.edu.ua/feed/",
-   "sec": 1.4,
-   "ts": 1798055050,
+   "sec": 2.1,
+   "ts": 1798069967,
    "cursor": null
   },
   {
@@ -407,8 +442,8 @@
    "ok": true,
    "count": 6,
    "via": "rss: http://www.vtei.com.ua/index.php?format=feed&type=rss",
-   "sec": 3.5,
-   "ts": 1798055052,
+   "sec": 4.3,
+   "ts": 1798069969,
    "cursor": null
   },
   {
@@ -416,8 +451,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://vki.vin.ua/feed/",
-   "sec": 5.9,
-   "ts": 1798055054,
+   "sec": 4.9,
+   "ts": 1798069970,
    "cursor": null
   },
   {
@@ -425,17 +460,17 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://bplbrailov.com.ua/feed/",
-   "sec": 7.2,
-   "ts": 1798055056,
+   "sec": 2.7,
+   "ts": 1798069969,
    "cursor": null
   },
   {
    "source": "vintravel.vn.ua",
    "ok": true,
    "count": 10,
-   "via": "rss: https://site.vintravel.vn.ua/feed",
-   "sec": 28.3,
-   "ts": 1798055078,
+   "via": "rss: https://vintravel.vn.ua/feed/",
+   "sec": 8.4,
+   "ts": 1798069975,
    "cursor": null
   },
   {
@@ -443,8 +478,8 @@
    "ok": true,
    "count": 17,
    "via": "rss: https://chessvin.org.ua/feed.xml",
-   "sec": 0.4,
-   "ts": 1798055050,
+   "sec": 0.3,
+   "ts": 1798069967,
    "cursor": null
   },
   {
@@ -452,8 +487,8 @@
    "ok": true,
    "count": 16,
    "via": "rss: https://vsei.vn.ua/index.php?format=feed&type=rss",
-   "sec": 2.7,
-   "ts": 1798055053,
+   "sec": 3.3,
+   "ts": 1798069970,
    "cursor": null
   },
   {
@@ -461,8 +496,8 @@
    "ok": true,
    "count": 7,
    "via": "html-auto",
-   "sec": 4.9,
-   "ts": 1798055055,
+   "sec": 4.6,
+   "ts": 1798069972,
    "cursor": null
   },
   {
@@ -470,8 +505,8 @@
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 3.9,
-   "ts": 1798055055,
+   "sec": 4.0,
+   "ts": 1798069972,
    "cursor": null
   },
   {
@@ -479,8 +514,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 13.2,
-   "ts": 1798055065,
+   "sec": 4.7,
+   "ts": 1798069973,
    "cursor": null
   },
   {
@@ -488,17 +523,16 @@
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 5.5,
-   "ts": 1798055058,
+   "sec": 5.9,
+   "ts": 1798069974,
    "cursor": null
   },
   {
    "source": "bratslav-rada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://bratslav-rada.gov.ua/rss.xml",
-   "sec": 1.3,
-   "ts": 1798055054,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='bratslav-rada.gov.ua', port=443): Read timed out. (read timeout=25)",
+   "sec": 25.5,
+   "ts": 1798069994,
    "cursor": null
   },
   {
@@ -506,8 +540,8 @@
    "ok": true,
    "count": 12,
    "via": "html-auto",
-   "sec": 15.0,
-   "ts": 1798055068,
+   "sec": 10.9,
+   "ts": 1798069980,
    "cursor": null
   },
   {
@@ -515,8 +549,8 @@
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 22.6,
-   "ts": 1798055076,
+   "sec": 20.5,
+   "ts": 1798069991,
    "cursor": null
   },
   {
@@ -524,17 +558,16 @@
    "ok": true,
    "count": 10,
    "via": "rss: http://votg.gov.ua/feed",
-   "sec": 3.1,
-   "ts": 1798055057,
+   "sec": 3.2,
+   "ts": 1798069974,
    "cursor": null
   },
   {
    "source": "haisyn-municipality.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://haisyn-municipality.gov.ua/rss.xml",
-   "sec": 1.4,
-   "ts": 1798055056,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='haisyn-municipality.gov.ua', port=443): Read timed out. (read timeout=25)",
+   "sec": 25.5,
+   "ts": 1798069997,
    "cursor": null
   },
   {
@@ -542,8 +575,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 30.9,
-   "ts": 1798055086,
+   "sec": 25.5,
+   "ts": 1798069997,
    "cursor": null
   },
   {
@@ -551,8 +584,8 @@
    "ok": true,
    "count": 7,
    "via": "html-auto",
-   "sec": 32.4,
-   "ts": 1798055088,
+   "sec": 27.9,
+   "ts": 1798070000,
    "cursor": null
   },
   {
@@ -560,8 +593,8 @@
    "ok": true,
    "count": 23,
    "via": "html-auto",
-   "sec": 35.1,
-   "ts": 1798055091,
+   "sec": 31.3,
+   "ts": 1798070004,
    "cursor": null
   },
   {
@@ -569,8 +602,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 29.7,
-   "ts": 1798055086,
+   "sec": 28.7,
+   "ts": 1798070002,
    "cursor": null
   },
   {
@@ -578,8 +611,8 @@
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 38.1,
-   "ts": 1798055094,
+   "sec": 32.4,
+   "ts": 1798070007,
    "cursor": null
   },
   {
@@ -587,8 +620,8 @@
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 37.6,
-   "ts": 1798055095,
+   "sec": 30.7,
+   "ts": 1798070005,
    "cursor": null
   },
   {
@@ -596,8 +629,8 @@
    "ok": true,
    "count": 12,
    "via": "html-auto",
-   "sec": 38.9,
-   "ts": 1798055097,
+   "sec": 32.3,
+   "ts": 1798070007,
    "cursor": null
   },
   {
@@ -605,17 +638,16 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 6.4,
-   "ts": 1798055064,
+   "sec": 5.0,
+   "ts": 1798069981,
    "cursor": null
   },
   {
    "source": "illintsi-mrada.gov.ua",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://illintsi-mrada.gov.ua/rss.xml",
-   "sec": 1.6,
-   "ts": 1798055066,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='illintsi-mrada.gov.ua', port=443): Read timed out. (read timeout=25)",
+   "sec": 26.2,
+   "ts": 1798070006,
    "cursor": null
   },
   {
@@ -623,8 +655,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 36.5,
-   "ts": 1798055102,
+   "sec": 44.8,
+   "ts": 1798070025,
    "cursor": null
   },
   {
@@ -632,8 +664,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 4.5,
-   "ts": 1798055070,
+   "sec": 4.0,
+   "ts": 1798069995,
    "cursor": null
   },
   {
@@ -641,8 +673,8 @@
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 36.9,
-   "ts": 1798055105,
+   "sec": 35.8,
+   "ts": 1798070030,
    "cursor": null
   },
   {
@@ -650,8 +682,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 37.6,
-   "ts": 1798055108,
+   "sec": 37.3,
+   "ts": 1798070032,
    "cursor": null
   },
   {
@@ -659,8 +691,8 @@
    "ok": true,
    "count": 30,
    "via": "html-auto",
-   "sec": 39.6,
-   "ts": 1798055115,
+   "sec": 38.8,
+   "ts": 1798070036,
    "cursor": null
   },
   {
@@ -668,8 +700,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 39.0,
-   "ts": 1798055117,
+   "sec": 39.1,
+   "ts": 1798070036,
    "cursor": null
   },
   {
@@ -678,7 +710,7 @@
    "count": 10,
    "via": "html-auto",
    "sec": 20.1,
-   "ts": 1798055106,
+   "ts": 1798070020,
    "cursor": null
   },
   {
@@ -686,8 +718,8 @@
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 39.5,
-   "ts": 1798055125,
+   "sec": 38.6,
+   "ts": 1798070041,
    "cursor": null
   },
   {
@@ -695,8 +727,8 @@
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 38.7,
-   "ts": 1798055127,
+   "sec": 38.5,
+   "ts": 1798070043,
    "cursor": null
   },
   {
@@ -704,8 +736,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://lmotg.gov.ua/feed/",
-   "sec": 4.7,
-   "ts": 1798055096,
+   "sec": 4.3,
+   "ts": 1798070010,
    "cursor": null
   },
   {
@@ -713,8 +745,8 @@
    "ok": true,
    "count": 14,
    "via": "html-auto",
-   "sec": 40.7,
-   "ts": 1798055135,
+   "sec": 38.5,
+   "ts": 1798070045,
    "cursor": null
   },
   {
@@ -722,8 +754,8 @@
    "ok": true,
    "count": 5,
    "via": "html-auto",
-   "sec": 39.0,
-   "ts": 1798055134,
+   "sec": 39.4,
+   "ts": 1798070046,
    "cursor": null
   },
   {
@@ -731,8 +763,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 39.7,
-   "ts": 1798055135,
+   "sec": 39.4,
+   "ts": 1798070046,
    "cursor": null
   },
   {
@@ -740,8 +772,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 40.8,
-   "ts": 1798055137,
+   "sec": 41.6,
+   "ts": 1798070051,
    "cursor": null
   },
   {
@@ -749,8 +781,8 @@
    "ok": true,
    "count": 19,
    "via": "html-auto",
-   "sec": 40.5,
-   "ts": 1798055142,
+   "sec": 40.4,
+   "ts": 1798070060,
    "cursor": null
   },
   {
@@ -758,8 +790,8 @@
    "ok": true,
    "count": 16,
    "via": "html-auto",
-   "sec": 40.8,
-   "ts": 1798055146,
+   "sec": 40.1,
+   "ts": 1798070065,
    "cursor": null
   },
   {
@@ -767,8 +799,8 @@
    "ok": true,
    "count": 11,
    "via": "html-auto",
-   "sec": 41.3,
-   "ts": 1798055147,
+   "sec": 35.1,
+   "ts": 1798070065,
    "cursor": null
   },
   {
@@ -776,8 +808,8 @@
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 43.1,
-   "ts": 1798055151,
+   "sec": 41.9,
+   "ts": 1798070074,
    "cursor": null
   },
   {
@@ -785,8 +817,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 40.5,
-   "ts": 1798055156,
+   "sec": 40.6,
+   "ts": 1798070076,
    "cursor": null
   },
   {
@@ -794,8 +826,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://pog-mrada.gov.ua/index.php?format=feed&type=rss",
-   "sec": 2.3,
-   "ts": 1798055119,
+   "sec": 3.0,
+   "ts": 1798070039,
    "cursor": null
   },
   {
@@ -803,8 +835,8 @@
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 41.2,
-   "ts": 1798055160,
+   "sec": 40.0,
+   "ts": 1798070079,
    "cursor": null
   },
   {
@@ -812,8 +844,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.2,
-   "ts": 1798055130,
+   "sec": 3.3,
+   "ts": 1798070044,
    "cursor": null
   },
   {
@@ -821,8 +853,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 40.3,
-   "ts": 1798055167,
+   "sec": 41.2,
+   "ts": 1798070084,
    "cursor": null
   },
   {
@@ -830,8 +862,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 41.3,
-   "ts": 1798055171,
+   "sec": 40.2,
+   "ts": 1798070084,
    "cursor": null
   },
   {
@@ -839,8 +871,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://strada.vn.ua/rss",
-   "sec": 6.7,
-   "ts": 1798055140,
+   "sec": 6.6,
+   "ts": 1798070051,
    "cursor": null
   },
   {
@@ -848,8 +880,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 39.9,
-   "ts": 1798055175,
+   "sec": 41.5,
+   "ts": 1798070087,
    "cursor": null
   },
   {
@@ -857,8 +889,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 34.9,
-   "ts": 1798055170,
+   "sec": 41.5,
+   "ts": 1798070088,
    "cursor": null
   },
   {
@@ -866,8 +898,8 @@
    "ok": true,
    "count": 3,
    "via": "html-auto",
-   "sec": 36.0,
-   "ts": 1798055173,
+   "sec": 41.1,
+   "ts": 1798070092,
    "cursor": null
   },
   {
@@ -875,8 +907,8 @@
    "ok": true,
    "count": 13,
    "via": "html-auto",
-   "sec": 35.4,
-   "ts": 1798055176,
+   "sec": 41.5,
+   "ts": 1798070093,
    "cursor": null
   },
   {
@@ -884,8 +916,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 40.5,
-   "ts": 1798055183,
+   "sec": 42.5,
+   "ts": 1798070103,
    "cursor": null
   },
   {
@@ -893,8 +925,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 40.9,
-   "ts": 1798055186,
+   "sec": 41.6,
+   "ts": 1798070106,
    "cursor": null
   },
   {
@@ -902,8 +934,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 42.1,
-   "ts": 1798055189,
+   "sec": 41.5,
+   "ts": 1798070107,
    "cursor": null
   },
   {
@@ -911,8 +943,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 41.8,
-   "ts": 1798055193,
+   "sec": 47.6,
+   "ts": 1798070122,
    "cursor": null
   },
   {
@@ -920,8 +952,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 41.4,
-   "ts": 1798055197,
+   "sec": 41.3,
+   "ts": 1798070118,
    "cursor": null
   },
   {
@@ -929,8 +961,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 39.9,
-   "ts": 1798055200,
+   "sec": 40.9,
+   "ts": 1798070120,
    "cursor": null
   },
   {
@@ -938,8 +970,8 @@
    "ok": true,
    "count": 7,
    "via": "html-auto",
-   "sec": 39.0,
-   "ts": 1798055206,
+   "sec": 40.0,
+   "ts": 1798070124,
    "cursor": null
   },
   {
@@ -947,8 +979,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 37.6,
-   "ts": 1798055208,
+   "sec": 35.4,
+   "ts": 1798070120,
    "cursor": null
   },
   {
@@ -956,8 +988,8 @@
    "ok": true,
    "count": 18,
    "via": "html-auto",
-   "sec": 37.6,
-   "ts": 1798055208,
+   "sec": 38.4,
+   "ts": 1798070126,
    "cursor": null
   },
   {
@@ -965,8 +997,8 @@
    "ok": true,
    "count": 20,
    "via": "html-auto",
-   "sec": 35.9,
-   "ts": 1798055209,
+   "sec": 37.2,
+   "ts": 1798070125,
    "cursor": null
   },
   {
@@ -974,8 +1006,8 @@
    "ok": true,
    "count": 6,
    "via": "html-auto",
-   "sec": 4.2,
-   "ts": 1798055179,
+   "sec": 3.2,
+   "ts": 1798070095,
    "cursor": null
   },
   {
@@ -983,8 +1015,8 @@
    "ok": true,
    "count": 8,
    "via": "html-auto",
-   "sec": 34.6,
-   "ts": 1798055210,
+   "sec": 35.6,
+   "ts": 1798070128,
    "cursor": null
   },
   {
@@ -992,8 +1024,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 36.8,
-   "ts": 1798055216,
+   "sec": 38.4,
+   "ts": 1798070134,
    "cursor": null
   },
   {
@@ -1001,8 +1033,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 29.8,
-   "ts": 1798055213,
+   "sec": 28.2,
+   "ts": 1798070131,
    "cursor": null
   },
   {
@@ -1010,8 +1042,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 27.3,
-   "ts": 1798055214,
+   "sec": 25.2,
+   "ts": 1798070132,
    "cursor": null
   },
   {
@@ -1019,8 +1051,8 @@
    "ok": true,
    "count": 7,
    "via": "html-auto",
-   "sec": 11.0,
-   "ts": 1798055200,
+   "sec": 4.9,
+   "ts": 1798070112,
    "cursor": null
   },
   {
@@ -1028,17 +1060,16 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://zhmerynka-rda.gov.ua/feed/",
-   "sec": 2.6,
-   "ts": 1798055195,
+   "sec": 2.7,
+   "ts": 1798070115,
    "cursor": null
   },
   {
    "source": "zhmr.gov.ua (Жмеринська міськрада)",
-   "ok": true,
-   "count": 20,
-   "via": "rss: https://zhmr.gov.ua/rss.xml",
-   "sec": 1.7,
-   "ts": 1798055197,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='zhmr.gov.ua', port=443): Read timed out. (read timeout=25)",
+   "sec": 25.8,
+   "ts": 1798070140,
    "cursor": null
   },
   {
@@ -1047,7 +1078,7 @@
    "count": 0,
    "via": "html-auto",
    "sec": 3.9,
-   "ts": 1798055201,
+   "ts": 1798070122,
    "cursor": null
   },
   {
@@ -1055,8 +1086,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1798055202,
+   "sec": 2.5,
+   "ts": 1798070122,
    "cursor": null
   },
   {
@@ -1064,8 +1095,8 @@
    "ok": true,
    "count": 1,
    "via": "html-auto",
-   "sec": 6.0,
-   "ts": 1798055206,
+   "sec": 4.5,
+   "ts": 1798070125,
    "cursor": null
   },
   {
@@ -1073,8 +1104,8 @@
    "ok": true,
    "count": 0,
    "via": "html-auto",
-   "sec": 4.6,
-   "ts": 1798055205,
+   "sec": 4.1,
+   "ts": 1798070126,
    "cursor": null
   },
   {
@@ -1082,8 +1113,8 @@
    "ok": true,
    "count": 15,
    "via": "html-auto",
-   "sec": 12.8,
-   "ts": 1798055214,
+   "sec": 12.5,
+   "ts": 1798070134,
    "cursor": null
   },
   {
@@ -1091,8 +1122,8 @@
    "ok": true,
    "count": 15,
    "via": "html-auto",
-   "sec": 6.6,
-   "ts": 1798055208,
+   "sec": 7.7,
+   "ts": 1798070130,
    "cursor": null
   },
   {
@@ -1100,8 +1131,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://www.rada.gov.ua/rss",
-   "sec": 4.6,
-   "ts": 1798055210,
+   "sec": 5.2,
+   "ts": 1798070129,
    "cursor": null
   },
   {
@@ -1109,8 +1140,8 @@
    "ok": true,
    "count": 15,
    "via": "rss: https://www.mod.gov.ua/feed",
-   "sec": 1.5,
-   "ts": 1798055207,
+   "sec": 1.6,
+   "ts": 1798070126,
    "cursor": null
   },
   {
@@ -1118,8 +1149,8 @@
    "ok": true,
    "count": 20,
    "via": "html-auto",
-   "sec": 6.9,
-   "ts": 1798055213,
+   "sec": 5.2,
+   "ts": 1798070130,
    "cursor": null
   },
   {
@@ -1127,8 +1158,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://me.gov.ua/rss.xml",
-   "sec": 1.4,
-   "ts": 1798055209,
+   "sec": 1.8,
+   "ts": 1798070128,
    "cursor": null
   },
   {
@@ -1136,8 +1167,8 @@
    "ok": true,
    "count": 7,
    "via": "html-auto",
-   "sec": 7.0,
-   "ts": 1798055215,
+   "sec": 8.2,
+   "ts": 1798070134,
    "cursor": null
   },
   {
@@ -1145,8 +1176,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://mepr.gov.ua/feed/",
-   "sec": 2.0,
-   "ts": 1798055210,
+   "sec": 2.1,
+   "ts": 1798070128,
    "cursor": null
   },
   {
@@ -1155,7 +1186,7 @@
    "count": 10,
    "via": "rss: https://mcsc.gov.ua/feed",
    "sec": 6.9,
-   "ts": 1798055215,
+   "ts": 1798070135,
    "cursor": null
   },
   {
@@ -1163,8 +1194,8 @@
    "ok": true,
    "count": 12,
    "via": "html-auto",
-   "sec": 8.6,
-   "ts": 1798055217,
+   "sec": 7.9,
+   "ts": 1798070136,
    "cursor": null
   },
   {
@@ -1172,8 +1203,8 @@
    "ok": true,
    "count": 5,
    "via": "rss: https://minjust.gov.ua/rss/rss.xml",
-   "sec": 9.7,
-   "ts": 1798055219,
+   "sec": 9.3,
+   "ts": 1798070138,
    "cursor": null
   },
   {
@@ -1181,8 +1212,8 @@
    "ok": true,
    "count": 4,
    "via": "rss: https://mva.gov.ua/rss",
-   "sec": 2.0,
-   "ts": 1798055212,
+   "sec": 2.2,
+   "ts": 1798070131,
    "cursor": null
   },
   {
@@ -1190,17 +1221,17 @@
    "ok": true,
    "count": 2,
    "via": "html-auto",
-   "sec": 10.2,
-   "ts": 1798055220,
+   "sec": 11.0,
+   "ts": 1798070141,
    "cursor": null
   },
   {
    "source": "npu.gov.ua (Нацполіція)",
    "ok": true,
-   "count": 7,
+   "count": 0,
    "via": "html-auto",
-   "sec": 5.2,
-   "ts": 1798055216,
+   "sec": 5.0,
+   "ts": 1798070135,
    "cursor": null
   },
   {
@@ -1208,8 +1239,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://dmsu.gov.ua/rss.xml",
-   "sec": 1.9,
-   "ts": 1798055213,
+   "sec": 2.0,
+   "ts": 1798070133,
    "cursor": null
   },
   {
@@ -1217,8 +1248,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://dmsu.gov.ua/rss.xml",
-   "sec": 2.2,
-   "ts": 1798055215,
+   "sec": 2.0,
+   "ts": 1798070133,
    "cursor": null
   },
   {
@@ -1226,8 +1257,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 11.2,
-   "ts": 1798055224,
+   "sec": 10.9,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1235,8 +1266,8 @@
    "ok": true,
    "count": 4,
    "via": "html-auto",
-   "sec": 10.0,
-   "ts": 1798055223,
+   "sec": 9.5,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1244,8 +1275,8 @@
    "ok": true,
    "count": 10,
    "via": "html-auto",
-   "sec": 6.1,
-   "ts": 1798055220,
+   "sec": 5.0,
+   "ts": 1798070138,
    "cursor": null
   },
   {
@@ -1253,8 +1284,8 @@
    "ok": true,
    "count": 10,
    "via": "rss: https://uhe.gov.ua/rss.xml",
-   "sec": 2.3,
-   "ts": 1798055216,
+   "sec": 2.0,
+   "ts": 1798070136,
    "cursor": null
   },
   {
@@ -1262,8 +1293,8 @@
    "ok": true,
    "count": 9,
    "via": "html-auto",
-   "sec": 29.4,
-   "ts": 1798055244,
+   "sec": 32.4,
+   "ts": 1798070167,
    "cursor": null
   },
   {
@@ -1271,8 +1302,8 @@
    "ok": true,
    "count": 15,
    "via": "html-auto",
-   "sec": 4.7,
-   "ts": 1798055220,
+   "sec": 4.6,
+   "ts": 1798070139,
    "cursor": null
   },
   {
@@ -1280,8 +1311,8 @@
    "ok": true,
    "count": 100,
    "via": "rss",
-   "sec": 0.7,
-   "ts": 1798055216,
+   "sec": 0.5,
+   "ts": 1798070135,
    "cursor": null
   },
   {
@@ -1290,16 +1321,16 @@
    "count": 100,
    "via": "rss",
    "sec": 0.5,
-   "ts": 1798055216,
+   "ts": 1798070136,
    "cursor": null
   },
   {
    "source": "Google Новини: Вінницька область",
    "ok": true,
-   "count": 47,
+   "count": 37,
    "via": "rss",
-   "sec": 0.4,
-   "ts": 1798055216,
+   "sec": 0.3,
+   "ts": 1798070136,
    "cursor": null
   },
   {
@@ -1307,17 +1338,17 @@
    "ok": true,
    "count": 33,
    "via": "rss",
-   "sec": 0.5,
-   "ts": 1798055216,
+   "sec": 0.4,
+   "ts": 1798070136,
    "cursor": null
   },
   {
    "source": "Google Trends: Вінницька область",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "via": "trends",
    "sec": 0.6,
-   "ts": 1798055217,
+   "ts": 1798070136,
    "cursor": null
   },
   {
@@ -1326,16 +1357,16 @@
    "count": 10,
    "via": "trends",
    "sec": 0.2,
-   "ts": 1798055216,
+   "ts": 1798070136,
    "cursor": null
   },
   {
    "source": "t.me/vinnpol",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "via": "telegram",
-   "sec": 1.3,
-   "ts": 1798055218,
+   "sec": 0.7,
+   "ts": 1798070137,
    "cursor": null
   },
   {
@@ -1343,62 +1374,26 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798055217,
+   "sec": 0.6,
+   "ts": 1798070137,
    "cursor": null
   },
   {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 21,
-   "via": "sale: від 23.12, сторінок 177, записів 1766, у регіоні 21, повний прохід",
-   "sec": 18.4,
-   "ts": 1798055235,
-   "cursor": 1798055217
+   "via": "sale: від 23.12, сторінок 178, записів 1778, у регіоні 21, повний прохід",
+   "sec": 17.7,
+   "ts": 1798070154,
+   "cursor": 1798070136
   },
   {
    "source": "СЕТАМ: аукціони Вінниччини",
    "ok": true,
    "count": 23,
    "via": "setam: сторінок 9, лотів 23, по сторінках [20, 3, 0, 0, 0, 0, 0, 0, 0], у черзі 0, відкинуто чужих посилань 8",
-   "sec": 13.5,
-   "ts": 1798055230,
-   "cursor": null
-  },
-  {
-   "source": "OpenAlex: згадки Вінниці в назві/анотації",
-   "ok": true,
-   "count": 58,
-   "via": "science/openalex: від 2026-11-13, знайдено 58",
-   "sec": 0.8,
-   "ts": 1798055218,
-   "cursor": null
-  },
-  {
-   "source": "OpenAlex: автори з Вінниці (афіліація)",
-   "ok": true,
-   "count": 213,
-   "via": "science/openalex_aff: від 2026-11-13, знайдено 213",
-   "sec": 1.5,
-   "ts": 1798055219,
-   "cursor": null
-  },
-  {
-   "source": "Europe PMC: Вінниця",
-   "ok": true,
-   "count": 13,
-   "via": "science/europepmc: від 2026-11-13, знайдено 13",
-   "sec": 1.5,
-   "ts": 1798055219,
-   "cursor": null
-  },
-  {
-   "source": "Zenodo: Вінниця",
-   "ok": true,
-   "count": 61,
-   "via": "science/zenodo: від 2026-11-13, знайдено 61",
-   "sec": 5.2,
-   "ts": 1798055223,
+   "sec": 14.8,
+   "ts": 1798070151,
    "cursor": null
   },
   {
@@ -1406,8 +1401,8 @@
    "ok": true,
    "count": 449,
    "via": "lots: у файлі 449, лотів 449",
-   "sec": 0.1,
-   "ts": 1798055219,
+   "sec": 0.0,
+   "ts": 1798070137,
    "cursor": null
   },
   {
@@ -1416,7 +1411,7 @@
    "count": 388,
    "via": "ebay: EBAY_DE:96, EBAY_PL:99, EBAY_US:98, EBAY_GB:95; разом 388",
    "sec": 2.1,
-   "ts": 1798055221,
+   "ts": 1798070139,
    "cursor": null
   },
   {
@@ -1424,8 +1419,8 @@
    "ok": true,
    "count": 36,
    "via": "html-auto",
-   "sec": 5.2,
-   "ts": 1798055224,
+   "sec": 6.2,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1433,8 +1428,8 @@
    "ok": true,
    "count": 29,
    "via": "rss: https://www.t-online.de/leben/feed.rss",
-   "sec": 0.9,
-   "ts": 1798055220,
+   "sec": 0.7,
+   "ts": 1798070139,
    "cursor": null
   },
   {
@@ -1442,8 +1437,8 @@
    "ok": true,
    "count": 20,
    "via": "rss: https://kobieta.onet.pl/.feed",
-   "sec": 1.2,
-   "ts": 1798055221,
+   "sec": 0.9,
+   "ts": 1798070139,
    "cursor": null
   },
   {
@@ -1451,8 +1446,8 @@
    "ok": true,
    "count": 60,
    "via": "rss: https://lifehacker.com/feed/rss",
-   "sec": 3.3,
-   "ts": 1798055223,
+   "sec": 2.2,
+   "ts": 1798070141,
    "cursor": null
   },
   {
@@ -1460,8 +1455,8 @@
    "ok": true,
    "count": 25,
    "via": "html-auto",
-   "sec": 4.3,
-   "ts": 1798055224,
+   "sec": 3.8,
+   "ts": 1798070142,
    "cursor": null
   },
   {
@@ -1469,8 +1464,8 @@
    "ok": true,
    "count": 60,
    "via": "html-auto",
-   "sec": 5.7,
-   "ts": 1798055226,
+   "sec": 5.4,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1478,8 +1473,8 @@
    "ok": true,
    "count": 50,
    "via": "rss: https://kobieta.interia.pl/feed",
-   "sec": 3.7,
-   "ts": 1798055224,
+   "sec": 3.6,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1487,8 +1482,8 @@
    "ok": true,
    "count": 2,
    "via": "html-auto",
-   "sec": 3.8,
-   "ts": 1798055225,
+   "sec": 3.4,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1496,8 +1491,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055224,
+   "sec": 0.7,
+   "ts": 1798070142,
    "cursor": null
   },
   {
@@ -1505,8 +1500,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1798055224,
+   "sec": 0.7,
+   "ts": 1798070142,
    "cursor": null
   },
   {
@@ -1514,8 +1509,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055225,
+   "sec": 0.8,
+   "ts": 1798070142,
    "cursor": null
   },
   {
@@ -1523,8 +1518,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 3.0,
-   "ts": 1798055227,
+   "sec": 0.7,
+   "ts": 1798070142,
    "cursor": null
   },
   {
@@ -1532,26 +1527,26 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055225,
+   "sec": 0.8,
+   "ts": 1798070143,
    "cursor": null
   },
   {
    "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
    "ok": true,
-   "count": 19,
+   "count": 16,
    "via": "telegram",
-   "sec": 3.6,
-   "ts": 1798055228,
+   "sec": 0.8,
+   "ts": 1798070143,
    "cursor": null
   },
   {
    "source": "t.me/VinnytsiaODA · Вінницька ОДА/ОВА",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798055225,
+   "sec": 0.7,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1559,8 +1554,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055225,
+   "sec": 0.9,
+   "ts": 1798070143,
    "cursor": null
   },
   {
@@ -1568,17 +1563,17 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.3,
-   "ts": 1798055226,
+   "sec": 0.9,
+   "ts": 1798070143,
    "cursor": null
   },
   {
    "source": "t.me/vinnicatruexa · Труха Вінниця",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055226,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1586,17 +1581,17 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 1.7,
-   "ts": 1798055226,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
    "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "via": "telegram",
-   "sec": 3.1,
-   "ts": 1798055228,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1604,8 +1599,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055226,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1613,8 +1608,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055226,
+   "sec": 0.6,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1623,7 +1618,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1798055226,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1631,17 +1626,17 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 3.9,
-   "ts": 1798055230,
+   "sec": 0.8,
+   "ts": 1798070144,
    "cursor": null
   },
   {
    "source": "t.me/Koretskyi_official · Сергій Корецький",
    "ok": true,
-   "count": 7,
+   "count": 5,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798055227,
+   "sec": 0.6,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1650,7 +1645,7 @@
    "count": 10,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1798055227,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1658,8 +1653,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055227,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1667,8 +1662,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055227,
+   "sec": 0.6,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1676,8 +1671,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 3.1,
-   "ts": 1798055229,
+   "sec": 0.7,
+   "ts": 1798070144,
    "cursor": null
   },
   {
@@ -1685,8 +1680,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 2.6,
-   "ts": 1798055229,
+   "sec": 0.8,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1694,8 +1689,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 1.3,
-   "ts": 1798055228,
+   "sec": 0.8,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1703,8 +1698,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055228,
+   "sec": 0.7,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1712,8 +1707,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055228,
+   "sec": 0.8,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1721,8 +1716,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 1.4,
-   "ts": 1798055229,
+   "sec": 0.7,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1730,8 +1725,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055229,
+   "sec": 0.7,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1739,8 +1734,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 1.5,
-   "ts": 1798055229,
+   "sec": 0.9,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1748,8 +1743,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 4.9,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1757,8 +1752,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1798055229,
+   "sec": 0.8,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1766,8 +1761,8 @@
    "ok": true,
    "count": 2,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798055229,
+   "sec": 0.6,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1775,8 +1770,8 @@
    "ok": true,
    "count": 4,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055229,
+   "sec": 0.6,
+   "ts": 1798070145,
    "cursor": null
   },
   {
@@ -1784,8 +1779,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055230,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1794,7 +1789,7 @@
    "count": 20,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1798055230,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1802,8 +1797,8 @@
    "ok": true,
    "count": 15,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798055230,
+   "sec": 0.6,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1811,8 +1806,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798055230,
+   "sec": 0.7,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1820,8 +1815,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 2.7,
-   "ts": 1798055232,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1829,8 +1824,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 2.8,
-   "ts": 1798055232,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1838,8 +1833,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055230,
+   "sec": 0.7,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1848,7 +1843,7 @@
    "count": 8,
    "via": "telegram",
    "sec": 0.7,
-   "ts": 1798055230,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1856,8 +1851,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 5.0,
-   "ts": 1798055235,
+   "sec": 0.9,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1865,8 +1860,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055231,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1874,8 +1869,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798055231,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1883,8 +1878,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 2.5,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070146,
    "cursor": null
   },
   {
@@ -1892,8 +1887,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055231,
+   "sec": 0.8,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1901,8 +1896,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.4,
-   "ts": 1798055232,
+   "sec": 0.8,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1910,8 +1905,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055231,
+   "sec": 1.1,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1919,8 +1914,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055232,
+   "sec": 0.9,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1928,8 +1923,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 1.3,
-   "ts": 1798055232,
+   "sec": 0.9,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1937,8 +1932,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 2.9,
-   "ts": 1798055234,
+   "sec": 0.7,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1946,8 +1941,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 3.0,
-   "ts": 1798055234,
+   "sec": 0.7,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1955,8 +1950,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798055232,
+   "sec": 0.9,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1964,8 +1959,8 @@
    "ok": true,
    "count": 18,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1973,8 +1968,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070147,
    "cursor": null
   },
   {
@@ -1982,8 +1977,8 @@
    "ok": true,
    "count": 5,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -1991,8 +1986,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 2.1,
-   "ts": 1798055234,
+   "sec": 0.9,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2000,8 +1995,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055233,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2010,7 +2005,7 @@
    "count": 17,
    "via": "telegram",
    "sec": 0.8,
-   "ts": 1798055233,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2018,8 +2013,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 1.8,
-   "ts": 1798055234,
+   "sec": 0.9,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2027,8 +2022,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 2.3,
-   "ts": 1798055235,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2036,8 +2031,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 1.2,
-   "ts": 1798055234,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2045,8 +2040,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055234,
+   "sec": 0.7,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2054,8 +2049,8 @@
    "ok": true,
    "count": 14,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798055234,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2063,8 +2058,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798055234,
+   "sec": 0.8,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2072,8 +2067,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.8,
-   "ts": 1798055236,
+   "sec": 0.9,
+   "ts": 1798070149,
    "cursor": null
   },
   {
@@ -2081,8 +2076,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 4.3,
-   "ts": 1798055239,
+   "sec": 0.7,
+   "ts": 1798070148,
    "cursor": null
   },
   {
@@ -2090,8 +2085,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 2.9,
-   "ts": 1798055237,
+   "sec": 0.8,
+   "ts": 1798070149,
    "cursor": null
   },
   {
@@ -2099,8 +2094,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798055235,
+   "sec": 0.9,
+   "ts": 1798070149,
    "cursor": null
   },
   {
@@ -2108,8 +2103,8 @@
    "ok": true,
    "count": 9,
    "via": "telegram",
-   "sec": 1.7,
-   "ts": 1798055236,
+   "sec": 0.8,
+   "ts": 1798070149,
    "cursor": null
   }
  ],
@@ -8092,9 +8087,542 @@
    "published": "2026-12-24T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "aa967d4c742832ef",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 01:30 📍 Вінницька область ⠀ ⠀ 🚊 6313/6314 Жмеринка-Пас. →…",
+   "link": "https://t.me/UZprymisky/25791",
+   "published": "2026-12-23T23:30:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 01:30 📍 Вінницька область ⠀ ⠀ 🚊 6313/6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 23 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/suburban-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно прямуйте до найближчого укриття або відійдіть на безпечну відстань від залізни",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "2dd1187970874164",
+   "source": "Google Новини: Вінниччина",
+   "title": "Змерз і не міг знайти дім: де знайшли зниклого дідуся - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbk1MaUx6VFowZWpIRmNEUnlZT1BGUWhXcXc3emh2VnRYUF9tRzQ1Y3FtZUhnb2t1UW83V3pYX194Y1lzOXVYSUFTQmdfR2ZKcXJZMHBha2lqSGx0blVSS19fc0dUcDJaTHFBTngzbWJvZ0gyNVZuMlRnMjhmc0x5Y2xGcjFtQ3JnQ3FDbzhiNEpZMVRVWC1FOA?oc=5",
+   "published": "2026-12-23T23:13:55+00:00",
+   "summary": "Змерз і не міг знайти дім: де знайшли зниклого дідуся Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "0450c6b6b24570e4",
+   "source": "Google Новини: Вінниччина",
+   "title": "Вінниччина отримає кошти на житло для переселенців - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTN6R3RWZlVCRkZ1VzBiQXROUG5VaE8yeEpHaTJoRk9zTmdoLXlqWXpfUXJQNDNXd3dzOEV6WjhGV2dldF9HQVVLUG9La0dyT2ZSZjJMQTJGT0t5SC0tN3BxY0FYWndhS0l6VWdBLVlEaHZhME5ocjNtT2JsMzVIdHJBN2xPbVRDYkVkVnRzTmtnVTQyZGVQejVIbE56RXc2eVZR?oc=5",
+   "published": "2026-12-23T23:11:43+00:00",
+   "summary": "Вінниччина отримає кошти на житло для переселенців Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінниччина"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "e843831fa6ddc4e8",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:51 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1…",
+   "link": "https://t.me/UZprymisky/25790",
+   "published": "2026-12-23T23:00:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:51 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 26 хв з ст. Варшиця 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 📍 Житомирська область ⠀ ⠀ 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 📍 Київська область ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 49 хв з ст. Переяславська 📍 Полтавська область ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 49 хв з ст. Пере",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "9e1ed0867afca2e2",
+   "source": "t.me/VinnytsiaODA · Вінницька ОДА/ОВА",
+   "title": "⏳ З 01:00 розпочалася комендантська година. Вона триватиме до 5:00. Нагадуємо, що перебування на вулиці в цей час…",
+   "link": "https://t.me/VinnytsiaODA/86263",
+   "published": "2026-12-23T22:59:04+00:00",
+   "summary": "⏳ З 01:00 розпочалася комендантська година. Вона триватиме до 5:00. Нагадуємо, що перебування на вулиці в цей час заборонено 🚫 ☝️ Виходити можна лише для того, щоб дійти до найближчого укриття у разі сигналу повітряної тривоги.",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "10ddc15d02098691",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Громадське 26.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlBQTlXbl95aHNPeTVOLTAtek9UWUl4U1c1Q1hKVVc3SWxhODZwVzdJc3A0MV9yWklxSWZjV1Q2eF9iWkhPWjI1TTREajFsVWphMEpaUjFhZ3B0cFlwUHBRRUI4V1hEaHZfc2R2VFI2a2NSOVhnRmVGQzg1M21JWVk3SFp6Nmo2NEh2aEp4R1VwakE?oc=5",
+   "published": "2026-12-23T22:40:48+00:00",
+   "summary": "Світло у с. Громадське 26.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "1f3cbce4283b7a02",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚨 Приміські та регіональні поїзди, що не курсуватимуть 24.12.2026 🕐 Актуально станом на 24 грудня 01:30 📍 Харківська…",
+   "link": "https://t.me/UZprymisky/25788",
+   "published": "2026-12-23T22:30:50+00:00",
+   "summary": "🚨 Приміські та регіональні поїзди, що не курсуватимуть 24.12.2026 🕐 Актуально станом на 24 грудня 01:30 📍 Харківська область ⠀ ⠀ 🚊 6683 Мерефа → Берестин 🚊 6686 Берестин → Харків-Пас. 🙌 Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО: 🔗 Приміські поїзди 🔗 Регіональні поїзди",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "dc7b9fbc165941d2",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "Укрзалізниця: приміські поїзди pinned « 🚨 Приміські та регіональні поїзди, що не курсуватимуть 24.12.2026 🕐…",
+   "link": "https://t.me/UZprymisky/25789",
+   "published": "2026-12-23T22:30:50+00:00",
+   "summary": "Укрзалізниця: приміські поїзди pinned « 🚨 Приміські та регіональні поїзди, що не курсуватимуть 24.12.2026 🕐 Актуально станом на 24 грудня 01:30 📍 Харківська область ⠀ ⠀ 🚊 6683 Мерефа → Берестин 🚊 6686 Берестин → Харків-Пас. 🙌 Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки… »",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "4c95a72f540859a1",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:28 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1…",
+   "link": "https://t.me/UZprymisky/25787",
+   "published": "2026-12-23T22:30:14+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:28 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 8 хв з ст. Вінниця 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 📍 Житомирська область ⠀ ⠀ 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 📍 Київська область ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 49 хв з ст. Переяславська 📍 Полтавська область ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 49 хв з ст. Перея",
+   "group": "state",
+   "mentions": [
+    "вінницька",
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "b1fd567c6a0b6d2a",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич →…",
+   "link": "https://t.me/UZprymisky/25786",
+   "published": "2026-12-23T22:15:26+00:00",
+   "summary": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв 📍 Чернігівська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/regional-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно пряму",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "377a3b7a4eef2741",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:15 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас.…",
+   "link": "https://t.me/UZprymisky/25784",
+   "published": "2026-12-23T22:15:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:15 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 10 хв з ст. Тюшки 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 📍 Дніпропетровська область ⠀ ⠀ 🚊 6043 Дніпро-Головний → П'ятихатки затримка 26 хв з ст. Кам'янське-Пас. 📍 Житомирська область ⠀ ⠀ 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 🚊 6027 Київ-Пас. → Фастів-1 з",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "9e6dcbe07cd54d22",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:15 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6817…",
+   "link": "https://t.me/UZprymisky/25785",
+   "published": "2026-12-23T22:15:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 24 грудня 00:15 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6817 Гребінка → Київ-Волинський затримка 5 хв 📍 Чернігівська область ⠀ ⠀ 🚊 6927 Ніжин → Київ-Волинський затримка 28 хв 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка 14 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/suburban-delayform ❗️ У разі підвищеної небезпеки пої",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "80f903ee9cd0def8",
+   "source": "Google Новини: Вінницька область",
+   "title": "Чотири цукрові заводи на Вінниччині завершили сезон переробки - AgroPortal.ua",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXA2OEtmZndueEktNTBzTHc3cjZrV19BYktMVmhQak9SLWE3VFRQUm85ODFQcGJqcW1XdVllOVY1VnY3N2czWGs5eDZyUVN1Y3FlLWl4UUtxdnRhaFJfNE5wdkVvMS1VY2hMc0xFekJFZG91blVMWF9sUGZFV1hMdlVnTUstVUR5ZUpUQW5JQmZNTXZmQVNfSHhLYTFUMl9IeGc?oc=5",
+   "published": "2026-12-23T22:11:08+00:00",
+   "summary": "Чотири цукрові заводи на Вінниччині завершили сезон переробки AgroPortal.ua",
+   "group": "google",
+   "mentions": [
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "261a98fbbac9105e",
+   "source": "Google Trends: Україна",
+   "title": "24 декабря",
+   "link": "https://www.google.com/search?hl=uk&q=24%20%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F",
+   "published": "2026-12-23T22:10:00+00:00",
+   "summary": "Пошуків: 200+. Пишуть: Народные приметы на 24 декабря: сегодня опасно надевать чужие одежду и украшения",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "87b3d2308554d88d",
+   "source": "Google Новини: Вінницький",
+   "title": "Світло у Вінницькій громаді — 26.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFl6aEw1c3VLdldESXJ1R2ZnMmJhOFI4TGFpQjFxWmNseXpEa3NmWlVKdFplWTRVcHgycmxzVzk1WWFSd2l3SE9zdEdVZWtvUjMzZ1dqOWJOVDRBTzNVWVBQVzBEYjB4UjRSc2dfZmFSazlkQnFnTTcydWNTV2NJOE4tSU9EUQ?oc=5",
+   "published": "2026-12-23T22:08:40+00:00",
+   "summary": "Світло у Вінницькій громаді — 26.12.2026 Без світла",
+   "group": "google",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "a2d84eb269f76009",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич →…",
+   "link": "https://t.me/UZprymisky/25783",
+   "published": "2026-12-23T22:00:26+00:00",
+   "summary": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв 📍 Чернігівська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/regional-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно пряму",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "76ee6a328fc16ecd",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас.…",
+   "link": "https://t.me/UZprymisky/25781",
+   "published": "2026-12-23T22:00:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 10 хв з ст. Тюшки 🚊 6262 Шепетівка → Козятин-1 затримка 47 хв з ст. Михайленки 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 📍 Дніпропетровська область ⠀ ⠀ 🚊 6043 Дніпро-Головний → П'ятихатки затримка 26 хв з ст. Кам'янське-Пас. 📍 Житомирська область ⠀ ⠀ 🚊 6262 Шепетівка → Козятин-1 затримк",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "800ecb51c2c77ea6",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822…",
+   "link": "https://t.me/UZprymisky/25782",
+   "published": "2026-12-23T22:00:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 48 хв з ст. Баришівка 🚊 6823 Гребінка → Київ-Волинський затримка 1 год 13 хв з ст. Бориспіль 🚊 6301 Черкаси → Христинівка затримка 20 хв 🚊 6817 Гребінка → Київ-Волинський затримка 5 хв 📍 Чернігівська область ⠀ ⠀ 🚊 6927 Ніжин → Київ-Волинський затримка 28 хв 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка 14 хв Щоб зручніше планувати с",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "fa8103a1c2d27aa1",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич →…",
+   "link": "https://t.me/UZprymisky/25780",
+   "published": "2026-12-23T21:45:26+00:00",
+   "summary": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв 📍 Чернігівська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/regional-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно пряму",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "5b38af366601ecba",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас.…",
+   "link": "https://t.me/UZprymisky/25778",
+   "published": "2026-12-23T21:45:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 10 хв з ст. Тюшки 🚊 6262 Шепетівка → Козятин-1 затримка 47 хв з ст. Михайленки 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 📍 Дніпропетровська область ⠀ ⠀ 🚊 6043 Дніпро-Головний → П'ятихатки затримка 26 хв з ст. Кам'янське-Пас. 📍 Житомирська область ⠀ ⠀ 🚊 6262 Шепетівка → Козятин-1 затримк",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "20b78344d5bf30dc",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822…",
+   "link": "https://t.me/UZprymisky/25779",
+   "published": "2026-12-23T21:45:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:41 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 48 хв з ст. Бориспіль 🚊 6823 Гребінка → Київ-Волинський затримка 1 год 13 хв з ст. Бориспіль 🚊 6301 Черкаси → Христинівка затримка 20 хв з ст. Яроватка 🚊 6817 Гребінка → Київ-Волинський затримка 5 хв 📍 Чернігівська область ⠀ ⠀ 🚊 6927 Ніжин → Київ-Волинський затримка 28 хв 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка 14 хв Щоб зручн",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "807ec20898df1d5d",
+   "source": "Google Trends: Україна",
+   "title": "аліссон сантана",
+   "link": "https://www.google.com/search?hl=uk&q=%D0%B0%D0%BB%D1%96%D1%81%D1%81%D0%BE%D0%BD%20%D1%81%D0%B0%D0%BD%D1%82%D0%B0%D0%BD%D0%B0",
+   "published": "2026-12-23T21:40:00+00:00",
+   "summary": "Пошуків: 200+. Пишуть: Головну зірку Шахтаря сватають у несподіваний клуб – гравцю приписують конфлікт з донеччанами",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "df35b9b78c7e973c",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич →…",
+   "link": "https://t.me/UZprymisky/25777",
+   "published": "2026-12-23T21:30:26+00:00",
+   "summary": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 23:20 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв 📍 Чернігівська область ⠀ ⠀ 🚊 891/892 Славутич → Київ-Волинський затримка 55 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/regional-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно пряму",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "779e4ce3ef0dcd47",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:16 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822…",
+   "link": "https://t.me/UZprymisky/25776",
+   "published": "2026-12-23T21:30:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:16 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 52 хв з ст. Дарниця 🚊 6823 Гребінка → Київ-Волинський затримка 46 хв з ст. Баришівка 🚊 6301 Черкаси → Христинівка затримка 20 хв з ст. Яроватка 🚊 6817 Гребінка → Київ-Волинський затримка 5 хв 📍 Чернігівська область ⠀ ⠀ 🚊 6927 Ніжин → Київ-Волинський затримка 28 хв з ст. Київ-Товарний 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка 14 ",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "f5aabb4d4fa6f300",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:16 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас.…",
+   "link": "https://t.me/UZprymisky/25775",
+   "published": "2026-12-23T21:30:14+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:16 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 14 хв з ст. Гнівань 🚊 6262 Шепетівка → Козятин-1 затримка 47 хв з ст. Михайленки 🚊 6261 Козятин-1 → Шепетівка затримка 21 хв з ст. Чуднів-Волинський 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 📍 Дніпропетровська область ⠀ ⠀ 🚊 6043 Дніпро-Головний → П'ятихатки затримка 26 хв з ст. Кам'янське-Пас. 📍 Житомирська область ⠀ ⠀ 🚊 6262 Шепетівка → Козятин-1 затри",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "e08fd950b57c3424",
+   "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
+   "title": "Напередодні «святкового перемир'я» через атаки РФ в Україні загинули близько 14 людей, ще понад 80 — поранені: 🔹 Від…",
+   "link": "https://t.me/suspilne_vinnytsia/49977",
+   "published": "2026-12-23T21:19:30+00:00",
+   "summary": "Напередодні «святкового перемир'я» через атаки РФ в Україні загинули близько 14 людей, ще понад 80 — поранені: 🔹 Від початку доби внаслідок атак РФ у Києві загинули шестеро людей. Постраждали 30 мешканців міста, серед них двоє дітей. Вісім поранених наразі перебувають у лікарнях, зокрема одна дитина. 🔹 У Запоріжжі внаслідок атак РФ загинули чотири людини, зокрема дві дитини. Поранення дістали понад 40 людей, серед них також є діти. 🔹 На Дніпропетровщині загинули троє людей, ще 10 дістали поранен",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "7e150b3b2eb5e945",
+   "source": "Google Новини: Вінницький",
+   "title": "У громадському транспорті валідатор раптом повідомляє «Картку заблоковано»: чому так стається і як відновити оплату - 20 хвилин - Новини Вінниці",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzkyeUVOOHQzczJ4NkRLNnpzcDBEd2VEU2hiQ1Z0WVFPU3hMRkN2ZHdZd2RONDZIZXpjUkpFTGZCWlhSVnhQUkY2NDVMdmNWSjA5ajJnNEVOY0MydGJPdGpuZDBKRkdEbHRvZlVacXlVRFVhWk8tQ29hMno2U25pUmxMOXRjSFRWckhEX3c4OHc3N002Y29NUDJyVzZkMjBCMU9RUnE2QkY2cVluc1Fr?oc=5",
+   "published": "2026-12-23T21:15:23+00:00",
+   "summary": "У громадському транспорті валідатор раптом повідомляє «Картку заблоковано»: чому так стається і як відновити оплату 20 хвилин - Новини Вінниці",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "504d43f0cf8c99ab",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:15 · частина 2/2 📍 Чернігівська область (продовження) ⠀ ⠀ 🚊…",
+   "link": "https://t.me/UZprymisky/25774",
+   "published": "2026-12-23T21:15:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:15 · частина 2/2 📍 Чернігівська область (продовження) ⠀ ⠀ 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка 14 хв Щоб зручніше планувати свою поїздку, перевіряйте актуальний час затримки приміських та регіональних поїздів на порталі УЗ ВЕЗЕМО https://uz-vezemo.uz.gov.ua/suburban-delayform ❗️ У разі підвищеної небезпеки поїзд буде зупинено. Будь ласка, дотримуйтесь правил евакуації та негайно прямуйте до найближчого укриття або відійдіть н",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "602194941102956e",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:15 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6313/6314…",
+   "link": "https://t.me/UZprymisky/25773",
+   "published": "2026-12-23T21:15:14+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 23:15 · частина 1/2 📍 Вінницька область ⠀ ⠀ 🚊 6313/6314 Жмеринка-Пас. → Козятин-1 затримка 2 год 16 хв 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 📍 Дніпропетровська область ⠀ ⠀ 🚊 6043 Дніпро-Головний → П'ятихатки затримка 26 хв з ст. Кам'янське-Пас. 📍 Житомирська область ⠀ ⠀ 🚊 6027 Київ-Пас. → Фастів-1 затримка 18 хв 🚊 6503 Коростень → Шепетівка затримка 15 хв з ст. Звягель 1 📍 Київська область ⠀ ⠀ 🚊 6821/6822 Київ-Волинський → Гребінка затримк",
+   "group": "state",
+   "mentions": [
+    "вінницька"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "3a7d8d57a7b197e6",
+   "source": "t.me/vinnicatruexa · Труха Вінниця",
+   "title": "Розпочалося Різдвяне перемир’я. Режим припинення вогню має тривати 48 годин, до 23:01 25 грудня. Труха ⚡️ Вінниця |…",
+   "link": "https://t.me/vinnicatruexa/58494",
+   "published": "2026-12-23T21:03:35+00:00",
+   "summary": "Розпочалося Різдвяне перемир’я. Режим припинення вогню має тривати 48 годин, до 23:01 25 грудня. Труха ⚡️ Вінниця | Надіслати новину",
+   "group": "city",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "25d19fd11c4fcc50",
+   "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
+   "title": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 22:59 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822…",
+   "link": "https://t.me/UZprymisky/25772",
+   "published": "2026-12-23T21:00:15+00:00",
+   "summary": "🚆 Затримки приміських поїздів 🕐 Станом на 23 грудня 22:59 · частина 2/2 📍 Черкаська область (продовження) ⠀ ⠀ 🚊 6822 Київ-Волинський → Гребінка затримка 1 год 54 хв з ст. Київ-Деміївський 🚊 6823 Гребінка → Київ-Волинський затримка 46 хв з ст. Баришівка 🚊 6301 Черкаси → Христинівка затримка 26 хв з ст. Шаласька 🚊 6817 Гребінка → Київ-Волинський затримка 5 хв 📍 Чернігівська область ⠀ ⠀ 🚊 6927 Ніжин → Київ-Волинський затримка 29 хв з ст. Бровари 🚊 6925 Ніжин → Київ-Пасажирський (Північна) затримка ",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "880b701dbb91b5d6",
+   "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
+   "title": "🥊 Український боксер Сергій Богачук із Вінниці отримав першого суперника у 2027 році — ним став 23-річний 🇺🇸 Джаліл…",
+   "link": "https://t.me/suspilne_vinnytsia/49976",
+   "published": "2026-12-23T20:35:48+00:00",
+   "summary": "🥊 Український боксер Сергій Богачук із Вінниці отримав першого суперника у 2027 році — ним став 23-річний 🇺🇸 Джаліл Геккет. Поєдинок Богачук — Геккет у середній вазі пройде 5 лютого 2027 року в США на вечорі боксу під егідою Zuffa Boxing. У 2026 році Богачук двічі виходив на ринг. У лютому українець переміг росіянина Раджаба Бутаєва роздільним рішенням суддів, але у травні програв Шейну Мозлі-молодшому — технічним нокаутом у 6-му раунді. Для Гекетта це другий поспіль бій проти українця. У липні ",
+   "group": "oblast",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "bf97e038d63bc7eb",
+   "source": "t.me/vinnicatruexa · Труха Вінниця",
+   "title": "❄️ Вінничани могли бачити незвичні сніжинки, – ГМЦ . На початку грудня у Вінниці спостерігали снігові зерна – дрібні…",
+   "link": "https://t.me/vinnicatruexa/58492",
+   "published": "2026-12-23T20:22:56+00:00",
+   "summary": "❄️ Вінничани могли бачити незвичні сніжинки, – ГМЦ . На початку грудня у Вінниці спостерігали снігові зерна – дрібні білі палички, пластинки або зернятка розміром до 2 мм. Вони утворюються у хмарах і тумані за наявності переохолоджених крапель води та кристалів льоду. А ви бачили такі? ТРУХА ⚡️ Вінниця | Надіслати новини",
+   "group": "city",
+   "mentions": [
+    "вінниця",
+    "вінниці",
+    "вінничани"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "556585ae8fb27027",
+   "source": "Google Новини: Вінниччина",
+   "title": "Головне за 23 грудня: що сталося у Вінниці за день - misto.vn.ua",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXYyYUlXcV9rLWxJNm8xNnB0ZFpDQ1l6TzkzSF9zYVdSNVBfQ2EtcXdzUm5wenhkOGlHYlQ3U1c3ODk5dkh5VHJYNjJ1cmd0enpxRURBYUlWb0dQcWxlcW5sMXA1MFVyTlV0aGFyZ3NWd3M1LWJ3cnB1cmRTZWxrSHkycHJxQQ?oc=5",
+   "published": "2026-12-23T20:22:08+00:00",
+   "summary": "Головне за 23 грудня: що сталося у Вінниці за день misto.vn.ua",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "c48bcb546db3a8d0",
+   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
+   "title": "Our negotiating team was in touch with the Americans today. And tonight, at 11 p.m. Kyiv time, the first phase of…",
+   "link": "https://t.me/V_Zelenskiy_official/22359",
+   "published": "2026-12-23T20:10:13+00:00",
+   "summary": "Our negotiating team was in touch with the Americans today. And tonight, at 11 p.m. Kyiv time, the first phase of the ceasefire is supposed to begin – 48 hours of silence for Christmas. The second phase will be over New Year’s, and the third will be over Christmas according to the old calendar. Three 48-hour periods in total. Ukraine is ready to do everything necessary on its part to ensure this silence. We will respond in kind if there are any violations by Russia. We also very much hope that a",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "86e86e8641bfb48b",
+   "source": "t.me/Koretskyi_official · Сергій Корецький",
+   "title": "Під головуванням Президента провели велику зустріч з українським бізнесом. Були представлені всі основні галузі…",
+   "link": "https://t.me/Koretskyi_official/1593",
+   "published": "2026-12-23T20:09:32+00:00",
+   "summary": "Під головуванням Президента провели велику зустріч з українським бізнесом. Були представлені всі основні галузі економіки. Одне з ключових — страхування воєнних ризиків. Детально обговорили механізм та ресурс для його фінансування. З Національним банком триває діалог щодо збільшення кредитування реального сектору економіки. Працюємо над комплексним рішенням. Почули конкретні пропозиції бізнесу, зокрема щодо логістики. Важливо якомога швидше знайти рішення для відновлення повноцінної роботи чорно",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "06776b5072526d9f",
+   "source": "t.me/vinnicatruexa · Труха Вінниця",
+   "title": "‼️ Існує всього декілька способів вижити під час атаки. 1. Сумнівний спосіб: забити і сподіватися що вас не…",
+   "link": "https://t.me/vinnicatruexa/58491",
+   "published": "2026-12-23T20:00:01+00:00",
+   "summary": "‼️ Існує всього декілька способів вижити під час атаки. 1. Сумнівний спосіб: забити і сподіватися що вас не зачепить. 2. Розумний: підключити систему раннього сповіщення «Тризуб», щоб знати коли і скільки ракет буде. 🚀 Це єдина система в Україні, яка визначає напрямок ракет та шахедів з точністю до 100м. Особливо актуально зараз. 🙏 Прошу вас, підключіть систему — одне вчасне повідомлення може врятувати життя! #реклама",
+   "group": "city",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "e2db73419cfadc4c",
+   "source": "Google Trends: Україна",
+   "title": "европа",
+   "link": "https://www.google.com/search?hl=uk&q=%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B0",
+   "published": "2026-12-23T20:00:00+00:00",
+   "summary": "Пошуків: 500+. Пишуть: У Путина неожиданно заявили о необходимости договариваться с Европой",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "85328f41aa7feade",
+   "source": "t.me/vinnpol",
+   "title": "🔒 Як захистити персональні дані під час отримання послуг сервісних центрів МВС? Головний сервісний центр МВС та…",
+   "link": "https://t.me/vinnpol/37684",
+   "published": "2026-12-23T19:56:45+00:00",
+   "summary": "🔒 Як захистити персональні дані під час отримання послуг сервісних центрів МВС? Головний сервісний центр МВС та Кіберполіція нагадують: паспортні дані, РНОКПП, банківські реквізити й документи на транспорт можуть стати інструментом шахрайства. Щоб убезпечити себе: 🔘 Користуйтеся лише офіційними сайтами державних установ. 🔘 Не надсилайте фото документів незнайомцям і через сумнівні форми. 🔘 Не повідомляйте PIN-коди, CVV, паролі та коди підтвердження. 🔘 Захищайте облікові записи складними паролями",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "1cf9f9eb9662edd3",
+   "source": "t.me/mnb_vinn · Вінниця Місто над Бугом",
+   "title": "😡 Сьогодні росіяни здійснили масштабну спробу прорватись у бік Запоріжжя Для цього рф застосувала близько 30 танків,…",
+   "link": "https://t.me/mnb_vinn/77557",
+   "published": "2026-12-23T19:53:44+00:00",
+   "summary": "😡 Сьогодні росіяни здійснили масштабну спробу прорватись у бік Запоріжжя Для цього рф застосувала близько 30 танків, 10 ББМ із піхотою, мобільні вогневі групи та автомобільну техніку. Сили оборони відбили механізований штурм ворога. ❕ МНБ новини Вінниці ❕",
+   "group": "city",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "a458d107ee519339",
+   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
+   "title": "Сьогодні був складний день для України: Росія здійснила одну з наймасованіших атак за весь рік. Але, навіть попри…",
+   "link": "https://t.me/V_Zelenskiy_official/22355",
+   "published": "2026-12-23T19:49:35+00:00",
+   "summary": "Сьогодні був складний день для України: Росія здійснила одну з наймасованіших атак за весь рік. Але, навіть попри такі виклики, український бізнес продовжує працювати. Дякую кожному й кожній за вашу роботу. Провів важливу зустріч з кількома сотнями підприємців із різних регіонів України. Власники та керівники підприємств аграрного сектору, зв’язку й телекомунікацій, металургійної, фармакологічної та легкої промисловості, торговельних мереж. Говорили про розширення кредитування підприємств та стр",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "99960d6df6dd5834",
@@ -8123,6 +8651,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-22T13:52:29.501484+00:00"
+  },
+  {
+   "id": "10af622e264e762b",
+   "source": "t.me/kpszsu · Повітряні Сили ЗС",
+   "title": "🏍 Реактивний БпЛА курсом на Житомир з півночі.",
+   "link": "https://t.me/kpszsu/107438",
+   "published": "2026-12-23T19:46:35+00:00",
+   "summary": "🏍 Реактивний БпЛА курсом на Житомир з півночі.",
+   "group": "state",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "6087915da637f9f0",
@@ -8416,6 +8956,18 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "1620e4c56a5edea9",
+   "source": "Google Trends: Україна",
+   "title": "ростов",
+   "link": "https://www.google.com/search?hl=uk&q=%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%B2",
+   "published": "2026-12-23T19:20:00+00:00",
+   "summary": "Пошуків: 100+. Пишуть: Партизани \"Атеш\" повідомили про вибухи біля позицій С-300/С-400 у Ростовській області РФ",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "95b07107c6856456",
    "source": "t.me/UZprymisky · Укрзалізниця: приміські поїзди",
    "title": "🚆 Затримки регіональних поїздів 🕐 Станом на 23 грудня 21:01 📍 Київська область ⠀ ⠀ 🚊 891/892 Славутич →…",
@@ -8454,6 +9006,18 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "4f9a1e68c7e43512",
+   "source": "Google Trends: Україна",
+   "title": "24 грудня свято",
+   "link": "https://www.google.com/search?hl=uk&q=24%20%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F%20%D1%81%D0%B2%D1%8F%D1%82%D0%BE",
+   "published": "2026-12-23T19:10:00+00:00",
+   "summary": "Пошуків: 100+. Пишуть: Святвечір: заборони свята та прикмети",
+   "group": "trends",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "71675031e6a8a0e5",
    "source": "t.me/kpszsu · Повітряні Сили ЗС",
    "title": "☄️ Загроза застосування балістичного озброєння з Ростова!",
@@ -8475,6 +9039,21 @@
    "group": "state",
    "mentions": [],
    "in_title": false,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "dae17e4691faa815",
+   "source": "Google Новини: Вінниця",
+   "title": "Вінниця прощається з азовцем Павлом Юзвенком - 20 хвилин - Новини Вінниці",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1qZTl2V3I4VmVTV2h4ZnhUMFM3eVFjejRRU0RDclhpR3lhM243NC1Ca19SYTBhRE10NnR0WGhZVXZXMEhGdlE1N3UwUFRCbXl3VGhfek9DcDdLYzRIVWZLT0ZoQUVIUGtBRVBDclIyWDc2SkNrRmJ3cXZjMjhYWlI4TjBaRFRqMWlBbGxPTnkzT0UxeDc0?oc=5",
+   "published": "2026-12-23T19:01:08+00:00",
+   "summary": "Вінниця прощається з азовцем Павлом Юзвенком 20 хвилин - Новини Вінниці",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінниці"
+   ],
+   "in_title": true,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
@@ -8636,7 +9215,7 @@
    "title": "штурм",
    "link": "https://www.google.com/search?hl=uk&q=%D1%88%D1%82%D1%83%D1%80%D0%BC",
    "published": "2026-12-23T18:40:00+00:00",
-   "summary": "Пошуків: 2000+. Пишуть: «Добрих пів метра цих усіх „їжаків“ було наліплено» — 65-та бригада влаштувала бійню в грязюці поблизу Роботиного",
+   "summary": "Пошуків: 5000+. Пишуть: Ворог спробував прорватися в бік Запоріжжя: деталі",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -8740,7 +9319,7 @@
    "title": "starlink",
    "link": "https://www.google.com/search?hl=uk&q=starlink",
    "published": "2026-12-23T18:20:00+00:00",
-   "summary": "Пошуків: 1000+. Пишуть: Democrats target SpaceX in final days of Congress",
+   "summary": "Пошуків: 1000+. Пишуть: Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -8752,7 +9331,7 @@
    "title": "олимпиакос – аек афины",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BE%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B0%D0%BA%D0%BE%D1%81%20%E2%80%93%20%D0%B0%D0%B5%D0%BA%20%D0%B0%D1%84%D0%B8%D0%BD%D1%8B",
    "published": "2026-12-23T18:20:00+00:00",
-   "summary": "Пошуків: 200+. Пишуть: Олимпиакос — АЕК 23 декабря: дерби за второе место в Греции",
+   "summary": "Пошуків: 200+. Пишуть: Яремчук, ранее отстраненный от тренировок, – в старте на матч с АЕКом",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -8764,7 +9343,7 @@
    "title": "бенфика",
    "link": "https://www.google.com/search?hl=uk&q=%D0%B1%D0%B5%D0%BD%D1%84%D0%B8%D0%BA%D0%B0",
    "published": "2026-12-23T18:20:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Трубин заставил Бенфику задуматься об усилении: журналист вынес вердикт украинцам после матча",
+   "summary": "Пошуків: 100+. Пишуть: ОФИЦИАЛЬНО. Бенфика продлила контракт с игроком – клаусула 110 млн евро",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -8797,26 +9376,12 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
-   "id": "7e150b3b2eb5e945",
-   "source": "Google Новини: Вінницький",
-   "title": "У громадському транспорті валідатор раптом повідомляє «Картку заблоковано»: чому так стається і як відновити оплату - 20 хвилин - Новини Вінниці",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzkyeUVOOHQzczJ4NkRLNnpzcDBEd2VEU2hiQ1Z0WVFPU3hMRkN2ZHdZd2RONDZIZXpjUkpFTGZCWlhSVnhQUkY2NDVMdmNWSjA5ajJnNEVOY0MydGJPdGpuZDBKRkdEbHRvZlVacXlVRFVhWk8tQ29hMno2U25pUmxMOXRjSFRWckhEX3c4OHc3N002Y29NUDJyVzZkMjBCMU9RUnE2QkY2cVluc1Fr?oc=5",
-   "published": "2026-12-23T18:13:45+00:00",
-   "summary": "У громадському транспорті валідатор раптом повідомляє «Картку заблоковано»: чому так стається і як відновити оплату 20 хвилин - Новини Вінниці",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
    "id": "633ce6c08f678391",
    "source": "Google Trends: Україна",
    "title": "один дома",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BE%D0%B4%D0%B8%D0%BD%20%D0%B4%D0%BE%D0%BC%D0%B0",
    "published": "2026-12-23T18:10:00+00:00",
-   "summary": "Пошуків: 200+. Пишуть: \"Один дома\", \"Эльф\" и \"Гринч\": рождественские комедии, которые хочется ежегодно просматривать",
+   "summary": "Пошуків: 200+. Пишуть: Новые рождественские фильмы 2026: 8 премьер, которые стоит посмотреть на праздники",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -9336,6 +9901,20 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "1b149ecb514a5823",
+   "source": "Google Новини: Вінниця",
+   "title": "Вінниця отримала три потужні генератори з Німеччини - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnU2X2dQMy1JcXNzbE9UVmNoUUdEa29vWUxWOWd3OW5QelV5Qi01RWtPeFo1VnZNRWc4LWVQdVNGY294bl9MMzVsN0d2U0c3VWltQ1hYU0M1d2NBWU5aNnc0MW05cW1mOWlTcjdjQy0xS3JnZWU1OXlrc2VFUTBsZg?oc=5",
+   "published": "2026-12-23T17:01:59+00:00",
+   "summary": "Вінниця отримала три потужні генератори з Німеччини Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
    "id": "00db0ea80864172e",
    "source": "Google Новини: Вінниччина",
    "title": "На Вінниччині до кінця тижня збережеться тепла погода, однак наприкінці грудня можливі дощі та мокрий сніг - Моя Вінниця",
@@ -9788,6 +10367,21 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "b04326e5756933eb",
+   "source": "Google Новини: Вінниця",
+   "title": "На Різдво вінничани побачать рідкісний супермісяць - Вінниця.інфо",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3lnaUs0QkRzemlTZktVTE9DYWE0cjlNU3VUOW5Jd1dlTmJndW1ha21JTnU0R2NLVUp1aDFZM3FIMXdBY3ZLcUxiWTZDUVoxSWFMVFVPTkxkU0NCNksyZkdXaVdoaEc3ZnV3ajVLejQ2RHZGUGVmTlJyUktCOVBaT2dieU1uSnB1YlE?oc=5",
+   "published": "2026-12-23T15:56:20+00:00",
+   "summary": "На Різдво вінничани побачать рідкісний супермісяць Вінниця.інфо",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінничани"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "0cb24bcab1be55ce",
    "source": "t.me/vinnichany · Ми Вінничани: Медіацентр",
    "title": "На Вінниччині вручили обласні мистецькі премії: кого відзначили у 2026 році На Вінниччині відзначили лауреатів…",
@@ -9810,7 +10404,7 @@
    "title": "синоптика",
    "link": "https://www.google.com/search?hl=uk&q=%D1%81%D0%B8%D0%BD%D0%BE%D0%BF%D1%82%D0%B8%D0%BA%D0%B0",
    "published": "2026-12-23T15:50:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Дожди и плюсовая температура в Украине 23-24 декабря – синоптики",
+   "summary": "Пошуків: 100+. Пишуть: Будут ли сильные морозы, и когда и где выпадет снег: интервью о погоде на Рождество и Новый 2027 год",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -9822,7 +10416,7 @@
    "title": "франція",
    "link": "https://www.google.com/search?hl=uk&q=%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%96%D1%8F",
    "published": "2026-12-23T15:50:00+00:00",
-   "summary": "Пошуків: 200+. Пишуть: Франція запустить у 2027-му в Україні виробництво перехоплювачів дронів та ракет — міністерка Збройних сил країни",
+   "summary": "Пошуків: 500+. Пишуть: У Франції президентські вибори проведуть на тиждень раніше",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -9843,15 +10437,13 @@
   {
    "id": "961fecde25ea5bb6",
    "source": "Google Новини: Вінниччина",
-   "title": "Ладижинський «Авангард» здобув срібло чемпіонату Вінниччини з футболу. Читайте на UKR.NET - Ukr.net",
+   "title": "У Ладижині нетверезий водій вантажівки скоїв ДТП і пропонував 20 000 гривень хабаря - Ukr.net",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtaHdHYWJId1lpWVpIM1d2Vm5BeTNRdXZlRHQxclVZaTM3dGJvUU1tXzVhcEZQczNjY29RV05nZXVKR1hKT3R2OEUtSk96MTRlbXlkREdJbGpOV2ZDOFJnaEJCbWZsdlRi?oc=5",
    "published": "2026-12-23T15:47:01+00:00",
-   "summary": "Ладижинський «Авангард» здобув срібло чемпіонату Вінниччини з футболу. Читайте на UKR.NET Ukr.net",
+   "summary": "У Ладижині нетверезий водій вантажівки скоїв ДТП і пропонував 20 000 гривень хабаря Ukr.net",
    "group": "google",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
+   "mentions": [],
+   "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
@@ -9955,6 +10547,21 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "9319697e73a10ba5",
+   "source": "Google Новини: Вінниччина",
+   "title": "Три райони Вінниччини долали наслідки негоди - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVJmcHZ2QWdsZWo4c1JiR25mVVNoQ015bWxKX1EtazhGbGRoWk5KZHZhVmtSSkhGMTZwdXduZDJxSXdBRlBIeEZicmpWYzVWSXVsWk9ISVhIdTBNeHViZVBPaExCWEI5U0tLOWl3bEwyYVhWYS1PTnlhVlNETl9ubDJqcFJKbk5qMnduVGxPbVZkdUU?oc=5",
+   "published": "2026-12-23T15:31:56+00:00",
+   "summary": "Три райони Вінниччини долали наслідки негоди Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінниччини"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
    "id": "e6e5d4ef82af39da",
    "source": "t.me/vinnitsa_info · Вінниця.info",
    "title": "Президент Німеччини написав про 10-річного Ромчика Олексіва , який постраждав від ракетного удару по Вінниці Фото…",
@@ -9991,7 +10598,7 @@
    "title": "зима",
    "link": "https://www.google.com/search?hl=uk&q=%D0%B7%D0%B8%D0%BC%D0%B0",
    "published": "2026-12-23T15:30:00+00:00",
-   "summary": "Пошуків: 500+. Пишуть: Зеленский пообещал \"зимние выплаты\" для более чем 10 категорий украинцев",
+   "summary": "Пошуків: 500+. Пишуть: Зеленский анонсировал ежемесячные зимние выплаты по 1000 грн для более чем десяти категорий украинцев",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -10578,6 +11185,7 @@
    "published": "2026-12-23T14:10:38+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
@@ -10659,6 +11267,21 @@
    ],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "ec1be4071766b536",
+   "source": "Google Новини: Вінницький",
+   "title": "Вінницькій мерії знадобилося понад 6 років, щоб офіційно встановити межі громади - Ми Вінничани",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RrMVNlMkREcW1nSUJkOHc3WHhhOE5Lb0RfelBaQzZOWktvbDBLM0FOck5LVFJySlM0MmQyS3daeXJQOW5RRFhyWkVkVnBpUXJVMlBwNThwYXBQMkFrZFVsd1NBLVhlRVB0a0JGX2ozdkotQ1VldUJBN3JRb1BuZm01Y3kwb0pQVkJHZUt0TlVncWlQTU1FWlpfb1NWSThFc3VNa2I4OWR6dkU3LUlqMXIwZmtZNklzbGVxWQ?oc=5",
+   "published": "2026-12-23T14:02:40+00:00",
+   "summary": "Вінницькій мерії знадобилося понад 6 років, щоб офіційно встановити межі громади Ми Вінничани",
+   "group": "google",
+   "mentions": [
+    "вінницькій",
+    "вінничани"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "d5be58f002c1bf81",
@@ -10931,42 +11554,7 @@
    "published": "2026-12-23T13:37:06.442064+00:00",
    "summary": "",
    "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "794a8c3cd152dbed",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Політика у справах ветеранів",
-   "link": "https://www.kmu.gov.ua/polityka-u-spravakh-veteraniv",
-   "published": "2026-12-23T13:37:06.442064+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "6e4fbac5a087f3ed",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Економічне відновлення, промисловість та МСП",
-   "link": "https://www.kmu.gov.ua/ekonomichne-vidnovlennia-promyslovist-ta-msp",
-   "published": "2026-12-23T13:37:06.442064+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "c5c04b04eb9d16a7",
-   "source": "kmu.gov.ua (Кабмін)",
-   "title": "Регіональний розвиток/Децентралізація",
-   "link": "https://www.kmu.gov.ua/rehionalnyi-rozvytokdetsentralizatsiia",
-   "published": "2026-12-23T13:37:06.442064+00:00",
-   "summary": "",
-   "group": "state",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -11790,7 +12378,7 @@
   {
    "id": "3192083d9a4ad3b3",
    "source": "bank.gov.ua (НБУ)",
-   "title": "11:00 Банківський сектор спроможний безперебійно працювати навіть в умовах економічного спаду – Звіт про фінансову стабільність",
+   "title": "23 груд. 2026 11:00 Банківський сектор спроможний безперебійно працювати навіть в умовах економічного спаду – Звіт про фінансову стабільність",
    "link": "https://bank.gov.ua/ua/news/all/bankivskiy-sektor-spromojniy-bezperebiyno-pratsyuvati-navit-v-umovah-ekonomichnogo-spadu--zvit-pro-finansovu-stabilnist",
    "published": "2026-12-23T13:37:06.442064+00:00",
    "summary": "",
@@ -14311,6 +14899,7 @@
    "published": "2026-12-23T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
@@ -14570,6 +15159,21 @@
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
   },
   {
+   "id": "336d4161ad5ef249",
+   "source": "Google Новини: Вінниччина",
+   "title": "На Вінниччині помітили рідкісного лісового кота - Це Вінниця, друже!",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcm94dEs0eEtOSERWZ1NSNUlGYUhVVkpVZVNHT0hHUzVlQWFkRjFCVXk0Y0t3RXJGOFVpbjFhcTg2LUd3SUFhV2tocnJNczVrSXpISTdpMXJMdEM2STdtbDN1bDFRZ2xrSkhZcUtVQVlFM0FjSm5mM3dISlVSdVV6ZE1EQy0wTF8y?oc=5",
+   "published": "2026-12-23T11:41:47+00:00",
+   "summary": "На Вінниччині помітили рідкісного лісового кота Це Вінниця, друже!",
+   "group": "google",
+   "mentions": [
+    "вінниця",
+    "вінниччині"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
    "id": "d09ff7e156b1873b",
    "source": "Google Trends: Україна",
    "title": "коли перемир'я",
@@ -14622,6 +15226,20 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
+  },
+  {
+   "id": "4ef9dbf86f078db9",
+   "source": "Google Новини: Вінниччина",
+   "title": "У Вінниці встановлено перший грудневий температурний рекорд - NaПарижі",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUxzTXBERjByd1pPR3ZYY1k3UDVvVVZ4NnlmV0Z3OXc4bU80a2RpVTlyeWJWVm9XN0NSNGVYN2xGQXpoVUJWYnV0bjN2Rm1zUEtvcWRlSXFvNk9vWkFIQTVrTFI0dFlXZ094QW81blJGS1ZrdFVmWV9TS3N6VXFQUmRWMUlTMHN3UDRB?oc=5",
+   "published": "2026-12-23T11:35:00+00:00",
+   "summary": "У Вінниці встановлено перший грудневий температурний рекорд NaПарижі",
+   "group": "google",
+   "mentions": [
+    "вінниці"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "89825d7d89995e1d",
@@ -14964,10 +15582,9 @@
    "title": "новини вінниці",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B8%20%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%96",
    "published": "2026-12-23T11:10:00+00:00",
-   "summary": "Пошуків: 100+. Пишуть: Вінниця отримала три потужні генератори з Німеччини",
+   "summary": "Пошуків: 100+. Пишуть: У Вінниці пролунали вибухи: атака ворога пошкодила цивільну інфраструктуру",
    "group": "trends",
    "mentions": [
-    "вінниця",
     "вінниці"
    ],
    "in_title": true,
@@ -15571,6 +16188,7 @@
    "published": "2026-12-23T09:43:34+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -15586,20 +16204,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "2dd1187970874164",
-   "source": "Google Новини: Вінниччина",
-   "title": "Змерз і не міг знайти дім: де знайшли зниклого дідуся - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbk1MaUx6VFowZWpIRmNEUnlZT1BGUWhXcXc3emh2VnRYUF9tRzQ1Y3FtZUhnb2t1UW83V3pYX194Y1lzOXVYSUFTQmdfR2ZKcXJZMHBha2lqSGx0blVSS19fc0dUcDJaTHFBTngzbWJvZ0gyNVZuMlRnMjhmc0x5Y2xGcjFtQ3JnQ3FDbzhiNEpZMVRVWC1FOA?oc=5",
-   "published": "2026-12-23T09:41:37+00:00",
-   "summary": "Змерз і не міг знайти дім: де знайшли зниклого дідуся Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
    "id": "6e3ba8e741e70ad5",
@@ -15781,20 +16385,6 @@
    "group": "google",
    "mentions": [
     "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
-   "id": "80f903ee9cd0def8",
-   "source": "Google Новини: Вінницька область",
-   "title": "Чотири цукрові заводи на Вінниччині завершили сезон переробки - AgroPortal.ua",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXA2OEtmZndueEktNTBzTHc3cjZrV19BYktMVmhQak9SLWE3VFRQUm85ODFQcGJqcW1XdVllOVY1VnY3N2czWGs5eDZyUVN1Y3FlLWl4UUtxdnRhaFJfNE5wdkVvMS1VY2hMc0xFekJFZG91blVMWF9sUGZFV1hMdlVnTUstVUR5ZUpUQW5JQmZNTXZmQVNfSHhLYTFUMl9IeGc?oc=5",
-   "published": "2026-12-23T09:10:00+00:00",
-   "summary": "Чотири цукрові заводи на Вінниччині завершили сезон переробки AgroPortal.ua",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
    ],
    "in_title": true,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
@@ -16801,21 +17391,6 @@
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
   },
   {
-   "id": "dae17e4691faa815",
-   "source": "Google Новини: Вінниця",
-   "title": "Вінниця прощається з азовцем Павлом Юзвенком - 20 хвилин - Новини Вінниці",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1qZTl2V3I4VmVTV2h4ZnhUMFM3eVFjejRRU0RDclhpR3lhM243NC1Ca19SYTBhRE10NnR0WGhZVXZXMEhGdlE1N3UwUFRCbXl3VGhfek9DcDdLYzRIVWZLT0ZoQUVIUGtBRVBDclIyWDc2SkNrRmJ3cXZjMjhYWlI4TjBaRFRqMWlBbGxPTnkzT0UxeDc0?oc=5",
-   "published": "2026-12-23T07:20:00+00:00",
-   "summary": "Вінниця прощається з азовцем Павлом Юзвенком 20 хвилин - Новини Вінниці",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
    "id": "aa52f42cc93b5278",
    "source": "t.me/moment_vinnytsia · Вінниця Момент",
    "title": "❗️ Пошкоджені адміністративні будівлі у Жмеринці, магазини, багато приватних житлових будинків та автомобілів.…",
@@ -17039,35 +17614,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "1b149ecb514a5823",
-   "source": "Google Новини: Вінниця",
-   "title": "Вінниця отримала три потужні генератори з Німеччини - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYnU2X2dQMy1JcXNzbE9UVmNoUUdEa29vWUxWOWd3OW5QelV5Qi01RWtPeFo1VnZNRWc4LWVQdVNGY294bl9MMzVsN0d2U0c3VWltQ1hYU0M1d2NBWU5aNnc0MW05cW1mOWlTcjdjQy0xS3JnZWU1OXlrc2VFUTBsZg?oc=5",
-   "published": "2026-12-23T07:00:05+00:00",
-   "summary": "Вінниця отримала три потужні генератори з Німеччини Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
-   "id": "336d4161ad5ef249",
-   "source": "Google Новини: Вінниччина",
-   "title": "На Вінниччині помітили рідкісного лісового кота - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcm94dEs0eEtOSERWZ1NSNUlGYUhVVkpVZVNHT0hHUzVlQWFkRjFCVXk0Y0t3RXJGOFVpbjFhcTg2LUd3SUFhV2tocnJNczVrSXpISTdpMXJMdEM2STdtbDN1bDFRZ2xrSkhZcUtVQVlFM0FjSm5mM3dISlVSdVV6ZE1EQy0wTF8y?oc=5",
-   "published": "2026-12-23T07:00:05+00:00",
-   "summary": "На Вінниччині помітили рідкісного лісового кота Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
    "id": "ee9abcad88cc1c7d",
@@ -17502,7 +18048,7 @@
    "title": "фокус",
    "link": "https://www.google.com/search?hl=uk&q=%D1%84%D0%BE%D0%BA%D1%83%D1%81",
    "published": "2026-12-23T06:00:00+00:00",
-   "summary": "Пошуків: 500+. Пишуть: Шесть волн ракет. Небывалый обстрел Украины",
+   "summary": "Пошуків: 500+. Пишуть: Кремль маскирует военные объекты под леса на российских электронных картах, — The Telegraph",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -17659,21 +18205,6 @@
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
   },
   {
-   "id": "0450c6b6b24570e4",
-   "source": "Google Новини: Вінниччина",
-   "title": "Вінниччина отримає кошти на житло для переселенців - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTN6R3RWZlVCRkZ1VzBiQXROUG5VaE8yeEpHaTJoRk9zTmdoLXlqWXpfUXJQNDNXd3dzOEV6WjhGV2dldF9HQVVLUG9La0dyT2ZSZjJMQTJGT0t5SC0tN3BxY0FYWndhS0l6VWdBLVlEaHZhME5ocjNtT2JsMzVIdHJBN2xPbVRDYkVkVnRzTmtnVTQyZGVQejVIbE56RXc2eVZR?oc=5",
-   "published": "2026-12-23T05:01:16+00:00",
-   "summary": "Вінниччина отримає кошти на житло для переселенців Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччина"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
    "id": "7868bcfb6c9cd391",
    "source": "t.me/meteovnua · Прогноз погоди ЦГМ",
    "title": "💫 Доброго ранку! Сьогодні вдень: По Вінниці та області: ⛅ Хмарно, без істотних опадів. 🎐 Вітер південно східний,…",
@@ -17686,21 +18217,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
-  },
-  {
-   "id": "9319697e73a10ba5",
-   "source": "Google Новини: Вінниччина",
-   "title": "Три райони Вінниччини долали наслідки негоди - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVJmcHZ2QWdsZWo4c1JiR25mVVNoQ015bWxKX1EtazhGbGRoWk5KZHZhVmtSSkhGMTZwdXduZDJxSXdBRlBIeEZicmpWYzVWSXVsWk9ISVhIdTBNeHViZVBPaExCWEI5U0tLOWl3bEwyYVhWYS1PTnlhVlNETl9ubDJqcFJKbk5qMnduVGxPbVZkdUU?oc=5",
-   "published": "2026-12-23T05:00:05+00:00",
-   "summary": "Три райони Вінниччини долали наслідки негоди Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
    "id": "e5a04a2ae5de5dac",
@@ -17791,7 +18307,7 @@
    "title": "пенсія",
    "link": "https://www.google.com/search?hl=uk&q=%D0%BF%D0%B5%D0%BD%D1%81%D1%96%D1%8F",
    "published": "2026-12-23T03:30:00+00:00",
-   "summary": "Пошуків: 500+. Пишуть: Пенсії можуть зрости на 14–16,5%: чого чекати українцям від індексації у 2027 році",
+   "summary": "Пошуків: 500+. Пишуть: Украинцы выигрывают суды за пенсии, но денег нет — на выплату долгов может понадобиться 50 лет",
    "group": "trends",
    "mentions": [],
    "in_title": false,
@@ -17810,6 +18326,21 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
+  },
+  {
+   "id": "6db1fb0be30d229a",
+   "source": "Google Новини: Вінницька область",
+   "title": "Графік відключення світла у Вінницькій області на 23 грудня 2026 р. - АТ «Вінницяобленерго» - Alerts Energy",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR1A2bm9hNEJfWHp5WDB4RmhSTW1iRTVrakFHZlhhTnRveGh6a0JUbmhhWlZVaDRSNy1XVlg5UzFpU05EYW01anVobXI1Y2ZfNlhTWVE4S2Jzc0NNVE5HeWlzMjVCMXY2RG9tMVdwZjN6UTV3Ymh0ZjFoMlRSWjBaMGY3YXFBeFQ1MWx1WnNYdFdOYkxaTFFGanE1MlhHQQ?oc=5",
+   "published": "2026-12-23T02:55:15+00:00",
+   "summary": "Графік відключення світла у Вінницькій області на 23 грудня 2026 р. - АТ «Вінницяобленерго» Alerts Energy",
+   "group": "google",
+   "mentions": [
+    "вінницькій",
+    "вінницяобленерго"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "c1f728d2366103ae",
@@ -17924,6 +18455,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
+  },
+  {
+   "id": "779cfb710cf88650",
+   "source": "Google Новини: Вінниця",
+   "title": "Розклад автобусів Бердичів — Вінниця на сьогодні - Polissya.today",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mRDIxSWlISFpaVDRNQlhnVktRdDdvVGU4eVlrVlh2ZFlkbFpGRFBRX3I1MDBRb2lGazVLTjFYLUlhbmo1d1o3V0lyTTdKWXB6QmNYZl93UXVqNGpXTHNRSDRB?oc=5",
+   "published": "2026-12-23T01:39:45+00:00",
+   "summary": "Розклад автобусів Бердичів — Вінниця на сьогодні Polissya.today",
+   "group": "google",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "c2e3d1f9a95f087e",
@@ -18110,6 +18655,63 @@
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
   },
   {
+   "id": "d9e5909957e7da97",
+   "source": "eBay: лоти з Вінницею в назві",
+   "title": "Foto WK2 97. Jäger-Division Vormarsch Juli 1941 Winnyzja Вінниця Ukraine F1.14",
+   "link": "https://www.ebay.de/itm/900190499883",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "eBay DE. Ціна: 34.90 EUR. Країна: DE.",
+   "group": "lots",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "e89830b405a7e2bd",
+   "source": "eBay: лоти з Вінницею в назві",
+   "title": "Zdjęcie WK2 97. Dywizja Myśliwska Marsz Lipiec 1941 Winnica Вінниця Ukraina F1.14",
+   "link": "https://www.ebay.pl/itm/900190499883",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "eBay PL. Ціна: 154.97 PLN. Країна: DE.",
+   "group": "lots",
+   "mentions": [
+    "wіnnіca",
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "3c37b4733e0bcab1",
+   "source": "eBay: лоти з Вінницею в назві",
+   "title": "Photo WK2 97. Jäger-Division Advance July 1941 Winnyzja Вінниця Ukraine F1.14",
+   "link": "https://www.ebay.com/itm/900190499883",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "eBay US. Ціна: 37.34 USD. Країна: DE.",
+   "group": "lots",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
+   "id": "37b54f357770589c",
+   "source": "eBay: лоти з Вінницею в назві",
+   "title": "Photo WK2 97. Jäger-Division Advance July 1941 Winnyzja Вінниця Ukraine F1.14",
+   "link": "https://www.ebay.co.uk/itm/900190499883",
+   "published": "2026-12-23T00:00:00+00:00",
+   "summary": "eBay GB. Ціна: 35.03 GBP. Країна: DE.",
+   "group": "lots",
+   "mentions": [
+    "вінниця"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "aad1d7bbbd20b18e",
    "source": "t.me/SCzatoryVinnytsia",
    "title": "✅ ВІДБІЙ ПОВІТРЯНОЇ ТРИВОГИ ✅",
@@ -18207,6 +18809,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "19302aa32cc9a129",
+   "source": "Google Новини: Вінницька область",
+   "title": "Графік відключення світла на завтра 24 грудня у Вінницькій області - прогноз за чергами з 00:00 до 10:00 - Alerts Energy",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPay10WXdxclR2ZTlPamd2T1BiS0tPczJGamQxQUd6Vm5YQjk1VUd4dmF6R2RpTHZnanBYNnlZS1RiNGlmWjlXV2VrM19Hd09ZZnFfQUFOc002dWNYaUo0VUwxbzZURUFZVEM4UzhKUVUyMVFXOFdUWTlVUWdhYUlyX1Z6RGp3dlZod2tGMzN6a3YyZ2NJTDdKMzdZZGdXNHRK?oc=5",
+   "published": "2026-12-22T22:06:17+00:00",
+   "summary": "Графік відключення світла на завтра 24 грудня у Вінницькій області - прогноз за чергами з 00:00 до 10:00 Alerts Energy",
+   "group": "google",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "b5facf86f01ccb37",
@@ -20450,6 +21066,18 @@
    "first_seen": "2026-12-22T20:23:37.320386+00:00"
   },
   {
+   "id": "1882c26bb1acbe21",
+   "source": "Google Новини: Вінниччина",
+   "title": "Дружина та сини відкрили меморіальну дошку: у Гонорівці увічнили пам’ять загиблого воїна Василя Бевзюка - Ukr.net",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wOVoyQ0dzLXFSTy1SU1h3Z2JpMm5YYWZXRVlmNHhyZjlvMEo1Nkl4MVZYVUk2cVVNdm5zUW5aZ2owQmJXTzNaZzFmekhURGc5WFh5NlByUHpXY1drNVZXMHptTWU0ZUI4?oc=5",
+   "published": "2026-12-22T16:57:17+00:00",
+   "summary": "Дружина та сини відкрили меморіальну дошку: у Гонорівці увічнили пам’ять загиблого воїна Василя Бевзюка Ukr.net",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
    "id": "6735b48064c7e140",
    "source": "Frankfurter Rundschau Ratgeber (DE)",
    "title": "Kurzhantel-Schrägbankdrücken: Richtige Ausführung und Technik-Tipps für die obere Brust",
@@ -21051,20 +21679,6 @@
    "group": "google",
    "mentions": [
     "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-23T19:43:57.135949+00:00"
-  },
-  {
-   "id": "1882c26bb1acbe21",
-   "source": "Google Новини: Вінниччина",
-   "title": "За внесок у розвиток молоді Вінниччини нагородили жительку села Гармаки. Читайте на UKR.NET - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wOVoyQ0dzLXFSTy1SU1h3Z2JpMm5YYWZXRVlmNHhyZjlvMEo1Nkl4MVZYVUk2cVVNdm5zUW5aZ2owQmJXTzNaZzFmekhURGc5WFh5NlByUHpXY1drNVZXMHptTWU0ZUI4?oc=5",
-   "published": "2026-12-22T15:49:01+00:00",
-   "summary": "За внесок у розвиток молоді Вінниччини нагородили жительку села Гармаки. Читайте на UKR.NET Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниччини"
    ],
    "in_title": true,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
@@ -26756,6 +27370,7 @@
    "published": "2026-12-22T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -26768,6 +27383,7 @@
    "published": "2026-12-22T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -26780,6 +27396,7 @@
    "published": "2026-12-22T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -26792,6 +27409,7 @@
    "published": "2026-12-22T12:00:00+00:00",
    "summary": "",
    "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
@@ -31008,6 +31626,18 @@
    "first_seen": "2026-12-22T13:52:29.501484+00:00"
   },
   {
+   "id": "b1adae80235a74e5",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у Літинській громаді — 23.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNTBEd1N3RWpzZW5GYlFSWGo2aXQ4emNQZnNLTDJMWWdzYlVHUjhVR3prZU93T0doNnBPYWRvOGNYRnJRUnRsaVVqbzBGa0x1VVRDUTFPdE1zdTNWYXRfVHNuSXF1OXpUZHNWdElZZGQ0QzFzMTlZdkNnY3JtT2RoWVFGd09IZw?oc=5",
+   "published": "2026-12-22T03:53:39+00:00",
+   "summary": "Світло у Літинській громаді — 23.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "673c4b8e629751e1",
    "source": "Google Новини: Вінницька область",
    "title": "Світло у с. Юшківці 24.12.2026 - Без світла",
@@ -31094,6 +31724,18 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "1d7f1eb7c689a312",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Сосни 24.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMkNSTlk5VlZ6YTY4eENoWXRtNGxTWEcyNnltSVdZejFTRDBaeW5qWVVNeEVkdDUyR21GcWs5T3JGTlFsX3NwNW41em1rWFlIVjN2dTM0SVhvZVEwLUdsUHFuYi1ScEdFb3dJU1pwS3Y2a28xSDdIejRnSkpKOXltNDA3b2ZTaVZmeHpyTmRB?oc=5",
+   "published": "2026-12-22T02:25:50+00:00",
+   "summary": "Світло у с. Сосни 24.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "841f773b521c03cc",
    "source": "Google Новини: Вінницька область",
    "title": "Світло у с. Воєводчинці 24.12.2026 - Без світла",
@@ -31116,6 +31758,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "b590fd90aaab603b",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Садки 24.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGF1aHhZeTE2VjlYMlJYNUdlQ3cwdXJhWjFtTnl4UVFwM0tQVjBHbXBjN0pMa3BkT3VfOHluR0RYb1hSbmpNUWlFMS1RN1dObEhXT2ZrRGV5VUt6bi1QcVV5bTVYWEtibl9Ta3UzRWo5bXlUMFhjYkZRUlpYZW1wREJzYXRkNGR4SnFtcVQzX0RGQlFLXzVnT20yZw?oc=5",
+   "published": "2026-12-22T00:59:19+00:00",
+   "summary": "Світло у с. Садки 24.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "7bd66b2e5fe050d3",
@@ -32079,6 +32733,18 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "c17c687bb84358dc",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Гута-Мовчанська 24.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMG13Z1JqajRqdmVrNnFLVktZV3hJWFBGMEJGbEhZQV9FMEtOZ2tLWnY2SV9aU3llRmRXaFNMNVpaNGY3TU5xcDhPWTY2Q1YxZnVBd1E1T1pLbVcwRDBFb0MtZVdTUDNLRUIyeGp5MlV0c2xELS16Y1F5RUpyOUwweklPejFiNkF0b1pUUk9uVkZWSzdVWi16UmRfZDI3Y2lCdkE?oc=5",
+   "published": "2026-12-21T23:44:15+00:00",
+   "summary": "Світло у с. Гута-Мовчанська 24.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
+  },
+  {
    "id": "152e4a1f84001457",
    "source": "Google Новини: Вінницька область",
    "title": "Світло у с. Касянівка 24.12.2026 - Без світла",
@@ -32547,6 +33213,18 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
+  },
+  {
+   "id": "c57c00a965cb65c7",
+   "source": "Google Новини: Вінницька область",
+   "title": "Світло у с. Нагоряни 23.12.2026 - Без світла",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUs5dWM0VEptbThHeU12SWJ5cm4wTE1HX1Q5eVNDNVdQLWNBQnJrekJTXzRmTWhZeGdlYlpNTkdxNDNUSWxoNlBpazl1eWY4bzh4VVFodndZWGFBR0Vtczh5TjF3WFJJZ0JhOTNFakxhTXVoSUMyN0Nhcm5TMkxlMkRkQWltbWRqN2RWTWxnaHVGZFJ0VVE?oc=5",
+   "published": "2026-12-21T20:34:01+00:00",
+   "summary": "Світло у с. Нагоряни 23.12.2026 Без світла",
+   "group": "google",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-23T23:52:34.350556+00:00"
   },
   {
    "id": "e2a0f1f8934bd85c",
@@ -35495,18 +36173,6 @@
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
-   "id": "8609060faa18a219",
-   "source": "t.me/i_mariupol_vin · ЯМаріуполь. Вінниця",
-   "title": "АФІША КУЛЬТУРНИХ ПОДІЙ (21 - 27 грудня) 🎉 ⚓️ Маріупольська міська рада організовує дозвілля маріупольців, тому ми…",
-   "link": "https://t.me/i_mariupol_vin/25027",
-   "published": "2026-12-21T15:03:12+00:00",
-   "summary": "АФІША КУЛЬТУРНИХ ПОДІЙ (21 - 27 грудня) 🎉 ⚓️ Маріупольська міська рада організовує дозвілля маріупольців, тому ми щотижня публікуємо для вас афішу подій та заходів на найближчий час! ‼️ Просимо звернути увагу, інформація може змінюватись впродовж тижня. Найточніші дані - в ранкових щоденних публікаціях на нашому каналі ‼️ 📲 Також долучайтесь до спільноти « ЯМаріуполь. Культура »",
-   "group": "city",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "998ac9a547848ab5",
    "source": "Google Новини: Вінниця",
    "title": "Перекладачі української жестової мови (УЖМ) м.Вінниця - Громадський Простір",
@@ -35534,20 +36200,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-21T22:33:33.266423+00:00"
-  },
-  {
-   "id": "ea035fff0d5e3e91",
-   "source": "t.me/vinnicatruexa · Труха Вінниця",
-   "title": "🤯 Перші жахливі кадри з місця удару у Жмеринці. Труха ⚡️ Вінниця | Надіслати новину",
-   "link": "https://t.me/vinnicatruexa/58388",
-   "published": "2026-12-21T15:02:15+00:00",
-   "summary": "🤯 Перші жахливі кадри з місця удару у Жмеринці. Труха ⚡️ Вінниця | Надіслати новину",
-   "group": "city",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "3773e5cdaa0e30d3",
@@ -35639,21 +36291,6 @@
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
   },
   {
-   "id": "dbff8c7d8ba7a4f6",
-   "source": "vsei.vn.ua",
-   "title": "Студентський омбудсмен: захист прав та безпека студентської молоді",
-   "link": "https://vsei.vn.ua/index.php/novini/2283-studentskyi-ombudsmen-zakhyst-prav-ta-bezpeka-studentskoi-molodi",
-   "published": "2026-12-21T14:54:57+00:00",
-   "summary": "Представниця Вінницького інституту Університету «Україна» долучилася до чергового засідання Ради студентських омбудсменів при Представнику Уповноваженого Верховної Ради України з прав людини у Вінницькій області. Наш заклад представляла Дарина САМОПАЛ, здобувачка вищої освіти 1 курсу спеціальності D8 «Право» (бакалаврат), членкиня Ради студентських омбудсменів.",
-   "group": "city",
-   "mentions": [
-    "вінницького",
-    "вінницькій"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-21T14:58:24.598200+00:00"
-  },
-  {
    "id": "d34972df4cc6951f",
    "source": "shargorod-miskrada.gov.ua",
    "title": "На фронті загинув Захисник України - Болячий Ігор Васильович з села Гибалівка",
@@ -35665,20 +36302,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
-  },
-  {
-   "id": "7247455fcfe05437",
-   "source": "t.me/vinnicatruexa · Труха Вінниця",
-   "title": "😰 Ворог завдав удару по самісінькому центру міста Жмеринки, – ОВА. Попередньо, постраждали троє людей. Пошкоджено…",
-   "link": "https://t.me/vinnicatruexa/58387",
-   "published": "2026-12-21T14:54:26+00:00",
-   "summary": "😰 Ворог завдав удару по самісінькому центру міста Жмеринки, – ОВА. Попередньо, постраждали троє людей. Пошкоджено житлові будинки, адміністративні будівлі та великий магазин. Інформація щодо кількості постраждалих та масштабів пошкоджень уточнюється. Труха ⚡️ Вінниця…",
-   "group": "city",
-   "mentions": [
-    "вінниця"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "6aafce78414e390f",
@@ -40080,21 +40703,6 @@
    "first_seen": "2026-12-21T10:42:30.369480+00:00"
   },
   {
-   "id": "e8e994a3ee4046ac",
-   "source": "Google Новини: Вінниця",
-   "title": "Депутати ухвалили рішення про проведення конкурсу «Безпечні стійкі громади» у 2027 році на Вінниччині - Вінниця.інфо",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZjVwaktiZUxRR1VtbUhWQVlsT2tDMUptMC00TlU2ZnFZcXkzeEtwb2JveFJVbC0yaExVUWtCdnpDUUZOc3Jhemo0MmZQRzNxalp0WDBIbFlNUWVHZzh3cmdKSDdweEg1TDJhUGRUWWVhNkluSlNQSU44VFoyVDNITUc4MjZNWnF3dkFmOG44NlJ6SElzMkNpWURKMVo4VDhkSEdsbDdwS21tVi1OMTBOb1hEamljZkkxMHR1Mi1pRkJhMFkxa1R6OE1kei1MTzVtSzF3?oc=5",
-   "published": "2026-12-21T09:40:00+00:00",
-   "summary": "Депутати ухвалили рішення про проведення конкурсу «Безпечні стійкі громади» у 2027 році на Вінниччині Вінниця.інфо",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T10:42:30.369480+00:00"
-  },
-  {
    "id": "27728b8ab6f9ae56",
    "source": "vin.gov.ua",
    "title": "Громади Вінниччини можуть залучити гранти до 65 тисяч доларів на розвиток соціальних послуг для дітей і сімей з дітьми.",
@@ -40107,34 +40715,6 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
-  },
-  {
-   "id": "c9d075211826349c",
-   "source": "Google Новини: Вінниця",
-   "title": "Понад 500 бізнесів і 8,5 тисячі робочих місць: як на Вінниччині працюють підприємства, що переїхали через війну - Суспільне | Новини",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeHRnXzBoNGNjbDJzU0VoQWRCNzNHbzFOY0Z6V3ZIT2ZERnJYRFZ3TW45aXpkLW11LVJiajJtTFZoX2l3dTZqdGZxcFlydXR1cnZjRHRGSFZ4ZS0zeDBKOW5YaU9vbzZ3VzFLQ3lwZmRzVGdjcFY1RUYyOTQ3VnZQczVjQTRPZ0pwQmhPdE1kQWpVQ1AtaUtMdDcxMTNDbmR3dEhEWGFucWRMWDJnMExlYXpBZFhLZnlxRUZ2SElyaWVPUkhFMjJnTGNVOV9HVTk1YzhGajVTckM1eTJZaGRWcnB30gHnAUFVX3lxTE5FRDR5U09mRXhya0ZNZnpyOFFSRGgyNVloWDJfcVJzVEdZZ3V5V0tHRGtWWTVETzAyMldiU0swcTc2U01xeTBjMy1SVTRyQUJkSVkxWGE2cEhGM01Hc0V6Y2dMd2FqQmVyRXQxeU1jNDl4X29hakFPWGNOY0xIbFZBdnktbnNpVUVPai1tRk9YU2xuc0NJRUdMejFzd2ljTDV1QW9JMzU1UVQycnVKcHBTOUFpTXpfMlBRTGJ1elpiRmJMWlF2YnpCSDM3dmsydndFOFVPM2sySThGUTBxV2pqcG1sUnotZw?oc=5",
-   "published": "2026-12-21T09:38:45+00:00",
-   "summary": "Понад 500 бізнесів і 8,5 тисячі робочих місць: як на Вінниччині працюють підприємства, що переїхали через війну Суспільне | Новини",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T10:42:30.369480+00:00"
-  },
-  {
-   "id": "a6a4ea420ef7b7d7",
-   "source": "Google Новини: Вінниця",
-   "title": "Понад 500 бізнесів і 8,5 тисячі робочих місць: як на Вінниччині працюють підприємства, що переїхали через війну - Суспільне | Новини",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUQ0eVNPZkV4cmtGTWZ6cjhRUkRoMjVZaFgyX3FSc1RHWWd1eVdLR0RrVlk1RE8wMjJXYlNLMHE3NlNNcXkwYzMtUlU0ckFCZElZMVhhNnBIRjNNR3NFemNnTHdhakJlckV0MXlNYzQ5eF9vYWpBT1hjTmNMSGxWQXZ5LW5zaVVFT2otbUZPWFNsbnNDSUVHTHoxc3dpY0w1dUFvSTM1NVFUMnJ1SnBwUzlBaU16XzJQUUxidXpaYkZiTFpRdmJ6QkgzN3ZrMnZ3RThVTzNrMkk4RlEwcVdqanBtbFJ6LWfSAecBQVVfeXFMTkVENHlTT2ZFeHJrRk1menI4UVJEaDI1WWhYMl9xUnNUR1lndXlXS0dEa1ZZNURPMDIyV2JTSzBxNzZTTXF5MGMzLVJVNHJBQmRJWTFYYTZwSEYzTUdzRXpjZ0x3YWpCZXJFdDF5TWM0OXhfb2FqQU9YY05jTEhsVkF2eS1uc2lVRU9qLW1GT1hTbG5zQ0lFR0x6MXN3aWNMNXVBb0kzNTVRVDJydUpwcFM5QWlNel8yUFFMYnV6WmJGYkxaUXZiekJIMzd2azJ2d0U4VU8zazJJOEZRMHFXampwbWxSei1n?oc=5",
-   "published": "2026-12-21T09:38:45+00:00",
-   "summary": "Понад 500 бізнесів і 8,5 тисячі робочих місць: як на Вінниччині працюють підприємства, що переїхали через війну Суспільне | Новини",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-22T13:52:29.501484+00:00"
   },
   {
    "id": "c5c8fdce55ba81af",
@@ -40176,93 +40756,6 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
-   "id": "596d9080471fd621",
-   "source": "Google Новини: Вінниця",
-   "title": "Вінничанка написала пісню про тата-Героя: донька хоче зібрати історії інших полеглих Захисників - Вінниця.інфо",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGhEYzJHdjMxYzRic3UtQU0tNW0wMDdib0d5cmVTRnVmMDNJNnNvenRTbk93THBPVmN5d3YxeXRCMi1VYXdSWG1Lemt6d09jQzdOeWNMdHBVRWpIVHVRUkxuQnlweWdGQlZIUkJNaHZFOUhnX3VmN0VTMDk4NExZc0V6Tl9relBjSTZyNFJ3ajhFUmk2MkozaHQ1azlieC1zRFdsdEhoVHBpeExYODBkWlZsaUpHSGs5bHhpUHktd3BUYnJlai1wRnRTM3JMZw?oc=5",
-   "published": "2026-12-21T09:34:00+00:00",
-   "summary": "Вінничанка написала пісню про тата-Героя: донька хоче зібрати історії інших полеглих Захисників Вінниця.інфо",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінничанка"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "bdea0f70d8dd050c",
-   "source": "Google Новини: Вінниччина",
-   "title": "У Вінниці через перевантаження електромережі загорілися гаражі - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LSFpTbVdHOGlaSUlKS3RUdDRQNWlxSlhzYkZLUnJJeTd0OHFHSG40RXJnMndLc1VSb0NRTGNPTmxjMnk2bU1CWjhjVGkzenR0U0xnWTdSdlQ5VUtoaGduOXlsZjUwSWhl?oc=5",
-   "published": "2026-12-21T09:33:01+00:00",
-   "summary": "У Вінниці через перевантаження електромережі загорілися гаражі Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T22:33:33.266423+00:00"
-  },
-  {
-   "id": "e906b780a43412cd",
-   "source": "Google Новини: Вінниччина",
-   "title": "У Вінниці через перевантаження електромережі загорілися гаражі - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QS2R5WTY1UUFnVFdoZG9qYkJPR25SZ2o3RUVMNi0zMkpNaGNUbnY5U2tFYUU3TzB6QWR5YzdoZExGLW9qSTNfSk40cEUyMHEzQkh5NWNFc21QTS1VZXpZUW5Pbld5cEU?oc=5",
-   "published": "2026-12-21T09:33:01+00:00",
-   "summary": "У Вінниці через перевантаження електромережі загорілися гаражі Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-22T13:52:29.501484+00:00"
-  },
-  {
-   "id": "3345d075962cd7f8",
-   "source": "Google Новини: Вінниччина",
-   "title": "Танцювальний колектив із Вінниччини здобув перше місце на міжнародному фестивалі у Львові - Ukr.net",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LY0Y4aWlPbktybUpScGc5S2NnVkExN05KSlNCRjktNWpzaW10QVFuZUdmUmR1cm94NXhZN09OeFJCbXZuWWY1dWZpSVlQblBvRk9KRFdVZFR4X0VvRTVvSDZGQjBVdENj?oc=5",
-   "published": "2026-12-21T09:32:01+00:00",
-   "summary": "Танцювальний колектив із Вінниччини здобув перше місце на міжнародному фестивалі у Львові Ukr.net",
-   "group": "google",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-22T13:52:29.501484+00:00"
-  },
-  {
-   "id": "4c475acbe3c1d788",
-   "source": "Google Новини: Вінниця",
-   "title": "Поблизу Вінниці врятували собаку з цуценятами - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcmkyVV9EWVNWRWlvOFpBalYwODRZYW1NWTlMNVU3UUZXTm43aG9JSFpSWjN1bmx4dEZ4NGJyVDAxWEpqcll4eXNRVk9qNnVzSUNvWU51R2hqZW5BYzY2Z0cteXRHU3BySWtfMmUzclJ2YWt5czk1OTRkZXVEMWVlZGdNWkw5c09hUDZiZC1TeDlDTEdLSDkxdmg3a3JJRWwybWxFcg?oc=5",
-   "published": "2026-12-21T09:32:00+00:00",
-   "summary": "Поблизу Вінниці врятували собаку з цуценятами Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
-   "id": "f3f6192f61e4365b",
-   "source": "Google Новини: Вінниця",
-   "title": "У Вінниці встановлять чотириметровий дідух - Моя Вінниця",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWpLdk83ME5jclloSVpRTnBQMGhUNDNibkJpaEZWNnh0RnlFd2NRdWZ5c2R2R3liSzZ4MWRPTHJpbUNpTndRQmFvM2I4enltZEtoUVFPTzhWRDJhZ0JYTC1MSWpNZjdTeVhmb1JVUmpYZ0JuX1A0SWZYRmxfcTVoZnNMNXJvOGcy?oc=5",
-   "published": "2026-12-21T09:30:00+00:00",
-   "summary": "У Вінниці встановлять чотириметровий дідух Моя Вінниця",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
    "id": "99e5675f2f8815ce",
    "source": "Google Trends: Україна",
    "title": "операція «вівальді»",
@@ -40275,20 +40768,6 @@
    "first_seen": "2026-12-21T10:42:30.369480+00:00"
   },
   {
-   "id": "8ad35df2bb0459f0",
-   "source": "Google Новини: Вінниця",
-   "title": "У найтемнішу добу року на Вінниччині продовжать відключати світло - News.vn.ua",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHl0cENYSTZkNnBLODdmQ1BPZDZGRmFEbDhheG9Xc2E2Z1ltcGtmeHRqTjBoOTM4Q05wQ3k3MzRXWE9RQjlWLUJ6cmY3OGgzV1RSdWE3dDNUQ29KMVpkVl9fLW9VVWZKemdmOFlDREZqdHd6a0VMWjIzVUdjaUl1OFZEUDFpcVZFZ0l6WE9PVDFDSWFn?oc=5",
-   "published": "2026-12-21T09:29:16+00:00",
-   "summary": "У найтемнішу добу року на Вінниччині продовжать відключати світло News.vn.ua",
-   "group": "google",
-   "mentions": [
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
    "id": "6361b8a243ea28da",
    "source": "t.me/DPSUkr · ДПСУ",
    "title": "⚔️ Бойова робота прикордонників за тиждень у цифрах 👆 Упродовж тижня, з 14 по 20 грудня 2026 року, підрозділи ДПСУ…",
@@ -40299,21 +40778,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "cb31113acce8cb02",
-   "source": "Google Новини: Вінниця",
-   "title": "Прикордонники Вінниччини вшанували пам’ять побратима Вʼячеслава Тоболи в роковини загибелі - Вінниця.інфо",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSVo4eW5aaUZJbFRPYzVNMkJXdVEyb3dwUGpQUnYweEJIOGlFRUY0X1pRSC13X1YxNmpZVTJiTnNOWUhQd0lLTzl2MW9ENXNGa1JoQnhERm4zekJKaHBkSWYwTG9wMktCVWJFQV9ySGl5NWp2VDN1aHZaMktvemRkdXIzOUFOTkJhdjRxb3V2YVpSZThVUWJhUEJRSm9QVkNYNTRZbnE4STZKb3MtUHY5WUNPUnc5S1lZbDFYMkxvMGc?oc=5",
-   "published": "2026-12-21T09:21:25+00:00",
-   "summary": "Прикордонники Вінниччини вшанували пам’ять побратима Вʼячеслава Тоболи в роковини загибелі Вінниця.інфо",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "6b396772ce65f4f1",
@@ -40384,21 +40848,6 @@
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
   },
   {
-   "id": "08d50828af026847",
-   "source": "Google Новини: Вінниччина",
-   "title": "Від штрафів до ув’язнення: кого і як на Вінниччині карали за розголошення військової інформації - Ми Вінничани",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOajk0X3B0N3FHaDh0emRRVHl5WElPZTJuOXptUlNuN3ZpLVF1azEwdVlyZ09ESkRqemdrZ25vU3ZXdms3M3piaXJiVVhoamV6M1RLZzNNM1hGc3pMQjlNQncwckZpUWpxYmdrWml5Qk8zT2dMM3Z6ODl4QlVRZzVTN3VzX1BXWE02VWpHa2gwTDNmRXZ3ekRlQXFfMk43dDMzV2Y4ODVPdWttLWM3NlVGT05IM2EyZkZ1WlRQMVVCQ2wxOHVHMktjOFlvRTl5NzV1N0hfeA?oc=5",
-   "published": "2026-12-21T09:06:50+00:00",
-   "summary": "Від штрафів до ув’язнення: кого і як на Вінниччині карали за розголошення військової інформації Ми Вінничани",
-   "group": "google",
-   "mentions": [
-    "вінничани",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
-  },
-  {
    "id": "2f0fe9c44c020075",
    "source": "t.me/Ukrenergo · Укренерго",
    "title": "Протягом минулої доби ворог продовжував атакувати українську енергетичну інфраструктуру. Внаслідок обстрілів на…",
@@ -40409,35 +40858,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "6d8fa15d48a34122",
-   "source": "Google Новини: Вінниччина",
-   "title": "На Вінниччині спалахнуло дві пожежі у господарських спорудах - Це Вінниця, друже!",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWJ3OWxGRmVyQVlTQnRMd1d2X2U4aUFBVFpxOGJNQXJLSXN4NUJuWUt1aWRidHoyTVpvVnN2eG9oeGFaNHBNVGhzXzlOend2LUhwUU5jeWxFUGpxRjc3dlREQ0VzSl95VU5HTkY3ZU9EbkZIQUpxX1JOY0p3MGFxaW5FSW1BYU04NnNoUWRydTZCX3li?oc=5",
-   "published": "2026-12-21T09:01:57+00:00",
-   "summary": "На Вінниччині спалахнуло дві пожежі у господарських спорудах Це Вінниця, друже!",
-   "group": "google",
-   "mentions": [
-    "вінниця",
-    "вінниччині"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T22:33:33.266423+00:00"
-  },
-  {
-   "id": "e116103bfff59583",
-   "source": "Google Новини: Вінниця",
-   "title": "Прийняли бюджет Вінниці на 2027 рік | Всі Новини Вінниці - Vinbazar.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQkVqX2ZpeC1sOHpSdEVOOXljTThWMlkzZkl4ZEt0VXNLeUlKUzcxbmUtQUNzU29hZTctUnJ4Q3ZmLTFEcDlMY0xvYzZzNDBLUDRHQVVwYVBFN2VjWFpuUzJMSmtCUnV6UjJPeWh0N2pnTmJqdFk5YllHc1hRSUhseNIBhAFBVV95cUxOM2lSNXQzeFdtV3k3aEtFU0dXXzF5Y3RfSlFUaW94cTI2aDNFZ2RiMVBTckstd1dlV0VPV0gwcnhBeElhRnhJcF9heDNwY19zODAxckZyQ0pnNnZaUnRodFJjRldpTTZBb3lFMllBaW5tTFlSSjFieFVoeG9DOElkMXFIZFI?oc=5",
-   "published": "2026-12-21T09:00:00+00:00",
-   "summary": "Прийняли бюджет Вінниці на 2027 рік | Всі Новини Вінниці Vinbazar.com",
-   "group": "google",
-   "mentions": [
-    "вінниці"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
    "id": "0f6ab1a78d4fed19",
@@ -43295,18 +43715,6 @@
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
   {
-   "id": "8f07bd84f069d793",
-   "source": "t.me/energyofukraine · МІНЕНЕРГО",
-   "title": "📍 Головне за тиждень 14-20 грудня 🇪🇺 ⚡️ Європейська інтеграція Держави-члени ЄС погодили відкриття переговорних…",
-   "link": "https://t.me/energyofukraine/8521",
-   "published": "2026-12-20T16:31:41+00:00",
-   "summary": "📍 Головне за тиждень 14-20 грудня 🇪🇺 ⚡️ Європейська інтеграція Держави-члени ЄС погодили відкриття переговорних кластерів для подальшої інтеграції енергетики України Денис Шмигаль: Відкриття ЄС кластера «Зелений порядок денний» у переговорах з Україною - знакова подія для нашої енергетики 📄 Корпоративна реформа Очільник Міненерго обговорив з наглядовою радою «Енергоатому» реформу корпоративного управління і розвиток атомної генерації 💡 Енергетична стійкість Денис Шмигаль провів засідання Штабу з",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "e85fb13a97fb17de",
    "source": "Google Trends: Україна",
    "title": "хуртовина",
@@ -43353,30 +43761,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
-  },
-  {
-   "id": "cfa14b151aee504c",
-   "source": "t.me/Ukrenergo · Укренерго",
-   "title": "❗️ Інформація про обмеження споживання Завтра, 21 грудня , у більшості областей цілодобово діятимуть планові…",
-   "link": "https://t.me/Ukrenergo/5753",
-   "published": "2026-12-20T16:11:54+00:00",
-   "summary": "❗️ Інформація про обмеження споживання Завтра, 21 грудня , у більшості областей цілодобово діятимуть планові відключення електроенергії: •⁠ ⁠для промисловості — графіки обмеження потужності; •⁠ ⁠для всіх категорій споживачів — графіки погодинних відключень (від 0.5 до 3.5 черг). Причина — наслідки ворожих атак на енергосистему. Енергетики роблять усе можливе, щоб якнайшвидше повернути електроенергію споживачам. Актуальні графіки відключень перевіряйте на офіційних сторінках вашого оператора сист",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "25c93e853ef01219",
-   "source": "t.me/DPSUkr · ДПСУ",
-   "title": "💥 Знищення ворога йде за планом: бойова робота «Фенікса» за тиждень Через негоду ворога поменшало, однак його атаки…",
-   "link": "https://t.me/DPSUkr/36602",
-   "published": "2026-12-20T16:03:42+00:00",
-   "summary": "💥 Знищення ворога йде за планом: бойова робота «Фенікса» за тиждень Через негоду ворога поменшало, однак його атаки стали агресивнішими. Піхота намагається сховатися в посадках та укриттях, але прикордонники 20 мобільного загону безпілотних систем « Фенікс » знаходять і знищують противника на Торецькому, Добропільському та Лиманському напрямках. Найяскравіші ураження – у відео. 🇺🇦 Рекрутинг ДПСУ | Telegram | Facebook | YouTube | Insta | TikTok | X | Сайт | Viber",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "4c38701dbfd983a6",
@@ -43431,31 +43815,6 @@
    "first_seen": "2026-12-20T17:01:24.012834+00:00"
   },
   {
-   "id": "08493fe91fa43225",
-   "source": "mod.gov.ua (Міноборони)",
-   "title": "Докази воєнних злочинів росії: як військові допомагають слідчим і прокурорам",
-   "link": "https://mod.gov.ua/news/dokazi-voyennih-zlochiniv-rosiyi-yak-vijskovi-dopomagayut-slidchim-i-prokuroram",
-   "published": "2026-12-20T15:47:39+00:00",
-   "summary": "Військові часто першими знаходять докази воєнних злочинів росії. Як Міністерство оборони, слідчі й прокурори готують справи для суду",
-   "group": "state",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-20T17:01:24.012834+00:00"
-  },
-  {
-   "id": "0670a9f42cdf9a1b",
-   "source": "t.me/borzova_i_n · Ірина Борзова",
-   "title": "Обстріли, відключення світла, перервані уроки, безсонні ночі та технічні збої під час тесту. У таких умовах наші…",
-   "link": "https://t.me/borzova_i_n/10850",
-   "published": "2026-12-20T15:32:25+00:00",
-   "summary": "Обстріли, відключення світла, перервані уроки, безсонні ночі та технічні збої під час тесту. У таких умовах наші діти готуються та складають НМТ. Я за те, щоб під час вступної кампанії 2027 року зменшити кількість обов’язкових предметів і передбачити другу спробу з об’єктивних причин. Молодь, яка хоче навчатися в Україні, потребує підтримки. Підтримуєте зміну формату НМТ? Пишіть у коментарях 👇",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "7844089014f76e50",
    "source": "t.me/UOCVin · Вінницька єпархія УПЦ",
    "title": "У МАР’ЯНІВЦІ ДУХОВЕНСТВО ХМІЛЬНИЦЬКОГО БЛАГОЧИННЯ ЗВЕРШИЛО ЧИН ВІДСПІВУВАННЯ ЗАХИСНИКА УКРАЇНИ ВІКТОРА ТИМОЩУКА 19…",
@@ -43482,18 +43841,6 @@
     "вінниця"
    ],
    "in_title": true,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "16e2db47730afecd",
-   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
-   "title": "Сьогодні була доповідь з Брюсселю від наших українських дипломатів – ми готуємо рішення про фінансову підтримку для…",
-   "link": "https://t.me/V_Zelenskiy_official/22320",
-   "published": "2026-12-20T15:13:17+00:00",
-   "summary": "Сьогодні була доповідь з Брюсселю від наших українських дипломатів – ми готуємо рішення про фінансову підтримку для України. Вже на цьому тижні мають бути нові транші як на оборону, так і на бюджетну підтримку. 🟢 Розраховуємо на суму 9 мільярдів 850 мільйонів євро, з них більше восьми – платіж на оборону. Завдяки цьому ми повністю забезпечимо оборонний бюджет на цей рік – саме так, як і було домовлено з Євросоюзом. 🟢 Ще мільярд 450 мільйонів – макрофін. Є домовленості про нові транші і на січень",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
@@ -43680,18 +44027,6 @@
    "first_seen": "2026-12-16T11:59:08.770365+00:00"
   },
   {
-   "id": "b7d13a01f7960772",
-   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
-   "title": "Our Ukrainian Defense and Security Forces deserve special recognition – for keeping the situation on the front lines…",
-   "link": "https://t.me/V_Zelenskiy_official/22319",
-   "published": "2026-12-20T14:23:18+00:00",
-   "summary": "Our Ukrainian Defense and Security Forces deserve special recognition – for keeping the situation on the front lines stable, for consistently striking the occupiers, and for our long-range sanctions. 🛑 In December, the top three units in terms of hits on the enemy remain unchanged – the Security Service of Ukraine’s Alpha unit, the 414th Separate Unmanned Systems Brigade, and, in third place, the Phoenix unit of the State Border Guard Service of Ukraine. Well done, warriors! 🛑 And for Ukraine’s ",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "6f4fd5fc593511f4",
    "source": "Google Trends: Україна",
    "title": "олександр терен",
@@ -43775,18 +44110,6 @@
    "first_seen": "2026-12-21T09:35:41.494983+00:00"
   },
   {
-   "id": "73a644e31b497d5e",
-   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
-   "title": "Дуже заслуговують на відзначення наші українські Сили оборони та безпеки і за стабільну ситуацію на фронті –…",
-   "link": "https://t.me/V_Zelenskiy_official/22318",
-   "published": "2026-12-20T13:46:16+00:00",
-   "summary": "Дуже заслуговують на відзначення наші українські Сили оборони та безпеки і за стабільну ситуацію на фронті – стабільне ураження окупанта, – і за далекобійні санкції. 🛑 В грудні по ураженнях топ-3 незмінні: «Альфа» СБУ, 414-та окрема бригада безпілотних систем, і треті – «Фенікс» Державної прикордонної служби України. Молодці, воїни! 🛑 І за українські далекобійні санкції я хочу подякувати теж «альфівцям» Служби безпеки України, СБС, Силам спеціальних операцій, Службі зовнішньої розвідки України т",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "92e23d79ed95b416",
    "source": "Onet Kobieta Dom (PL)",
    "title": "\"Mam 54 lata i ciało 35-latki. Wszystko zaczęło się, gdy przestałam pić alkohol\"",
@@ -43815,30 +44138,6 @@
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
-   "id": "fcec32c7a98e3f05",
-   "source": "t.me/SBUkr · СБУ",
-   "title": "Сили оборони України уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для…",
-   "link": "https://t.me/SBUkr/19351",
-   "published": "2026-12-20T13:12:25+00:00",
-   "summary": "Сили оборони України уразили залізничну частину мосту через Керченську протоку і зробили її непридатною для перевезень Сили оборони України провели багатоетапну спецоперацію з ураження моста через Керченську протоку. Над плануванням і реалізацією задуму скоординовано працювали ЦСО «Альфа» СБУ, СБС, ГУР, ССО, СЗРУ, ВМС та РВіА. Кожна складова виконала своє завдання, а точна координація дозволила досягти результату там, де ворог зосередив значні сили ППО. Ударів зазнала залізнична частина споруди,",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "fca0ba2c21f290a5",
-   "source": "t.me/DPSUkr · ДПСУ",
-   "title": "Цього тижня зустрівся з гвардійцями, прикордонниками, поліцейськими та рятувальниками З тими, хто несе службу на…",
-   "link": "https://t.me/DPSUkr/36601",
-   "published": "2026-12-20T12:56:37+00:00",
-   "summary": "Цього тижня зустрівся з гвардійцями, прикордонниками, поліцейськими та рятувальниками З тими, хто несе службу на лінії фронту або в прифронтових громадах. В одному залі - командири бойових підрозділів та пожежно-рятувальних частин, аеророзвідники та оперуповноважені, аналітики, бойові медики, техніки та водії. Усі ті, хто працює задля безпеки людей та захисту країни. Лише від початку цього тижня наші підрозділи понад 600 разів виїжджали на ліквідацію наслідків російських обстрілів. Врятували дес",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "e3502b7c8998d73d",
    "source": "t.me/meteovnua · Прогноз погоди ЦГМ",
    "title": "⚠️ Попередження про небезпечні метеорологічні явища по Вінницькій області та м. Вінниця До кінця доби 20 грудня…",
@@ -43851,30 +44150,6 @@
     "вінниця"
    ],
    "in_title": true,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "6e0d149fa4c0cc2c",
-   "source": "t.me/Koretskyi_official · Сергій Корецький",
-   "title": "Уряд додатково спрямовує 10 млрд грн із резервного фонду на посилення стійкості критичної інфраструктури та…",
-   "link": "https://t.me/Koretskyi_official/1560",
-   "published": "2026-12-20T12:51:15+00:00",
-   "summary": "Уряд додатково спрямовує 10 млрд грн із резервного фонду на посилення стійкості критичної інфраструктури та проходження опалювального сезону. Наш пріоритет зараз — максимально пришвидшити роботи на електропідстанціях, котельнях та об’єктах водопостачання. Першочергово фінансуємо ті об’єкти, які можемо завершити найближчим часом. 4,5 млрд грн отримають військові адміністрації 19 областей, ще 5,5 млрд грн — Агентство відновлення, яке реалізує проєкти по всій країні. Із загального обсягу фінансуван",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "26e4b0441cee7791",
-   "source": "t.me/I_Vyhivskyi · Іван Вигівський МВС",
-   "title": "Цього тижня зустрівся з гвардійцями, прикордонниками, поліцейськими та рятувальниками З тими, хто несе службу на…",
-   "link": "https://t.me/I_Vyhivskyi/618",
-   "published": "2026-12-20T12:46:57+00:00",
-   "summary": "Цього тижня зустрівся з гвардійцями, прикордонниками, поліцейськими та рятувальниками З тими, хто несе службу на лінії фронту або в прифронтових громадах. В одному залі - командири бойових підрозділів та пожежно-рятувальних частин, аеророзвідники та оперуповноважені, аналітики, бойові медики, техніки та водії. Усі ті, хто працює задля безпеки людей та захисту країни. Лише від початку цього тижня наші підрозділи понад 600 разів виїжджали на ліквідацію наслідків російських обстрілів. Врятували дес",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
@@ -43902,18 +44177,6 @@
     "вінницький",
     "вінниці"
    ],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "dc01ed6600490461",
-   "source": "t.me/DPSUkr · ДПСУ",
-   "title": "🎯 Виявили й уразили: прикордонники бʼють по окупантах на Південно-Слобожанському напрямку Під час бойової роботи…",
-   "link": "https://t.me/DPSUkr/36600",
-   "published": "2026-12-20T12:25:30+00:00",
-   "summary": "🎯 Виявили й уразили: прикордонники бʼють по окупантах на Південно-Слобожанському напрямку Під час бойової роботи бійці прикордонної комендатури швидкого реагування 4-го загону знищили укриття противника і ліквідували трьох загарбників. 🇺🇦 Рекрутинг ДПСУ | Telegram | Facebook | YouTube | Insta | TikTok | X | Сайт | Viber",
-   "group": "state",
-   "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
@@ -44000,18 +44263,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T19:50:33.628622+00:00"
-  },
-  {
-   "id": "13cc9e0c2a5a4d27",
-   "source": "moz.gov.ua (МОЗ)",
-   "title": "Ситуація із захворюваністю на ГРВІ з 14 до 20 грудня 2026 року",
-   "link": "https://moz.gov.ua/uk/situaciya-iz-zahvoryuvanistyu-na-grvi-z-14-do-20-grudnya-2026-roku",
-   "published": "2026-12-20T12:00:00+00:00",
-   "summary": "",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-23T13:37:06.442064+00:00"
   },
   {
    "id": "317a3d8a5569dc7b",
@@ -44132,18 +44383,6 @@
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
   },
   {
-   "id": "8b4984f5f7500ce9",
-   "source": "t.me/UA_Military_Police · Військова служба правопорядку ЗСУ",
-   "title": "У Військовому інституті Київського національного університету імені Тараса Шевченка відбувся випуск офіцерів за…",
-   "link": "https://t.me/UA_Military_Police/3124",
-   "published": "2026-12-20T10:36:22+00:00",
-   "summary": "У Військовому інституті Київського національного університету імені Тараса Шевченка відбувся випуск офіцерів за спеціалізацією «Правоохоронна діяльність у Збройних Силах України». Їхній шлях до офіцерських погонів припав на час повномасштабної війни. Навчання проходило в умовах, коли вимоги до військового правоохоронця набули особливої ваги, а питання дисципліни, законності та захисту прав військовослужбовців стали невіддільними від боєздатності війська. З випуском офіцерів привітали начальник В",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "f74637bf91e2e63f",
    "source": "Google Trends: Україна",
    "title": "кабінет міністрів україни",
@@ -44193,18 +44432,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "e92a3257d847b1a9",
-   "source": "t.me/borzova_i_n · Ірина Борзова",
-   "title": "Ми маємо дослухатися до учнів 11 класів та педагогів, об’єднати зусилля, зменшити навантаження на дітей під час…",
-   "link": "https://t.me/borzova_i_n/10849",
-   "published": "2026-12-20T09:43:50+00:00",
-   "summary": "Ми маємо дослухатися до учнів 11 класів та педагогів, об’єднати зусилля, зменшити навантаження на дітей під час війни й створити умови, щоб молодь могла вступати та здобувати освіту в Україні.",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "3bd2d34dcc0b2527",
@@ -44299,30 +44526,6 @@
    "first_seen": "2026-12-18T06:29:21.093824+00:00"
   },
   {
-   "id": "78f2003c900dd3f2",
-   "source": "t.me/energyofukraine · МІНЕНЕРГО",
-   "title": "Триває ліквідація наслідків у наших містах і громадах після російських ударів – сім регіонів були під атакою.…",
-   "link": "https://t.me/energyofukraine/8520",
-   "published": "2026-12-20T08:42:00+00:00",
-   "summary": "Триває ліквідація наслідків у наших містах і громадах після російських ударів – сім регіонів були під атакою. Росіяни били по житлових будинках, залізниці в Нікополі, мобільному зв’язку на Рівненщині та енергетиці – у Запоріжжі пошкоджена підстанція, без світла понад 40 тисяч родин. Місто щодня під такими жорстокими російськими обстрілами. 🛑 Лише за минулу добу там загинули чотири людини й 65 поранені, серед них двоє дітей. Мої співчуття рідним та близьким. Загалом за цей тиждень росіяни випусти",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "2389c709c6fa95fc",
-   "source": "t.me/V_Zelenskiy_official · Zelenskiy / Official",
-   "title": "Триває ліквідація наслідків у наших містах і громадах після російських ударів – сім регіонів були під атакою.…",
-   "link": "https://t.me/V_Zelenskiy_official/22317",
-   "published": "2026-12-20T08:37:30+00:00",
-   "summary": "Триває ліквідація наслідків у наших містах і громадах після російських ударів – сім регіонів були під атакою. Росіяни били по житлових будинках, залізниці в Нікополі, мобільному зв’язку на Рівненщині та енергетиці – у Запоріжжі пошкоджена підстанція, без світла понад 40 тисяч родин. Місто щодня під такими жорстокими російськими обстрілами. 🛑 Лише за минулу добу там загинули чотири людини й 65 поранені, серед них двоє дітей. Мої співчуття рідним та близьким. Загалом за цей тиждень росіяни випусти",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
    "id": "5cbdc9c74a398910",
    "source": "t.me/footballvinnytsia · Футбольна Вінниччина",
    "title": "Паралельним курсом, з СК «Нокаут» покажемо для вас матч вінницького Grand Car проти «Аграрія» 👨‍🌾 Зустріч колективів…",
@@ -44348,18 +44551,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T12:00:19.757115+00:00"
-  },
-  {
-   "id": "af6d46e27978b861",
-   "source": "t.me/DPSUkr · ДПСУ",
-   "title": "⚡️ Упродовж тижня на одній із ділянок бойових дій прикордонники підрозділу «Скопа» 5-го загону знищили броньований…",
-   "link": "https://t.me/DPSUkr/36599",
-   "published": "2026-12-20T08:24:34+00:00",
-   "summary": "⚡️ Упродовж тижня на одній із ділянок бойових дій прикордонники підрозділу «Скопа» 5-го загону знищили броньований автомобіль, дві автівки, квадроцикл, безпілотник типу «ждун», укриття противника та інші ворожі об’єкти. 📍 Північно-Слобожанський напрямок 🇺🇦 Рекрутинг ДПСУ | Telegram | Facebook | YouTube | Insta | TikTok | X | Сайт | Viber",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "0e86afa1838a0cee",
@@ -44399,18 +44590,6 @@
     "вінницький"
    ],
    "in_title": true,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
-  },
-  {
-   "id": "cf95c112b43edefa",
-   "source": "t.me/minjustofficial · Мін'юст",
-   "title": "Понад 2,4 тисячі нових сімей: Мін’юст ділиться статистикою шлюбів 💞 Минулого тижня 2 468 пар в Україні офіційно…",
-   "link": "https://t.me/minjustofficial/7362",
-   "published": "2026-12-20T08:03:14+00:00",
-   "summary": "Понад 2,4 тисячі нових сімей: Мін’юст ділиться статистикою шлюбів 💞 Минулого тижня 2 468 пар в Україні офіційно створили сім’ї. 💍 Найбільше шлюбів (з урахуванням роботи цифрових офісів) зареєстровано у Києві – 638, Дніпропетровській області – 447, Львівській – 203, Харківській – 126 та Одеській – 120. Кохання не знає кордонів: у 41 випадку один із наречених був громадянином іншої держави, а ще у чотирьох – обоє були іноземцями. Також 118 пар скористалися сервісом «Шлюб за добу». За кожною з цих ",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
@@ -44483,18 +44662,6 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-20T15:30:25.186187+00:00"
-  },
-  {
-   "id": "184eca58841a97cb",
-   "source": "t.me/dmytro_lubinetzs · Омбудсман Лубінець",
-   "title": "20 грудня — Міжнародний день солідарності людей. ℹ️ ООН проголосила цей день у 2005 році, щоб нагадати про…",
-   "link": "https://t.me/dmytro_lubinetzs/13385",
-   "published": "2026-12-20T07:54:28+00:00",
-   "summary": "20 грудня — Міжнародний день солідарності людей. ℹ️ ООН проголосила цей день у 2005 році, щоб нагадати про важливість єдності у подоланні бідності, нерівності та соціальної несправедливості. В його основі — проста, але принципова ідея: відповідальність за добробут і гідність людей не може лежати лише на окремих людях чи країнах. Це спільна відповідальність усього міжнародного співтовариства. Сьогодні війна змушує мільйони людей жити в надзвичайно складних умовах. Люди втрачають домівки, роботу, ",
-   "group": "state",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-21T21:34:10.389629+00:00"
   },
   {
    "id": "21314e33cc7c6957",
@@ -45494,7 +45661,7 @@
    "title": "Folk Musik CD: 15 Jahre Darmograi Ukraine Winniza authentische Volksmusik",
    "link": "https://www.ebay.de/itm/801062860497",
    "published": "2026-12-20T00:00:00+00:00",
-   "summary": "eBay DE. Ціна: 4.50 EUR. Країна: DE.",
+   "summary": "eBay DE. Ціна: 4.42 EUR. Країна: DE.",
    "group": "lots",
    "title_uk": "Фольк-музика, CD: 15 років Darmograi, Україна, Вінниця, автентична народна музика",
    "mentions": [
@@ -45524,7 +45691,7 @@
    "title": "Folk Musik CD: 15 Jahre Darmograi Ukraine Winniza authentische Volksmusik",
    "link": "https://www.ebay.pl/itm/801062860497",
    "published": "2026-12-20T00:00:00+00:00",
-   "summary": "eBay PL. Ціна: 19.98 PLN. Країна: DE.",
+   "summary": "eBay PL. Ціна: 19.63 PLN. Країна: DE.",
    "group": "lots",
    "title_uk": "Фольк-музика, CD: 15 років Darmograi, Україна, Вінниця, автентична народна музика",
    "mentions": [
@@ -62616,54 +62783,6 @@
    "first_seen": "2026-12-16T15:05:28.157405+00:00"
   },
   {
-   "id": "c42dd7a328ab5dfc",
-   "source": "vendichanska-gromada.gov.ua",
-   "title": "«Стіна пам'яті світлих спогадів»: в Україні стартував проєкт зі збереження історій загиблих та зниклих безвісти",
-   "link": "https://vendichanska-gromada.gov.ua/news/1797342903/",
-   "published": "2026-12-15T12:00:00+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "ea1836a0e08eb23b",
-   "source": "dzhurynska-gromada.gov.ua",
-   "title": "Шкідливий вплив алкоголю та психотропних речовин на організм в підлітковому віці",
-   "link": "https://dzhurynska-gromada.gov.ua/news/1797326478/",
-   "published": "2026-12-15T12:00:00+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "41763185500de496",
-   "source": "dzhurynska-gromada.gov.ua",
-   "title": "В Україні з’явилася банківська картка для військових, переселенців та ветеранів",
-   "link": "https://dzhurynska-gromada.gov.ua/news/1797326441/",
-   "published": "2026-12-15T12:00:00+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
-   "id": "5f84b0586d352a86",
-   "source": "komr.gov.ua",
-   "title": "року відбулася 77 позачергова сесія Козятинської міської ради 8-го скликання. 16/12/2026",
-   "link": "https://komr.gov.ua/news/15-hrudnya-2026-roku-vidbulasya-77-pozacherhova-sesiya-kozyatynskoyi-miskoyi-rady-8-ho",
-   "published": "2026-12-15T12:00:00+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-16T15:05:28.157405+00:00"
-  },
-  {
    "id": "b5ce2275ca5802a0",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Металобрухт",
@@ -70255,5 +70374,5 @@
    "first_seen": "2026-12-21T14:58:24.598200+00:00"
   }
  ],
- "updated": "2026-12-23T19:43:57.135949+00:00"
+ "updated": "2026-12-23T23:52:34.350556+00:00"
 }
