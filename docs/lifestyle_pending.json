@@ -1,4 +1,426 @@
 {
-"generated": "2026-12-22T21:18:46.626017+00:00",
-"items": []
+"generated": "2026-12-23T13:37:06.442064+00:00",
+"items": [
+{
+"id": "a17b4748f2cdd4c3",
+"source": "t-online Leben (DE)",
+"title": "Tempo und Zewa: Edeka streitet mit Hersteller – Regale leeren sich",
+"link": "https://www.t-online.de/leben/aktuelles/id_101590386/tempo-und-zewa-edeka-streitet-mit-hersteller-regale-leeren-sich.html",
+"published": "2026-12-23T12:21:53+00:00",
+"summary": "Edeka und der Hygienepapier-Hersteller Essity liegen im Clinch. Die Folgen sind bereits in den Regalen mancher Filialen zu spüren.",
+"tags": []
+},
+{
+"id": "73170cbeff226be1",
+"source": "t-online Leben (DE)",
+"title": "Supermarkt: Was mit übrig gebliebenen Schokoweihnachtsmännern passiert",
+"link": "https://www.t-online.de/leben/essen-und-trinken/essen/id_101522892/supermarkt-was-mit-uebrig-gebliebenen-schokoweihnachtsmaennern-passiert.html",
+"published": "2026-12-23T11:32:58+00:00",
+"summary": "Schokoweihnachtsmänner bleiben nach den Feiertagen häufig unverkauft. Was mit den süßen Überbleibseln passiert, ist überraschend geregelt.",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "46e6cb3ab555be20",
+"source": "t-online Leben (DE)",
+"title": "Ryanair spottet über Birmingham – Stadt schlägt clever zurück",
+"link": "https://www.t-online.de/leben/reisen/id_101590492/ryanair-spottet-ueber-birmingham-stadt-schlaegt-clever-zurueck.html",
+"published": "2026-12-23T12:29:37+00:00",
+"summary": "Ryanair macht sich über Birmingham lustig. Einwohner und Stadtrat wehren sich auf ungewöhnliche Art.",
+"tags": []
+},
+{
+"id": "ef8aa7609a2b823c",
+"source": "t-online Leben (DE)",
+"title": "Trinkgeld in Italien: Was üblich ist und was \"coperto\" bedeutet",
+"link": "https://www.t-online.de/leben/reisen/europa/italien/id_92067864/trinkgeld-in-italien-was-ueblich-ist-und-was-coperto-bedeutet.html",
+"published": "2026-12-23T10:22:43+00:00",
+"summary": "Entdecken Sie die ungeschriebenen Trinkgeld-Regeln in Italien. Erfahren Sie, wann das \"coperto\" Ihre Rechnung verbindet.",
+"tags": []
+},
+{
+"id": "6782c9c1b760799f",
+"source": "t-online Leben (DE)",
+"title": "Guggenheim Abu Dhabi: Frank Gehrys letztes großes Bauwerk öffnet",
+"link": "https://www.t-online.de/leben/reisen/id_101590182/guggenheim-abu-dhabi-frank-gehrys-letztes-grosses-bauwerk-oeffnet.html",
+"published": "2026-12-23T09:50:18+00:00",
+"summary": "Zwei Jahrzehnte dauerte es, bis die Idee Realität wurde. Das neue Guggenheim Abu Dhabi vervollständigt ein Ensemble hochklassiger Museen.",
+"tags": []
+},
+{
+"id": "c51f8f7d16746a3d",
+"source": "t-online Leben (DE)",
+"title": "Raunächte ab Weihnachten: Jetzt lieber keine Wäsche mehr aufhängen",
+"link": "https://www.t-online.de/leben/familie/familie-und-beruf/id_100560714/raunaechte-ab-weihnachten-jetzt-lieber-keine-waesche-mehr-aufhaengen.html",
+"published": "2026-12-23T06:35:02+00:00",
+"summary": "Erfahren Sie mehr über die mystischen Raunächte und deren Ursprünge. Entdecken Sie die alten Rituale und Bedeutungen dieser zwölf besonderen Nächte.",
+"tags": [
+"Побут і економія"
+]
+},
+{
+"id": "535be360f4cb746c",
+"source": "t-online Leben (DE)",
+"title": "Wie tief kann ein U-Boot tauchen? Hier liegen unsere Grenzen im Meer",
+"link": "https://www.t-online.de/leben/alltagswissen/id_100480080/wie-tief-kann-ein-u-boot-tauchen-hier-liegen-unsere-grenzen-im-meer.html",
+"published": "2026-12-21T17:48:45+00:00",
+"summary": "U-Boote gelangen tief unter die Meeresoberfläche, doch die Druckbedingungen sind extrem. Wo sind die Grenzen?",
+"tags": []
+},
+{
+"id": "5a63f89cea6cf3b6",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Wyglądasz jak 13-letni chłopiec\". Komentarze rodziny odebrały jej dekadę życia",
+"link": "https://kobieta.onet.pl/wiadomosci/ojciec-porzucil-julie-gdy-miala-12-lat-pociagaja-mnie-ci-zli/gzq1z27",
+"published": "2026-12-23T13:00:00+00:00",
+"summary": "Julia reaguje lękiem na stukot obcasów, Martyna wciąż chowa ciało w za dużych ubraniach, a Maks do dziś pamięta smak kakaowych ciastek i słowa babci, które złamały mu serce. Ich historie zaczęły się w różnych domach, ale wszystkie prowadzą do jednego miejsca — dorosłości zbudowanej na dziecięcych ranach. Przypominamy tekst opublikowany pierwotnie w kwietniu br.",
+"tags": []
+},
+{
+"id": "b07644ae3f30a34a",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"To kiedy wnuki?\". Siedem kroków, jak przetrwać święta i uniknąć kłótni",
+"link": "https://kobieta.onet.pl/rodzina/to-kiedy-wnuki-7-sposobow-jak-przetrwac-swieta-i-uniknac-klotni/s9mwqtw",
+"published": "2026-12-23T12:45:00+00:00",
+"summary": "Osoby, które świadomie nie decydują się na dzieci, znają to doskonale: gdziekolwiek temat wypłynie, trzeba się tłumaczyć — zwłaszcza będąc kobietą. \"Dlaczego nie chcesz mieć dzieci?\", \"Nie możesz?\", \"Twój partner nie chce?\", natychmiast pojawiają się pytania.",
+"tags": []
+},
+{
+"id": "7c3c4a47a2dee191",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Świąteczne pojednanie to dla nich \"mit\". Kacper: dla mojego ojca nie ma miejsca przy wigilijnym stole",
+"link": "https://kobieta.onet.pl/wiadomosci/opowiedziala-o-traumatycznych-swietach-pamietam-barszcz-i-won-alkoholu/8gej257",
+"published": "2026-12-23T12:35:00+00:00",
+"summary": "— Babcia, co roku w grudniu namawia mnie, żebym odezwał się do jej syna, a mojego ojca, ale nie ma takiej możliwości. On zawsze będzie kojarzył mi się wyłącznie ze strachem i wstydem. Nigdy nie podzielę się z nim opłatkiem i uważam, że to najlepsze, co mogę dla siebie zrobić — wyznaje Onetowi 29-letni Kacper. Dla jednych święta są czasem bliskości, dla innych — powrotem do traum i upokorzeń, których nie da się wymazać jednym wigilijnym wieczorem. Przypominamy tekst opublikowany pierwotnie w grud",
+"tags": []
+},
+{
+"id": "29b0693264d6e9cd",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Czy wypada wręczyć prezent z paragonem? Wyjaśniamy raz na zawsze",
+"link": "https://kobieta.onet.pl/warto-wiedziec/czy-wypada-wreczyc-prezent-z-paragonem-wyjasniamy-raz-na-zawsze/vmjt2pr",
+"published": "2026-12-23T11:33:19+00:00",
+"summary": "Dawanie prezentu z widoczną ceną uchodzi za nietakt. Ale w niektórych sytuacjach wręcz należy dać również paragon.",
+"tags": []
+},
+{
+"id": "513b3a0be6edf69b",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Po zdradzie mojego męża nie wpadłam w złość, tylko się zemściłam\"",
+"link": "https://kobieta.onet.pl/wiadomosci/po-zdradzie-mojego-meza-nie-wpadlam-w-zlosc-tylko-sie-zemscilam/w8gxpe0",
+"published": "2026-12-23T10:19:59+00:00",
+"summary": "\"Najgorsze było to, że ona była taka zwyczajna\". Po 25 latach małżeństwa odkryła, że mąż zdradza ją z kobietą, która niczym szczególnym się nie wyróżniała. Wynajęła detektywa, by poznać prawdę. Nie spodziewała się jednak, że sama wkrótce zacznie prowadzić podwójne życie.",
+"tags": []
+},
+{
+"id": "a1539591e75f57e6",
+"source": "Onet Kobieta Dom (PL)",
+"title": "O czym świadczą zielone plamy na mandarynkach? Mało kto wie",
+"link": "https://kobieta.onet.pl/dom/kuchnia/o-czym-swiadcza-zielone-plamy-na-mandarynkach-malo-kto-wie/nvkqdg7",
+"published": "2026-12-23T09:56:22+00:00",
+"summary": "Pierwsze skojarzenie z niedojrzałym lub zepsutym owocem jest całkowicie błędne. W tym przypadku kolor skórki nie idzie w parze z jakością miąższu.",
+"tags": [
+"Побут і економія",
+"Кулінарія"
+]
+},
+{
+"id": "4fc6ae9b68c59629",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Milenialsi zderzyli się ze ścianą. \"Myśleliśmy, że jesteśmy młodzi i fajni. Nagle jesteśmy po trzydziestce\"",
+"link": "https://kobieta.onet.pl/wiadomosci/wyznanie-40-latki-mowili-ze-dzieki-pracy-wszystko-jest-mozliwe-bzdura/27b76s3",
+"published": "2026-12-23T07:17:00+00:00",
+"summary": "Milenialsi to pierwsze pokolenie, któremu obiecano, że będą kimś naprawdę wyjątkowym. Teraz, tuż po czterdziestce, mogą podsumować: Jak wygląda \"wiek średni\"? Co dalej? Czy są szczęśliwi? Osiem historii rozczarowanego pokolenia pierwotnie zostało opublikowanych w czerwcu br.",
+"tags": []
+},
+{
+"id": "c116615e900db939",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Jak ogrzać salon bez podnoszenia rachunków? Finowie mają na to prosty sposób",
+"link": "https://kobieta.onet.pl/dom/jak-ogrzac-salon-bez-podnoszenia-rachunkow-finowie-maja-na-to-prosty-sposob/sgpmkqj",
+"published": "2026-12-23T07:12:12+00:00",
+"summary": "Wykorzystują zwykłe świece, które nie tylko dają światło, ale i odrobinę ciepła.",
+"tags": []
+},
+{
+"id": "c540b7fdb40110f4",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Wstyd związany z długami wśród matek z klasy średniej takich jak ja\"",
+"link": "https://kobieta.onet.pl/wiadomosci/zakupy-w-dyskoncie-ubrania-z-vinted-klasa-srednie-biednieje/dh5jj0l",
+"published": "2026-12-23T07:04:55+00:00",
+"summary": "Klasa średnia biednieje po cichu. Ma domy, samochody i jeździ na zagraniczne wakacje, ale coraz częściej żyje na kredyt. \"Dług stał się dla klasy średniej narzędziem przetrwania\" — przyznaje Lynn Beattie, ekspertka finansowa, która sama wpadła w spiralę zadłużenia. Dziś jest winna równowartość ponad 213 tys. zł.",
+"tags": []
+},
+{
+"id": "0519f0ec007e1371",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Michał jest kurierem. Przed świętami wyszedł do pracy w poniedziałek, a wrócił w sobotę",
+"link": "https://kobieta.onet.pl/wiadomosci/michal-przed-swietami-mial-do-rozwiezienia-150-paczek-do-domu-wrocil-o-2-w-nocy/myz7v4r",
+"published": "2026-12-23T07:00:00+00:00",
+"summary": "— Tata, już jesteśmy! — słyszy w telefonie głos córek. A on siedzi w busie prawie sto kilometrów od domu i do 2 w nocy będzie rozwoził prezenty obcym ludziom.",
+"tags": [
+"Техніка і смартфони"
+]
+},
+{
+"id": "bb355eab164e4e71",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Teściowa obraziła się na synową. \"Chyba nie mówicie poważnie\"",
+"link": "https://kobieta.onet.pl/rodzina/u-kogo-powinna-byc-wigilia-tesciowa-obrazila-sie-na-synowa/0h3vzj8",
+"published": "2026-12-23T07:00:00+00:00",
+"summary": "Święta Bożego Narodzenia to czas, który powinien obfitować w rodzinne ciepło. Niemniej jednak, co roku wielu z nas staje przed trudnym dylematem dotyczącym organizacji wieczoru wigilijnego i reszty świątecznych dni. — Od dłuższego czasu, zamiast cieszyć się atmosferą zbliżających się świąt, to stresuję się, jak zaplanować te trzy dni, by zadowolić obie rodziny. Gdzie w tym wszystkim my? — pyta 39-letnia Milena. Przypominamy list z grudnia 2025 r.",
+"tags": []
+},
+{
+"id": "27843ca2c9623d8a",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Święta z kalkulatorem w ręku. Tak wygląda Wigilia wielu emerytów [SONDA]",
+"link": "https://kobieta.onet.pl/wiadomosci/boze-narodzenie-bez-radosci-seniorzy-w-polsce-walcza-z-ubostwem/jpqvxpv",
+"published": "2026-12-23T07:00:00+00:00",
+"summary": "Świąteczne stoły uginają się od jedzenia, ale nie wszyscy będą mogli pozwolić sobie na przygotowanie tradycyjnej Wigilii. W Polsce ponad 300 tys. seniorów żyje w ubóstwie. Dla wielu z nich Boże Narodzenie oznacza nie radość z rodzinnych spotkań, lecz kolejne zmartwienia o codzienne wydatki. Tomasz Golonko zapytał przechodniów, co sądzą o sytuacji starszych osób i czy potrafimy dostrzec ich problemy.",
+"tags": [
+"Побут і економія",
+"Кулінарія"
+]
+},
+{
+"id": "3ee507866fa1d048",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Gdzie wyrzucać papier po prezentach? To wcale nie jest oczywiste",
+"link": "https://kobieta.onet.pl/dom/porady/gdzie-wyrzucic-papier-po-prezentach-wiekszosc-polakow-robi-to-zle/0nxrd6e",
+"published": "2026-12-23T06:48:45+00:00",
+"summary": "Papier, bez względu na kolor, powinien trafić do niebieskiego pojemnika. Sprawa komplikuje się natomiast w przypadku ozdobnych materiałów powlekanych czy z brokatem.",
+"tags": []
+},
+{
+"id": "20cabbf540b2778b",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Ocet i soda nie rozpuszczają włosów. To naprawdę działa na zator",
+"link": "https://kobieta.onet.pl/dom/porady/ocet-i-soda-nie-rozpuszczaja-wlosow-to-naprawde-dziala-na-zator/8vz3hlk",
+"published": "2026-12-23T05:30:00+00:00",
+"summary": "Najlepiej sprawdzają się metody mechaniczne, ale jest jeden domowy sposób, który wyróżnia się skutecznością.",
+"tags": []
+},
+{
+"id": "3eba6af8ab541b9c",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Codzienne nawyki mogą utrudniać ogrzewanie domu. Fizyk wyjaśnia",
+"link": "https://kobieta.onet.pl/dom/codzienne-nawyki-moga-utrudniac-ogrzewanie-domu-fizyk-wyjasnia/z513fzk",
+"published": "2026-12-23T05:10:00+00:00",
+"summary": "Niewielkich rozmiarów grzejnik jest w stanie ogrzać nawet spore pomieszczenie pod warunkiem, że mu w tym nie przeszkadzamy. Fizyk przestrzega nie tylko przed zasłanianiem kaloryferów.",
+"tags": [
+"Побут і економія"
+]
+},
+{
+"id": "f966b0bd24bb78a5",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Gdyby mogła, byłej synowej naplułaby w twarz\". Tak Polacy świętują w \"posklejanych\" rodzinach",
+"link": "https://kobieta.onet.pl/wiadomosci/swieta-w-rodzinie-patchworkowej-bylej-synowej-naplulaby-w-twarz/jsldx7j",
+"published": "2026-12-23T05:05:00+00:00",
+"summary": "Katarzyna z dystansem stwierdza, że świąteczną sytuację jej rodziny najlepiej byłoby \"rozrysować\". Tak jak w filmach kryminalnych na wielkiej tablicy czerwoną nicią łączy się podejrzanych z konkretnymi wątkami w sprawie. Powiedzieć, że ten rodzinny układ jest \"złożony\", to nic nie powiedzieć. Katarzyna nie jest wyjątkiem. Nowa świecka tradycja Polaków to krążenie między domami tak, by zabezpieczyć potrzeby wszystkich członków posklejanych z kawałków rodzin. Tylko czy to w ogóle możliwe?",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "2bba375138961348",
+"source": "Lifehacker (US)",
+"title": "I Tried Strava's New Chatbot, and I’m Pleasantly Surprised",
+"link": "https://lifehacker.com/health/i-tried-stravas-new-chatbot?utm_medium=RSS",
+"published": "2026-12-22T21:25:34+00:00",
+"summary": "My expectations were low, but at least they were exceeded!",
+"tags": []
+},
+{
+"id": "107644983368efee",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Die meisten machen das Wichtigste falsch: Mit einem Trick wird ihre Soße fürs Weihnachtsessen perfekt",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/die-meisten-machen-das-wichtigste-falsch-mit-einem-trick-wird-ihre-sosse-fuers-weihnachtsessen-perfekt-94650469.html",
+"published": "2026-12-23T09:57:39+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "24526f0b7169b482",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Zartes, saftiges Steak aus dem Airfryer in nur 6 Minuten – mit würzigem Kräuter-Dressing",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/steak-aus-dem-airfryer-zart-und-saftig-mit-frischem-kraeuter-dressing-zr-94652449.html",
+"published": "2026-12-23T11:30:17+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "6eec63984ba91990",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Futterplan für kalte Tage: So bringen Sie Ihre Hennen gesund durch den Winter",
+"link": "https://www.fr.de/ratgeber/tiere/huehner-fuettern-bei-frost-wann-welches-futter-im-winter-wirklich-schuetzt-zr-94648869.html",
+"published": "2026-12-23T11:05:00+00:00",
+"summary": "",
+"tags": [
+"Здоров'я",
+"Сезонна безпека"
+]
+},
+{
+"id": "42e568d62938b883",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Kurkuma-Shot selber machen: Drink wirkt gegen Völlegefühl und Entzündungen – einfaches Rezept",
+"link": "https://www.fr.de/ratgeber/garten/kurkuma-shot-selber-machen-einfaches-hausmittel-gegen-blaehbauch-zr-94650119.html",
+"published": "2026-12-23T09:00:00+00:00",
+"summary": "",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "14ebfd65d4dc681d",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Inazuma Eleven RE – LEVEL5 verschiebt die Neuauflage auf unbestimmte Zeit",
+"link": "https://www.fr.de/ratgeber/games/inazuma-eleven-re-level5-verschiebt-die-neuauflage-auf-unbestimmte-zeit-zr-94652551.html",
+"published": "2026-12-23T12:13:39+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "749bdf618f2b8220",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Paypal-Prinzip: Zinsfreie Ratenzahlung bei Werkstattrechnungen kommt",
+"link": "https://www.fr.de/ratgeber/auto/paypal-prinzip-zinsfreie-ratenzahlung-bei-werkstattrechnungen-kommt-zr-94652277.html",
+"published": "2026-12-23T10:22:50+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "0c218cefa78881bb",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Beliebtes Wanderziel in Europa erhöht Preise: Urlauber müssen 2027 mehr zahlen",
+"link": "https://www.fr.de/ratgeber/reise/beliebtes-wanderziel-in-europa-erhoeht-preise-urlauber-muessen-2027-mehr-zahlen-zr-94652212.html",
+"published": "2026-12-23T09:56:50+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "8b8a2b3146233858",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Weihnachtsdesserts: 4 Rezepte im Glas – perfekt am Vortag zubereitet",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/weihnachtsdessert-im-glas-rezepte-zum-vorbereiten-am-vortag-zr-94642552.html",
+"published": "2026-12-23T09:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "10be4f9c14dcf491",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Weihnachtsdessert ohne Backen: Zutaten für den Schneekuss im Glas",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/weihnachtsdessert-backen-zutaten-fuer-den-schneekuss-glas-zr-94648638.html",
+"published": "2026-12-23T08:21:49+00:00",
+"summary": "",
+"tags": [
+"Кулінарія",
+"Сезонна безпека"
+]
+},
+{
+"id": "584defbe69f5c507",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "So vermeiden Camper im Winter einen Frostschaden im Wohnmobil",
+"link": "https://www.fr.de/ratgeber/auto/so-vermeiden-camper-im-winter-einen-frostschaden-im-wohnmobil-zr-94651966.html",
+"published": "2026-12-23T08:08:40+00:00",
+"summary": "",
+"tags": [
+"Сезонна безпека"
+]
+},
+{
+"id": "8ae6611c6e26d7f7",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Garnelen-Pfanne mit Gemüse auf Reis: Schnelles Pfannengericht mit feiner Würze",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/garnelen-pfanne-mit-knackigem-gemuese-auf-reis-schnelles-rezept-zr-94649610.html",
+"published": "2026-12-23T06:15:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "07fd7203b3fb7cb8",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Zimmer-Steingarten mit Sukkulenten und Kakteen: Wüstenflair auf der Fensterbank",
+"link": "https://www.fr.de/ratgeber/garten/sukkulenten-steingarten-fuer-die-fensterbank-einfache-diy-anleitung-fuers-mini-biotop-zr-94649431.html",
+"published": "2026-12-23T04:00:00+00:00",
+"summary": "",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "a6c55b35ebc6a1c4",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Hinter Türchen 23 im Adventskalender 2026 wartet die Atari 2600+ Pac-Man Edition auf Sie",
+"link": "https://www.fr.de/ratgeber/games/tuerchen-23-atari-2600-pac-man-edition-gewinnen-adventskalender-2026-zr-94616174.html",
+"published": "2026-12-23T04:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "06a86112dadecac6",
+"source": "Interia Porady (PL)",
+"title": "Dość z czarnymi plamami na dnie garnka. Składnik ze spiżarki pomoże na brud",
+"link": "https://kobieta.interia.pl/porady/news-przestan-szorowac-garnek-bez-celu-wymieszaj-sode-z-woda-i-pl,nId,23591921",
+"published": "2026-12-23T11:35:01+00:00",
+"summary": "Czasami wystarczy chwila nieuwagi, a zawartość garnka wykipi albo się przypali. Nawet szybka interwencja nie uratuje garnka przed czarnymi plamami na spodzie, które dość trudno usunąć. Ostatnia deska ratunku? Soda oczyszczona, która może poradzić sobie z problemem.",
+"tags": [
+"Побут і економія"
+]
+},
+{
+"id": "f6f70cfff41ab73a",
+"source": "Interia Porady (PL)",
+"title": "Nie wyrzucaj kapusty z grzybami. Stworzysz z niej trzy przepyszne dania",
+"link": "https://kobieta.interia.pl/kuchnia/news-co-zrobic-z-nadmiarem-kapusty-z-grzybami-trzy-pomysly-na-now,nId,23591878",
+"published": "2026-12-23T09:24:34+00:00",
+"summary": "Farszem tradycyjnych wigilijnych pierogów jest kapusta z grzybami. Podczas przygotowania tego dania jednak trudno oszacować potrzebną ilość farszu i ciasta. Szczególnie gdy ten sam farsz wykorzystuje się jeszcze do przygotowania uszek. Jeśli zostanie ci po wigilii kapusta z grzybami, możesz wyczarować z nich te pyszne dania.",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "8789d3d3b164be16",
+"source": "Interia Porady (PL)",
+"title": "Koniec trudnego etapu, czas na sukcesy! Te znaki czeka dobry rok",
+"link": "https://kobieta.interia.pl/horoskopy/astrologia/news-ktore-znaki-zodiaku-moga-wejsc-w-2027-rok-z-najwiekszym-prze,nId,23588054",
+"published": "2026-12-23T07:32:38+00:00",
+"summary": "Początek roku zawsze budzi nadzieję na nowy start, lecz układ planet na progu 2027 roku sprawi, że dla wybranych znaków zmiana okaże się bardzo korzystna. Długofalowe tranzyty zamykają wieloletnie cykle i skłaniają do odważnych decyzji zawodowych oraz osobistych. Sprawdź, komu się poszczęści!",
+"tags": []
+},
+{
+"id": "f69625fb13b2199e",
+"source": "Interia Porady (PL)",
+"title": "Znaczenie imienia Martyna. Jakie cechy przypisuje się osobom o tym imieniu?",
+"link": "https://kobieta.interia.pl/horoskopy/astrologia/news-pewna-siebie-ale-ulegla-dla-bliskich-to-kobiece-imie-oznacza,nId,23589241",
+"published": "2026-12-23T06:39:03+00:00",
+"summary": "Nie zważa na to, co mówią inni, chyba że należą do grona jej najbliższych. Ceni sobie rodzinę, więzi społeczne i chętnie świętuje każdą rocznicę w gronie przyjaciół. Zdarza się, że lubi się odizolować i spędzić czas sama ze sobą, ale na co dzień jest bardzo towarzyska. Martyna to kobieta o dużej wewnętrznej sile, z którą nie można dyskutować. Jaką jest współpracowniczką, a jaką partnerką?",
+"tags": []
+},
+{
+"id": "ffcdeaa4b563b098",
+"source": "Interia Porady (PL)",
+"title": "Kupiłem w sklepie za 3 złote i upiekłem ciasto. Składnik podbije smak",
+"link": "https://kobieta.interia.pl/porady/news-sprawdzam-kupilem-w-sklepie-za-3-zlote-i-upieklem-ciasto-zro,nId,23591384",
+"published": "2026-12-23T05:20:02+00:00",
+"summary": "Zapomniałeś przygotować piernik staropolski? Jeśli bijesz się w pierś i faktycznie przyznajesz się do winy, wcale nie oznacza, że ciasto nie pojawi się na wigilijnym stole. Rozwiązania są dwa: polujesz na okazję w cukierni albo sięgasz po piernik instant. Jeśli skłaniasz się ku drugiej opcji, to czytaj uważnie: wybrałem recepturę, gdzie głównym składnikiem są pomidory. W efekcie piernik ma wyjść idealny, a ja sprawdzam, czy to bajka, czy faktycznie wpasuje się smakowo między sernikiem a makowcem",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "d6541af37adf8d2c",
+"source": "Interia Porady (PL)",
+"title": "Marzysz o rudym, ale trochę się boisz? Rustic auburn jest dla ciebie",
+"link": "https://kobieta.interia.pl/uroda/news-marzysz-o-rudych-wlosach-ale-boisz-sie-intensywnego-koloru-r,nId,23589488",
+"published": "2026-12-22T20:33:00+00:00",
+"summary": "Rustic auburn to kolor inspirowany jesiennym krajobrazem, rdzawym pigmentem, kasztanowymi liśćmi i ciepłem naturalnych brązów. Łączy miedź z głębszymi, ziemistymi tonami, tworząc odcień, który jest wyrazisty, ale pozbawiony przesadnej intensywności. To propozycja dla osób, które chcą nadać włosom ciepła i głębi, zachowując przy tym naturalny, szlachetny efekt.",
+"tags": []
+}
+]
 }
