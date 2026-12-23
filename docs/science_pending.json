@@ -1,6 +1,13 @@
 {
-"generated": "2026-12-23T13:37:06.442064+00:00",
+"generated": "2026-12-23T19:43:57.135949+00:00",
 "items": [
+{
+"id": "e5efb2c8344b2134",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Models of local self-government in Ukraine and foreign countries: comparative analysis",
+"link": "https://doi.org/10.23939/law2026.52.517",
+"published": "2026-12-23T00:00:00+00:00"
+},
 {
 "id": "b3909c50a4c99aca",
 "source": "Europe PMC: Вінниця",
@@ -9,53 +16,158 @@
 "published": "2026-12-23T00:00:00+00:00"
 },
 {
-"id": "e5efb2c8344b2134",
-"source": "Crossref: автори з Вінниці",
-"title": "Models of local self-government in Ukraine and foreign countries: comparative analysis",
-"link": "https://doi.org/10.23939/law2026.52.517",
-"published": "2026-12-23T00:00:00+00:00"
-},
-{
-"id": "361c697f172cb0b9",
-"source": "Crossref: автори з Вінниці",
-"title": "Tensor decomposition factorization for large-scale data",
-"link": "https://doi.org/10.35784/iapgos.8440",
-"published": "2026-12-22T00:00:00+00:00"
-},
-{
-"id": "4d002781d68ef98e",
-"source": "Crossref: автори з Вінниці",
-"title": "Mathematical modeling of controllers for electric drive control systems in power plants",
-"link": "https://doi.org/10.35784/iapgos.9190",
-"published": "2026-12-22T00:00:00+00:00"
-},
-{
-"id": "b9ceb4179af81749",
-"source": "Crossref: автори з Вінниці",
-"title": "Modelling of long-term sustainable growth of agribusiness under resource and climate constraints",
-"link": "https://doi.org/10.36887/2415-8453-2026-4-115",
-"published": "2026-12-22T00:00:00+00:00"
-},
-{
 "id": "a7d4a313b384ea04",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Model for prediction and prevention of occupational injuries at energy industry enterprises",
 "link": "https://doi.org/10.35784/iapgos.9086",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "6800a29ee92e93ee",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Automated three-wavelength laser imaging Mueller-polarimetry system for the microstructure of biological layers",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-166-173",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "e50e4fd0013cca07",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Analysis of the data sorting process for object classification",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-66-72",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "b4a3dbf647423e5b",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "GPU-based 3D garment modeling via controlled evaluation and runtime decomposition",
+"link": "https://doi.org/10.35784/iapgos.10486",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "f24062d70aa297b7",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Features of implementing fiber Bragg grating sensors for evaluating mechanical properties of materials",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-334-347",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "b9ceb4179af81749",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Modelling of long-term sustainable growth of agribusiness under resource and climate constraints",
+"link": "https://doi.org/10.36887/2415-8453-2026-4-115",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "0dcc39856f28ffb1",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "A modified method of minimax polyline simplification with guaranteed L∞-error",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-59-65",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "451d535f0ccf0423",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Adaptive system for error correcting decoding of block turbo codes with swarm-based design of a configuration library",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-7-90-98",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "d0a3fbefb0a0ed94",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Decision support method for online student dormitory room allocation systems",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-7-18",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "ce182e5a1af15bb6",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "A two-stage optoelectronic system for non-contact spinal deformity screening based on multi-view photographic capture",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-153-165",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "40dd3247c52a5793",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "GeomAttNetVLAD: spatially-oriented aggregation of visual features for pre-selection of images in photogrammetry",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-51-58",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "310917267e5feb4b",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Modeling of the electronic EMG processing path for threshold control of a hand prosthesis",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-191-201",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
 "id": "4a0d6bc83276a6a2",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Statistical modeling of crime rates in Ukraine: dynamic correlation and regression analysis",
 "link": "https://doi.org/10.35784/iapgos.8237",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
-"id": "b4a3dbf647423e5b",
-"source": "Crossref: автори з Вінниці",
-"title": "GPU-based 3D garment modeling via controlled evaluation and runtime decomposition",
-"link": "https://doi.org/10.35784/iapgos.10486",
+"id": "7795d160b97fc71b",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Evaluation of neural network model efficiency for echocardiogram analysis on consumer-grade hardware",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-202-209",
 "published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "1bdac44367087767",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "The application of properties of complex-variable functions to the design of cryptographic algorithms",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-80-89",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "fb055b3195b8fbad",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Development of a platform-independent inertial navigation system for the information complex of the vertical and course of a aircraft",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-210-223",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "4d002781d68ef98e",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Mathematical modeling of controllers for electric drive control systems in power plants",
+"link": "https://doi.org/10.35784/iapgos.9190",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "dc94b792de07f58a",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Recording of electrocardiograms using an adaptation method",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-182-190",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "361c697f172cb0b9",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Tensor decomposition factorization for large-scale data",
+"link": "https://doi.org/10.35784/iapgos.8440",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "fae97048f741de21",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Modern methods for improving the accuracy of spatial integration in multipath ultrasonic flowmeters: classification and comparative analysis",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-286-296",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "f305904d09763765",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Multi-criteria model for assessing the quality of liquid bio-fertilizers in an automated IoT monitoring system",
+"link": "https://doi.org/10.31649/1681-7893-2026-52-2-99-111",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "cd21b27daa2b0fcc",
+"source": "Zenodo: Вінниця",
+"title": "Intercultural pragmatic competence and professional self-realisation in aviation management",
+"link": "https://doi.org/10.5281/zenodo.25318760",
+"published": "2026-12-16T00:00:00+00:00"
 },
 {
 "id": "5891693001e0ff58",
@@ -65,11 +177,32 @@
 "published": "2026-12-16T00:00:00+00:00"
 },
 {
-"id": "cd21b27daa2b0fcc",
-"source": "Zenodo: Вінниця",
-"title": "Intercultural pragmatic competence and professional self-realisation in aviation management",
-"link": "https://doi.org/10.5281/zenodo.25318760",
-"published": "2026-12-16T00:00:00+00:00"
+"id": "6e6ba9fb43e43373",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Developing public health specialists’ competence in evaluating the effectiveness of prevention programmes",
+"link": "https://doi.org/10.66556/2786-586x.62.dereziuk-a",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
+"id": "559115bdc53373d1",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "INSTITUTIONAL MODERNIZATION OF PUBLIC ADMINISTRATION IN THE EUROPEAN INTEGRATION PROCESS TO ENSURE REGULATORY AND ADMINISTRATIVE COMPLIANCE",
+"link": "https://doi.org/10.22598/iele.2026.13.2.1",
+"published": "2026-12-01T00:00:00+00:00"
+},
+{
+"id": "2de36b75dc67038a",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Organizational, Technological, and Human Factors Associated with Successful Accounting System Automation: Evidence from Ukrainian Corporations",
+"link": "https://doi.org/10.57017/jaes.v21.5(95).15",
+"published": "2026-12-01T00:00:00+00:00"
+},
+{
+"id": "bf27708e6412c487",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "SYNTAX OF EVALUATION AS A LINGUISTIC PARADIGM: THEORETICAL DIMENSIONS AND PROSPECTS FOR DESCRIPTION",
+"link": "https://openalex.org/W7242058998",
+"published": "2026-11-27T00:00:00+00:00"
 }
 ]
 }
