@@ -1,10 +1,31 @@
 {
-"generated": "2026-12-23T23:52:34.350556+00:00",
+"generated": "2026-12-24T13:43:03.911839+00:00",
 "items": [
 {
+"id": "3565d0eb699bc643",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "ETHNOLINGUISTIC PORTRAIT OF THE PODOLIAN RITUAL BREAD: KALACH",
+"link": "https://doi.org/10.33402/ukr.2026-44-167-183",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "1a59e772e4bf07bb",
+"source": "Zenodo: Вінниця",
+"title": "VARIETIES WORTH CONSIDERING FOR POTATO CULTIVATION IN THE SOILS OF THE POLISSIA REGION OF UKRAINE",
+"link": "https://doi.org/10.5281/zenodo.25594411",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "ef0d521a62444297",
+"source": "Zenodo: Вінниця",
+"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
+"link": "https://doi.org/10.5281/zenodo.25601782",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
 "id": "b3909c50a4c99aca",
-"source": "Europe PMC: Вінниця",
-"title": "Physician Burnout and Well-Being in Repeated Cross-Sectional Surveys During War in Ukraine.",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Physician Burnout and Well-Being in Repeated Cross-Sectional Surveys During War in Ukraine",
 "link": "https://doi.org/10.12659/msm.954523",
 "published": "2026-12-23T00:00:00+00:00"
 },
@@ -16,24 +37,45 @@
 "published": "2026-12-23T00:00:00+00:00"
 },
 {
-"id": "361c697f172cb0b9",
+"id": "b41bbd2d870d0bc0",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "Tensor decomposition factorization for large-scale data",
-"link": "https://doi.org/10.35784/iapgos.8440",
-"published": "2026-12-22T00:00:00+00:00"
+"title": "Perspectives and Current Trends in the Digitalisation of Pre-Service Teacher Education in the United Kingdom",
+"link": "https://doi.org/10.31652/3041-1203-2026(2)-7-16",
+"published": "2026-12-23T00:00:00+00:00"
 },
 {
-"id": "4d002781d68ef98e",
+"id": "584bf0bbe069f911",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "Mathematical modeling of controllers for electric drive control systems in power plants",
-"link": "https://doi.org/10.35784/iapgos.9190",
-"published": "2026-12-22T00:00:00+00:00"
+"title": "Developing pedagogical grammar competence of pre-service teachers of german as a foreign language",
+"link": "https://doi.org/10.31652/3041-1203-2026(2)-48-58",
+"published": "2026-12-23T00:00:00+00:00"
 },
 {
-"id": "b9ceb4179af81749",
+"id": "36fc1565add572db",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "Modelling of long-term sustainable growth of agribusiness under resource and climate constraints",
-"link": "https://doi.org/10.36887/2415-8453-2026-4-115",
+"title": "Agentic artificial intelligence as a driver of transformation in learning, teaching and academic activities in higher education",
+"link": "https://doi.org/10.31652/3041-1203-2026(2)-17-27",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "c500259529ac5f62",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Deep Learning Integration, Model-Deployment Volatility, and Firm Financial Performance: Panel Evidence from Large International Firms",
+"link": "https://doi.org/10.13165/ie-26-20-2-10",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "af114559c999a0a8",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Grant Writing and Project Management as Innovative Educational Technologies for Developing Creative Thinking",
+"link": "https://doi.org/10.31652/3041-1203-2026(2)-39-47",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "ca2c9b1524944f14",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "ON THE REVITALIZATION OF HISTORICAL SACRED BUILDINGS IN THE URBAN STRUCTURE: A CASE STUDY OF THE SYNAGOGUE BUILDING IN VINNYTSIA",
+"link": "https://openalex.org/W7254224693",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
@@ -41,20 +83,6 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Model for prediction and prevention of occupational injuries at energy industry enterprises",
 "link": "https://doi.org/10.35784/iapgos.9086",
-"published": "2026-12-22T00:00:00+00:00"
-},
-{
-"id": "4a0d6bc83276a6a2",
-"source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "Statistical modeling of crime rates in Ukraine: dynamic correlation and regression analysis",
-"link": "https://doi.org/10.35784/iapgos.8237",
-"published": "2026-12-22T00:00:00+00:00"
-},
-{
-"id": "b4a3dbf647423e5b",
-"source": "OpenAlex: автори з Вінниці (афіліація)",
-"title": "GPU-based 3D garment modeling via controlled evaluation and runtime decomposition",
-"link": "https://doi.org/10.35784/iapgos.10486",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
@@ -72,10 +100,24 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "b4a3dbf647423e5b",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "GPU-based 3D garment modeling via controlled evaluation and runtime decomposition",
+"link": "https://doi.org/10.35784/iapgos.10486",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
 "id": "f24062d70aa297b7",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Features of implementing fiber Bragg grating sensors for evaluating mechanical properties of materials",
 "link": "https://doi.org/10.31649/1681-7893-2026-52-2-334-347",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "b9ceb4179af81749",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Modelling of long-term sustainable growth of agribusiness under resource and climate constraints",
+"link": "https://doi.org/10.36887/2415-8453-2026-4-115",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
@@ -121,6 +163,13 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "4a0d6bc83276a6a2",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Statistical modeling of crime rates in Ukraine: dynamic correlation and regression analysis",
+"link": "https://doi.org/10.35784/iapgos.8237",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
 "id": "7795d160b97fc71b",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Evaluation of neural network model efficiency for echocardiogram analysis on consumer-grade hardware",
@@ -142,10 +191,24 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "4d002781d68ef98e",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Mathematical modeling of controllers for electric drive control systems in power plants",
+"link": "https://doi.org/10.35784/iapgos.9190",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
 "id": "dc94b792de07f58a",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Recording of electrocardiograms using an adaptation method",
 "link": "https://doi.org/10.31649/1681-7893-2026-52-2-182-190",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "361c697f172cb0b9",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Tensor decomposition factorization for large-scale data",
+"link": "https://doi.org/10.35784/iapgos.8440",
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
@@ -163,8 +226,15 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "9563020c1912842f",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "CURRENT ISSUES IN CALCULATING THE DURATION OF PRE-TRIAL INVESTIGATIONS UNDER MARTIAL LAW",
+"link": "https://doi.org/10.32782/2663-5666.2026.4.13",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
 "id": "5891693001e0ff58",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Development of Conducting and Choral Skills of Future Music Teachers during their Pedagogical Training",
 "link": "https://doi.org/10.24193/subbmusica.2026.spiss3.07",
 "published": "2026-12-16T00:00:00+00:00"
@@ -181,6 +251,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Developing public health specialists’ competence in evaluating the effectiveness of prevention programmes",
 "link": "https://doi.org/10.66556/2786-586x.62.dereziuk-a",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
+"id": "eaac62cc2829b634",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Pedagogical Mechanisms for Developing Civic Competence and Social Leadership among Student Youth in an Interactive Digital Environment",
+"link": "https://doi.org/10.66556/2786-586x.62.borysova-y",
 "published": "2026-12-15T00:00:00+00:00"
 },
 {
