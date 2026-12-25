@@ -1,11 +1,18 @@
 {
-"generated": "2026-12-24T23:48:45.404795+00:00",
+"generated": "2026-12-25T13:35:16.516569+00:00",
 "items": [
 {
 "id": "3565d0eb699bc643",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "ETHNOLINGUISTIC PORTRAIT OF THE PODOLIAN RITUAL BREAD: KALACH",
 "link": "https://doi.org/10.33402/ukr.2026-44-167-183",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "928e965a8381c528",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Digital Profile of an Athlete: a Theoretical Aspect",
+"link": "https://doi.org/10.31392/udu-nc.series15.2026.12(212).19",
 "published": "2026-12-24T00:00:00+00:00"
 },
 {
@@ -266,6 +273,34 @@
 "title": "Pedagogical Mechanisms for Developing Civic Competence and Social Leadership among Student Youth in an Interactive Digital Environment",
 "link": "https://doi.org/10.66556/2786-586x.62.borysova-y",
 "published": "2026-12-15T00:00:00+00:00"
+},
+{
+"id": "3ad9eed5ab54da0f",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Ukraine’s Import and Export Activities Amid Geopolitical and Security Challenges",
+"link": "https://doi.org/10.32983/2222-4459-2026-10-99-108",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
+"id": "4cc79efdc0da8ebc",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "USING THE CASE METHOD IN PRACTICE-ORIENTED TEACHING OF PEDAGOGICAL DISCIPLINES",
+"link": "https://doi.org/10.31499/2706-6258.2(16).2026.385710",
+"published": "2026-12-14T00:00:00+00:00"
+},
+{
+"id": "9cbe22348c42da24",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "TRANSFORMATION OF SOCIAL PROTECTION MECHANISMS FOR CHILDREN AND STUDENT YOUTH: WARTIME REALITIES AND POST-WAR RECONSTRUCTION STRATEGY",
+"link": "https://doi.org/10.31499/2706-6258.2(16).2026.385427",
+"published": "2026-12-14T00:00:00+00:00"
+},
+{
+"id": "43e20bd9efe5b6c1",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "AXIOLOGICAL FOUNDATIONS OF THE PROFESSIONAL TRAINING OF FUTURE OFFICERS IN THE USA",
+"link": "https://doi.org/10.31891/2308-4081/2026-16(2)-6",
+"published": "2026-12-10T00:00:00+00:00"
 },
 {
 "id": "559115bdc53373d1",
