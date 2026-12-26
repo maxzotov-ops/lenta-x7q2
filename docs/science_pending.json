@@ -1,6 +1,34 @@
 {
-"generated": "2026-12-25T23:35:38.534039+00:00",
+"generated": "2026-12-26T12:52:07.869090+00:00",
 "items": [
+{
+"id": "c1946b77c7a0be50",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Formation of a mechanism for enhancing the effectiveness of financial control over public procurement based on digital tools",
+"link": "https://doi.org/10.37405/3041-1629.2026.2(51).278-285",
+"published": "2026-12-25T00:00:00+00:00"
+},
+{
+"id": "02c7a4e9a9de2e43",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Sustainable development of the tourism sphere and hospitality industry of Ukraine in the conditions of digital transformation and eco-innovation",
+"link": "https://doi.org/10.37405/3041-1629.2026.2(51).85-91",
+"published": "2026-12-25T00:00:00+00:00"
+},
+{
+"id": "23c66acdf6b2a93c",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Theoretical and conceptual foundations of digital financial services development in the context of European integration",
+"link": "https://doi.org/10.37405/3041-1629.2026.2(51).268-277",
+"published": "2026-12-25T00:00:00+00:00"
+},
+{
+"id": "527877d8a99ac618",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Identification of the impact of economic and social factors on the operating conditions of Ukrainian enterprises",
+"link": "https://doi.org/10.36887/2415-8453-2026-4-139",
+"published": "2026-12-25T00:00:00+00:00"
+},
 {
 "id": "3565d0eb699bc643",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
@@ -44,6 +72,20 @@
 "published": "2026-12-23T00:00:00+00:00"
 },
 {
+"id": "d480b85f5be167b0",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "PRODUCTIVITY OF PARTHENOCARPIC CUCUMBER HYBRIDS DEPENDING ON PLANT DENSITY",
+"link": "https://doi.org/10.32717/0131-0062-2026-80-109-119",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "d7cc764f1643961c",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "PRODUCTIVITY OF PARTHENOCARPIC CUCUMBER HYBRIDS DEPENDING ON PLANT DENSITY",
+"link": "https://openalex.org/W7254752718",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
 "id": "e5efb2c8344b2134",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Models of local self-government in Ukraine and foreign countries: comparative analysis",
@@ -83,6 +125,20 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Grant Writing and Project Management as Innovative Educational Technologies for Developing Creative Thinking",
 "link": "https://doi.org/10.31652/3041-1203-2026(2)-39-47",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "eab1d8e4c9d6c637",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "HEALTH AND SAFETY OF HEALTHCARE WORKERS IN EMERGENCY SITUATIONS: BIOLOGICAL, PHYSICAL, AND PSYCHOPHYSIOLOGICAL CHALLENGES",
+"link": "https://doi.org/10.24061/2413-0737.30.4.120.2026.5",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "232ca4a7ca0583d9",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "EVOLUTION OF SURGICAL CONTROL METHODS FOR MASSIVE OBSTETRIC HEMORRHAGES: FROM COMPRESSION SUTURES TO VACUUM-INDUCED TAMPONADE",
+"link": "https://doi.org/10.24061/2413-0737.30.4.120.2026.9",
 "published": "2026-12-23T00:00:00+00:00"
 },
 {
@@ -261,6 +317,13 @@
 "published": "2026-12-16T00:00:00+00:00"
 },
 {
+"id": "f3c90546d8718b6a",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Lullabies and Children’s Songs of Podillia",
+"link": "https://doi.org/10.15407/um-etnolog.2026.23.096",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
 "id": "6e6ba9fb43e43373",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Developing public health specialists’ competence in evaluating the effectiveness of prevention programmes",
@@ -301,6 +364,13 @@
 "title": "AXIOLOGICAL FOUNDATIONS OF THE PROFESSIONAL TRAINING OF FUTURE OFFICERS IN THE USA",
 "link": "https://doi.org/10.31891/2308-4081/2026-16(2)-6",
 "published": "2026-12-10T00:00:00+00:00"
+},
+{
+"id": "f36e90bf018bf245",
+"source": "Crossref: автори з Вінниці",
+"title": "Neurophysiological Aspects of Psychological and Pedagogical Counselling to Avoid Professional Burnout Syndrome in the Information Society",
+"link": "https://doi.org/10.70594/brain/17.4/25",
+"published": "2026-12-04T00:00:00+00:00"
 },
 {
 "id": "559115bdc53373d1",
