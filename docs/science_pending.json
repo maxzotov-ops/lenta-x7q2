@@ -1,6 +1,13 @@
 {
-"generated": "2026-12-26T21:42:13.073248+00:00",
+"generated": "2026-12-27T13:03:07.895091+00:00",
 "items": [
+{
+"id": "bc356d0406364f37",
+"source": "Zenodo: Вінниця",
+"title": "Soviet Ministry of State Security (MGB) Counterinsurgency Operations Against the Ukrainian Nationalist Underground in Chernivtsi Oblast (Northern Bukovina), 1946–1950: Declassified Archival Dossier (HDA SBU, Fond 2, Opis 59, Case 5, Volumes 5–7)",
+"link": "https://doi.org/10.5281/zenodo.25671351",
+"published": "2026-12-27T00:00:00+00:00"
+},
 {
 "id": "c1946b77c7a0be50",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
@@ -367,7 +374,7 @@
 },
 {
 "id": "f36e90bf018bf245",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Neurophysiological Aspects of Psychological and Pedagogical Counselling to Avoid Professional Burnout Syndrome in the Information Society",
 "link": "https://doi.org/10.70594/brain/17.4/25",
 "published": "2026-12-04T00:00:00+00:00"
