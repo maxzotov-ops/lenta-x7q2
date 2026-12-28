@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-27T22:40:52.054280+00:00",
+"generated": "2026-12-28T07:52:05.388270+00:00",
 "items": [
 {
 "id": "bc356d0406364f37",
@@ -48,6 +48,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Digital Profile of an Athlete: a Theoretical Aspect",
 "link": "https://doi.org/10.31392/udu-nc.series15.2026.12(212).19",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "ab6c4ace8b918a56",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Experimental study and comparative analysis of honeycomb and Zanker flow conditioners for a two-channel ultrasonic gas flowmeter",
+"link": "https://doi.org/10.24027/2306-7039.4.2026.385922",
 "published": "2026-12-24T00:00:00+00:00"
 },
 {
@@ -310,6 +317,27 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "0af2854fcb42f70e",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Semiotic Analysis of Gender Stereotypes in the Language of Mass Media",
+"link": "https://doi.org/10.36719/2663-4619/132/148-163",
+"published": "2026-12-22T00:00:00+00:00"
+},
+{
+"id": "ccb9c88396d347dd",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Revenue Planning by the Food Industry Enterprise as a Factor of Its Competitiveness",
+"link": "https://doi.org/10.31767/nasoa.4-2026.08",
+"published": "2026-12-21T00:00:00+00:00"
+},
+{
+"id": "3ada9dff583252d1",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Structural Transformations of Ukraine’s Vegetable Market and Directions for Adapting Enterprise Marketing Activities",
+"link": "https://doi.org/10.32983/2222-4459-2026-10-637-647",
+"published": "2026-12-19T00:00:00+00:00"
+},
+{
 "id": "5891693001e0ff58",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Development of Conducting and Choral Skills of Future Music Teachers during their Pedagogical Training",
@@ -331,6 +359,13 @@
 "published": "2026-12-15T00:00:00+00:00"
 },
 {
+"id": "1a3f57f216d5d96c",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Legal Institutionalization of the Political Agenda: Procedural Mechanisms for the Distribution of Political Power",
+"link": "https://doi.org/10.66556/2786-586x.62.zheliabovska-y",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
 "id": "6e6ba9fb43e43373",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Developing public health specialists’ competence in evaluating the effectiveness of prevention programmes",
@@ -349,6 +384,13 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Ukraine’s Import and Export Activities Amid Geopolitical and Security Challenges",
 "link": "https://doi.org/10.32983/2222-4459-2026-10-99-108",
+"published": "2026-12-15T00:00:00+00:00"
+},
+{
+"id": "5843d1f18e9e089d",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Green Innovations and Technologies as a Tool fortheESG-Oriented Development of Small and Medium-Sized Agrarian Enterprises",
+"link": "https://doi.org/10.32983/2222-4459-2026-10-329-341",
 "published": "2026-12-15T00:00:00+00:00"
 },
 {
