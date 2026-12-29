@@ -31,8 +31,6 @@ max_age_days_group: {lifestyle: 14, science: 45, lots: 45}
 # Вкладки на сторінці (і окремі RSS feed-<id>.xml). Джерело без group потрапляє в "oblast".
 groups:
   - {id: oblast, title: "Область"}
-  - {id: city, title: "Місто"}
-  - {id: state, title: "Держава"}
   - {id: google, title: "Google Новини"}
   - {id: trends, title: "Тренди Google"}
   - {id: auctions, title: "Аукціони"}
@@ -71,133 +69,10 @@ sources:
   url: https://www.vin.gov.ua/
 - name: vinrda.gov.ua
   url: https://www.vinrda.gov.ua/
-- name: vn.cdc.gov.ua
-  url: https://vn.cdc.gov.ua/news/
-  group: city
-- name: 'vinvk.com.ua (Вінницяоблводоканал)'
-  url: https://vinvk.com.ua/uk/
-  group: city
-  min_gap_minutes: 180
-- name: 'vinnytsia.city (Visit Vinnytsia, туристичний сайт)'
-  url: https://vinnytsia.city/
-  group: city
-  min_gap_minutes: 180
-- name: 'prco.vn.ua (Подільський регіональний центр онкології)'
-  url: https://www.prco.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'cpmsd1vn.com (ЦПМСД №1)'
-  url: https://www.cpmsd1vn.com/
-  group: city
-  min_gap_minutes: 180
-- name: 'vincentr4.pmsd.net.ua (ЦПМСД №4)'
-  url: https://vincentr4.pmsd.net.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'academia.vinnica.ua (Вінницька академія безперервної освіти)'
-  url: http://academia.vinnica.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vmvpu.vn.ua (Коледж цифрових технологій та підприємництва)'
-  url: https://vmvpu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'sch1.vn.ua (Гуманітарний ліцей №1)'
-  url: https://sch1.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vin11.licey.org.ua (Ліцей №11)'
-  url: https://vin11.licey.org.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 's26.edu.vn.ua (Ліцей №26)'
-  url: https://s26.edu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'sch30.edu.vn.ua (Ліцей №30 ім. Шевченка)'
-  url: http://sch30.edu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'sch6.edu.vn.ua (Ліцей №6)'
-  url: https://sch6.edu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'sch7.edu.vn.ua (Ліцей №7 ім. Сухомовського)'
-  url: https://sch7.edu.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'pmg17.vn.ua (Фізико-математичний ліцей №17)'
-  url: http://pmg17.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'epfk.vn.ua (Економіко-правовий фаховий коледж)'
-  url: https://epfk.vn.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vinbiblio.com.ua (Міська централізована бібліотечна система)'
-  url: https://vinbiblio.com.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'lib.vntu.edu.ua (Бібліотека ВНТУ)'
-  url: https://lib.vntu.edu.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'library.donnu.edu.ua (Бібліотека ДонНУ)'
-  url: https://library.donnu.edu.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'vna.court.gov.ua (Вінницький апеляційний суд)'
-  url: https://vna.court.gov.ua/
-  group: city
-  min_gap_minutes: 180
-- name: 'ardvin.org.ua (Агенція регіонального розвитку)'
-  url: https://ardvin.org.ua/
-  group: city
-  min_gap_minutes: 180
-- name: cerkva.vn.ua
-  url: https://cerkva.vn.ua/
-  group: city
 - name: tulchin-rda.gov.ua
   url: https://tulchin-rda.gov.ua/
-- name: hram.ros.ua
-  url: https://hram.ros.ua/
-  group: city
 - name: ivaniv-gromada.gov.ua
   url: https://ivaniv-gromada.gov.ua/
-- name: vn.ukrstat.gov.ua
-  url: https://www.vn.ukrstat.gov.ua/
-  group: city
-- name: vntu.edu.ua
-  url: https://vntu.edu.ua/
-  group: city
-  insecure: true
-- name: niva-v.com.ua
-  url: https://www.niva-v.com.ua/
-  group: city
-- name: vinwood.gov.ua
-  url: https://vinwood.gov.ua/
-  group: city
-- name: vintest.org.ua
-  url: https://vintest.org.ua/
-  group: city
-- name: news.donnu.edu.ua
-  url: https://news.donnu.edu.ua/
-  group: city
-- name: vtei.com.ua
-  url: http://www.vtei.com.ua/
-  group: city
-- name: vki.vin.ua
-  url: https://vki.vin.ua/
-  group: city
-- name: bplbrailov.com.ua
-  url: https://bplbrailov.com.ua/
-  group: city
-- name: chessvin.org.ua
-  url: https://chessvin.org.ua/
-  group: city
-- name: vsei.vn.ua
-  url: https://vsei.vn.ua/
-  group: city
 - name: agronomichna-gromada.gov.ua
   url: https://agronomichna-gromada.gov.ua/
 - name: babchynecka-gromada.gov.ua
@@ -328,105 +203,6 @@ sources:
   url: https://zhmerynka-rda.gov.ua/%d0%bd%d0%be%d0%b2%d0%b8%d0%bd%d0%b8/
 - name: zhmr.gov.ua (Жмеринська міськрада)
   url: https://zhmr.gov.ua/news
-- name: library.vn.ua (обласна бібліотека)
-  url: https://library.vn.ua/news-and-events/novini
-  group: city
-- name: filarm.vn.ua (філармонія)
-  url: https://filarm.vn.ua/
-  group: city
-- name: vnmu.edu.ua (медуніверситет)
-  url: https://www.vnmu.edu.ua/
-  group: city
-- name: vspu.edu.ua (педуніверситет)
-  url: https://vspu.edu.ua/
-  group: city
-- name: vsau.org (аграрний університет)
-  url: https://www.vsau.org/
-  group: city
-- name: kmu.gov.ua (Кабмін)
-  url: https://www.kmu.gov.ua/news
-  group: state
-  limit: 20
-- name: rada.gov.ua (Верховна Рада)
-  url: https://www.rada.gov.ua/news
-  group: state
-  limit: 20
-- name: mod.gov.ua (Міноборони)
-  url: https://www.mod.gov.ua/news
-  group: state
-  limit: 20
-- name: moz.gov.ua (МОЗ)
-  url: https://moz.gov.ua/
-  group: state
-  limit: 20
-- name: me.gov.ua (Мінекономіки)
-  url: https://me.gov.ua/News/List
-  group: state
-  limit: 20
-- name: mindev.gov.ua (Мінрозвитку)
-  url: https://mindev.gov.ua/news
-  group: state
-  limit: 20
-- name: mepr.gov.ua (Мінприроди)
-  url: https://mepr.gov.ua/topics/novyny/
-  group: state
-  limit: 20
-- name: mkip.gov.ua (Мінкульт)
-  url: https://mcsc.gov.ua/news/
-  group: state
-  limit: 20
-- name: thedigital.gov.ua (Мінцифри)
-  url: https://thedigital.gov.ua/news
-  group: state
-  limit: 20
-- name: minjust.gov.ua (Мін'юст)
-  url: https://minjust.gov.ua/news
-  group: state
-  limit: 20
-- name: mva.gov.ua (Мінветеранів)
-  url: https://mva.gov.ua/category/86-novini
-  group: state
-  limit: 20
-- name: mms.gov.ua (Мінмолодьспорт)
-  url: https://mms.gov.ua/news
-  group: state
-  limit: 20
-- name: npu.gov.ua (Нацполіція)
-  url: https://www.npu.gov.ua/news
-  group: state
-  limit: 20
-- name: dmsu.gov.ua (ДМС)
-  url: https://dmsu.gov.ua/news/dms.html
-  group: state
-  limit: 20
-- name: dmsu.gov.ua (ДМС, регіони)
-  url: https://dmsu.gov.ua/news/region.html
-  group: state
-  limit: 20
-- name: nerc.gov.ua (НКРЕКП)
-  url: https://www.nerc.gov.ua/news
-  group: state
-  limit: 20
-- name: dpss.gov.ua (Держпродспоживслужба)
-  url: https://dpss.gov.ua/news
-  group: state
-  limit: 20
-- name: bank.gov.ua (НБУ)
-  url: https://bank.gov.ua/ua/news/all
-  group: state
-  limit: 20
-- name: ukrhydroenergo.ua
-  url: https://uhe.gov.ua/media_tsentr/novyny
-  group: state
-  limit: 20
-- name: naftogaz.com
-  url: https://www.naftogaz.com/news
-  group: state
-  limit: 20
-- name: cvk.gov.ua (ЦВК)
-  url: https://www.cvk.gov.ua/novini.html
-  group: state
-  limit: 20
 - name: 'Google Новини: Вінниця'
   url: https://news.google.com/rss/search?q=%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8F%20when%3A3d&hl=uk&gl=UA&ceid=UA:uk
   group: google
@@ -496,13 +272,6 @@ sources:
   provider: zenodo
   group: science
   min_gap_minutes: 360
-- name: 'Violity: лоти з вінницькою прив''язкою'
-  url: https://violity.com/
-  type: lots_file
-  group: lots
-  file: lots_violity.json
-  label: Violity
-  min_gap_minutes: 1
 - name: 'eBay: лоти з Вінницею в назві'
   url: https://www.ebay.com/
   type: ebay
@@ -569,138 +338,30 @@ sources:
   group: lifestyle
   limit: 60
   min_gap_minutes: 120
-- name: 't.me/kpszsu · Повітряні Сили ЗС'
-  type: telegram
-  channel: kpszsu
-  group: state
-- name: 't.me/UZprymisky · Укрзалізниця: приміські поїзди'
-  type: telegram
-  channel: UZprymisky
-  group: state
 - name: 't.me/ladyzhyn_info · Ладижин Інфо'
   type: telegram
   channel: ladyzhyn_info
 - name: 't.me/UOCVin · Вінницька єпархія УПЦ'
   type: telegram
   channel: UOCVin
-- name: 't.me/vinnichany · Ми Вінничани: Медіацентр'
-  type: telegram
-  channel: vinnichany
-  group: city
-- name: 't.me/V_Zelenskiy_official · Zelenskiy / Official'
-  type: telegram
-  channel: V_Zelenskiy_official
-  group: state
 - name: 't.me/VinnytsiaODA · Вінницька ОДА/ОВА'
   type: telegram
   channel: VinnytsiaODA
-- name: 't.me/vinnitsa_info · Вінниця.info'
-  type: telegram
-  channel: vinnitsa_info
-  group: city
-- name: 't.me/moment_vinnytsia · Вінниця Момент'
-  type: telegram
-  channel: moment_vinnytsia
-  group: city
-- name: 't.me/vinnicatruexa · Труха Вінниця'
-  type: telegram
-  channel: vinnicatruexa
-  group: city
-- name: 't.me/mnb_vinn · Вінниця Місто над Бугом'
-  type: telegram
-  channel: mnb_vinn
-  group: city
 - name: 't.me/suspilne_vinnytsia · Суспільне Вінниця'
   type: telegram
   channel: suspilne_vinnytsia
-- name: 't.me/zakarpatskaODA · Віктор Микита (Закарпаття)'
-  type: telegram
-  channel: zakarpatskaODA
-  group: state
 - name: 't.me/vinrada · Вінницька обласна Рада'
   type: telegram
   channel: vinrada
-- name: 't.me/vinbazar_fast · Новини Вінниця Vinbazar'
-  type: telegram
-  channel: vinbazar_fast
-  group: city
-- name: 't.me/bilozirlarysa · Лариса Білозір'
-  type: telegram
-  channel: bilozirlarysa
-  group: state
-- name: 't.me/Koretskyi_official · Сергій Корецький'
-  type: telegram
-  channel: Koretskyi_official
-  group: state
-- name: 't.me/svyrydenkoy · Юлія Свириденко'
-  type: telegram
-  channel: svyrydenkoy
-  group: state
-- name: 't.me/Ukrenergo · Укренерго'
-  type: telegram
-  channel: Ukrenergo
-  group: state
 - name: 't.me/NataliaZabolotna_VinODA · Наталія Заболотна ОВА'
   type: telegram
   channel: NataliaZabolotna_VinODA
-- name: 't.me/I_Vyhivskyi · Іван Вигівський МВС'
-  type: telegram
-  channel: I_Vyhivskyi
-  group: state
-- name: 't.me/DPSUkr · ДПСУ'
-  type: telegram
-  channel: DPSUkr
-  group: state
-- name: 't.me/UA_Military_Police · Військова служба правопорядку ЗСУ'
-  type: telegram
-  channel: UA_Military_Police
-  group: state
-- name: 't.me/minjustofficial · Мін''юст'
-  type: telegram
-  channel: minjustofficial
-  group: state
-- name: 't.me/zatyshnoVinnytsia · Затишно space Вінниця'
-  type: telegram
-  channel: zatyshnoVinnytsia
-  group: city
-- name: 't.me/i_mariupol_vin · ЯМаріуполь. Вінниця'
-  type: telegram
-  channel: i_mariupol_vin
-  group: city
-- name: 't.me/dmytro_lubinetzs · Омбудсман Лубінець'
-  type: telegram
-  channel: dmytro_lubinetzs
-  group: state
-- name: 't.me/vinnytsia_city_court · Вінницький міський суд'
-  type: telegram
-  channel: vinnytsia_city_court
-  group: city
-- name: 't.me/Koord_shtab · Координаційний штаб (полонені)'
-  type: telegram
-  channel: Koord_shtab
-  group: state
-- name: 't.me/borzova_i_n · Ірина Борзова'
-  type: telegram
-  channel: borzova_i_n
-  group: state
 - name: 't.me/bershad_sos · Бершадська ТГ'
   type: telegram
   channel: bershad_sos
-- name: 't.me/MinInfraUA · Мінрозвитку (МінІнфра)'
-  type: telegram
-  channel: MinInfraUA
-  group: state
-- name: 't.me/KlymenkoUA_Official · Ігор Клименко (МВС)'
-  type: telegram
-  channel: KlymenkoUA_Official
-  group: state
 - name: 't.me/kryzhopilinfo · Крижопільська громада'
   type: telegram
   channel: kryzhopilinfo
-- name: 't.me/morgunovofficial · Сергій Моргунов'
-  type: telegram
-  channel: morgunovofficial
-  group: city
 - name: 't.me/koziatynskamiskarada · Козятинська міськрада'
   type: telegram
   channel: koziatynskamiskarada
@@ -710,50 +371,18 @@ sources:
 - name: 't.me/meteovnua · Прогноз погоди ЦГМ'
   type: telegram
   channel: meteovnua
-- name: 't.me/dou_vinnytsia · dou_vinnytsia'
-  type: telegram
-  channel: dou_vinnytsia
-  group: city
-- name: 't.me/SBUkr · СБУ'
-  type: telegram
-  channel: SBUkr
-  group: state
-- name: 't.me/district_vn · Вінницько-Хутірський СО ВМР'
-  type: telegram
-  channel: district_vn
-  group: city
 - name: 't.me/patrolpolice_vinnytsia · Патрульна поліція Вінницької області'
   type: telegram
   channel: patrolpolice_vinnytsia
-- name: 't.me/energyofukraine · МІНЕНЕРГО'
-  type: telegram
-  channel: energyofukraine
-  group: state
 - name: 't.me/PohodaNatalka · Погода від Наталки Діденко'
   type: telegram
   channel: PohodaNatalka
-- name: 't.me/vas_gov_ua · Вінницький апеляційний суд'
-  type: telegram
-  channel: vas_gov_ua
-  group: city
-- name: 't.me/andrewkovalov · Андрій Ковальов'
-  type: telegram
-  channel: andrewkovalov
-  group: city
 - name: 't.me/igorsmelyansky · Igor Smelyansky'
   type: telegram
   channel: igorsmelyansky
 - name: 't.me/vingaz · Вінницька філія Газмережі'
   type: telegram
   channel: vingaz
-- name: 't.me/vinnytsiawolves · Vinnytsia Wolves'
-  type: telegram
-  channel: vinnytsiawolves
-  group: city
-- name: 't.me/vinvoda_info · Вінницяобленводоканал'
-  type: telegram
-  channel: vinvoda_info
-  group: city
 - name: 't.me/vinnytsia_ocu · Вінницько-Барська єпархія ПЦУ'
   type: telegram
   channel: vinnytsia_ocu
@@ -763,48 +392,12 @@ sources:
 - name: 't.me/footballvinnytsia · Футбольна Вінниччина'
   type: telegram
   channel: footballvinnytsia
-- name: 't.me/Vinnytsia_to_go · Моя Вінниця Афіша'
-  type: telegram
-  channel: Vinnytsia_to_go
-  group: city
-- name: 't.me/vinn_maf · Вінницька міська асоціація футболу'
-  type: telegram
-  channel: vinn_maf
-  group: city
 - name: 't.me/AFVO_official · Асоціація футзалу Вінницької області'
   type: telegram
   channel: AFVO_official
-- name: 't.me/ukrposhta_news · Укрпошта News'
-  type: telegram
-  channel: ukrposhta_news
-  group: state
-- name: 't.me/roadcontrolvn · Дорожний Контроль Вінниця'
-  type: telegram
-  channel: roadcontrolvn
-  group: city
-- name: 't.me/vmrdsp · Департамент соцполітики ВМР'
-  type: telegram
-  channel: vmrdsp
-  group: city
-- name: 't.me/VolodymyrGroysman · Volodymyr Groysman'
-  type: telegram
-  channel: VolodymyrGroysman
-  group: state
-- name: 't.me/centr_hotovnosti_vinnytsia · Центр готовності цивільних Вінниця'
-  type: telegram
-  channel: centr_hotovnosti_vinnytsia
-  group: city
 - name: 't.me/vinnitsaboxing · Федерація боксу Вінницької області'
   type: telegram
   channel: vinnitsaboxing
-- name: 't.me/VinProstir · Простір для дітей, молоді та сімей'
-  type: telegram
-  channel: VinProstir
-  group: city
-- name: 't.me/NyvaVinnytsya · ФК Нива Вінниця'
-  type: telegram
-  channel: NyvaVinnytsya
-  group: city
 - name: 't.me/vinnrff · ВРАФ Вінницька районна асоціація футболу'
   type: telegram
   channel: vinnrff
@@ -814,11 +407,3 @@ sources:
 - name: 't.me/vinmol_dsmp · Вінниччина молодіжна ДСМП'
   type: telegram
   channel: vinmol_dsmp
-- name: 't.me/podzharenkokateryna · Катерина Поджаренко'
-  type: telegram
-  channel: podzharenkokateryna
-  group: state
-- name: 't.me/OleksiiKuleba · Олексій Кулеба'
-  type: telegram
-  channel: OleksiiKuleba
-  group: state

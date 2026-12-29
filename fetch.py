@@ -1324,6 +1324,7 @@ def main():
     old = {k: v for k, v in old.items()
            if not (v.get("group") in (None, "", "oblast", "city", "state") and v.get("source") not in _names)}
 
+    old = {k: v for k, v in old.items() if not str(v.get("source") or "").startswith("Violity")}
     _gids = {g["id"] for g in cfg["groups"]} | {"oblast"}
     old = {k: v for k, v in old.items() if (v.get("group") or "oblast") in _gids}   # вкладку прибрано з конфігу → її записи теж
 
