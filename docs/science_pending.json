@@ -1,4 +1,89 @@
 {
-"generated": "2026-12-29T12:18:57.980538+00:00",
-"items": []
+"generated": "2026-12-29T14:54:55.843554+00:00",
+"items": [
+{
+"id": "e0439ec2a05d1641",
+"source": "Crossref: автори з Вінниці",
+"title": "A COMPREHENSIVE ASSESSMENT OF THE DEVELOPMENT OF THE FINTECH ECOSYSTEM AS A DETERMINANT OF MACROECONOMIC STABILITY",
+"link": "https://doi.org/10.35774/jee2026.04.867",
+"published": "2026-12-29T14:57:35.521177+00:00"
+},
+{
+"id": "e80579663f2c89a4",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "ASSESSMENT OF PULMONARY INTERSTITIAL SYNDROME SEVERITY IN COVID-19 USING LUNG ULTRASOUND: ASSOCIATIONS WITH CLINICAL AND DEMOGRAPHIC FACTORS",
+"link": "https://doi.org/10.31612/2616-4868.8.2026.10",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "9b62b9d662db648f",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "THE ROLE OF HMGB1 PROTEIN IN THE DEVELOPMENT OF DIABETIC RETINOPATHY",
+"link": "https://doi.org/10.31612/2616-4868.8.2026.22",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "bb1d1abca9341c75",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "AGE-RELATED FEATURES OF THE TRANSFORMATION OF PSYCHOPHYSIOLOGICAL FUNCTIONS OF MILITARY PERSONNEL AFTER PARTICIPATION IN COMBAT OPERATIONS",
+"link": "https://doi.org/10.31612/2616-4868.8.2026.08",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "086f612fe0418ecc",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Selecting O-RAN Testbeds for Performance Bottleneck Experiments under Incomplete Evidence",
+"link": "https://doi.org/10.5281/zenodo.25721473",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "9f703e812c85d26f",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "MATHEMATICAL MODELLING OF THE HYDRAULIC DRIVE OF A MOBILE PLATFORM WITH AN ANTI-SLIP DEVICE",
+"link": "https://doi.org/10.32782/1994-4691-2026-2-78-7",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "406d20c71b6af0f6",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "OUTCOMES OF EMERGENCY LAPAROSCOPIC CHOLECYSTECTOMY IN PATIENTS WITH CHOLELITHIASIS COMPLICATED BY COMORBID OBESITY",
+"link": "https://doi.org/10.24061/2413-4260.xvi.4.62.2026.23",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "af8ca274ecf40556",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "DIAGNOSIS OF CHRONIC PELVIC PAIN IN ADOLESCENT GIRLS AS A MULTIDISCIPLINARY PROBLEM",
+"link": "https://doi.org/10.24061/2413-4260.xvi.4.62.2026.18",
+"published": "2026-12-24T00:00:00+00:00"
+},
+{
+"id": "1c7f3e250cdb09ab",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Changes in the morphology of abdominal cavity tissues under the influence of abdominal VAC-therapy following penetrating gunshot wounds of the abdomen",
+"link": "https://doi.org/10.31393/morphology-journal-2026-32(4)-04",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "16c19b880283e51e",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "MECHANISMS FOR THE PUBLIC ADMINISTRATION OF VOCATIONAL (TECHNICAL AND VOCATIONAL) EDUCATION IN UKRAINE",
+"link": "https://doi.org/10.62664/cpa.2026.02.04",
+"published": "2026-12-21T00:00:00+00:00"
+},
+{
+"id": "fbaaaf7c83262bc8",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "SUPERVISION AS A PUBLIC MANAGEMENT MECHANISM IN THE MENTAL HEALTH SYSTEM: QUALITY ASSURANCE AND PREVENTION OF STAFF BURNOUT",
+"link": "https://doi.org/10.62664/cpa.2026.02.07",
+"published": "2026-12-21T00:00:00+00:00"
+},
+{
+"id": "25baa6e559e61324",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Development of emotional regulation in socially inclusive educational environment in higher education",
+"link": "https://doi.org/10.29276/redapeci.2026.26.325578.76-90",
+"published": "2026-12-01T00:00:00+00:00"
+}
+]
 }
