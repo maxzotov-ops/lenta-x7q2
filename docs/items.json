@@ -737,24 +737,6 @@
    "cursor": null
   },
   {
-   "source": "t.me/vinnpol",
-   "ok": true,
-   "count": 6,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798618995,
-   "cursor": null
-  },
-  {
-   "source": "t.me/SCzatoryVinnytsia",
-   "ok": true,
-   "count": 20,
-   "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798618995,
-   "cursor": null
-  },
-  {
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "ok": true,
    "count": 30,
@@ -926,12 +908,30 @@
    "cursor": null
   },
   {
+   "source": "t.me/vinnpol",
+   "ok": true,
+   "count": 6,
+   "via": "telegram",
+   "sec": 0.5,
+   "ts": 1798619450,
+   "cursor": null
+  },
+  {
+   "source": "t.me/SCzatoryVinnytsia",
+   "ok": true,
+   "count": 20,
+   "via": "telegram",
+   "sec": 0.7,
+   "ts": 1798619450,
+   "cursor": null
+  },
+  {
    "source": "t.me/ladyzhyn_info · Ладижин Інфо",
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798619011,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -939,8 +939,8 @@
    "ok": true,
    "count": 2,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619012,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -948,17 +948,17 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619012,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
    "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798619012,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -966,8 +966,8 @@
    "ok": true,
    "count": 18,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798619012,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -975,8 +975,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798619012,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -984,8 +984,8 @@
    "ok": true,
    "count": 1,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798619012,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -994,7 +994,7 @@
    "count": 15,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1798619012,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1002,8 +1002,8 @@
    "ok": true,
    "count": 13,
    "via": "telegram",
-   "sec": 0.6,
-   "ts": 1798619013,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1012,7 +1012,7 @@
    "count": 11,
    "via": "telegram",
    "sec": 0.6,
-   "ts": 1798619013,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1020,8 +1020,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619013,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1029,8 +1029,8 @@
    "ok": true,
    "count": 11,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619013,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1038,8 +1038,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619013,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1047,8 +1047,8 @@
    "ok": true,
    "count": 12,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798619014,
+   "sec": 0.8,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1056,8 +1056,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619013,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1065,8 +1065,8 @@
    "ok": true,
    "count": 20,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619014,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1074,8 +1074,8 @@
    "ok": true,
    "count": 10,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798619014,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1083,8 +1083,8 @@
    "ok": true,
    "count": 19,
    "via": "telegram",
-   "sec": 0.9,
-   "ts": 1798619014,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1092,8 +1092,8 @@
    "ok": true,
    "count": 16,
    "via": "telegram",
-   "sec": 1.1,
-   "ts": 1798619014,
+   "sec": 0.7,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1101,8 +1101,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798619014,
+   "sec": 0.5,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1110,8 +1110,8 @@
    "ok": true,
    "count": 17,
    "via": "telegram",
-   "sec": 1.0,
-   "ts": 1798619015,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1119,8 +1119,8 @@
    "ok": true,
    "count": 8,
    "via": "telegram",
-   "sec": 0.8,
-   "ts": 1798619014,
+   "sec": 0.6,
+   "ts": 1798619450,
    "cursor": null
   },
   {
@@ -1128,8 +1128,8 @@
    "ok": true,
    "count": 6,
    "via": "telegram",
-   "sec": 0.7,
-   "ts": 1798619014,
+   "sec": 0.5,
+   "ts": 1798619451,
    "cursor": null
   }
  ],
@@ -7245,6 +7245,32 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
+   "id": "f2ec974112a83740",
+   "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
+   "title": "За інформаціює ПС, реактивні БпЛА курсом на Вапнярку, Бершадь, Погребище.",
+   "link": "https://t.me/suspilne_vinnytsia/50178",
+   "published": "2026-12-30T08:25:17+00:00",
+   "summary": "За інформаціює ПС, реактивні БпЛА курсом на Вапнярку, Бершадь, Погребище.",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "918a539da6c17aa6",
+   "source": "t.me/vinrada · Вінницька обласна Рада",
+   "title": "🏍 Вінниччина: реактивні БпЛА курсом на Вапнярку, Бершадь, Погребище",
+   "link": "https://t.me/vinrada/47928",
+   "published": "2026-12-30T08:24:58+00:00",
+   "summary": "🏍 Вінниччина: реактивні БпЛА курсом на Вапнярку, Бершадь, Погребище",
+   "group": "oblast",
+   "mentions": [
+    "вінниччина"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "f541db92e1774544",
    "source": "Crossref: автори з Вінниці",
    "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis",
@@ -7365,125 +7391,6 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
-   "id": "27fd63efc061ed6a",
-   "source": "gaysin-rda.gov.ua",
-   "title": "ГОЛОВАШИЧ Людмила Володимирівна",
-   "link": "https://gaysin-rda.gov.ua/persons/31/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "e6c7f2f99d795065",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Головним управлінням Національної поліції у Вінницькій області оголошено конкурсний відбір кандидатів на службу в поліції із зайняттям вакансій:",
-   "link": "https://gaysin-rda.gov.ua/news/1797858169/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінницькій"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "00d940625ed4100f",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Всеукраїнський конкурс творчих робіт «Я — журналіст!»: запрошують до участі",
-   "link": "https://gaysin-rda.gov.ua/news/1797404984/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "423f7ce9cf5abc9d",
-   "source": "rda-hm.gov.ua",
-   "title": "Працівників виконавчої служби привітали з професійним святом",
-   "link": "https://rda-hm.gov.ua/news/1797602780/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "3adfe72aa1a6d678",
-   "source": "rda-hm.gov.ua",
-   "title": "Україна та Євросоюз підписали меморандум про стратегічне оборонно-промислове партнерство та продовжили «транспортний безвіз» до березня 2029 року",
-   "link": "https://rda-hm.gov.ua/news/1797602209/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "11357a26ff48a041",
-   "source": "rda-hm.gov.ua",
-   "title": "До кінця року всі переговорні кластери про вступ України до Євросоюзу будуть відкриті – Президент за результатами зустрічі з Антоніу Коштою та Урсулою фон дер Ляєн",
-   "link": "https://rda-hm.gov.ua/news/1797602142/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "00b823b2b8b5da14",
-   "source": "rda-hm.gov.ua",
-   "title": "До уваги мешканців міста Козятина та Хмільницького району!",
-   "link": "https://rda-hm.gov.ua/news/1797601711/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "9e8e81533418d194",
-   "source": "rda-hm.gov.ua",
-   "title": "15 Захисників з Вінниччини повернулися з російського полону!",
-   "link": "https://rda-hm.gov.ua/news/1797416014/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [
-    "вінниччини"
-   ],
-   "in_title": true,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
-   "id": "cb5e45ee0b32cd3a",
-   "source": "rda-hm.gov.ua",
-   "title": "2027 рік проголошений Роком економічної безбар’єрності – Олена Зеленська за результатами засідання Національної ради безбар’єрності",
-   "link": "https://rda-hm.gov.ua/news/1797415538/",
-   "published": "2026-12-30T08:20:47.828859+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
-  },
-  {
    "id": "a4e60e2437251ab1",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Продаж права оренди земельної ділянки сільськогосподарського призначення на земельних торгах у формі аукціону, площею - 2,7436 га, кадастровий номер 0520485800:03:004:0152, за цільовим призначенням: для ведення фермерського господарства (код - 01.02 КВЦПЗ), що розташована на території Бершадської міської територіальної громади за межами населеного пункту с. Війтівка, Гайсинського району, Вінницької області.",
@@ -7550,6 +7457,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "89b91b58df5a33a4",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Brakuje ci miejsca w telefonie? Wystarczy kilka minut, by je odzyskać",
+   "link": "https://kobieta.onet.pl/jak-zwolnic-miejsce-w-telefonie-proste-sposoby-na-iphonea-i-androida/bx1glen",
+   "published": "2026-12-30T08:15:20+00:00",
+   "summary": "Świąteczne zdjęcia, nagrania z rodzinnych spotkań, zrzuty ekranu i pliki przesyłane przez komunikatory potrafią skutecznie zapełnić pamięć telefonu. Gdy na ekranie pojawia się komunikat o braku miejsca, nie trzeba od razu wykupywać dodatkowej przestrzeni w chmurze. Wystarczy zajrzeć do kilku miejsc, o których na co dzień często zapominamy.",
+   "group": "lifestyle",
+   "tags": [
+    "Техніка"
+   ],
+   "title_uk": "Бракує місця в телефоні? Як звільнити його за кілька хвилин",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "1b4e7e8853eb7b2d",
@@ -7743,6 +7666,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "f78e0a0c2d195354",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "\"Jeśli tego nie zrobię, wydarzy się coś złego\". Tak OCD przejmuje kontrolę nad całym życiem",
+   "link": "https://kobieta.onet.pl/wiadomosci/to-meczacy-perfekcjonizm-jedna-osoba-na-50-zmaga-sie-z-tym-zaburzeniem/6ehe7hm",
+   "published": "2026-12-30T07:59:00+00:00",
+   "summary": "Skóra na dłoniach Mai wygląda, jakby nosiła czerwone rękawiczki. Zimą pęka do krwi, ale chwilę po nałożeniu kremu nawilżającego znów idzie je umyć. Maciej przed wyjściem z domu fotografuje, jak zamyka drzwi na klucz, a mimo to potrafi zawrócić z drogi do pracy, żeby upewnić się, czy na pewno to zrobił. To nie perfekcjonizm, lecz choroba, która podporządkowuje codzienność lękowi, natrętnym myślom i wyczerpującym rytuałom. Przypominamy tekst opublikowany pierwotnie w lipcu br.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "«Якщо я цього не зроблю, станеться щось погане»: як ОКР бере життя під контроль",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "ae7e7e00c6dac9d2",
@@ -7968,6 +7907,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "a81b75938e87cf6f",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Szumy uszne nie zawsze mają związek ze słuchem. Jest inna częsta przyczyna",
+   "link": "https://kobieta.onet.pl/senior/szumy-uszne-nie-zawsze-maja-zwiazek-ze-sluchem-jest-inna-czesta-przyczyna/eyewht7",
+   "published": "2026-12-30T07:13:24+00:00",
+   "summary": "Mogą stać za nimi zaburzenia w uchu, nerwie słuchowym lub mózgu. U części osób szumy pojawiają się mimo prawidłowego słuchu.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Шум у вухах не завжди пов'язаний зі слухом: є інша поширена причина",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "a6e7ab486801ced4",
@@ -8374,6 +8329,22 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
+   "id": "6fd4d4c05bb12c66",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Nowatorski system treningowy dla zapracowanych. Zdrowie w zasięgu ręki",
+   "link": "https://kobieta.onet.pl/uroda/twarz-i-cialo/trening-bez-silowni-i-sprzetu-nowe-cwiczenia-ktore-daja-swietne-efekty/25gj3md",
+   "published": "2026-12-30T06:35:00+00:00",
+   "summary": "Zamiast godzin spędzonych na siłowni wybierz ruch w przerwach między codziennymi obowiązkami.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Новаторська система тренувань для зайнятих",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "c788e14ea9ffe56c",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Вінницька обл., Вінницький р-н, с. Пилява, вул. Гоголя, 1. Оренда – будівля площею 34,40 кв. м (В)",
@@ -8548,6 +8519,22 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
+   "id": "a577bce7f71d76b6",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Käsespätzle: So gelingt der herzhafte Klassiker aus der Heißluftfritteuse",
+   "link": "https://www.fr.de/ratgeber/einfach-tasty/kaesespaetzle-aus-der-heissluftfritteuse-der-herzhafte-klassiker-zr-94650390.html",
+   "published": "2026-12-30T06:15:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Кезешпецле в аерофритюрниці: як приготувати ситну класику",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "155cf9056bf0517b",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Вінницька обл., Гайсинський р-н, с. Капустяни, вул. Аграрна, 1. Оренда – група приміщень нежитлової будівлі площею 33,00 кв. м (В)",
@@ -8670,6 +8657,22 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
+   "id": "4d08bcfaecdcbf5d",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Prosty sekret piekarza na świeży chleb. Nie sczerstwieje przez wiele dni",
+   "link": "https://kobieta.onet.pl/dom/kuchnia/prosty-sekret-piekarza-na-swiezy-chleb-nie-sczerstwieje-przez-wiele-dni/bl197be",
+   "published": "2026-12-30T06:10:00+00:00",
+   "summary": "Papierowa torebka to dobry wybór, ale warto jeszcze dodatkowo zabezpieczyć pieczywo.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Простий секрет пекаря: як зберегти хліб свіжим багато днів",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "b382b35523853775",
    "source": "Google Новини: Вінниччина",
    "title": "Гончарна майстерня ветерана Івана Шостака на Вінниччині - Резонанс UA",
@@ -8694,6 +8697,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T07:28:13.873204+00:00"
+  },
+  {
+   "id": "5ab3e9c5df9b7d73",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Silvester mit Pferden: So schützen Sie Ihr Tier vor Stress und Gefahren",
+   "link": "https://www.fr.de/ratgeber/tiere/silvester-pferde-pferdehalter-tiere-feuerwerk-stress-kolik-zr-94657624.html",
+   "published": "2026-12-30T06:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Безпека"
+   ],
+   "title_uk": "Новий рік із кіньми: як уберегти тварину від стресу й небезпеки",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "41c9d327f09f1665",
@@ -8732,6 +8751,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "3a189268ea871fff",
+   "source": "Interia Porady (PL)",
+   "title": "Wielki test smaku awokado. Ma być pyszne po kwadransie",
+   "link": "https://kobieta.interia.pl/porady/news-sprawdzam-kolezanka-z-pracy-dala-mi-pomysl-na-awokado-ma-byc,nId,23593560",
+   "published": "2026-12-30T05:35:04+00:00",
+   "summary": "Kupiliście twarde jak kamień awokado w sklepie? Teraz nie pozostaje nic innego, jak tylko czekać, aż dojrzeje i będzie nadawało się do jedzenia. W internecie jest mnóstwo porad na to, jak przyspieszyć jego dojrzewanie, ale moja redakcyjna koleżanka podesłała mi jeden patent. Jeśli wierzyć temu, co znalazła w sieci, wystarczy tylko 15 minut, aby awokado było gotowe do spożycia. Jak będzie naprawdę? Sprawdzam!",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Великий тест авокадо на смак: чи справді воно готове за чверть години",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "72feb99a196caf00",
@@ -8958,6 +8993,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
+  },
+  {
+   "id": "01ca4361b989f05f",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Warum Ihr Ficus gerade so viele Blätter abwirft: typische Winter-Fehler und einfache Lösung",
+   "link": "https://www.fr.de/ratgeber/garten/ficus-verliert-blaetter-diese-tipps-retten-benjamini-und-gummibaum-zr-94656370.html",
+   "published": "2026-12-30T04:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Сад"
+   ],
+   "title_uk": "Чому фікус скидає листя взимку: типові помилки та прості рішення",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "9252bbe92efbbf9d",
@@ -9370,7 +9421,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Комплексна оцінка розвитку фінтех-екосистеми як чинника макроекономічної стабільності"
   },
   {
    "id": "12002e8129a3b0e6",
@@ -9479,6 +9531,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "c8d1557fb61fe871",
+   "source": "Lifehacker (US)",
+   "title": "YouTube Might Doxx You When You Share Links, but You Can Stop It",
+   "link": "https://lifehacker.com/tech/youtube-may-doxx-you-when-you-share-links?utm_medium=RSS",
+   "published": "2026-12-29T22:00:00+00:00",
+   "summary": "Turn off this setting to keep your profile private.",
+   "group": "lifestyle",
+   "tags": [
+    "Техніка"
+   ],
+   "title_uk": "YouTube може розкрити вашу особу, коли ви ділитеся посиланнями: як цьому запобігти",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "d5fe1974389fed69",
@@ -10509,6 +10577,22 @@
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
   },
   {
+   "id": "aee4214c3f1f3326",
+   "source": "Lifehacker (US)",
+   "title": "How 'Exercise Snacking' Can Finally Help You Build a Workout Habit",
+   "link": "https://lifehacker.com/health/how-exercise-snacking-can-get-you-into-working-out?utm_medium=RSS",
+   "published": "2026-12-29T17:20:45+00:00",
+   "summary": "Use a habit tracker to give your new resolution a little backup.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "«Перекуси» вправами: як нарешті виробити звичку тренуватися",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "e74eb3391afaf07e",
    "source": "Google Новини: Вінниччина",
    "title": "Нові ігри та обладнання допоможуть маленьким ладижинцям розвивати мовлення. Читайте на UKR.NET - Ukr.net",
@@ -10808,6 +10892,22 @@
    "first_seen": "2026-12-26T18:00:29.474314+00:00"
   },
   {
+   "id": "78ab3e81d94035dd",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Raclette stressfrei vorbereiten: Was Sie schon am Vortag schnippeln und vorkochen können",
+   "link": "https://www.fr.de/ratgeber/einfach-tasty/raclette-am-vortag-vorbereiten-zutaten-vorkochen-und-schneiden-zr-94651302.html",
+   "published": "2026-12-29T16:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Раклет без метушні: що нарізати й приготувати напередодні",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "13aa2330e9e563c7",
    "source": "t.me/suspilne_vinnytsia · Суспільне Вінниця",
    "title": "Із окупованого Херсона до Вінниці Світлана Мурашова переїхала у 2022 році, маючи із собою лише валізу та кота. Усе…",
@@ -10915,6 +11015,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-29T21:48:33.489193+00:00"
+  },
+  {
+   "id": "27288fd2fc945b6d",
+   "source": "t-online Leben (DE)",
+   "title": "Aujeszkysche Krankheit: Was Hundehalter über die \"Pseudowut\" wissen müssen",
+   "link": "https://www.t-online.de/leben/aktuelles/id_101596512/aujeszkysche-krankheit-was-hundehalter-ueber-die-pseudowut-wissen-muessen.html",
+   "published": "2026-12-29T15:28:09+00:00",
+   "summary": "Eine Krankheit beunruhigt Hundehalter in mehreren Regionen Deutschlands. Der Verlauf ist rasant und endet für die Tiere fast immer tödlich.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Хвороба Ауєскі («псевдосказ»): що треба знати власникам собак",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "7175c46a302d94c3",
@@ -11037,6 +11153,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-29T14:54:55.843554+00:00"
+  },
+  {
+   "id": "ebf5da53bc655ab9",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Die gesundheitlichen Vorteile von Mandarinen – und was sie von Clementinen unterscheidet",
+   "link": "https://www.fr.de/ratgeber/fitness/wie-gesund-sind-mandarinen-naehrwerte-wirkung-im-check-zr-94656215.html",
+   "published": "2026-12-29T14:51:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Чим корисні мандарини і чим вони відрізняються від клементинів",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "cf91abc28559a29b",
@@ -11184,6 +11316,22 @@
    "first_seen": "2026-12-29T14:54:55.843554+00:00"
   },
   {
+   "id": "a861bf5b42622552",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Jak zapewnić dziecku dobrą edukację, nie mając na to fortuny?",
+   "link": "https://kobieta.onet.pl/wiadomosci/jak-zapewnic-dziecku-dobra-edukacje-nie-majac-na-to-fortuny/jdh71fn",
+   "published": "2026-12-29T14:35:24+00:00",
+   "summary": "Dziecko chciałoby uczyć się hiszpańskiego, spróbować programowania, pojechać na wakacyjny obóz naukowy. Rodzice przeglądają oferty, sprawdzają ceny i zastanawiają się, z czego w tym roku trzeba będzie zrezygnować. Trudno nie zadać sobie przy tym pytania: czy dziecko, którego rodziców stać na więcej, będzie miało w przyszłości większe szanse?",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Як дати дитині хорошу освіту, не маючи великих статків",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "69cdbf1869290b67",
    "source": "tulchin-rda.gov.ua",
    "title": "Для воїнів 141-ї окремої механізованої бригади передали необхідну техніку",
@@ -11287,6 +11435,22 @@
    "first_seen": "2026-12-29T14:54:55.843554+00:00"
   },
   {
+   "id": "bb77da4b96beec91",
+   "source": "Interia Porady (PL)",
+   "title": "Deszczowy sylwester? Tak się ubierz, by nie rezygnować z elegancji",
+   "link": "https://kobieta.interia.pl/moda/news-jak-wygladac-elegancko-w-deszczowego-sylwestra-unikaj-tych-m,nId,23593729",
+   "published": "2026-12-29T14:20:02+00:00",
+   "summary": "Masz już przygotowaną sylwestrową kreację, ale patrząc na prognozy pogody, zaczynasz się zastanawiać, czy satynowa sukienka i ulubione czółenka to na pewno dobry pomysł? Według prognoz IMGW w części Polski ostatni dzień roku może być deszczowy. Na szczęście nie musisz rezygnować z eleganckiej stylizacji, choć kilka drobnych zmian pozwoli ci uniknąć modowych wpadek.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Дощова новорічна ніч: як одягнутися, не жертвуючи елегантністю",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "6597d3d11e8b8f52",
    "source": "shargorod-miskrada.gov.ua",
    "title": "Андрійчук Павло Петрович – воїн, який у нашій пам'яті назавжди залишиться там, де зберігаються спогади і зупиняється час...",
@@ -11353,6 +11517,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T14:54:55.843554+00:00"
+  },
+  {
+   "id": "6bccffd4b30d6618",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Gdy za oknem huczą petardy, pies przeżywa koszmar. Eksperci mówią, jak mu pomóc",
+   "link": "https://kobieta.onet.pl/wiadomosci/jak-pomoc-psu-przetrwac-sylwestra-porady-trenerki-psychologa-i-weterynarza/z4stzbl",
+   "published": "2026-12-29T14:14:40+00:00",
+   "summary": "Kiedy na zewnątrz wybuchają petardy, dla wielu psów zaczyna się prawdziwy koszmar. Zwierzęta drżą ze strachu, chowają się po kątach i odmawiają wyjścia na spacer. To, co dla ludzi jest radosnym powitaniem Nowego Roku, dla czworonogów oznacza ogromny stres. Dziennik \"BILD\" poprosił o radę ekspertów — trenerkę psów, psychologa zwierzęcego oraz lekarza weterynarii. Dzięki odpowiedniemu przygotowaniu można sprawić, że pies znacznie lepiej przetrwa noc sylwestrową.",
+   "group": "lifestyle",
+   "tags": [
+    "Безпека"
+   ],
+   "title_uk": "Коли за вікном гримлять петарди, собака переживає жах: як йому допомогти",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "c2a9cc7244b50ea5",
@@ -11474,6 +11654,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T14:54:55.843554+00:00"
+  },
+  {
+   "id": "6783771ce5504225",
+   "source": "t-online Leben (DE)",
+   "title": "Eierlikör für Hunde an Silvester? Dieser Tipp ist gefährlich",
+   "link": "https://www.t-online.de/leben/familie/haustiere-tiere/id_100562376/eierlikoer-fuer-hunde-an-silvester-dieser-tipp-ist-gefaehrlich-.html",
+   "published": "2026-12-29T14:01:30+00:00",
+   "summary": "An Silvester leiden viele Hunde unter dem lauten Feuerwerk. Einige Hundeexperten haben dagegen einen unkonventionellen Tipp: Eierlikör. Warum das keine gute Idee ist.",
+   "group": "lifestyle",
+   "tags": [
+    "Безпека"
+   ],
+   "title_uk": "Яєчний лікер для собаки на Новий рік? Чому ця порада небезпечна",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "9ea0aec8e787b1f2",
@@ -12109,34 +12305,6 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
-   "id": "db5a74d209288fbd",
-   "source": "shpykivska-gromada.gov.ua",
-   "title": "Як отримати витяг з реєстру територіальної громади про місце реєстрації",
-   "link": "https://shpykivska-gromada.gov.ua/news/1797512667/",
-   "published": "2026-12-29T12:18:57.980538+00:00",
-   "summary": "",
-   "group": "oblast",
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-29T12:18:57.980538+00:00"
-  },
-  {
-   "id": "fcafe781881aeaf9",
-   "source": "gaysin-rda.gov.ua",
-   "title": "Триває конкурс з відбору адвокатів для надання безоплатної правничої допомоги: заявки приймаються до 23 грудня",
-   "link": "https://gaysin-rda.gov.ua/news/1797404627/",
-   "published": "2026-12-29T12:18:57.980538+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [
-    "вінницькій",
-    "вінниччини"
-   ],
-   "in_title": false,
-   "first_seen": "2026-12-29T12:18:57.980538+00:00"
-  },
-  {
    "id": "831188b914282e98",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Фасадна ділянка 2 га на трасі Київ-Чоп",
@@ -12244,6 +12412,22 @@
    "first_seen": "2026-12-29T21:48:33.489193+00:00"
   },
   {
+   "id": "4f618e685587d641",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Wystarczy zmienić jeden nawyk podczas mycia. Cienkie włosy ci podziękują",
+   "link": "https://kobieta.onet.pl/uroda/odwrocone-mycie-wlosow-to-hit-ekspert-wyjasnia-na-czym-polega/pjv7c90",
+   "published": "2026-12-29T12:08:17+00:00",
+   "summary": "Szampon, odżywka, suszenie i odrobina olejku — tak wygląda pielęgnacja włosów wielu z nas. Nie zawsze jednak taka rutyna sprawdza się w przypadku cienkich pasm, które łatwo obciążyć nadmiarem kosmetyków. Fryzjer László Hajas proponuje inne rozwiązanie: odwrócone mycie włosów. Wystarczy zmienić kolejność nakładania produktów, by uzyskać pożądany efekt.",
+   "group": "lifestyle",
+   "tags": [
+    "Побут"
+   ],
+   "title_uk": "Одна зміна у звичці мити голову, за яку подякує тонке волосся",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "98ef472215c140bc",
    "source": "Google Новини: Вінниця",
    "title": "Від прогулянок Калічею до Маланки й замку Радомисль: Офіс туризму Вінниці анонсував січневі мандрівки - Вінниця Преспоінт",
@@ -12285,6 +12469,54 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "239de1c1467bb4fb",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Ryż basmati czy jaśminowy? Wskazujemy najlepszy wybór",
+   "link": "https://kobieta.onet.pl/dom/kuchnia/ryz-basmati-czy-jasminowy-wskazujemy-najlepszy-wybor/ygn4dth",
+   "published": "2026-12-29T12:03:59+00:00",
+   "summary": "Basmati sprawdzi się w daniach indyjskich i śródziemnomorskich, natomiast jaśminowy lepiej nadaje się do dań z woka. Najważniejszy jest jednak sposób gotowania.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Рис басматі чи жасмин: який краще обрати",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "907ca2ca48ac4379",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Hund über Feiertage in Not? So finden Sie jetzt den Tierarzt-Notdienst",
+   "link": "https://www.fr.de/ratgeber/tiere/hund-feiertage-in-not-so-finden-sie-den-tierarzt-notdienst-tipps-nummern-experte-zr-94648984.html",
+   "published": "2026-12-29T12:01:32+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Собаці стало зле на свята: як знайти чергового ветеринара",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "9b42cd3e14674948",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Siedem prawd o zdradach, o których nikt nie myśli – dopóki nie jest za późno",
+   "link": "https://kobieta.onet.pl/wiadomosci/7-prawd-o-zdradach-o-ktorych-nikt-nie-mysli-dopoki-nie-jest-za-pozno/9k7rtl8",
+   "published": "2026-12-29T12:01:13+00:00",
+   "summary": "— Moja pierwsza myśl to: kłamał przez wszystkie te wakacje, święta, urodziny! — wspomina moment, gdy dowiedziała się o zdradzie męża 45-letnia Jenny. Dramatyczna rzeczywistość niewierności często uderza dopiero po fakcie. Zastanów się nad poniższymi punktami, jeśli kusi cię skok w bok.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Сім істин про зради, про які не думають, доки не стане запізно",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "21dc91a53c45d34b",
@@ -12859,6 +13091,38 @@
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
   },
   {
+   "id": "9d87e986e00081ae",
+   "source": "Chip Praxistipps (DE)",
+   "title": "News 29.12.2026 Alle reden über Superfood: Oma hatte die bessere Ernährung Omas Küchentipps sind aktueller denn je: Saisonale und regionale Lebensmittel wie Kohl oder Hülsenfrüchte versorgen den Körper mit wichtigen...",
+   "link": "https://praxistipps.chip.de/news/supermaerkte-lebensmittel/alle-reden-ueber-superfood-oma-hatte-die-bessere-ernaehrung_c189718e-2260-43d2-9d96-fe6ec681b9af.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Усі говорять про суперфуди, а бабуся харчувалася краще: чому її поради знову актуальні",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "e730a8e81d22accc",
+   "source": "Chip Praxistipps (DE)",
+   "title": "mit Video News 29.12.2026 Vorsicht bei Silent Calls: Wenn das Telefon klingelt und niemand dran ist Hinter stummen Anrufen steckt oft kein Versehen, sondern eine Methode von Kriminellen, die Ihre Telefonnummer für Betrug nutzen wollen. Wie ...",
+   "link": "https://praxistipps.chip.de/news/cyber-security/vorsicht-bei-silent-calls-wenn-das-telefon-klingelt-und-niemand-dran-ist_74d1d7d6-91e2-4d28-9746-7833c80c8926.html",
+   "published": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Безпека"
+   ],
+   "title_uk": "Телефон дзвонить, а в слухавці тиша: чому варто остерігатися «мовчазних» дзвінків",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "4052f3abd2da58b3",
    "source": "Google Новини: Вінниця",
    "title": "Порятунок поранених: перші хвили після удару по Якушинцях (Відео) | Всі Новини Вінниці - Vinbazar.com",
@@ -13049,6 +13313,38 @@
    "first_seen": "2026-12-22T20:23:37.320386+00:00"
   },
   {
+   "id": "8a7f72127af1bdf7",
+   "source": "Interia Porady (PL)",
+   "title": "Gdzie wyrzucić starą, plastikową choinkę? Wybierz prawidłowy kontener",
+   "link": "https://kobieta.interia.pl/porady/news-wyrzucasz-sztuczna-choinke-po-swietach-uwazaj-bo-mozesz-pope,nId,23579513",
+   "published": "2026-12-29T11:29:26+00:00",
+   "summary": "Wielu z nas po świętach zastanawia się, co zrobić z wysłużonym sztucznym drzewkiem. Okazuje się, że wrzucenie go do żółtego kontenera to poważny błąd, za który możemy zapłacić. Sprawdź, jak postępować ze zużytymi ozdobami zgodnie z zasadami segregacji.",
+   "group": "lifestyle",
+   "tags": [
+    "Побут"
+   ],
+   "title_uk": "Куди викинути стару пластикову ялинку: який контейнер обрати",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "822dfffe1aec236a",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Czy powinno się mówić \"smacznego\"? Ekspertka zwraca uwagę na ważną rzecz",
+   "link": "https://kobieta.onet.pl/warto-wiedziec/czy-powinno-sie-mowic-smacznego-ekspertka-zwraca-uwage-na-wazna-rzecz/nq7edjq",
+   "published": "2026-12-29T11:22:48+00:00",
+   "summary": "Dla jednych odruchowy zwrot przy jedzeniu, dla innych oznaka braku taktu. Czy powinno się mówić \"smacznego\" przy stole? Ekspertka od savoir-vivre zwraca uwagę, że ślepe stosowanie zasad nie ma nic wspólnego z elegancją.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Чи варто казати «смачного»? Експертка звертає увагу на важливу деталь",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "ef4f84860fe40366",
    "source": "Prozorro.Sale: аукціони Вінниччини",
    "title": "Аукціон зі зниженням стартової орендної плати на 20% оренда частини одноповерхової будівлі складу ангарного типу, площею 5 927,70 кв.м, що знаходиться за адресою: Вінницька обл., Вінницький р-н, селищна рада Стрижавська, урочище Гонти, 45Д. Мета використання: розміщення складу, або розміщення складу з виробництвом та офісними приміщеннями.",
@@ -13116,6 +13412,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "df674b5b8d3b8b19",
+   "source": "t-online Leben (DE)",
+   "title": "Haustiere an Silvester schützen: Diese Tipps senken Stress und Risiko",
+   "link": "https://www.t-online.de/leben/familie/haustiere-tiere/id_85013372/haustiere-an-silvester-schuetzen-diese-tipps-senken-stress-und-risiko.html",
+   "published": "2026-12-29T11:00:53+00:00",
+   "summary": "Silvester bedeutet für viele Haustiere puren Stress. Mit einigen Vorkehrungen lässt sich die Nacht für Vierbeiner deutlich erträglicher gestalten.",
+   "group": "lifestyle",
+   "tags": [
+    "Безпека"
+   ],
+   "title_uk": "Як захистити домашніх тварин у новорічну ніч: поради, що зменшать стрес і ризик",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "76f5c81ea1438abe",
@@ -13399,6 +13711,22 @@
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
   },
   {
+   "id": "efc244cc7986a5bb",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Niepokojące objawy zdrowotne po 40. roku życia. Lekarka: zbyt łatwo zrzucamy je na starzenie",
+   "link": "https://kobieta.onet.pl/wiadomosci/nie-tylko-brzuch-wieku-sredniego-lekarz-o-alarmujacych-objawach/24wph6d",
+   "published": "2026-12-29T10:28:17+00:00",
+   "summary": "Od pobudek o 3 nad ranem i mgły mózgowej po sztywność stawów — nasza ekspertka ds. długowieczności wskazuje sygnały ostrzegawcze w średnim wieku, których nie można ignorować.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Тривожні симптоми після 40 років, які ми надто легко списуємо на інше: пояснює лікарка",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "5e12b6980838b2b3",
    "source": "Вінницька обласна рада",
    "title": "Вячеслав Соколовий зустрівся із юними вінничанами – чемпіонами світу з кіокушинкай карате",
@@ -13574,6 +13902,22 @@
    "first_seen": "2026-12-24T13:43:03.911839+00:00"
   },
   {
+   "id": "ee5e182381657e12",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Czy zostawiać ogrzewanie włączone na cały dzień?",
+   "link": "https://kobieta.onet.pl/dom/porady/ogrzewanie-wlaczone-caly-dzien-ta-metoda-pozwoli-ci-zaoszczedzic/0pj42dy",
+   "published": "2026-12-29T09:49:54+00:00",
+   "summary": "Eksperci są zgodni: ogrzewanie domu tylko wtedy, gdy jest to potrzebne, pozwala zaoszczędzić na rachunkach. Są jednak wyjątki od tej reguły.",
+   "group": "lifestyle",
+   "tags": [
+    "Побут"
+   ],
+   "title_uk": "Чи варто залишати опалення увімкненим на цілий день",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "e98e491644275d36",
    "source": "vin.gov.ua",
    "title": "Хто може стати патронатним вихователем і хто йому допомагає?",
@@ -13610,6 +13954,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "14e185939ffdda24",
+   "source": "Interia Porady (PL)",
+   "title": "Schab w sosie pieczarkowym robię na 1 stycznia. Mięso rozpływa się w ustach",
+   "link": "https://kobieta.interia.pl/kuchnia/news-na-obiad-1-stycznia-podaje-schab-w-sosie-pieczarkowym-mieso,nId,23592285",
+   "published": "2026-12-29T09:41:54+00:00",
+   "summary": "Na obiad w Nowy Rok lubię podać coś prostego, ale jednocześnie zaskakującego. Taki właśnie jest schab w sosie pieczarkowym. Mięso cudownie rozpływa się w ustach, a kremowy sos pieczarkowy otula je i nadaje głębokiego smaku. Jaki pierwszy stycznia, taki cały rok, więc musi być wyjątkowo.",
+   "group": "lifestyle",
+   "tags": [
+    "Кулінарія"
+   ],
+   "title_uk": "Свинина в грибному соусі на 1 січня: м'ясо тане в роті",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "76177d93e79dde19",
@@ -13708,6 +14068,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "fab62f3aaecc7fa7",
+   "source": "t-online Leben (DE)",
+   "title": "Silvester-Bräuche: Alte und neue Rituale zum Jahreswechsel",
+   "link": "https://www.t-online.de/leben/familie/familie-und-beruf/id_51836272/silvester-braeuche-alte-und-neue-rituale-zum-jahreswechsel.html",
+   "published": "2026-12-29T09:29:01+00:00",
+   "summary": "Ob Neujahrshämmern oder Punschtrinken, früher wurde Silvester anders gefeiert als heute. Lesen Sie hier mehr über alte und neue Silvesterbräuche in Deutschland und Co.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Новорічні звичаї: старі й нові ритуали на зустріч року",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "612d95f22d913b68",
@@ -13899,6 +14275,22 @@
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
   },
   {
+   "id": "58919248786ddb6e",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Zawierają więcej potasu niż banany. Wystarczą trzy sztuki dziennie",
+   "link": "https://kobieta.onet.pl/dom/kuchnia/zawieraja-wiecej-potasu-niz-banany-wystarcza-trzy-sztuki-dziennie/kvl74np",
+   "published": "2026-12-29T09:06:56+00:00",
+   "summary": "Są słodkie jak cukierki, ale o niebo zdrowsze. Suszone daktyle wspierają nie tylko serce.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Калію більше, ніж у бананах: досить трьох штук на день",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "ea4b04c5843c77fd",
    "source": "Google Новини: Вінницький",
    "title": "400 FPV-дронів та окопні свічки: Вінниця відправила бригаді «Червона Калина» 44-ту партію допомоги - Ukr.net",
@@ -13954,6 +14346,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-30T08:20:47.828859+00:00"
+  },
+  {
+   "id": "c161fbebe3241542",
+   "source": "Frankfurter Rundschau Ratgeber (DE)",
+   "title": "Strauch des Jahres 2027: Warum dieses Gewächs im Garten das Überleben des Zitronenfalters sichert",
+   "link": "https://www.fr.de/ratgeber/garten/strauch-des-jahres-2027-faulbaum-ist-perfekt-fuer-faule-und-falter-zr-94652938.html",
+   "published": "2026-12-29T09:00:00+00:00",
+   "summary": "",
+   "group": "lifestyle",
+   "tags": [
+    "Сад"
+   ],
+   "title_uk": "Кущ 2027 року: чому ця рослина в саду важлива для виживання метелика лимонниці",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "b6347c08eafc49d1",
@@ -14091,6 +14499,22 @@
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
   },
   {
+   "id": "bd5c3f97083049fb",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Szczęśliwe pary mówią sobie to codziennie. Chodzi o pięć prostych zdań",
+   "link": "https://kobieta.onet.pl/zwiazek/szczesliwe-pary-mowia-sobie-to-kazdego-dnia-oto-5-waznych-zdan/9eb325r",
+   "published": "2026-12-29T08:31:42+00:00",
+   "summary": "Sekret udanego związku rzadko tkwi w wielkich romantycznych gestach. Częściej kryje się w prostych zdaniach, którymi każdego dnia dajemy sobie znać: zależy mi na tobie, twoje uczucia są dla mnie ważne i jestem przy tobie, nawet gdy przechodzimy przez trudniejsze chwile.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "П'ять простих речень, які щасливі пари кажуть одне одному щодня",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "4e4768e0fb691e10",
    "source": "vin.gov.ua",
    "title": "Користуйтеся зарядною станцією безпечно!",
@@ -14214,6 +14638,22 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "c5553262eb0a5a07",
+   "source": "Onet Kobieta Dom (PL)",
+   "title": "Dr Momčilo Matić je to każdego ranka. Takie śniadanie dodaje energii i nie obciąża",
+   "link": "https://kobieta.onet.pl/senior/ekspert-ujawnil-z-czym-nie-laczy-jajek-wskazal-trzy-produkty/v85g9pv",
+   "published": "2026-12-29T08:17:00+00:00",
+   "summary": "Dr Momcilo Matić zaczyna dzień od szklanki letniej wody i herbaty ziołowej, po czym sięga po owoce z orzechami, cynamonem i oliwą z oliwek. Ekspert medycyny naturalnej ujawnił też, z czym nigdy nie łączy jajek.",
+   "group": "lifestyle",
+   "tags": [
+    "Здоров'я"
+   ],
+   "title_uk": "Сніданок лікаря Момчіло Матича: додає енергії й не обтяжує",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "e92138e34c3b5df6",
@@ -14408,6 +14848,22 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-29T12:18:57.980538+00:00"
+  },
+  {
+   "id": "64fcbfbd63b258f9",
+   "source": "t-online Leben (DE)",
+   "title": "Eierschale: So faszinierend ist ihre Stabilität – Studie klärt auf",
+   "link": "https://www.t-online.de/leben/aktuelles/id_101594696/eierschale-so-faszinierend-ist-ihre-stabilitaet-studie-klaert-auf.html",
+   "published": "2026-12-29T07:51:22+00:00",
+   "summary": "Vogeleier halten dem Gewicht brütender Eltern stand, zerbrechen aber, wenn das Küken schlüpft. Ein Balanceakt macht dies möglich.",
+   "group": "lifestyle",
+   "tags": [
+    "Інше"
+   ],
+   "title_uk": "Яєчна шкаралупа: у чому секрет її міцності — пояснює дослідження",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "d0e4322057570e13",
@@ -15445,6 +15901,22 @@
    "first_seen": "2026-12-29T07:28:13.873204+00:00"
   },
   {
+   "id": "263d4d3e02ea93d6",
+   "source": "t-online Leben (DE)",
+   "title": "Handy nachts ausschalten: Warum Flugmodus nicht genug Ruhe bringt",
+   "link": "https://www.t-online.de/leben/alltagswissen/id_101077754/handy-nachts-ausschalten-warum-flugmodus-nicht-genug-ruhe-bringt.html",
+   "published": "2026-12-29T06:15:11+00:00",
+   "summary": "Das Smartphone beherrscht heutzutage das Leben vieler Menschen. In der Nacht sollte es jedoch keine Rolle spielen – der Erholung wegen.",
+   "group": "lifestyle",
+   "tags": [
+    "Техніка"
+   ],
+   "title_uk": "Чи вимикати телефон на ніч: чому режиму польоту недостатньо для спокою",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "7eca3359e5ce52b0",
    "source": "Frankfurter Rundschau Ratgeber (DE)",
    "title": "Winterliches Ofengemüse: In der Heißluftfritteuse gelingt es herrlich kross und aromatisch",
@@ -15890,7 +16362,8 @@
     "wіnnіcy"
    ],
    "in_title": true,
-   "first_seen": "2026-12-29T12:18:57.980538+00:00"
+   "first_seen": "2026-12-29T12:18:57.980538+00:00",
+   "title_uk": "Значок СРСР «Підпільник-партизан Вінницької області», ветеран 1941–1944, Друга світова війна"
   },
   {
    "id": "f88248d93b2418a8",
@@ -15904,7 +16377,8 @@
     "vіnnytsіa"
    ],
    "in_title": true,
-   "first_seen": "2026-12-29T12:18:57.980538+00:00"
+   "first_seen": "2026-12-29T12:18:57.980538+00:00",
+   "title_uk": "Значок СРСР «Підпільник-партизан Вінницької області», ветеран 1941–1944, Друга світова війна"
   },
   {
    "id": "870aec07ed26ab8c",
@@ -15918,7 +16392,8 @@
     "vіnnytsіa"
    ],
    "in_title": true,
-   "first_seen": "2026-12-29T12:18:57.980538+00:00"
+   "first_seen": "2026-12-29T12:18:57.980538+00:00",
+   "title_uk": "Значок СРСР «Підпільник-партизан Вінницької області», ветеран 1941–1944, Друга світова війна"
   },
   {
    "id": "f36e90bf018bf245",
@@ -15943,7 +16418,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-29T21:48:33.489193+00:00"
+   "first_seen": "2026-12-29T21:48:33.489193+00:00",
+   "title_uk": "Paracelsus Harness: детерміноване вилучення й перевірка клінічних параметрів для відкритих медичних LLM"
   },
   {
    "id": "2c94751614919fa8",
@@ -15957,7 +16433,8 @@
     "wіnnіca"
    ],
    "in_title": true,
-   "first_seen": "2026-12-29T21:48:33.489193+00:00"
+   "first_seen": "2026-12-29T21:48:33.489193+00:00",
+   "title_uk": "«Терпкі грона. Вендійський виноградник». Том 1 (розкішне видання)"
   },
   {
    "id": "f73913cd0fa180d3",
@@ -15971,7 +16448,8 @@
     "wіnnіca"
    ],
    "in_title": true,
-   "first_seen": "2026-12-29T21:48:33.489193+00:00"
+   "first_seen": "2026-12-29T21:48:33.489193+00:00",
+   "title_uk": "«Терпкі грона. Вендійський виноградник». Том 1 (розкішне видання)"
   },
   {
    "id": "30d76c26e84b6823",
@@ -15985,7 +16463,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
+   "first_seen": "2026-12-30T08:20:47.828859+00:00",
+   "title_uk": "Український прополіс: фізико-хімічні характеристики, хімічний склад та антиоксидантна активність"
   },
   {
    "id": "71782d1323e5d3c0",
@@ -15997,7 +16476,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-30T08:20:47.828859+00:00"
+   "first_seen": "2026-12-30T08:20:47.828859+00:00",
+   "title_uk": "Paracelsus Harness: детерміноване вилучення й перевірка клінічних параметрів для відкритих медичних LLM"
   },
   {
    "id": "6d945ad064472976",
@@ -24711,7 +25191,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Оцінка тяжкості легеневого інтерстиціального синдрому при COVID-19 за УЗД легень: зв'язок із клінічними й демографічними чинниками"
   },
   {
    "id": "9b62b9d662db648f",
@@ -24725,7 +25206,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Роль білка HMGB1 у розвитку діабетичної ретинопатії"
   },
   {
    "id": "bb1d1abca9341c75",
@@ -24739,7 +25221,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Вікові особливості трансформації психофізіологічних функцій військовослужбовців після участі в бойових діях"
   },
   {
    "id": "086f612fe0418ecc",
@@ -24753,7 +25236,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Вибір тестових стендів O-RAN для експериментів із вузькими місцями продуктивності за неповних даних"
   },
   {
    "id": "9f703e812c85d26f",
@@ -24767,7 +25251,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Математичне моделювання гідравлічного привода мобільної платформи з протибуксувальним пристроєм"
   },
   {
    "id": "d1bad3f849186900",
@@ -31965,19 +32450,6 @@
    "first_seen": "2026-12-25T13:35:16.516569+00:00"
   },
   {
-   "id": "fefe657ad76199e7",
-   "source": "dashiv-rada.gov.ua",
-   "title": "Про перенесеня рбочого дня (з п'ятниці 1 січня 2027 року на суботу 16 січня 2027 року)",
-   "link": "https://dashiv-rada.gov.ua/news/1798181650/",
-   "published": "2026-12-25T13:35:16.516569+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-25T13:35:16.516569+00:00"
-  },
-  {
    "id": "79c5d8280ad40400",
    "source": "vin.gov.ua",
    "title": "70 із 70! На Вінниччині затверджено всі місцеві бюджети на 2027 рік.",
@@ -33865,6 +34337,19 @@
    "first_seen": "2026-12-25T13:35:16.516569+00:00"
   },
   {
+   "id": "fefe657ad76199e7",
+   "source": "dashiv-rada.gov.ua",
+   "title": "Про перенесеня рбочого дня (з п'ятниці 1 січня 2027 року на суботу 16 січня 2027 року)",
+   "link": "https://dashiv-rada.gov.ua/news/1798181650/",
+   "published": "2026-12-25T06:52:10+00:00",
+   "summary": "",
+   "group": "oblast",
+   "deep": true,
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-25T13:35:16.516569+00:00"
+  },
+  {
    "id": "d39f33da76c5cd17",
    "source": "Google Trends: Вінницька область",
    "title": "вода",
@@ -35214,32 +35699,6 @@
     "вінницька"
    ],
    "in_title": true,
-   "first_seen": "2026-12-24T13:43:03.911839+00:00"
-  },
-  {
-   "id": "85dc08ce4d9f719c",
-   "source": "dzhurynska-gromada.gov.ua",
-   "title": "З 1 січня 2027 року змінюються розміри адміністративних зборів за надання окремих адміністративних послуг у зв’язку зі збільшенням прожиткового мінімуму для працездатних осіб.",
-   "link": "https://dzhurynska-gromada.gov.ua/news/1798110528/",
-   "published": "2026-12-24T13:43:03.911839+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
-   "first_seen": "2026-12-24T13:43:03.911839+00:00"
-  },
-  {
-   "id": "2fad7892fdc1ac83",
-   "source": "shpykivska-gromada.gov.ua",
-   "title": "З 1 січня 2027 року змінюються розміри адміністративних зборів за надання окремих адміністративних послуг у зв’язку зі збільшенням прожиткового мінімуму для працездатних осіб.",
-   "link": "https://shpykivska-gromada.gov.ua/news/1798102158/",
-   "published": "2026-12-24T13:43:03.911839+00:00",
-   "summary": "",
-   "group": "oblast",
-   "deep": true,
-   "mentions": [],
-   "in_title": false,
    "first_seen": "2026-12-24T13:43:03.911839+00:00"
   },
   {
@@ -36679,6 +37138,19 @@
    "first_seen": "2026-12-24T13:43:03.911839+00:00"
   },
   {
+   "id": "85dc08ce4d9f719c",
+   "source": "dzhurynska-gromada.gov.ua",
+   "title": "З 1 січня 2027 року змінюються розміри адміністративних зборів за надання окремих адміністративних послуг у зв’язку зі збільшенням прожиткового мінімуму для працездатних осіб.",
+   "link": "https://dzhurynska-gromada.gov.ua/news/1798110528/",
+   "published": "2026-12-24T11:00:48+00:00",
+   "summary": "",
+   "group": "oblast",
+   "deep": true,
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-24T13:43:03.911839+00:00"
+  },
+  {
    "id": "77fae93cd88bf1d5",
    "source": "t.me/ProkuraturaVin · Вінницька обласна прокуратура",
    "title": "За $1000 отруїла колишнього військового під час зустрічі: 18-річній вінничанці повідомлено про підозру За…",
@@ -37200,6 +37672,19 @@
    "published": "2026-12-24T08:53:36+00:00",
    "summary": "Переглянути пряму трансляцію матчу \"Орлівка\" - \"Сапфір\" можна буде за посиланням 🎬 Вмикайтесь о 1️⃣ 8️⃣ : 0️⃣ 0️⃣ щоб не пропустити жодного важливого епізоду! 👓",
    "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-24T13:43:03.911839+00:00"
+  },
+  {
+   "id": "2fad7892fdc1ac83",
+   "source": "shpykivska-gromada.gov.ua",
+   "title": "З 1 січня 2027 року змінюються розміри адміністративних зборів за надання окремих адміністративних послуг у зв’язку зі збільшенням прожиткового мінімуму для працездатних осіб.",
+   "link": "https://shpykivska-gromada.gov.ua/news/1798102158/",
+   "published": "2026-12-24T08:47:46+00:00",
+   "summary": "",
+   "group": "oblast",
+   "deep": true,
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-24T13:43:03.911839+00:00"
@@ -38361,7 +38846,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Результати ургентної лапароскопічної холецистектомії у хворих на жовчнокам'яну хворобу із супутнім ожирінням"
   },
   {
    "id": "af8ca274ecf40556",
@@ -38373,7 +38859,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Діагностика хронічного тазового болю в дівчат-підлітків як мультидисциплінарна проблема"
   },
   {
    "id": "752a19ac58d6d934",
@@ -39178,6 +39665,20 @@
    "first_seen": "2026-12-23T19:43:57.135949+00:00"
   },
   {
+   "id": "108b9966572d6263",
+   "source": "t.me/koziatynskamiskarada · Козятинська міськрада",
+   "title": "📢 Шановні мешканці Козятинської громади, дорогі донори, учасники попередніх масових акцій здачі крові! 👉…",
+   "link": "https://t.me/koziatynskamiskarada/2931",
+   "published": "2026-12-23T14:57:45+00:00",
+   "summary": "📢 Шановні мешканці Козятинської громади, дорогі донори, учасники попередніх масових акцій здачі крові! 👉 Повідомляємо, що 29 грудня 2026 року о 09:00 на базі Комунального закладу ЛІЦЕЮ № 2 КОЗЯТИНСЬКОЇ МІСЬКОЇ РАДИ відбудеться виїзний День донорства крові з бригадою Вінницького обласного центру служби крові. До здачі крові запрошуються повнолітні дієздатні громадяни України (віком від 18 років) вагою не менше 50 кг, які не мають медичних протипоказань. ✍️ Для реєстрації при собі необхідно мати: ",
+   "group": "oblast",
+   "mentions": [
+    "вінницького"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "048724cc14655304",
    "source": "Interia Porady (PL)",
    "title": "Kryzys wychowawczy w dobie gadżetów. Prof. Mariusz Jędrzejko wskazuje błędy",
@@ -39270,6 +39771,30 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
+  },
+  {
+   "id": "9c6eb229d8d90eb7",
+   "source": "t.me/igorsmelyansky · Igor Smelyansky",
+   "title": "Сьогодні в Києві та багатьох інших містах України була важка ніч. І день не легший. росія вкотре вирішила нагадати,…",
+   "link": "https://t.me/igorsmelyansky/5411",
+   "published": "2026-12-23T12:53:33+00:00",
+   "summary": "Сьогодні в Києві та багатьох інших містах України була важка ніч. І день не легший. росія вкотре вирішила нагадати, як виглядає її «підготовка» до Різдва — дронами та ракетами по українських містах. Але хоч би як росія намагалася зіпсувати нам свята, Різдво все одно настане. І ми його зустрінемо. До цього свята Укрпошта випустила чудову різдвяну марку. І вже за доброю святковою традицією 24 грудня ми презентуємо її разом із Блаженнішим Митрополитом Київським і всієї України Епіфанієм в одному із",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
+   "id": "76cb520dc4e8936e",
+   "source": "t.me/koziatynskamiskarada · Козятинська міськрада",
+   "title": "Допоможімо Роману Співаку отримати шанс на лікування! У хлопчика діагностували м’язову дистрофію Дюшенна – рідкісне…",
+   "link": "https://t.me/koziatynskamiskarada/2930",
+   "published": "2026-12-23T12:48:59+00:00",
+   "summary": "Допоможімо Роману Співаку отримати шанс на лікування! У хлопчика діагностували м’язову дистрофію Дюшенна – рідкісне генетичне захворювання, яке щодня забирає сили та невпинно позбавляє дитину можливості ходити. Роман має статус дитини з інвалідністю підгрупи А. Поки хлопчик ще може ходити самостійно, у нього є шанс зупинити розвиток хвороби завдяки генній терапії препаратом ELEVIDYS. Збір коштів здійснюється через благодійний фонд «Фонд допомоги Роману Співаку: Сила до Життя». 💳 Реквізити для бл",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "620ce8430466862e",
@@ -39477,6 +40002,18 @@
    ],
    "in_title": true,
    "first_seen": "2026-12-23T13:37:06.442064+00:00"
+  },
+  {
+   "id": "68916f9fd9d5c8d3",
+   "source": "t.me/koziatynskamiskarada · Козятинська міськрада",
+   "title": "🕯️ 24 грудня, в Козятинській громаді оголошено днем жалоби за загиблим Захисником КЛЮЦОЮ Богданом Миколайовичем 1998…",
+   "link": "https://t.me/koziatynskamiskarada/2929",
+   "published": "2026-12-23T09:25:30+00:00",
+   "summary": "🕯️ 24 грудня, в Козятинській громаді оголошено днем жалоби за загиблим Захисником КЛЮЦОЮ Богданом Миколайовичем 1998 р.н. Просимо живим коридором о 08:30 провести нашого Захисника за маршрутом від ЦРЛ по вул. Героїв Майдану, Куликівського, до будинку де проживав полеглий Герой за адресою вул. Довженка 105А, кв. 24. Після цього кортеж рухатиметься до церкви Покрови Пресвятої Богородиці (біля пожежної частини), де відбудеться чин поховання Воїна. Громадське прощання з Воїном розпочнеться об 11:00 ",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "f6f70cfff41ab73a",
@@ -40100,7 +40637,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Зміни морфології тканин черевної порожнини під впливом абдомінальної VAC-терапії після проникних вогнепальних поранень живота"
   },
   {
    "id": "700b2078f86a147a",
@@ -40557,6 +41095,20 @@
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
   },
   {
+   "id": "6fdf72b198d8f214",
+   "source": "t.me/PohodaNatalka · Погода від Наталки Діденко",
+   "title": "Сьогодні день повернув на весну і одразу озвалася атмосфера незвично теплою погодою! Завтра, 23-го грудня, трохи…",
+   "link": "https://t.me/PohodaNatalka/3908",
+   "published": "2026-12-22T13:55:36+00:00",
+   "summary": "Сьогодні день повернув на весну і одразу озвалася атмосфера незвично теплою погодою! Завтра, 23-го грудня, трохи похолоднішає, проте все одно будемо з ʼплюсамиʼ. Денна температура повітря становитиме +2+7 градусів, на півдні на кілька градусів вище, а в Криму місцями до +13+15 градусів! У середу очікуються дощі в західних та північних областях України, торкнуться опади Вінниччини, Черкащини. На решті території України істотні опади малоймовірні. Буде вітряно, напрямок вітру південний та південно",
+   "group": "oblast",
+   "mentions": [
+    "вінниччини"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "59f2abc290ba83e0",
    "source": "Onet Kobieta Dom (PL)",
    "title": "Co roku święta kończyłam z kacem i wzdęciami. Już wiem, co robiłam źle",
@@ -40573,6 +41125,18 @@
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
   },
   {
+   "id": "2a2075b903641c19",
+   "source": "t.me/igorsmelyansky · Igor Smelyansky",
+   "title": "Ну що, багато хто мене вже два тижні питає, що я скажу з приводу відставки голови НБУ А. Г. Пишного. А мені, чесно…",
+   "link": "https://t.me/igorsmelyansky/5410",
+   "published": "2026-12-22T13:47:57+00:00",
+   "summary": "Ну що, багато хто мене вже два тижні питає, що я скажу з приводу відставки голови НБУ А. Г. Пишного. А мені, чесно кажучи, особливо й казати нічого. У мене немає звички кидати каміння в спину ворогу, який іде. Усе, що я хотів сказати, я казав, коли людина була при владі. На це, як кажуть експерти, треба мати фаберже 👀 До речі, крім мене, Д. Гетманцева та деяких членів Ради НБУ, усі інші боялися висловлюватися до відставки. Тому сьогодні я, звісно, не приховуватиму, що в мене гарний настрій. Досв",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "e27a18c38ac9e5b5",
    "source": "Google Trends: Україна",
    "title": "мая санду",
@@ -40583,6 +41147,21 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-22T13:52:29.501484+00:00"
+  },
+  {
+   "id": "3005094f90fc25c6",
+   "source": "t.me/ProkuraturaVin · Вінницька обласна прокуратура",
+   "title": "За підтримання публічного обвинувачення Вінницької окружної прокуратури Вінницький районний суд визнав 47-річного…",
+   "link": "https://t.me/ProkuraturaVin/2602",
+   "published": "2026-12-22T13:30:33+00:00",
+   "summary": "За підтримання публічного обвинувачення Вінницької окружної прокуратури Вінницький районний суд визнав 47-річного чоловіка винним в умисному вбивстві 42-річної пацієнтки приватного медичного закладу(ч. 1 ст. 115 КК України). Прокурори довели у суді, що у квітні 2023 року чоловік працював у закладі та доглядав за жінкою під час лікування. Між ними раніше виникали конфлікти – під час чергової суперечки він умисно задушив пацієнтку. Тіло жінки виявили 13 квітня 2023 року. За висновком судово-медичн",
+   "group": "oblast",
+   "mentions": [
+    "вінницький",
+    "вінницької"
+   ],
+   "in_title": true,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "d283862856b362b6",
@@ -40797,6 +41376,18 @@
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
   },
   {
+   "id": "20a23e8954771270",
+   "source": "t.me/vingaz · Вінницька філія Газмережі",
+   "title": "⚡️ Сьогодні в Україні відзначають своє професійне свято енергетики. Люди, важливість роботи яких ми сповна…",
+   "link": "https://t.me/vingaz/6245",
+   "published": "2026-12-22T11:01:44+00:00",
+   "summary": "⚡️ Сьогодні в Україні відзначають своє професійне свято енергетики. Люди, важливість роботи яких ми сповна усвідомили вже під час повномасштабної війни. Після ударів тисяч ракет – до наших осель завжди повертається світло. Після щоденних атак сотнями дронів – у більшості домівок є тепло. Ворог робить усе можливе, щоб зробити наше життя нестерпним. Але завдяки самовідданій роботі енергетиків – життя триває. Пекарні печуть хліб, медики проводять операції, у школах відбуваються уроки, а на вулицях ",
+   "group": "oblast",
+   "mentions": [],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
+  },
+  {
    "id": "798ae72487379e34",
    "source": "t-online Leben (DE)",
    "title": "Speisereste wie Pilze oder Spinat aufwärmen: Das sollten Sie beachten",
@@ -40874,6 +41465,20 @@
    "mentions": [],
    "in_title": false,
    "first_seen": "2026-12-22T20:49:05.362068+00:00"
+  },
+  {
+   "id": "c8e2f5eac45ba971",
+   "source": "t.me/ProkuraturaVin · Вінницька обласна прокуратура",
+   "title": "За процесуального керівництва Гайсинської окружної прокуратури 55-річному жителю Гайсинщини повідомлено про підозру…",
+   "link": "https://t.me/ProkuraturaVin/2601",
+   "published": "2026-12-22T10:01:02+00:00",
+   "summary": "За процесуального керівництва Гайсинської окружної прокуратури 55-річному жителю Гайсинщини повідомлено про підозру у вчиненні сексуального насильства щодо 10-річної дитини (ч. 4 ст. 153 КК України). За даними слідства, протягом листопада 2026 року чоловік, який доводиться дівчинці хрещеним батьком, кликав її до себе нібито на чаювання. Під час цих зустрічей він вчиняв щодо неї насильницькі дії сексуального характеру. Щоб приховати злочин, він погрожував дитині, забороняв розповідати про пережит",
+   "group": "oblast",
+   "mentions": [
+    "вінницькій"
+   ],
+   "in_title": false,
+   "first_seen": "2026-12-30T08:30:49.524431+00:00"
   },
   {
    "id": "f4bdae375aca6b15",
@@ -43087,7 +43692,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Механізми публічного управління професійною (професійно-технічною) освітою в Україні"
   },
   {
    "id": "fbaaaf7c83262bc8",
@@ -43101,7 +43707,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Супервізія як механізм публічного управління в системі психічного здоров'я: якість і профілактика вигорання персоналу"
   },
   {
    "id": "64622afe8d3ea228",
@@ -48194,7 +48801,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-29T21:48:33.489193+00:00"
+   "first_seen": "2026-12-29T21:48:33.489193+00:00",
+   "title_uk": "Перелік хазяїв, ілюстрований ареал та екологія кліщів Metastriata (Acari, Ixodidae) у росії та інших пострадянських країнах"
   },
   {
    "id": "d5d9b4f16e459890",
@@ -49543,7 +50151,8 @@
    "group": "science",
    "mentions": [],
    "in_title": false,
-   "first_seen": "2026-12-29T21:48:33.489193+00:00"
+   "first_seen": "2026-12-29T21:48:33.489193+00:00",
+   "title_uk": "Динаміка індивідуальної результативності у плейоф НБА: 29-річний аналіз (1997–2025) топ-30 гравців за техніко-тактичними показниками"
   },
   {
    "id": "d3432d5a5ed8c556",
@@ -51884,7 +52493,8 @@
     "вінниці"
    ],
    "in_title": false,
-   "first_seen": "2026-12-29T14:54:55.843554+00:00"
+   "first_seen": "2026-12-29T14:54:55.843554+00:00",
+   "title_uk": "Розвиток емоційної регуляції в соціально інклюзивному освітньому середовищі закладу вищої освіти"
   },
   {
    "id": "5c1ed45ca490311d",
@@ -54464,5 +55074,5 @@
    "first_seen": "2026-12-22T13:52:29.501484+00:00"
   }
  ],
- "updated": "2026-12-30T08:20:47.828859+00:00"
+ "updated": "2026-12-30T08:30:49.524431+00:00"
 }
