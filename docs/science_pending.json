@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T14:22:00.171758+00:00",
+"generated": "2026-12-31T20:59:20.141365+00:00",
 "items": [
 {
 "id": "c034a9820d9ce7bd",
@@ -30,6 +30,13 @@
 "published": "2026-12-31T00:00:00+00:00"
 },
 {
+"id": "be46db727ebf7fbe",
+"source": "Zenodo: Вінниця",
+"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
+"link": "https://doi.org/10.5281/zenodo.25836600",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
 "id": "4219aaf6b49081f2",
 "source": "Crossref: автори з Вінниці",
 "title": "Origins of the Ukrainian Concept \"Svitohliad\" (Worldview): the Vision of Nechuy-Levytsky and the Galician Narodovtsi",
@@ -48,13 +55,6 @@
 "source": "Crossref: автори з Вінниці",
 "title": "Cyber‐Resilient Load Frequency Control of a Multi‐Area Interconnected Power System Incorporating Renewable Energy Sources and Vehicle‐to‐Grid Technology",
 "link": "https://doi.org/10.1049/rpg2.70449",
-"published": "2026-12-31T00:00:00+00:00"
-},
-{
-"id": "be46db727ebf7fbe",
-"source": "Zenodo: Вінниця",
-"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
-"link": "https://doi.org/10.5281/zenodo.25836600",
 "published": "2026-12-31T00:00:00+00:00"
 },
 {
