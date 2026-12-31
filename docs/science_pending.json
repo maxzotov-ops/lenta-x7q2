@@ -1,26 +1,82 @@
 {
-"generated": "2026-12-30T20:50:49.299811+00:00",
+"generated": "2026-12-31T14:22:00.171758+00:00",
 "items": [
 {
 "id": "c034a9820d9ce7bd",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "CLINICAL PICTURE, DIAGNOSIS AND MULTIDISCIPLINARY TREATMENT OF CHRONIC FATIGUE SYNDROME: FROM BIOLOGICAL MECHANISMS TO CLINICAL PRACTICE",
 "link": "https://doi.org/10.30890/2567-5273.2026-48-03-100",
-"published": "2026-12-30T20:53:23.898423+00:00"
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "4ee0f19b3b28a51b",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Integration of methods of higher mathematics, numerical analysis, and С++23 programming in the process of teaching modeling",
+"link": "https://doi.org/10.51707/2618-0529-2026-37-06",
+"published": "2026-12-31T00:00:00+00:00"
 },
 {
 "id": "d5bde8935d1b4832",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Modern Capabilities of Forensic Dactyloscopy",
 "link": "https://doi.org/10.30890/2709-1783.2026-48-00-038",
-"published": "2026-12-30T20:53:23.898239+00:00"
+"published": "2026-12-31T00:00:00+00:00"
 },
 {
 "id": "43aa373f07a95cf8",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "FINANCIAL LITERACY OF THE POPULATION AS A TOOL FOR FINANCIAL SECURITY AMID ECONOMIC UNCERTAINTY",
 "link": "https://doi.org/10.30890/2567-5273.2026-48-02-102",
-"published": "2026-12-30T20:53:23.898074+00:00"
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "4219aaf6b49081f2",
+"source": "Crossref: автори з Вінниці",
+"title": "Origins of the Ukrainian Concept \"Svitohliad\" (Worldview): the Vision of Nechuy-Levytsky and the Galician Narodovtsi",
+"link": "https://doi.org/10.15802/ampr.v0i30.387668",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "17ead7ceed18ba63",
+"source": "Crossref: автори з Вінниці",
+"title": "Carbon‐Aware Smart Appliance Energy Management for Resilient Smart Microgrids Under Renewable and EV Uncertainties",
+"link": "https://doi.org/10.1049/rpg2.70434",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "9c0e5924a62c84b1",
+"source": "Crossref: автори з Вінниці",
+"title": "Cyber‐Resilient Load Frequency Control of a Multi‐Area Interconnected Power System Incorporating Renewable Energy Sources and Vehicle‐to‐Grid Technology",
+"link": "https://doi.org/10.1049/rpg2.70449",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "be46db727ebf7fbe",
+"source": "Zenodo: Вінниця",
+"title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
+"link": "https://doi.org/10.5281/zenodo.25836600",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "a3d50908e168efb6",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Study on life cycle assessment of waste electrical and electronic equipment polymers",
+"link": "https://doi.org/10.22630/srees.11226",
+"published": "2026-12-30T00:00:00+00:00"
+},
+{
+"id": "9fac975b5d01f81d",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Queue Admissibility under Uncertain Event Ordering in O-RAN Testbeds",
+"link": "https://doi.org/10.5281/zenodo.25803284",
+"published": "2026-12-30T00:00:00+00:00"
+},
+{
+"id": "984347724ad2efdf",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
+"link": "https://openalex.org/W7255280864",
+"published": "2026-12-30T00:00:00+00:00"
 },
 {
 "id": "fb32313165fa4bdc",
@@ -83,6 +139,20 @@
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Multidisciplinary Management of a Pregnant Woman With a Mechanical Heart Valve Prosthesis and Extremely High Thrombotic Risk: A Case Report",
 "link": "https://doi.org/10.63181/ujcvs.2026.34(4).268-274",
+"published": "2026-12-29T00:00:00+00:00"
+},
+{
+"id": "ba18e40dd65c14a7",
+"source": "Europe PMC: Вінниця",
+"title": "Severe Crimean-Congo Hemorrhagic Fever With Massive Multilevel Gastrointestinal Hemorrhage and Profound Transfusion-Dependent Anemia: A Case Report",
+"link": "https://doi.org/10.1002/ccr3.73991",
+"published": "2026-12-29T00:00:00+00:00"
+},
+{
+"id": "3a09632bdecd35ee",
+"source": "Europe PMC: Вінниця",
+"title": "Ukrainian Propolis: Physicochemical Characteristics, Chemical Composition, and Antioxidant Activity",
+"link": "https://europepmc.org/article/PMC/PMC13920694",
 "published": "2026-12-29T00:00:00+00:00"
 },
 {
@@ -170,8 +240,15 @@
 "published": "2026-12-28T00:00:00+00:00"
 },
 {
-"id": "ea0b264500c330ac",
+"id": "31c9961bbbe9c538",
 "source": "Crossref: автори з Вінниці",
+"title": "Improvement of the technology for producing of fatty acids esters using oil and fatty wastes",
+"link": "https://doi.org/10.15587/1729-4061.2026.383734",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "ea0b264500c330ac",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Compact planning or agglomeration formation: an analysis of two concepts of sustainable urban development",
 "link": "https://doi.org/10.31498/2225-6733.54.1.2026.381382",
 "published": "2026-12-24T00:00:00+00:00"
@@ -184,6 +261,20 @@
 "published": "2026-12-22T00:00:00+00:00"
 },
 {
+"id": "f5397bef76047841",
+"source": "Crossref: автори з Вінниці",
+"title": "Developing a model for water quality monitoring based on a physics-informed neural network",
+"link": "https://doi.org/10.15587/1729-4061.2026.380655",
+"published": "2026-12-18T00:00:00+00:00"
+},
+{
+"id": "579b3cc302c99c95",
+"source": "Europe PMC: Вінниця",
+"title": "Definition of pediatric asthma remission – An international consensus by WAO, PeARL, EFA, GAAPP☆",
+"link": "https://europepmc.org/article/PMC/PMC13921170",
+"published": "2026-12-17T00:00:00+00:00"
+},
+{
 "id": "125edae28a98e60a",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Strategies and methods of forming national identity of future teachers in the course of their professional training in higher educational institutions",
@@ -192,9 +283,16 @@
 },
 {
 "id": "637f988368603888",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Growth intensity of broiler chickens when fed the multienzyme complex «Ladozym Respect UltrA S»",
 "link": "https://doi.org/10.33245/2310-9289-2026-206-2-87-98",
+"published": "2026-11-26T00:00:00+00:00"
+},
+{
+"id": "28f976573127c3a2",
+"source": "Crossref: автори з Вінниці",
+"title": "Methodological basis for digital precision feeding technology for fish using bioactive additives",
+"link": "https://doi.org/10.33245/2310-9289-2026-206-2-154-175",
 "published": "2026-11-26T00:00:00+00:00"
 }
 ]
