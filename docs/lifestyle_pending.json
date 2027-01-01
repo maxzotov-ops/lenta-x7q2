@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T14:51:58.067277+00:00",
+"generated": "2027-01-01T21:40:35.290852+00:00",
 "items": [
 {
 "id": "56c124c65950046c",
@@ -1395,6 +1395,117 @@
 "summary": "Dowód osobisty, legitymacja emeryta-rencisty, recepty, a nawet ochrona przed wyłudzeniem kredytu - wszystko to można mieć w telefonie. Bezpłatna aplikacja mObywatel pozwala seniorom załatwiać wiele codziennych spraw bez wychodzenia z domu. Jak zacząć z niej korzystać i które funkcje są szczególnie przydatne osobom starszym?",
 "tags": [
 "Техніка і смартфони"
+]
+},
+{
+"id": "7ca8caf5bcb1fa32",
+"source": "t-online Leben (DE)",
+"title": "Ferrero Ramadan-Kalender: Das steckt drin – und so reagiert das Netz",
+"link": "https://www.t-online.de/leben/aktuelles/id_101599490/ferrero-ramadan-kalender-das-steckt-drin-und-so-reagiert-das-netz.html",
+"published": "2027-01-01T15:12:05+00:00",
+"summary": "Mit einem neuen Produkt wagt sich Ferrero auf religiöses Terrain. Der Ramadan-Kalender der Marke Kinder sorgt für hitzige Debatten.",
+"tags": []
+},
+{
+"id": "31885a1cbb229d5e",
+"source": "t-online Leben (DE)",
+"title": "Urlaub 2027: Welche Sehenswürdigkeiten und Hotels geschlossen bleiben",
+"link": "https://www.t-online.de/leben/reisen/id_101587550/urlaub-2027-welche-sehenswuerdigkeiten-und-hotels-geschlossen-bleiben.html",
+"published": "2027-01-01T16:02:12+00:00",
+"summary": "Vom Pergamonmuseum bis zum Burj al-Arab: Weltweit schließen Museen, Hotels und Sehenswürdigkeiten für Sanierungen. Einige Orte sind sogar für immer verschwunden.",
+"tags": []
+},
+{
+"id": "8ca79012ad8253db",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Chirurg ujawnił, czego nigdy nie jada. Prosta droga do nowotworu",
+"link": "https://kobieta.onet.pl/senior/chirurg-ujawnil-czego-nigdy-nie-jada-prosta-droga-do-nowotworu/2yqwksw",
+"published": "2027-01-01T20:08:44+00:00",
+"summary": "Chirurg, który operuje pacjentów z nowotworami jelita grubego, zdradził, jakich produktów nie jada. Okazuje się, że szkodzi nie tylko przetworzone mięso i słodycze.",
+"tags": []
+},
+{
+"id": "4d5a6352736578f3",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Żegnajcie sterylne mieszkania. To najgorętszy trend w aranżacji 2027 r.",
+"link": "https://kobieta.onet.pl/dom/aranzacje/zegnajcie-sterylne-mieszkania-to-najgoretszy-trend-w-aranzacji-2027-r/wxzdpkt",
+"published": "2027-01-01T19:21:57+00:00",
+"summary": "Wnętrza w 2027 r. będą miały więcej duszy, będą bardziej kolorowe i silniej nacechowane indywidualnym stylem niż kiedykolwiek wcześniej — wynika z corocznego badania portalu Apartment Therapy, w którym wzięło udział 133 projektantów wnętrz.",
+"tags": []
+},
+{
+"id": "382fc7ff1d6bfecc",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Nie musisz szorować kamienia drogimi środkami. Pomoże jeden kosmetyk",
+"link": "https://kobieta.onet.pl/dom/trik-na-czyszczenie-toalety-jednego-polaczenia-lepiej-unikaj/qd80wgt",
+"published": "2027-01-01T17:42:44+00:00",
+"summary": "W walce z kamieniem w toalecie wystarczy... pianka do golenia. Jest jednak pewien haczyk, o którym warto pamiętać.",
+"tags": [
+"Побут і економія"
+]
+},
+{
+"id": "bb445fa356406ee6",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Storczyk nie kwitnie? Najczęściej brakuje mu jednego",
+"link": "https://kobieta.onet.pl/dom/ogrod/storczyk-nie-kwitnie-najczesciej-brakuje-mu-jednego/87wkby9",
+"published": "2027-01-01T17:12:25+00:00",
+"summary": "Najważniejsze jest odpowiednie miejsce i nie chodzi tylko o temperaturę.",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "ca922c69bd9c9825",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Lekarka o grzanym winie. Rozprawia się z popularnym mitem",
+"link": "https://kobieta.onet.pl/dom/kuchnia/czy-grzane-wino-dziala-mocniej-niz-zimne-lekarka-wyjasnia/w0rfd8n",
+"published": "2027-01-01T15:29:17+00:00",
+"summary": "Okazuje się, że wbrew powszechnemu przekonaniu grzane wino wcale nie pomaga nam się rozgrzać. Ma natomiast kilka skutków ubocznych, o których często zapominamy. Lekarka wyjaśnia najczęstsze mity i tłumaczy, co rzeczywiście dzieje się w naszym organizmie po wypiciu kieliszka grzanego wina.",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "d68062aee4be5810",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "6 praktische Küchen-Tricks, mit denen Sie Fleisch, Milch und Eier beim Kochen ersetzen",
+"link": "https://www.fr.de/ratgeber/fitness/vegane-alternativen-einfache-kuechen-swaps-fuer-einsteiger-zr-94656896.html",
+"published": "2027-01-01T15:01:00+00:00",
+"summary": "",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "f36f29f8ed9edfb4",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Apfel-Kiwi-Smoothie: cremiger und gemütlicher Vitamin-Booster für kalte Tage",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/apfel-kiwi-smoothie-rezept-mit-haferflocken-ohne-zuckerzusatz-zr-94542682.html",
+"published": "2027-01-01T16:00:00+00:00",
+"summary": "",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "c1da65b995065755",
+"source": "Interia Porady (PL)",
+"title": "Siedem cech świadczących o inteligencji, których zwykle nie widzimy",
+"link": "https://kobieta.interia.pl/psychologia/news-cenisz-samotnosc-i-masz-wysokie-eq-sprawdz-7-nietypowych-ozn,nId,23595143",
+"published": "2027-01-01T20:40:03+00:00",
+"summary": "Wysoki poziom empatii, nocny tryb życia czy zamiłowanie do samotności mogą być dowodem na ponadprzeciętne zdolności umysłowe. Te niedoceniane cechy często zdradzają wybitny umysł, którego nie zawsze potrafimy szybko rozpoznać.",
+"tags": []
+},
+{
+"id": "e421250f39fc4d65",
+"source": "Interia Porady (PL)",
+"title": "Jeśli już je wybierają, to jako drugie. Potężne znaczenie imienia Leonarda",
+"link": "https://kobieta.interia.pl/horoskopy/astrologia/news-nikt-w-polsce-nie-dal-tak-corce-na-imie-od-lat-poznaj-znacze,nId,23589226",
+"published": "2027-01-01T09:45:04+00:00",
+"summary": "W walce o relacje nie ma sobie równych. Leonarda ma niezwykłą intuicję, którą wykorzystuje w życiu prywatnym i zawodowym. Wie, komu może ufać i komu poświęcić swoją uwagę oraz podarować serce. Jest osobą otwartą na innych, gotową pomóc każdemu potrzebującemu na jej drodze. Jakie są jej szczęśliwe talizmany? Która liczba definiuje jej charakter?",
+"tags": [
+"Кулінарія"
 ]
 }
 ]
