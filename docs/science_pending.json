@@ -1,11 +1,53 @@
 {
-"generated": "2026-12-31T20:59:20.141365+00:00",
+"generated": "2027-01-01T14:51:58.067277+00:00",
 "items": [
+{
+"id": "b4f6072a47d021d6",
+"source": "Crossref: автори з Вінниці",
+"title": "Engaging students in the creation and use of digital educational resources",
+"link": "https://doi.org/10.30888/2663-5712.2027-41036",
+"published": "2027-01-01T00:00:00+00:00"
+},
 {
 "id": "c034a9820d9ce7bd",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "CLINICAL PICTURE, DIAGNOSIS AND MULTIDISCIPLINARY TREATMENT OF CHRONIC FATIGUE SYNDROME: FROM BIOLOGICAL MECHANISMS TO CLINICAL PRACTICE",
 "link": "https://doi.org/10.30890/2567-5273.2026-48-03-100",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "35eab7207bbbedc6",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Crop Productivity and Eco-Efficiency of Microbial Inoculant Application in Agricultural Production Systems",
+"link": "https://doi.org/10.61954/2616-7107/2026.10.4-2",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "0832065ef19d356b",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Phytosanitary condition, yield and technological quality of sugar beet roots under combined application of nitrogen and copper-containing products",
+"link": "https://doi.org/10.47414/np.34.2026.383631",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "2f01bff8957f6a93",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "Justification of physical hazard control measures in white beet sugar production based on hazard sources",
+"link": "https://doi.org/10.15587/2706-5448.2026.384142",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "8568f7ecf07e10d8",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "EFFECTIVENESS OF ADAPTIVE TRAINING TOOLS IN IMPROVING THE TECHNICAL PREPAREDNESS OF BADMINTON PLAYERS WITH HEARING IMPAIRMENTS",
+"link": "https://doi.org/10.31891/10.31891/pcs.2026.4.2",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "f99895c9c3b39501",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Micromechanical Modeling of Thermally Induced Residual Stresses in Sintered Nd–Fe–B Magnets",
+"link": "https://doi.org/10.1002/adem.71546",
 "published": "2026-12-31T00:00:00+00:00"
 },
 {
@@ -30,6 +72,55 @@
 "published": "2026-12-31T00:00:00+00:00"
 },
 {
+"id": "4219aaf6b49081f2",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Origins of the Ukrainian Concept \"Svitohliad\" (Worldview): the Vision of Nechuy-Levytsky and the Galician Narodovtsi",
+"link": "https://doi.org/10.15802/ampr.v0i30.387668",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "9c0e5924a62c84b1",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Cyber‐Resilient Load Frequency Control of a Multi‐Area Interconnected Power System Incorporating Renewable Energy Sources and Vehicle‐to‐Grid Technology",
+"link": "https://doi.org/10.1049/rpg2.70449",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "80564dddd5bd0d22",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Balanced Scorecard for Circular Business Processes: Linking Indicators with Accounting Data",
+"link": "https://doi.org/10.15330/jpnu.13.4.256-274",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "1b5fdedcc99ba9c4",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Strategic Leadership and Gender-Balanced Governance for Corporate Resilience and Sustainable Organisational Development",
+"link": "https://doi.org/10.61954/2616-7107/2026.10.4-4",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "83ba26e6addabac5",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Factors Influencing Purchasing Power Parity",
+"link": "https://doi.org/10.15330/jpnu.13.4.79-98",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "17ead7ceed18ba63",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Carbon‐Aware Smart Appliance Energy Management for Resilient Smart Microgrids Under Renewable and EV Uncertainties",
+"link": "https://doi.org/10.1049/rpg2.70434",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
+"id": "38a96a47bd6b01ea",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Adaptive Decision Support System for ESG Clustering and Competitiveness Assessment of Agricultural SMEs",
+"link": "https://doi.org/10.61954/2616-7107/2026.10.4-6",
+"published": "2026-12-31T00:00:00+00:00"
+},
+{
 "id": "be46db727ebf7fbe",
 "source": "Zenodo: Вінниця",
 "title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
@@ -37,25 +128,11 @@
 "published": "2026-12-31T00:00:00+00:00"
 },
 {
-"id": "4219aaf6b49081f2",
-"source": "Crossref: автори з Вінниці",
-"title": "Origins of the Ukrainian Concept \"Svitohliad\" (Worldview): the Vision of Nechuy-Levytsky and the Galician Narodovtsi",
-"link": "https://doi.org/10.15802/ampr.v0i30.387668",
-"published": "2026-12-31T00:00:00+00:00"
-},
-{
-"id": "17ead7ceed18ba63",
-"source": "Crossref: автори з Вінниці",
-"title": "Carbon‐Aware Smart Appliance Energy Management for Resilient Smart Microgrids Under Renewable and EV Uncertainties",
-"link": "https://doi.org/10.1049/rpg2.70434",
-"published": "2026-12-31T00:00:00+00:00"
-},
-{
-"id": "9c0e5924a62c84b1",
-"source": "Crossref: автори з Вінниці",
-"title": "Cyber‐Resilient Load Frequency Control of a Multi‐Area Interconnected Power System Incorporating Renewable Energy Sources and Vehicle‐to‐Grid Technology",
-"link": "https://doi.org/10.1049/rpg2.70449",
-"published": "2026-12-31T00:00:00+00:00"
+"id": "c69ad48406a19230",
+"source": "OpenAlex: згадки Вінниці в назві/анотації",
+"title": "European Experience in Shaping the Environmental Worldview of Youth in Rural Territorial Communities for the Achievement of Sustainable Development Goals",
+"link": "https://doi.org/10.15584/jetacomps.2026.8.21",
+"published": "2026-12-30T00:00:00+00:00"
 },
 {
 "id": "a3d50908e168efb6",
@@ -72,10 +149,24 @@
 "published": "2026-12-30T00:00:00+00:00"
 },
 {
-"id": "984347724ad2efdf",
+"id": "97ab086bafa2e273",
 "source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
-"link": "https://openalex.org/W7255280864",
+"link": "https://doi.org/10.48550/arxiv.2612.47646",
+"published": "2026-12-30T00:00:00+00:00"
+},
+{
+"id": "076ec505bc6a7419",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Assessing the susceptibility of Ukraine’s economy to sustainable development: a security approach",
+"link": "https://doi.org/10.18045/zbefri.2026.2.5",
+"published": "2026-12-30T00:00:00+00:00"
+},
+{
+"id": "d279fa244a108edf",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Transport infrastructure and road safety in Ukraine: a comparative study in the context of European integration",
+"link": "https://openalex.org/W7255531023",
 "published": "2026-12-30T00:00:00+00:00"
 },
 {
@@ -90,6 +181,13 @@
 "source": "Zenodo: Вінниця",
 "title": "Paracelsus Harness: Deterministic Clinical Parameter Extraction and Verification Harness for Open-Weight Medical LLMs",
 "link": "https://doi.org/10.5281/zenodo.25797020",
+"published": "2026-12-30T00:00:00+00:00"
+},
+{
+"id": "984347724ad2efdf",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
+"link": "https://openalex.org/W7255280864",
 "published": "2026-12-30T00:00:00+00:00"
 },
 {
@@ -149,17 +247,17 @@
 "published": "2026-12-29T00:00:00+00:00"
 },
 {
-"id": "3a09632bdecd35ee",
-"source": "Europe PMC: Вінниця",
-"title": "Ukrainian Propolis: Physicochemical Characteristics, Chemical Composition, and Antioxidant Activity",
-"link": "https://europepmc.org/article/PMC/PMC13920694",
-"published": "2026-12-29T00:00:00+00:00"
-},
-{
 "id": "97551dd411f3a7a5",
 "source": "Europe PMC: Вінниця",
 "title": "Severe Crimean–Congo Hemorrhagic Fever With Massive Multilevel Gastrointestinal Hemorrhage and Profound Transfusion‐Dependent Anemia: A Case Report",
 "link": "https://europepmc.org/article/PMC/PMC13918414",
+"published": "2026-12-29T00:00:00+00:00"
+},
+{
+"id": "3a09632bdecd35ee",
+"source": "Europe PMC: Вінниця",
+"title": "Ukrainian Propolis: Physicochemical Characteristics, Chemical Composition, and Antioxidant Activity",
+"link": "https://europepmc.org/article/PMC/PMC13920694",
 "published": "2026-12-29T00:00:00+00:00"
 },
 {
@@ -241,9 +339,16 @@
 },
 {
 "id": "31c9961bbbe9c538",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Improvement of the technology for producing of fatty acids esters using oil and fatty wastes",
 "link": "https://doi.org/10.15587/1729-4061.2026.383734",
+"published": "2026-12-28T00:00:00+00:00"
+},
+{
+"id": "0be751320427a983",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "Improving the robustness of visual-inertial localization of an unmanned aerial vehicle in highly dynamic environments by semantic observation rejection",
+"link": "https://doi.org/10.30837/2522-9818.2026.4.050",
 "published": "2026-12-28T00:00:00+00:00"
 },
 {
@@ -254,6 +359,20 @@
 "published": "2026-12-24T00:00:00+00:00"
 },
 {
+"id": "123f6b80f3cba839",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "METHODOLOGICAL FOUNDATIONS OF USING AI TECHNOLOGIES IN DESIGNING A MODERN DIGITAL EDUCATIONAL ENVIRONMENT",
+"link": "https://doi.org/10.31652/2412-1142-2026-82-1",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
+"id": "681501a25063b788",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
+"title": "A DIGITAL TOOL FOR MONITORING THE DEVELOPMENT OF THE COMPONENTS OF STUDENTS’ MATHEMATICAL COMPETENCE IN THE PROCESS OF TEACHING GEOMETRY",
+"link": "https://doi.org/10.35433/pedagogy.4(127).2026.14",
+"published": "2026-12-23T00:00:00+00:00"
+},
+{
 "id": "2e8ec71112a3f89f",
 "source": "OpenAlex: згадки Вінниці в назві/анотації",
 "title": "ON THE REVITALIZATION OF HISTORICAL SACRED BUILDINGS IN THE URBAN STRUCTURE: A CASE STUDY OF THE SYNAGOGUE BUILDING IN VINNYTSIA",
@@ -262,10 +381,17 @@
 },
 {
 "id": "f5397bef76047841",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Developing a model for water quality monitoring based on a physics-informed neural network",
 "link": "https://doi.org/10.15587/1729-4061.2026.380655",
 "published": "2026-12-18T00:00:00+00:00"
+},
+{
+"id": "54304d2fa2fd8988",
+"source": "Europe PMC: Вінниця",
+"title": "Definition of pediatric asthma remission - An international consensus by WAO, PeARL, EFA, GAAPP",
+"link": "https://doi.org/10.1016/j.waojou.2026.101513",
+"published": "2026-12-17T00:00:00+00:00"
 },
 {
 "id": "579b3cc302c99c95",
@@ -290,7 +416,7 @@
 },
 {
 "id": "28f976573127c3a2",
-"source": "Crossref: автори з Вінниці",
+"source": "OpenAlex: автори з Вінниці (афіліація)",
 "title": "Methodological basis for digital precision feeding technology for fish using bioactive additives",
 "link": "https://doi.org/10.33245/2310-9289-2026-206-2-154-175",
 "published": "2026-11-26T00:00:00+00:00"
