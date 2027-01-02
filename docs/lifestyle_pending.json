@@ -1,5 +1,5 @@
 {
-"generated": "2027-01-01T21:40:35.290852+00:00",
+"generated": "2027-01-02T08:12:03.182811+00:00",
 "items": [
 {
 "id": "56c124c65950046c",
@@ -910,18 +910,6 @@
 ]
 },
 {
-"id": "5c48a7a8ead3dc75",
-"source": "Öko-Test (DE)",
-"title": "Schwer wie ein Legostein: Solche Chemikalien-Mengen können beim Backen im Essen landen",
-"link": "https://www.oekotest.de/gesundheit-medikamente/schwer-wie-ein-legostein-solche-chemikalien-mengen-koennen-beim-backen-im-essen-landen-v2_602492_1.html",
-"published": "2026-12-19T07:43:00+00:00",
-"summary": "",
-"tags": [
-"Кулінарія",
-"Здоров'я"
-]
-},
-{
 "id": "44083bca65b4f54f",
 "source": "Öko-Test (DE)",
 "title": "Pflanzencreme im Test: Wie gut ist die pflanzliche Fettalternative wirklich?",
@@ -1506,6 +1494,136 @@
 "summary": "W walce o relacje nie ma sobie równych. Leonarda ma niezwykłą intuicję, którą wykorzystuje w życiu prywatnym i zawodowym. Wie, komu może ufać i komu poświęcić swoją uwagę oraz podarować serce. Jest osobą otwartą na innych, gotową pomóc każdemu potrzebującemu na jej drodze. Jakie są jej szczęśliwe talizmany? Która liczba definiuje jej charakter?",
 "tags": [
 "Кулінарія"
+]
+},
+{
+"id": "0b4c39f086639f12",
+"source": "t-online Leben (DE)",
+"title": "Pfandbons einlösen: Darum geht es nicht in jeder Filiale",
+"link": "https://www.t-online.de/leben/essen-und-trinken/einkaufen/id_100468720/pfandbons-einloesen-darum-geht-es-nicht-in-jeder-filiale.html",
+"published": "2027-01-02T07:23:50+00:00",
+"summary": "Pfandbons können nur in der Filiale eingelöst werden, in der sie ausgestellt wurden. Aldi und Rewe erklären, was dahintersteckt.",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "27703e8c4bce0193",
+"source": "t-online Leben (DE)",
+"title": "Gewürzgurken-Glas: Daran erkennen Sie, ob sie verdorben sind",
+"link": "https://www.t-online.de/leben/essen-und-trinken/id_91887818/gewuerzgurken-glas-daran-erkennen-sie-ob-sie-verdorben-sind.html",
+"published": "2027-01-02T07:22:50+00:00",
+"summary": "Erfahren Sie, unter welchen Bedingungen eingelegte Lebensmittel auch nach dem Öffnen noch genießbar sind und wie Sie Verdorbenes erkennen.",
+"tags": [
+"Кулінарія",
+"Здоров'я"
+]
+},
+{
+"id": "032bd67f3a8ddc41",
+"source": "t-online Leben (DE)",
+"title": "Ryanair-Chef Michael O'Leary: Das sind seine kontroversesten Sprüche",
+"link": "https://www.t-online.de/leben/reisen/id_101584564/ryanair-chef-michael-o-leary-das-sind-seine-kontroversesten-sprueche.html",
+"published": "2027-01-02T05:31:00+00:00",
+"summary": "Die Billigfluggesellschaft Ryanair kommt eigentlich nie aus den Schlagzeilen. Das liegt auch an ihrem wortgewaltigen Chef Michael O'Leary. Er provoziert regelmäßig.",
+"tags": []
+},
+{
+"id": "1e8210799a2b4bc1",
+"source": "Onet Kobieta Dom (PL)",
+"title": "Demograficzna rewolucja już trwa. Za 20 lat Polska będzie zupełnie innym krajem",
+"link": "https://kobieta.onet.pl/wiadomosci/prof-piotr-szukalski-demograf-wielkie-miasta-wysysaja-sily-witalne-z-reszty-polski/rc2b3cy",
+"published": "2027-01-02T08:06:00+00:00",
+"summary": "W metropoliach coraz trudniej znaleźć mieszkanie, w małych miastach coraz trudniej znaleźć kogoś, kto chciałby w nich zostać. Młode kobiety wyjeżdżają z rodzinnych miejscowości i nie wracają, społeczeństwo gwałtownie się starzeje, a liczba Polaków kurczy się szybciej, niż jeszcze niedawno przewidywali demografowie. Do 2040 r. liczba osób po osiemdziesiątce może wzrosnąć aż o 80 proc. Co to oznacza dla naszych rodzin, emerytur, rynku pracy i codziennego życia?",
+"tags": []
+},
+{
+"id": "b51f3037becd7fca",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Byliśmy małżeństwem prawie dwadzieścia lat i jedyną rzeczą, która nas łączyła, były nasze wspaniałe dzieci, ale poza tym niewiele\"",
+"link": "https://kobieta.onet.pl/wiadomosci/koniec-malzenstwa-po-czterdziestce-nowy-rok-to-dzien-rozwodu/nt4z3px",
+"published": "2027-01-02T07:56:15+00:00",
+"summary": "Była druga w nocy w Nowy Rok 2024 r., kiedy moja żona i ja zgodziliśmy się na jedno postanowienie na nadchodzący rok: rozwód.",
+"tags": []
+},
+{
+"id": "241ed53acecb7404",
+"source": "Onet Kobieta Dom (PL)",
+"title": "\"Trzeźwość uratowała mi życie\". Zetki nie chcą pić jak ich rodzice",
+"link": "https://kobieta.onet.pl/wiadomosci/trend-sober-curious-w-polsce-dlaczego-mlodzi-ludzie-rezygnuja-z-alkoholu/3035zmp",
+"published": "2027-01-02T06:02:00+00:00",
+"summary": "Nowy rok, nowe postanowienia. Obok diet, siłowni i zdrowszego stylu życia coraz częściej pojawia się \"Dry January\", czyli styczeń bez alkoholu. Dla jednych to tylko 31 dni abstynencji, dla innych początek trwałej zmiany. Bo w Polsce dzieje się coś interesującego: młodzi ludzie piją rzadziej, a milenialsi nie chcą powielać naznaczonego alkoholem stylu życia swoich rodziców. Trzeźwość przestaje być synonimem wyrzeczenia. Czy kończy się epoka, w której alkohol był obowiązkowym elementem życia towar",
+"tags": [
+"Здоров'я"
+]
+},
+{
+"id": "92b95cd3d9bf4cbc",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Lachs-Wraps mit Zitronen-Kräuterquark: Schnelle, frische Küche fürs Wochenende",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/leichte-lachs-wraps-mit-zitronen-kraeuterquark-schnelles-rezept-zr-94650438.html",
+"published": "2027-01-02T06:15:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "5a41d94ab1f39a5e",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Eier bis zu ein Jahr haltbar machen: Mit diesen 2 Oma-Tricks gelingt es ganz ohne Kühlschrank",
+"link": "https://www.fr.de/ratgeber/tiere/genialer-omas-trick-warum-ein-einfacher-tropfen-oel-frische-eier-monatelang-schuetzt-zr-94650623.html",
+"published": "2027-01-02T06:05:00+00:00",
+"summary": "",
+"tags": [
+"Кулінарія"
+]
+},
+{
+"id": "758514657f183c77",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Spiegelei statt Langeweile: Der Burger Tiroler Art bringt Bergküche auf den Teller",
+"link": "https://www.fr.de/ratgeber/einfach-tasty/burger-tiroler-art-rezept-mit-roesti-speck-mayo-und-spiegelei-zr-94544474.html",
+"published": "2027-01-02T06:00:00+00:00",
+"summary": "",
+"tags": []
+},
+{
+"id": "2b7426d8e47f8286",
+"source": "Frankfurter Rundschau Ratgeber (DE)",
+"title": "Zimmerpflanzen wachsen nicht: 9 häufige Pflegefehler und was wirklich hilft",
+"link": "https://www.fr.de/ratgeber/garten/zimmerpflanzen-wachsen-nicht-typische-fehler-und-tipps-zr-94657305.html",
+"published": "2027-01-02T04:00:00+00:00",
+"summary": "",
+"tags": [
+"Сад і рослини"
+]
+},
+{
+"id": "ac91837ab869e995",
+"source": "Interia Porady (PL)",
+"title": "Marika Jóźwiak odmieniła wnętrza domu. Efekt powala - żal sprzedawać!",
+"link": "https://kobieta.interia.pl/pokochaj-lub-sprzedaj/news-dworek-jak-z-marzen-zobacz-efekty-metamorfozy-i-wyjatkowe-ni,nId,23595315",
+"published": "2027-01-02T06:49:28+00:00",
+"summary": "Przestronny dom w stylu dworkowym z wnętrzami podkreślającymi ten charakter - Ania i Przemek, mieli jasno sprecyzowaną wizję swojego idealnego miejsca do życia, jednak jej realizacja okazała się znacznie trudniejsza, niż zakładali. W ósmym odcinku programu Super Polsat \"Pokochaj lub sprzedaj\" architekt Marika Jóźwiak podjęła się urzeczywistnienia marzeń bohaterów o pięknym wykończeniu ich domu, podczas gdy agent nieruchomości Jacek Mędrala zajął się znalezieniem ofert, które mogłyby skłonić ich ",
+"tags": []
+},
+{
+"id": "7bef07d427810888",
+"source": "Interia Porady (PL)",
+"title": "Rozwód, awans, menopauza. Życiowe zmiany, które \"wietrzą\" grono znajomych",
+"link": "https://kobieta.interia.pl/psychologia/news-rozwod-awans-menopauza-zyciowe-zmiany-ktore-przewietrzaja-gr,nId,23545164",
+"published": "2027-01-02T05:25:05+00:00",
+"summary": "Kiedy w życiu zachodzi jakaś duża zmiana, może to być rozwód, awans czy... menopauza, rzadko myślimy o niej jako o wydarzeniu towarzyskim. A jednak to właśnie w takich momentach najsilniej widać, kto zostaje w naszym gronie znajomych, a kto z niego wypada. Socjologowie i psycholodzy od dekad badają, jak sieci społeczne reagują na przełomowe momenty w życiu. Ich wnioski są zaskakująco spójne, niezależnie od tego, czy mówimy o rozstaniu, awansie zawodowym, czy zmianach hormonalnych w wieku średnim",
+"tags": []
+},
+{
+"id": "17b0f2383c93f58b",
+"source": "Interia Porady (PL)",
+"title": "Pani Irena gorzko: Przeprowadziłam się, żeby pomagać przy wnuku. Żałuję",
+"link": "https://kobieta.interia.pl/spoleczenstwo/news-przeprowadzila-sie-dla-wnuka-i-corki-dzis-czuje-gleboki-zal,nId,23593829",
+"published": "2027-01-02T05:20:05+00:00",
+"summary": "Córka ma dom z ogrodem, wnuk ma babcię pod ręką, a babcia ma ładne miasto… i wieczory, kiedy nie ma do kogo zadzwonić. W Zamościu jest piękny rynek, ale według niej brakuje tu teatralnych premier, które dawniej wyznaczały rytm jej życia. Od przeprowadzki minęły cztery lata. Dopiero teraz pani Irena zrozumiała, że chyba popełniła błąd.",
+"tags": [
+"Сад і рослини"
 ]
 }
 ]
